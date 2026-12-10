@@ -1,0 +1,63 @@
+# The Green Ledger
+
+A daily reader on cannabis law, hemp and THC regulation, state policy and the research behind it. Built as a zero-build static site: plain HTML, one stylesheet and ES modules, so it runs anywhere a folder can be served.
+
+## What is here
+
+```
+index.html                    app shell: nav, main, footer, palette, term popover
+styles.css                    design system, layout, artwork, motion
+js/app.js                     routing glue, saved stories, palette, live polling
+js/router.js                  hash routes for every view
+js/data.js                    loads the snapshot + reference data, merges the live wire
+js/live.js                    fetches the live JSON, falls back to the snapshot, polls
+js/config.js                  the repo the live wire is read from
+js/ui.js                      escaping, cards, artwork, relative time, term wrapping
+js/views/home.js              hero, breaking banner, Brief, number/quote, clusters, feed
+js/views/wire.js              chronological wire with source filters
+js/views/laws.js              status board, federal timeline, explainers, agencies, milestones
+js/views/bills.js             searchable bill tracker
+js/views/states.js            state tracker and per-state coverage
+js/views/calendar.js          deadlines with countdowns and .ics export
+js/views/compare.js           two jurisdictions side by side
+js/views/glossary.js          the 20-term glossary
+js/views/sources.js           feeds, refresh health, changelog
+js/views/science.js           charts and claim/evidence flip cards
+js/views/article.js           story page, glossary popovers, coverage elsewhere
+scripts/fetch-wire.mjs        the feed fetcher the Action runs
+.github/workflows/wire.yml    the 30-minute refresh
+data/news.json                the stories, with attribution
+data/states.json              status and a note for 50 states + DC
+data/state-details.json       reference values for the comparison view
+data/bills.json               tracked bills and rules
+data/calendar.json            dated deadlines
+data/glossary.json            policy terms
+data/wire-meta.json           written by the Action: feed health and run time
+```
+
+## How the wire stays current
+
+`.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads Marijuana Moment and NORML directly plus Google News RSS searches for outlet breadth, normalizes everything into the `data/news.json` shape, merges it with the existing stories, and commits only when something changed. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
+
+At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
+
+**Changing the repo:** edit `WIRE_REPO` in `js/config.js`. The repository must be public for the browser to read the file.
+
+## Routes
+
+- `#/` front page (`?filter=saved` or `?filter=Science`), `#/wire`
+- `#/laws`, `#/bills` (`?state=TX`), `#/states` (`?id=PA`), `#/calendar`, `#/science`
+- `#/compare` (`?a=PA&b=OH`), `#/glossary`, `#/sources`
+- `#/article/<id>` any story
+
+## Adding a story by hand
+
+Add an object to `articles` in `data/news.json`: `id`, `title`, `dek`, `author`, `source`, `sourceUrl`, `publishedAt` (ISO), `category` (Federal, States, Hemp & THC, Science, Business), `states`, `tags`, `image`, `body` (paragraphs), `quote`. The Action merges with it rather than replacing it, so hand-curated bodies survive the next refresh when they are longer than the fetched version.
+
+## Reference data
+
+Bills, calendar entries and comparison values are authored snapshots with an `asOf` date and a source link; they are not legal advice, and the interface says so. Update them when the record changes, and add a line to the changelog in `js/views/sources.js`.
+
+## Credits and limits
+
+Headlines, summaries and quotations are reproduced from their publishers with links to the originals; imagery is credited to its publisher and falls back to generated artwork. Google News is used as a personal reader for breadth, with each item attributed. Animations respect `prefers-reduced-motion`: the hero canvas, marquees, reveals, flips and popovers all reduce to static states.

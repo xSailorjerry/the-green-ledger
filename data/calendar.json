@@ -1,0 +1,75 @@
+{
+  "asOf": "December 2026",
+  "note": "Dates and deadlines as reported in this issue's stories. Month-level items do not have a confirmed day.",
+  "events": [
+    {
+      "id": "hemp-restriction-effective",
+      "date": "2026-12-11",
+      "precision": "day",
+      "kind": "effective",
+      "title": "Federal restriction on intoxicating hemp products takes effect",
+      "who": "Federal",
+      "detail": "Finished products containing more than 0.4 milligrams of total THC per container stop qualifying as legal hemp. Critics say the change could end a $3 billion industry in North Carolina alone.",
+      "article": "nc-veterans-hemp-thc"
+    },
+    {
+      "id": "fincen-guidance-issued",
+      "date": "2026-12-10",
+      "precision": "day",
+      "kind": "issued",
+      "title": "FinCEN banking guidance issued",
+      "who": "Federal",
+      "detail": "Replaces the 2014 guidance with a three-year commitment not to pursue supervisory or civil enforcement against banks serving DEA-registered medical cannabis businesses.",
+      "article": "fincen-banking-guidance"
+    },
+    {
+      "id": "congress-120-convenes",
+      "date": "2027-01-01",
+      "precision": "month",
+      "kind": "session",
+      "title": "The 120th Congress convenes",
+      "who": "Federal",
+      "detail": "Banking, descheduling and expungement bills must be refiled in a new Congress. NORML says it will work with both parties.",
+      "article": "congress-shakeup"
+    },
+    {
+      "id": "pa-session-2027",
+      "date": "2027-01-01",
+      "precision": "month",
+      "kind": "session",
+      "title": "Pennsylvania's 2027 session opens with two legalization memos pending",
+      "who": "PA",
+      "detail": "A House memo from Reps. Kinkead and Major and a Senate memo from Sen. Laughlin both target the 2027 session. Committee action is still to come.",
+      "article": "pennsylvania-2027-legalization"
+    },
+    {
+      "id": "tx-session-2027",
+      "date": "2027-01-01",
+      "precision": "month",
+      "kind": "session",
+      "title": "Texas Legislature convenes for the 2027 session",
+      "who": "TX",
+      "detail": "Pre-filed adult-use, expungement, employment and hemp bills await committee assignment. Texas remains the largest state without an adult-use market.",
+      "article": "texas-2027-prefile"
+    },
+    {
+      "id": "wi-session-2027",
+      "date": "2027-01-01",
+      "precision": "month",
+      "kind": "session",
+      "title": "Wisconsin's 2027 session opens with an adult-use push",
+      "who": "WI",
+      "detail": "Sponsors say they will advance adult-use legalization, pointing to possession arrests and to spending that crosses into neighboring legal states.",
+      "article": "wisconsin-legalization"
+    },
+    {
+      "id": "dea-hearing",
+      "kind": "hearing",
+      "title": "DEA hearing on broader rescheduling",
+      "who": "Federal",
+      "detail": "An ongoing hearing weighs listing all marijuana in Schedule III. FinCEN said it will amend its banking guidance if the rulemaking is finalized as proposed.",
+      "article": "fincen-banking-guidance",
+      "ongoing": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "terms": [
+    {
+      "term": "Schedule III",
+      "definition": "The tier of the federal Controlled Substances Act where marijuana lands under the partial rescheduling order. It stays controlled, but under fewer restrictions than Schedule I.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "Rescheduling",
+      "definition": "Moving a drug between schedules in the Controlled Substances Act. Rescheduling is not legalization: the drug remains federally controlled.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "Descheduling",
+      "definition": "Removing a drug from the Controlled Substances Act entirely. Advocates have long sought it; the current federal action is rescheduling, not descheduling.",
+      "see": "congress-shakeup"
+    },
+    {
+      "term": "Controlled Substances Act",
+      "definition": "The 1970 federal law that places drugs in schedules and sets the rules for research, prescribing and enforcement. Marijuana has been in Schedule I since it passed.",
+      "see": "china-hearing-marijuana-market"
+    },
+    {
+      "term": "280E",
+      "definition": "A tax rule that bars businesses trafficking in Schedule I or II substances from taking ordinary business deductions. Rescheduling is expected to change how it applies.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "Suspicious Activity Report",
+      "definition": "A filing a bank makes to FinCEN when a customer's activity looks suspicious. The 2014 cannabis guidance created special marijuana categories; the new guidance drops them.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "FinCEN",
+      "definition": "The Financial Crimes Enforcement Network, the Treasury bureau that writes Bank Secrecy Act rules for financial institutions. It issued the new cannabis banking guidance.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "DEA registration",
+      "definition": "A federal registration that lets a business handle controlled substances. The new banking guidance protects banks serving DEA-registered medical cannabis businesses.",
+      "see": "fincen-banking-guidance"
+    },
+    {
+      "term": "Hemp",
+      "definition": "Cannabis defined by its THC content rather than its use. The revised federal definition caps finished products at 0.4 milligrams of total THC per container.",
+      "see": "nc-veterans-hemp-thc"
+    },
+    {
+      "term": "Intoxicating hemp product",
+      "definition": "A hemp-derived product sold for its psychoactive effect: THC seltzers, gummies, vapes. These are the products most exposed to the December 11 restriction.",
+      "see": "hemp-thc-drinks-op-ed"
+    },
+    {
+      "term": "Total THC",
+      "definition": "The combined THC in a product, including THCA converted by heat. The federal hemp limit is measured as total THC per container, not per serving.",
+      "see": "hemp-thc-drinks-op-ed"
+    },
+    {
+      "term": "THCA",
+      "definition": "The acidic form of THC found in raw cannabis. It becomes THC when heated, which is why regulators count it toward total THC.",
+      "see": "hemp-thc-drinks-op-ed"
+    },
+    {
+      "term": "Delta-9 THC",
+      "definition": "The main psychoactive cannabinoid in cannabis. Hemp-derived delta-9 products sit at the center of the federal definition fight.",
+      "see": "hemp-thc-drinks-op-ed"
+    },
+    {
+      "term": "Adult-use",
+      "definition": "Legal sales for adults 21 and over, outside a medical program. Twenty-four states and the District of Columbia have legalized it.",
+      "see": "pennsylvania-2027-legalization"
+    },
+    {
+      "term": "Medical cannabis",
+      "definition": "Cannabis sold to patients with qualifying conditions under a state program, usually with a physician's certification and a registry card.",
+      "see": "florida-ag-lawsuit"
+    },
+    {
+      "term": "Expungement",
+      "definition": "Erasing or sealing a past cannabis conviction. Pennsylvania's House memo proposes a clean-slate policy and funding for communities hit hardest by enforcement.",
+      "see": "pennsylvania-2027-legalization"
+    },
+    {
+      "term": "Clean slate",
+      "definition": "Automatic expungement, rather than one that requires a person to petition a court. It appears in the Pennsylvania House legalization memo.",
+      "see": "pennsylvania-2027-legalization"
+    },
+    {
+      "term": "Vertical integration",
+      "definition": "One company holding cultivation, processing and retail licenses. Several state legalization bills limit it to keep small operators in the market.",
+      "see": "pennsylvania-2027-legalization"
+    },
+    {
+      "term": "Canopy",
+      "definition": "The licensed square footage a cultivator may use. Canopy caps are how states control supply, and how they decide who gets to grow at scale.",
+      "see": "pennsylvania-2027-legalization"
+    },
+    {
+      "term": "Qualifying condition",
+      "definition": "A diagnosis that makes a patient eligible for a state medical program. The list varies widely, and Florida's suit turns on whether cannabis is medicine at all.",
+      "see": "florida-ag-lawsuit"
+    }
+  ]
+}

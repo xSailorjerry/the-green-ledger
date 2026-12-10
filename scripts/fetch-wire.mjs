@@ -1,0 +1,281 @@
+// Refreshes data/news.json from public feeds. Node 22+, no dependencies.
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+
+const FEEDS = [
+  { id: 'mm', name: 'Marijuana Moment', url: 'https://www.marijuanamoment.net/feed/', direct: true },
+  { id: 'norml', name: 'NORML', url: 'https://norml.org/feed/', direct: true },
+  {
+    id: 'gn-legalization',
+    name: 'Google News',
+    url: 'https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en',
+    direct: false
+  },
+  {
+    id: 'gn-hemp',
+    name: 'Google News',
+    url: 'https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en',
+    direct: false
+  },
+  {
+    id: 'gn-bills',
+    name: 'Google News',
+    url: 'https://news.google.com/rss/search?q=marijuana%20legalization%20bill%20when:3d&hl=en-US&gl=US&ceid=US:en',
+    direct: false
+  }
+];
+
+const STATE_NAMES = {
+  Alabama: 'AL', Alaska: 'AK', Arizona: 'AZ', Arkansas: 'AR', California: 'CA', Colorado: 'CO',
+  Connecticut: 'CT', Delaware: 'DE', 'District of Columbia': 'DC', Florida: 'FL', Georgia: 'GA',
+  Hawaii: 'HI', Idaho: 'ID', Illinois: 'IL', Indiana: 'IN', Iowa: 'IA', Kansas: 'KS', Kentucky: 'KY',
+  Louisiana: 'LA', Maine: 'ME', Maryland: 'MD', Massachusetts: 'MA', Michigan: 'MI', Minnesota: 'MN',
+  Mississippi: 'MS', Missouri: 'MO', Montana: 'MT', Nebraska: 'NE', Nevada: 'NV', 'New Hampshire': 'NH',
+  'New Jersey': 'NJ', 'New Mexico': 'NM', 'New York': 'NY', 'North Carolina': 'NC', 'North Dakota': 'ND',
+  Ohio: 'OH', Oklahoma: 'OK', Oregon: 'OR', Pennsylvania: 'PA', 'Rhode Island': 'RI',
+  'South Carolina': 'SC', 'South Dakota': 'SD', Tennessee: 'TN', Texas: 'TX', Utah: 'UT', Vermont: 'VT',
+  Virginia: 'VA', Washington: 'WA', 'West Virginia': 'WV', Wisconsin: 'WI', Wyoming: 'WY'
+};
+
+const STATE_ORDER = Object.keys(STATE_NAMES).sort((a, b) => b.length - a.length);
+
+const CATEGORY_RULES = [
+  ['Hemp & THC', /\b(hemp|delta-?8|delta-?9|intoxicating hemp|thc (?:drink|beverage|seltzer|gumm|product)|cbd)\b/i],
+  ['Science', /\b(study|studies|research|meta-analysis|clinical|trial|cognition|survey|brain)\b/i],
+  ['Federal', /\b(congress|senate|house|federal|dea|fincen|treasury|schedule (?:i|ii|iii)|reschedul|doj|justice department|white house|capitol)\b/i],
+  ['States', /\b(governor|legislature|state senate|state house|legaliz|ballot|initiative|session|lawmakers)\b/i],
+  ['Business', /\b(company|market|sales|revenue|billion|million|brand|earnings|investors?|licen[cs]e fees)\b/i]
+];
+
+const ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  rsquo: '\u2019', lsquo: '\u2018', ldquo: '\u201c', rdquo: '\u201d',
+  mdash: '\u2014', ndash: '\u2013', hellip: '\u2026'
+};
+
+function decode(value) {
+  return String(value)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
+    .replace(/&([a-z][a-z0-9]*);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
+}
+
+function stripHtml(value) {
+  return decode(
+    String(value)
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+  )
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function pick(block, tag) {
+  const match = block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'i'));
+  return match ? decode(match[1]).trim() : '';
+}
+
+function slugify(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 64);
+}
+
+function shortHash(value) {
+  return createHash('sha1').update(String(value)).digest('hex').slice(0, 6);
+}
+
+function titleKey(title) {
+  return String(title)
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .replace(/\b(the|a|an|and|for|of|to|in|on|with|new|says|say|after|amid)\b/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 90);
+}
+
+function findStates(text) {
+  const found = new Set();
+  for (const name of STATE_ORDER) {
+    if (new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(text)) {
+      found.add(STATE_NAMES[name]);
+    }
+  }
+  if (/\bPa\.\s/.test(text) || /\bPa\.$/.test(text)) found.add('PA');
+  if (/\bN\.C\.\b/.test(text)) found.add('NC');
+  if (/\bWis\.\b/.test(text)) found.add('WI');
+  if (/\bTex\.\b/.test(text)) found.add('TX');
+  return [...found].slice(0, 4);
+}
+
+function findCategory(text) {
+  for (const [category, rule] of CATEGORY_RULES) {
+    if (rule.test(text)) return category;
+  }
+  return 'Federal';
+}
+
+function findImage(html) {
+  const matches = [...String(html).matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map((m) => decode(m[1]));
+  return (
+    matches.find((url) => /^https?:/i.test(url) && !/(pixel|feedburner|doubleclick|gravatar|s\.w\.org|spacer)/i.test(url)) || ''
+  );
+}
+
+function paragraphsFrom(html) {
+  const raw = String(html);
+  const pieces = raw
+    .split(/<\/p>|<br\s*\/?>/i)
+    .map(stripHtml)
+    .filter((text) => text.length > 45);
+  const list = pieces.length ? pieces : [stripHtml(raw)].filter((text) => text.length > 45);
+  return list.slice(0, 6).map((text) => (text.length > 560 ? `${text.slice(0, 540).replace(/\s+\S*$/, '')}\u2026` : text));
+}
+
+async function fetchText(url) {
+  const res = await fetch(url, {
+    headers: {
+      'user-agent': 'TheGreenLedger/1.0 (wire refresh; +https://github.com/xSailorjerry/the-green-ledger)',
+      accept: 'application/rss+xml, application/xml, text/xml, */*'
+    },
+    redirect: 'follow',
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.text();
+}
+
+function parseFeed(xml, feed) {
+  const items = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
+  const articles = [];
+
+  for (const block of items) {
+    const rawTitle = stripHtml(pick(block, 'title'));
+    if (!rawTitle) continue;
+
+    const publisher = stripHtml(pick(block, 'source')) || feed.name;
+    const title = feed.direct
+      ? rawTitle
+      : rawTitle.replace(new RegExp(`\\s+[-\\u2013|]\\s+${publisher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'i'), '').trim();
+
+    const link = decode(pick(block, 'link')) || decode(pick(block, 'guid'));
+    if (!link) continue;
+
+    const description = pick(block, 'description');
+    const content = pick(block, 'content:encoded');
+    const text = stripHtml(`${title} ${description} ${content}`);
+    const body = paragraphsFrom(content || description);
+    const dateRaw = pick(block, 'pubDate') || pick(block, 'dc:date');
+    const date = new Date(dateRaw);
+    const publishedAt = Number.isNaN(date.getTime()) ? new Date().toISOString() : date.toISOString();
+    const sourceName = feed.direct ? feed.name : publisher || feed.name;
+
+    articles.push({
+      id: `${slugify(title)}-${shortHash(link)}`,
+      title,
+      dek: stripHtml(description).slice(0, 240),
+      author: stripHtml(pick(block, 'dc:creator')) || sourceName,
+      source: sourceName,
+      sourceUrl: link,
+      publishedAt,
+      category: findCategory(text),
+      states: findStates(`${title} ${stripHtml(description)}`),
+      tags: [...new Set((block.match(/<category>[\s\S]*?<\/category>/gi) || []).map((tag) => stripHtml(tag)).filter(Boolean))].slice(0, 6),
+      image: findImage(`${content} ${description}`),
+      body: body.length ? body : [stripHtml(description)].filter(Boolean),
+      quote: ''
+    });
+  }
+
+  return articles;
+}
+
+async function main() {
+  const existingRaw = await readFile('data/news.json', 'utf8').catch(() => '');
+  let existing = { articles: [] };
+  try {
+    existing = JSON.parse(existingRaw);
+  } catch {
+    existing = { articles: [] };
+  }
+
+  const feeds = [];
+  const fetched = [];
+
+  for (const feed of FEEDS) {
+    try {
+      const xml = await fetchText(feed.url);
+      const parsed = parseFeed(xml, feed);
+      feeds.push({ name: feed.name, url: feed.url, ok: true, count: parsed.length });
+      fetched.push(...parsed);
+    } catch (error) {
+      feeds.push({ name: feed.name, url: feed.url, ok: false, count: 0, error: String(error.message || error) });
+    }
+  }
+
+  const byKey = new Map();
+  for (const article of fetched) {
+    if (!article.title || !article.body.length) continue;
+    const key = titleKey(article.title);
+    const previous = byKey.get(key);
+    if (!previous || (article.body.join(' ').length > previous.body.join(' ').length)) {
+      byKey.set(key, article);
+    }
+  }
+
+  const existingByKey = new Map();
+  for (const article of existing.articles || []) {
+    existingByKey.set(titleKey(article.title), article);
+  }
+
+  const merged = [];
+  for (const [key, article] of byKey) {
+    const previous = existingByKey.get(key);
+    if (previous && previous.body.join(' ').length > article.body.join(' ').length * 1.4) {
+      merged.push({ ...previous, category: previous.category || article.category });
+    } else {
+      merged.push(article);
+    }
+  }
+
+  for (const [key, article] of existingByKey) {
+    if (!byKey.has(key)) merged.push(article);
+  }
+
+  merged.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+  const articles = merged.slice(0, 80);
+
+  const names = [...new Set(articles.map((article) => article.source))];
+  const meta = {
+    lastRun: new Date().toISOString(),
+    generatedAt: new Date().toISOString(),
+    total: articles.length,
+    fetched: fetched.length,
+    feeds
+  };
+
+  await mkdir('data', { recursive: true });
+  await writeFile('data/wire-meta.json', `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
+
+  if (fetched.length < 5) {
+    console.error(`Only ${fetched.length} stories parsed; keeping the existing snapshot.`);
+    process.exit(0);
+  }
+
+  await writeFile(
+    'data/news.json',
+    `${JSON.stringify({ generatedAt: new Date().toISOString(), sources: names, articles }, null, 2)}\n`,
+    'utf8'
+  );
+  console.log(`Wrote ${articles.length} stories (${fetched.length} fetched) from ${feeds.filter((feed) => feed.ok).length}/${feeds.length} feeds.`);
+}
+
+main().catch((error) => {
+  console.error('Wire refresh failed:', error);
+  process.exitCode = 1;
+});
