@@ -41,6 +41,8 @@ data/wire-meta.json           written by the Action: feed health and run time
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
 
+If the workflow cannot run — for example while GitHub has the account locked for billing — the repository file stops changing and the site quietly keeps the bundled snapshot. Nothing breaks; fix the account, then run the workflow once from the Actions tab.
+
 **Changing the repo:** edit `WIRE_REPO` in `js/config.js`. The repository must be public for the browser to read the file.
 
 ## Routes

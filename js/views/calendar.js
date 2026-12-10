@@ -32,8 +32,11 @@ function countdown(event, now) {
 
 function when(event) {
   if (event.ongoing) return 'Ongoing';
-  if (event.precision === 'month') return formatDate(`${event.date.slice(0, 7)}-01T00:00:00Z`).replace(/\s\d+,/, '');
-  return formatDate(event.date);
+  if (event.precision === 'month') {
+    const month = new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`);
+    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+  }
+  return formatDate(`${event.date}T00:00:00Z`);
 }
 
 function eventHtml(event, now) {
