@@ -1,0 +1,38 @@
+{
+  "lastRun": "2026-12-11T00:04:45.127Z",
+  "generatedAt": "2026-12-11T00:04:45.127Z",
+  "total": 80,
+  "fetched": 176,
+  "feeds": [
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/feed/",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/feed/",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
+      "ok": true,
+      "count": 58
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
+      "ok": true,
+      "count": 71
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/search?q=marijuana%20legalization%20bill%20when:3d&hl=en-US&gl=US&ceid=US:en",
+      "ok": true,
+      "count": 27
+    }
+  ]
+}
