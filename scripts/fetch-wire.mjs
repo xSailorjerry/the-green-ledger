@@ -487,6 +487,7 @@ async function pinnedStoryIds() {
       const parsed = JSON.parse(raw);
       (parsed[key] || []).forEach((entry) => {
         if (entry.article) ids.add(String(entry.article));
+        if (entry.see) ids.add(String(entry.see));
       });
     } catch {
       /* a missing or broken reference file must not stop the refresh */
