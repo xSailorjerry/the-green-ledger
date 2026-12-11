@@ -30,6 +30,8 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
       - name: Fetch feeds
+        env:
+          WIRE_DEBUG: "1"
         run: node scripts/fetch-wire.mjs
       - name: Commit changed data
         run: |
