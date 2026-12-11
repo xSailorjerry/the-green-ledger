@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-11T01:52:08.581Z",
-  "generatedAt": "2026-12-11T01:52:08.581Z",
-  "total": 80,
-  "fetched": 264,
-  "images": 50,
-  "borrowed": 14,
+  "lastRun": "2026-12-11T05:19:34.443Z",
+  "generatedAt": "2026-12-11T05:19:34.443Z",
+  "total": 85,
+  "fetched": 290,
+  "images": 67,
+  "borrowed": 12,
   "resolved": 0,
   "feeds": [
     {
@@ -29,7 +29,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30",
       "ok": true,
-      "count": 2
+      "count": 14
     },
     {
       "name": "Bing News",
@@ -65,19 +65,19 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=THC%20drinks&format=RSS&count=30",
       "ok": true,
-      "count": 14
+      "count": 2
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 66
+      "count": 83
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 78
+      "count": 87
     }
   ]
 }
