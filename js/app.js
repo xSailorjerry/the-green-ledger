@@ -69,6 +69,11 @@ function runPaint(paint, animate) {
     paint();
     return;
   }
+
+  // iOS caps the size of the snapshot a transition can take. On a very tall page
+  // that shows up as a black frame, so fade the new view in without a snapshot.
+  const tooTall = document.documentElement.scrollHeight > window.innerHeight * 5;
+
   if (activeTransition) {
     try {
       activeTransition.skipTransition();
@@ -77,6 +82,16 @@ function runPaint(paint, animate) {
     }
     activeTransition = null;
   }
+
+  if (tooTall) {
+    paint();
+    const main = document.getElementById('app');
+    if (main && !reducedMotion()) {
+      main.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: 'ease-out' });
+    }
+    return;
+  }
+
   const transition = document.startViewTransition(paint);
   activeTransition = transition;
   transition.finished
