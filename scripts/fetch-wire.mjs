@@ -120,11 +120,90 @@ function findCategory(text) {
   return 'Federal';
 }
 
-function findImage(html) {
-  const matches = [...String(html).matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map((m) => decode(m[1]));
-  return (
-    matches.find((url) => /^https?:/i.test(url) && !/(pixel|feedburner|doubleclick|gravatar|s\.w\.org|spacer)/i.test(url)) || ''
-  );
+const USER_AGENT = 'TheGreenLedger/1.0 (wire refresh; +https://github.com/xSailorjerry/the-green-ledger)';
+
+function cleanImage(url) {
+  let value = decode(String(url || '')).trim().replace(/^['"]|['"]$/g, '');
+  if (value.startsWith('//')) value = `https:${value}`;
+  if (!/^https?:\/\//i.test(value)) return '';
+  if (/\.svg(?:$|\?)/i.test(value)) return '';
+  if (/(pixel|feedburner|doubleclick|gravatar|spacer|sprite|emoji|1x1)/i.test(value)) return '';
+  return value;
+}
+
+function findImage(html, block = '') {
+  const candidates = [];
+
+  for (const tag of ['media:content', 'media:thumbnail']) {
+    const re = new RegExp(`<${tag}[^>]*url=["']([^"']+)["']`, 'gi');
+    for (const match of block.matchAll(re)) candidates.push(match[1]);
+  }
+
+  const enclosure = block.match(/<enclosure[^>]*url=["']([^"']+)["'][^>]*>/i);
+  if (enclosure) candidates.push(enclosure[1]);
+
+  for (const match of String(html).matchAll(/<img[^>]+src=["']([^"']+)["']/gi)) candidates.push(match[1]);
+
+  const cleaned = candidates.map(cleanImage).filter(Boolean);
+  return cleaned.find((url) => /wp-content\/uploads|\/images?\/|photo|media/i.test(url)) || cleaned[0] || '';
+}
+
+async function fetchHtml(url) {
+  const res = await fetch(url, {
+    headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml' },
+    redirect: 'follow',
+    signal: AbortSignal.timeout(9000)
+  });
+  if (!res.ok) return '';
+  return res.text();
+}
+
+async function resolveImage(link) {
+  if (!/^https?:\/\//i.test(String(link || ''))) return '';
+
+  let html = await fetchHtml(link);
+  if (!html) return '';
+
+  let target = link;
+  if (/news\.google\.com/i.test(link)) {
+    const match =
+      html.match(/data-n-au="([^"]+)"/i) ||
+      html.match(/<a[^>]+href="(https?:\/\/(?!news\.google)[^"]+)"/i);
+    if (!match) return '';
+    target = decode(match[1]);
+    if (!/^https?:\/\//i.test(target)) return '';
+    html = await fetchHtml(target);
+    if (!html) return '';
+  }
+
+  const tag = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|og:image:url|twitter:image)["'][^>]*>/i);
+  if (!tag) return '';
+  const content = tag[0].match(/content=["']([^"']+)["']/i);
+  return content ? cleanImage(content[1]) : '';
+}
+
+async function resolveImages(articles) {
+  const queue = articles.filter((article) => !article.image && !article.imageTried).slice(0, 24);
+  let found = 0;
+
+  const worker = async () => {
+    while (queue.length) {
+      const article = queue.shift();
+      article.imageTried = new Date().toISOString();
+      try {
+        const image = await resolveImage(article.sourceUrl);
+        if (image) {
+          article.image = image;
+          found += 1;
+        }
+      } catch {
+        /* keep the generated artwork for this one */
+      }
+    }
+  };
+
+  await Promise.all([worker(), worker(), worker()]);
+  return found;
 }
 
 function paragraphsFrom(html) {
@@ -220,7 +299,7 @@ function parseFeed(xml, feed) {
       category: findCategory(text),
       states: findStates(`${title} ${stripHtml(description)}`),
       tags: [...new Set((block.match(/<category>[\s\S]*?<\/category>/gi) || []).map((tag) => stripHtml(tag)).filter(Boolean))].slice(0, 6),
-      image: findImage(`${content} ${description}`),
+      image: findImage(`${content} ${description}`, block),
       body: body.length ? body : [stripHtml(description)].filter(Boolean),
       quote: ''
     });
@@ -279,7 +358,9 @@ async function main() {
       ...chosen,
       category: previous?.category || article.category,
       dek: article.dek || '',
-      body
+      body,
+      image: article.image || previous?.image || '',
+      imageTried: article.imageTried || previous?.imageTried || ''
     });
   }
 
@@ -289,6 +370,7 @@ async function main() {
 
   merged.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
   const articles = merged.slice(0, 80);
+  const resolvedImages = await resolveImages(articles);
 
   const names = [...new Set(articles.map((article) => article.source))];
   const meta = {
@@ -296,6 +378,7 @@ async function main() {
     generatedAt: new Date().toISOString(),
     total: articles.length,
     fetched: fetched.length,
+    images: resolvedImages,
     feeds
   };
 

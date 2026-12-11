@@ -125,10 +125,11 @@ const MARK_SVG = {
 
 export function artHtml(article, extraClass = '') {
   const variant = artVariant(article.id);
-  const image = article.image
-    ? `<img class="art-img" src="${esc(article.image)}" alt="" loading="lazy" decoding="async">`
+  const source = /^https?:\/\//i.test(article.image || '') ? article.image : '';
+  const image = source
+    ? `<img class="art-img" src="${esc(source)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
     : '';
-  return `<div class="art ${article.image ? 'art--photo' : ''} ${extraClass}" style="${artStyle(article.id)}" data-variant="${variant}">
+  return `<div class="art ${source ? 'art--photo' : ''} ${extraClass}" style="${artStyle(article.id)}" data-variant="${variant}">
       <span class="art-wash" aria-hidden="true"></span>
       <span class="art-grid" aria-hidden="true"></span>
       <span class="art-mark" aria-hidden="true" data-parallax="0.045"><svg viewBox="0 0 24 24">${MARK_SVG[variant]}</svg></span>

@@ -76,4 +76,4 @@ Bills, calendar entries and comparison values are authored snapshots with an `as
 
 ## Credits and limits
 
-Headlines, summaries and quotations are reproduced from their publishers with links to the originals; imagery is credited to its publisher and falls back to generated artwork. Google News is used as a personal reader for breadth, with each item attributed. Animations respect `prefers-reduced-motion`: the hero canvas, marquees, reveals, flips and popovers all reduce to static states.
+Headlines, summaries and quotations are reproduced from their publishers with links to the originals. Article images are pulled from the feed (media tags and inline images) and, when the feed has none, from the publisher page's own share image, then credited to the publisher; anything blocked by hotlinking falls back to generated artwork. Google News is used as a personal reader for breadth, with each item attributed. Animations respect `prefers-reduced-motion`: the hero canvas, marquees, reveals, flips and popovers all reduce to static states.
