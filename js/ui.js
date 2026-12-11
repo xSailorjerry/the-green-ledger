@@ -322,9 +322,21 @@ export function reveal(root = document) {
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   }
+  // Reveal what is on screen, and what the reader has already scrolled past, at once:
+  // a repaint should never leave the head of a page blank until it is scrolled again.
+  const showInView = () => {
+    const height = window.innerHeight;
+    targets.forEach((el) => {
+      if (el.classList.contains('is-in')) return;
+      if (el.getBoundingClientRect().top < height + 120) el.classList.add('is-in');
+    });
+  };
+
   targets.forEach((el) => {
     if (!el.classList.contains('is-in')) revealObserver.observe(el);
   });
+  showInView();
+  window.requestAnimationFrame(showInView);
 }
 
 export function stagger(root = document, selector = '[data-reveal]') {
@@ -376,6 +388,8 @@ export function countUps(root = document) {
         if (!entry.isIntersecting) return;
         const el = entry.target;
         countObserver.unobserve(el);
+        if (el.classList.contains('is-counted')) return;
+        el.classList.add('is-counted');
         const to = Number(el.dataset.count) || 0;
         const from = Number(el.dataset.countFrom) || 0;
         const duration = Number(el.dataset.countDuration) || 1100;
@@ -390,7 +404,17 @@ export function countUps(root = document) {
       });
     }, { threshold: 0.4 });
   }
-  targets.forEach((el) => countObserver.observe(el));
+  targets.forEach((el) => {
+    countObserver.observe(el);
+    // A frame budget can be lost to a throttled or backgrounded tab: land on the figure.
+    window.setTimeout(() => {
+      if (el.classList.contains('is-counted')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.bottom <= 0 || rect.top >= window.innerHeight) return;
+      el.classList.add('is-counted');
+      finish(el);
+    }, 1400);
+  });
 }
 
 export function parallaxOnScroll(root = document, selector = '[data-parallax]') {

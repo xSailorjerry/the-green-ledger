@@ -1,11 +1,11 @@
 import { SITE, supportLink } from '../config.js';
-import { esc, reveal, stagger } from '../ui.js';
+import { esc, formatDate, reveal, stagger } from '../ui.js';
 import { newsletterHtml } from '../ads.js';
 import { getLetters } from '../data.js';
 
 function letterHtml(letter) {
   return `<article class="letter" data-reveal>
-    <p class="letter-meta"><time datetime="${esc(letter.date)}">${esc(letter.date)}</time></p>
+    <p class="letter-meta"><time datetime="${esc(letter.date)}">${esc(formatDate(letter.date))}</time></p>
     <h3 class="letter-title">${esc(letter.title)}</h3>
     ${(letter.body || []).map((paragraph) => `<p>${esc(paragraph)}</p>`).join('')}
   </article>`;

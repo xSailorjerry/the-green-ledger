@@ -1,5 +1,5 @@
 import { SITE, contactLink, supportLink } from '../config.js';
-import { esc, reveal, stagger } from '../ui.js';
+import { esc, reveal, stagger, formatDate } from '../ui.js';
 import { newsletterHtml } from '../ads.js';
 import { getFeedCount, getLetters, getStates, getSupporters } from '../data.js';
 
@@ -66,7 +66,7 @@ function voteHtml() {
         ? `<a class="btn btn--primary" href="${esc(SITE.pollUrl)}" target="_blank" rel="noopener">Open the current ballot</a>`
         : '<span class="btn btn--quiet is-disabled">Ballot opens with the first letter</span>'
     }
-    ${latest ? `<p class="page-meta">Letters so far: <a href="#/members">${esc(latest.title)}</a>, ${esc(latest.date)}.</p>` : ''}
+    ${latest ? `<p class="page-meta">Letters so far: <a href="#/members">${esc(latest.title)}</a>, ${esc(formatDate(latest.date))}.</p>` : ''}
   </section>`;
 }
 

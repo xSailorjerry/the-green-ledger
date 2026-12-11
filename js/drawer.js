@@ -22,7 +22,11 @@ export function fillDrawer(title, markup) {
   const heading = document.getElementById('drawer-title');
   const body = document.getElementById('drawer-body');
   if (heading) heading.textContent = title;
-  if (body) body.innerHTML = markup;
+  if (body) {
+    body.innerHTML = markup;
+    // A new set of controls always starts at its own top, never at the last scroll.
+    body.scrollTop = 0;
+  }
   return body;
 }
 
@@ -43,6 +47,11 @@ export function setupDrawer() {
     if (!event.target.closest(TRIGGER)) return;
     if (!dialog.open) {
       dialog.showModal();
+      // The drawer is open, so the page behind it must not scroll under it, and the
+      // controls start at their own top rather than the last scroll.
+      document.documentElement.classList.add('is-sheet-open');
+      const body = document.getElementById('drawer-body');
+      if (body) body.scrollTop = 0;
       setExpanded(true);
     }
   });
@@ -52,6 +61,7 @@ export function setupDrawer() {
     if (event.target === dialog) closeDrawer();
   });
   dialog.addEventListener('close', () => {
+    document.documentElement.classList.remove('is-sheet-open');
     setExpanded(false);
     document.querySelector(TRIGGER)?.focus({ preventScroll: true });
   });

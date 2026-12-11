@@ -64,10 +64,13 @@ export async function loadWire() {
 
   const cached = readCache();
   if (cached) {
-    wireState.ok = false;
-    wireState.fetchedAt = Date.now();
+    // A poll that fails does not turn a live issue into a snapshot: the label warns
+    // once the copy on screen has gone unrefreshed for a while.
+    const wasLive = wireState.ok && wireState.source === 'live';
+    wireState.ok = wasLive;
+    wireState.fetchedAt = wasLive ? wireState.fetchedAt : Date.now();
     wireState.generatedAt = cached.generatedAt;
-    wireState.source = 'cache';
+    wireState.source = wasLive ? 'live' : 'cache';
     return cached;
   }
 

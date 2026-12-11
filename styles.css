@@ -35,6 +35,12 @@
   box-sizing: border-box;
 }
 
+/* Scroll anchoring would pull the reader back to a story row after a route paints,
+   so the scroll a view sets is the scroll it keeps. */
+html {
+  overflow-anchor: none;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: auto;
@@ -91,6 +97,10 @@ p {
 
 svg {
   display: block;
+}
+
+:focus {
+  outline: none;
 }
 
 :focus-visible {
@@ -164,7 +174,8 @@ svg {
   z-index: 50;
   backdrop-filter: blur(18px) saturate(140%);
   -webkit-backdrop-filter: blur(18px) saturate(140%);
-  background: linear-gradient(180deg, rgba(8, 11, 9, 0.92), rgba(8, 11, 9, 0.62));
+  /* Nearly solid so a headline never reads through the newsprint bar. */
+  background: linear-gradient(180deg, #0a0e0b, rgba(10, 14, 11, 0.985));
   border-bottom: 1px solid var(--line);
 }
 
@@ -2793,17 +2804,27 @@ html.is-ready .hero-aside {
 
 @media (max-width: 860px) {
   .wire-item {
-    grid-template-columns: 4.6rem minmax(0, 1fr) auto;
-    row-gap: 0.3rem;
+    grid-template-columns: 4.6rem minmax(0, 1fr);
+    grid-template-areas:
+      "time title"
+      "time source"
+      "time tags";
+    row-gap: 0.25rem;
+    align-items: start;
   }
-  .wire-source {
-    display: none;
+  /* The publisher still shows on a phone, as a line under the headline. */
+  .wire-time {
+    grid-area: time;
+    align-self: start;
   }
   .wire-title {
-    grid-column: 2;
+    grid-area: title;
+  }
+  .wire-source {
+    grid-area: source;
   }
   .wire-tags {
-    grid-column: 2;
+    grid-area: tags;
     justify-content: flex-start;
   }
 }
@@ -4769,7 +4790,7 @@ html[data-theme="paper"] .consent-bar {
 /* --------------------------------------------------------- paper surfaces */
 
 html[data-theme="paper"] .nav {
-  background: linear-gradient(180deg, rgba(246, 243, 234, 0.97), rgba(246, 243, 234, 0.88));
+  background: #f6f3ea;
   border-bottom: 1px solid var(--line-strong);
 }
 
@@ -5184,16 +5205,23 @@ html[data-theme="paper"] .letter p {
 
 /* Four columns of uppercase labels cannot fit a phone, so the strip becomes 2 x 2. */
 @media (max-width: 620px) {
-  .stat-band {
+  /* Four columns of uppercase labels cannot fit a phone, so the strip becomes 2 x 2.
+     Both rules are drawn on the band itself, which leaves no notch where they cross. */
+  .stat-band,
+  html[data-theme="paper"] .stat-band {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    background-color: transparent;
+    background-image:
+      linear-gradient(var(--line), var(--line)),
+      linear-gradient(var(--line), var(--line));
+    background-size: 1px 100%, 100% 1px;
+    background-position: 50% 0, 0 50%;
+    background-repeat: no-repeat;
   }
 
-  .stat:nth-child(2n) {
+  .stat {
     border-right: 0;
-  }
-
-  .stat:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
+    border-bottom: 0;
   }
 
   .stat-label {
@@ -5227,18 +5255,42 @@ html[data-theme="paper"] .letter p {
   }
 }
 
-/* The More sheet has more rows than a short screen holds: the head stays, the list scrolls. */
-.sheet-inner {
-  display: flex;
-  flex-direction: column;
-  max-height: 86vh;
+/* The More sheet has more rows than a short screen holds: it has a set height,
+   the head stays put and only the list scrolls, so "Done" is never cut off. */
+.sheet {
+  position: fixed;
+  inset: auto 0 0;
+  margin: 0;
+  height: min(82vh, 620px);
+  max-height: 82vh;
   overflow: hidden;
 }
 
-@media (min-width: 720px) {
-  .sheet-inner {
-    max-height: 80vh;
-  }
+.sheet-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  padding-top: 1.1rem;
+}
+
+/* A soft edge above the sheet's bottom padding says there is more of the list,
+   and only when the list is long enough to scroll. */
+.sheet-inner::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(1.4rem + env(safe-area-inset-bottom, 0px));
+  height: 30px;
+  background: linear-gradient(180deg, transparent, var(--panel));
+  pointer-events: none;
+  display: none;
+}
+
+.sheet-inner.has-overflow::after {
+  display: block;
 }
 
 .sheet-head {
@@ -5246,6 +5298,7 @@ html[data-theme="paper"] .letter p {
 }
 
 .sheet-body {
+  flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -5261,4 +5314,77 @@ html[data-theme="paper"] .letter p {
 
 .deadline-link + .deadline-ics {
   margin-left: 0.75rem;
+}
+
+
+/* A phone keeps a tapped element hovered, which would double the focus ring:
+   on a touch screen the hover state is not applied at all. */
+@media (hover: none) {
+  .btn--ghost:hover,
+  .sheet-body a:hover span {
+    color: inherit;
+    border-color: inherit;
+    transform: none;
+  }
+
+  .btn--ghost:hover {
+    border-color: var(--line-strong);
+    color: var(--text);
+  }
+}
+
+
+/* The section row scrolls sideways, so its focus ring must sit inside the link
+   or the row would clip it into a stray green bar at the tab's edge. */
+.nav-links a:focus-visible {
+  outline-offset: -2px;
+}
+
+/* A status line that wraps keeps its dot on the first line, like a bullet. */
+.support-status {
+  align-items: flex-start;
+}
+
+.support-status .live-dot {
+  margin-top: 0.42rem;
+}
+
+
+/* The sheet is opened without the modal focus step, so it carries its own scrim. */
+.sheet-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(4, 6, 5, 0.5);
+  touch-action: none;
+}
+
+.sheet-scrim[hidden] {
+  display: none;
+}
+
+.sheet {
+  z-index: 75;
+}
+
+/* A focus ring belongs to the keyboard: a tap leaves the page as it was. */
+:focus-visible {
+  outline: none;
+}
+
+html.is-keyboard :focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+html.is-keyboard .nav-links a:focus-visible {
+  outline-offset: -2px;
+}
+
+
+/* While a sheet or the filter drawer is open, the page behind it holds still. */
+.is-sheet-open,
+.is-sheet-open body {
+  overflow: hidden;
 }

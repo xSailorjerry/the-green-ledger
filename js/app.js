@@ -78,13 +78,11 @@ const TITLES = {
 };
 
 let currentView = null;
-let currentKey = null;
 let currentRouteName = 'home';
 let renderToken = 0;
 let stopPolling = null;
 let activeTransition = null;
 let hasPainted = false;
-const scrollMemory = new Map();
 
 /* ------------------------------------------------------- view transition glue */
 
@@ -426,11 +424,25 @@ function setupTerms() {
 function setupMore() {
   const sheet = document.getElementById('more-sheet');
   const button = document.getElementById('more-btn');
+  const scrim = document.getElementById('more-scrim');
   if (!sheet || !button) return;
+
+  const bodyOf = () => sheet.querySelector('.sheet-body');
 
   button.addEventListener('click', () => {
     if (sheet.open) return;
-    sheet.showModal();
+    // Opened without the modal focus step, so the page behind never scrolls to it.
+    sheet.show();
+    if (scrim) scrim.hidden = false;
+    document.documentElement.classList.add('is-sheet-open');
+    const body = bodyOf();
+    if (body) body.scrollTop = 0;
+    // The fade at the bottom of the list only appears when there is more below it.
+    const inner = sheet.querySelector('.sheet-inner');
+    if (inner) inner.classList.toggle('has-overflow', body ? body.scrollHeight > body.clientHeight + 4 : false);
+    window.requestAnimationFrame(() => {
+      if (inner && body) inner.classList.toggle('has-overflow', body.scrollHeight > body.clientHeight + 4);
+    });
     button.setAttribute('aria-expanded', 'true');
   });
 
@@ -439,10 +451,15 @@ function setupMore() {
   };
 
   document.getElementById('more-close')?.addEventListener('click', close);
-  sheet.addEventListener('click', (event) => {
-    if (event.target === sheet) close();
+  scrim?.addEventListener('click', close);
+  sheet.addEventListener('close', () => {
+    if (scrim) scrim.hidden = true;
+    document.documentElement.classList.remove('is-sheet-open');
+    button.setAttribute('aria-expanded', 'false');
   });
-  sheet.addEventListener('close', () => button.setAttribute('aria-expanded', 'false'));
+  window.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && sheet.open) close();
+  });
 
   // Any link inside the sheet closes it, whether or not it existed when this ran,
   // and so does a hash change from anywhere else.
@@ -546,8 +563,6 @@ async function render(route, options = {}) {
   const data = await loadData();
   if (token !== renderToken) return;
 
-  if (currentKey) scrollMemory.set(currentKey, window.scrollY);
-
   const view = views[route.name] || views.home;
   if (currentView && typeof currentView.unmount === 'function') currentView.unmount();
 
@@ -585,7 +600,8 @@ async function render(route, options = {}) {
     updateDateline(data);
     updateSavedCount();
     updateLiveChrome();
-    if (!options.fromLive) window.scrollTo(0, scrollMemory.get(route.key) || 0);
+    if (!options.fromLive) scrollToTop();
+    reveal(main);
     updateProgress();
     revealFallback();
     syncLive(route);
@@ -602,12 +618,25 @@ async function render(route, options = {}) {
 
   runPaint(guarded, hasPainted && !options.fromLive);
   hasPainted = true;
+}
 
-  currentKey = route.key;
+// A view opens at the top. WebKit also restores a visited hash entry's offset a
+// moment after the paint, so the top is set again once that has come and gone.
+function scrollToTop() {
+  const top = () => window.scrollTo(0, 0);
+  top();
+  window.requestAnimationFrame(top);
+  window.setTimeout(top, 140);
 }
 
 async function init() {
   setupChrome();
+  // Every offset is set by hand, so the browser must not restore a hash entry's scroll.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('keydown', (event) => {
+    // Focus rings are for the keyboard; a tap should leave the layout alone.
+    if (event.key === 'Tab') document.documentElement.classList.add('is-keyboard');
+  });
   window.addEventListener('error', (event) => {
     if (!document.querySelector('.view .front, .view .page-head')) showError(event.error || event.message);
   });

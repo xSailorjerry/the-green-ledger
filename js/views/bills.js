@@ -89,7 +89,7 @@ export function html(data) {
     <div class="bill-tools">
       <label class="search-field">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-        <input id="bill-search" type="search" placeholder="Search bills, sponsors, states…" value="${esc(view.q)}" autocomplete="off" spellcheck="false" aria-label="Search bills">
+        <input id="bill-search" type="search" placeholder="Search bills, sponsors" value="${esc(view.q)}" autocomplete="off" spellcheck="false" aria-label="Search bills, sponsors and states">
       </label>
       ${triggerHtml(activeCount())}
     </div>
