@@ -56,7 +56,6 @@ export function adSlot(id) {
 }
 
 export function sponsorHtml(placement = 'feed-top') {
-  if (!SITE.ads.enabled && !adPreview()) return '';
   const sponsor = sponsors.find((entry) => entry.placement === placement);
   if (!sponsor) return '';
   return `<aside class="sponsor-line">
