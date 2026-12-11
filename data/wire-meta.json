@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-11T01:42:58.059Z",
-  "generatedAt": "2026-12-11T01:42:58.059Z",
+  "lastRun": "2026-12-11T01:46:15.650Z",
+  "generatedAt": "2026-12-11T01:46:15.650Z",
   "total": 80,
-  "fetched": 191,
-  "images": 3,
+  "fetched": 192,
+  "images": 0,
   "feeds": [
     {
       "name": "Marijuana Moment",
@@ -27,7 +27,7 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "name": "Google News",
