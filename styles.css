@@ -5178,3 +5178,87 @@ html[data-theme="paper"] .deadline-ics {
 html[data-theme="paper"] .letter p {
   color: var(--body-ink);
 }
+
+
+/* ---------------------------------------------- narrow screens: nothing clipped */
+
+/* Four columns of uppercase labels cannot fit a phone, so the strip becomes 2 x 2. */
+@media (max-width: 620px) {
+  .stat-band {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .stat:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .stat-label {
+    letter-spacing: 0.08em;
+  }
+}
+
+/* A rail head keeps its note on its own line, so the heading is never one word wide. */
+@media (max-width: 720px) {
+  .rule-head h2,
+  .rule-head .rule-note {
+    flex-basis: 100%;
+  }
+
+  .rule-note {
+    max-width: none;
+  }
+}
+
+/* The date and the live chip share the dateline row: let them stack rather than ellipsis. */
+@media (max-width: 560px) {
+  .dateline-row {
+    flex-wrap: wrap;
+    gap: 0.3rem 0.8rem;
+  }
+
+  .dateline {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+}
+
+/* The More sheet has more rows than a short screen holds: the head stays, the list scrolls. */
+.sheet-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: 86vh;
+  overflow: hidden;
+}
+
+@media (min-width: 720px) {
+  .sheet-inner {
+    max-height: 80vh;
+  }
+}
+
+.sheet-head {
+  flex: none;
+}
+
+.sheet-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* The link and the calendar button sit side by side: give them room to breathe. */
+.deadline-link,
+.deadline-ics {
+  vertical-align: middle;
+}
+
+.deadline-link + .deadline-ics {
+  margin-left: 0.75rem;
+}

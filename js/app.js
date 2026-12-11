@@ -139,14 +139,17 @@ function setActiveNav(route) {
 function updateDateline(data) {
   const el = document.getElementById('dateline-date');
   if (!el) return;
-  const newest = data?.articles?.[0]?.publishedAt;
-  const date = newest ? new Date(newest) : new Date();
+  // The issue date is the one the data was generated on, read in UTC like every
+  // other date on the site, so the masthead and the calendar cannot disagree.
+  const issue = data?.generatedAt || data?.articles?.[0]?.publishedAt;
+  const date = issue ? new Date(issue) : new Date();
   const safe = Number.isNaN(date.getTime()) ? new Date() : date;
   el.textContent = safe.toLocaleDateString('en-US', {
     weekday: 'long',
     month: 'long',
     day: 'numeric',
-    year: 'numeric'
+    year: 'numeric',
+    timeZone: 'UTC'
   });
 }
 
@@ -440,7 +443,14 @@ function setupMore() {
     if (event.target === sheet) close();
   });
   sheet.addEventListener('close', () => button.setAttribute('aria-expanded', 'false'));
-  sheet.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
+
+  // Any link inside the sheet closes it, whether or not it existed when this ran,
+  // and so does a hash change from anywhere else.
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a');
+    if (link && sheet.contains(link)) close();
+  });
+  window.addEventListener('hashchange', close);
 }
 
 function setupChrome() {

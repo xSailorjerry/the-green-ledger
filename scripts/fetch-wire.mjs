@@ -471,6 +471,30 @@ function parseFeed(xml, feed) {
   return articles;
 }
 
+// The trackers name stories by id. Those stories stay in the issue whatever the
+// date order says, or the reference data would point at a story that is gone.
+async function pinnedStoryIds() {
+  const files = [
+    ['data/bills.json', 'bills'],
+    ['data/calendar.json', 'events'],
+    ['data/glossary.json', 'terms']
+  ];
+  const ids = new Set();
+  for (const [file, key] of files) {
+    const raw = await readFile(file, 'utf8').catch(() => '');
+    if (!raw) continue;
+    try {
+      const parsed = JSON.parse(raw);
+      (parsed[key] || []).forEach((entry) => {
+        if (entry.article) ids.add(String(entry.article));
+      });
+    } catch {
+      /* a missing or broken reference file must not stop the refresh */
+    }
+  }
+  return ids;
+}
+
 async function main() {
   const imagesRaw = await readFile('data/images.json', 'utf8').catch(() => '');
   let imageMap = [];
@@ -565,9 +589,17 @@ async function main() {
   // Keep the issue fresh, but reserve a third of it for stories that carry a photograph.
   const newest = merged.slice(0, 50);
   const withImages = merged.filter((article) => article.image && !newest.includes(article)).slice(0, 30);
-  const articles = [...newest, ...withImages]
-    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-    .slice(0, 80);
+  const chosen = [...newest, ...withImages].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+
+  // Anything the trackers point at is kept on top of the eighty, even when older.
+  const pinned = await pinnedStoryIds();
+  const chosenIds = new Set(chosen.map((article) => String(article.id)));
+  const referenced = merged.filter((article) => pinned.has(String(article.id)) && !chosenIds.has(String(article.id)));
+  const keep = new Set(chosen.slice(0, 80).map((article) => String(article.id)));
+  referenced.forEach((article) => keep.add(String(article.id)));
+  const articles = [...chosen, ...referenced]
+    .filter((article) => keep.has(String(article.id)))
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
 
   const mappedImages = applyImageMap(articles, imageMap);
   const resolvedImages = await resolveImages(articles);

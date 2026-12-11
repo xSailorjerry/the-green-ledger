@@ -23,10 +23,12 @@ function countdown(event, now) {
     ? new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`)
     : new Date(`${event.date}T00:00:00Z`);
   const days = Math.ceil((target - now) / 86400000);
-  if (days < -1) return { label: `Passed ${Math.abs(days)} days ago`, tone: 'passed' };
+  if (days < 0) {
+    const passed = Math.abs(days);
+    return { label: `Passed ${passed} ${passed === 1 ? 'day' : 'days'} ago`, tone: 'passed' };
+  }
   if (days === 0) return { label: 'Today', tone: 'soon' };
   if (days === 1) return { label: 'Tomorrow', tone: 'soon' };
-  if (days <= 30) return { label: `In ${days} days`, tone: 'soon' };
   return { label: `In ${days} days`, tone: 'soon' };
 }
 
@@ -34,7 +36,7 @@ function when(event) {
   if (event.ongoing) return 'Ongoing';
   if (event.precision === 'month') {
     const month = new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`);
-    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
   }
   return formatDate(`${event.date}T00:00:00Z`);
 }

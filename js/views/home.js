@@ -219,6 +219,15 @@ function countdownLabel(event, data) {
   return `In ${days} days`;
 }
 
+// A month-level entry has no day, so it prints the month rather than a guessed first.
+function deadlineWhen(event) {
+  if (event.precision === 'month') {
+    const month = new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`);
+    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  }
+  return formatDate(`${event.date}T00:00:00Z`);
+}
+
 function railPair(data) {
   const read = mostRead(data);
   const deadlines = upcomingDeadlines(data);
@@ -256,7 +265,7 @@ function railPair(data) {
                   <span class="deadline-count" data-tone="soon">${esc(countdownLabel(event, data))}</span>
                   <div>
                     <a href="${event.article ? articleHref(event.article) : '#/calendar'}">${esc(event.title)}</a>
-                    <span>${esc(formatDate(`${event.date.slice(0, 7)}-01T00:00:00Z`))} · ${esc(event.who)}</span>
+                    <span>${esc(deadlineWhen(event))} · ${esc(event.who)}</span>
                   </div>
                 </li>`
               )
