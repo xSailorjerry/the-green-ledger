@@ -1,5 +1,7 @@
 import { esc, reveal, stagger, formatDate } from '../ui.js';
 import { loadWireMeta, wireState } from '../live.js';
+import { liveGeneratedAt } from '../data.js';
+import { SITE, monetizationLive, newsletterLive, supportOpen } from '../config.js';
 
 let cleanups = [];
 
@@ -33,6 +35,18 @@ const FEEDS = [
 
 const CORRECTIONS = [
   {
+    date: '2026-12-12',
+    note: 'The members’ edition and every policy letter now have a page of their own at #/members, and the founding readers list is published on #/support as soon as a name is added to data/supporters.json.'
+  },
+  {
+    date: '2026-12-12',
+    note: 'Each dated entry on the deadline calendar exports its own .ics file, with the same UID as the full calendar, and month-level entries now export the first of the month instead of an invalid date.'
+  },
+  {
+    date: '2026-12-12',
+    note: 'Nothing money-related is loaded until it exists: a tier with no payment link says it is opening soon, and a contact line is only shown once an address is set.'
+  },
+  {
     date: '2026-12-11',
     note: 'Card images now come from the publisher where the feed exposes one; data/images.json carries a curated image for stories whose feed has none.'
   },
@@ -47,10 +61,15 @@ const CORRECTIONS = [
 ];
 
 function metaHtml(meta) {
+  const generated = liveGeneratedAt();
+  const generatedLine = generated
+    ? `<p class="muted">The wire file in use was generated ${esc(formatDate(generated))}${wireState.source === 'live' ? ' and read from the repository' : `, from the ${esc(wireState.source)}`}.</p>`
+    : '';
   if (!meta) {
-    return `<p class="muted">The scheduled refresh has not reported yet. The site is running on its bundled snapshot${wireState.fetchedAt ? ', with a live file read at page load' : ''}.</p>`;
+    return `<p class="muted">The scheduled refresh has not reported yet. The site is running on its bundled snapshot${wireState.fetchedAt ? ', with a live file read at page load' : ''}.</p>${generatedLine}`;
   }
   return `<p class="muted">Last refresh ${esc(formatDate(meta.lastRun))} · ${esc(meta.total)} stories kept from ${esc(meta.fetched)} fetched · ${esc(meta.images ?? 0)} with a publisher image.</p>
+  ${generatedLine}
   <div class="feed-list">
     ${meta.feeds
       .map(
@@ -100,6 +119,17 @@ export function html() {
           <p>${esc(entry.note)}</p>
         </div>`
       ).join('')}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><p class="eyebrow">Money</p><h2 class="section-title">What is switched on</h2></div></div>
+    <p class="lede">${monetizationLive() ? 'Some of this is live. Every placement is labelled, and nothing is loaded before consent.' : 'None of it is live yet: no ad script, no tracking tag, no dead buttons. Each switch lives in js/config.js.'}</p>
+    <div class="board">
+      <article class="board-card"><h3>Memberships</h3><p>${supportOpen() ? 'Open, through the payment links.' : 'Being set up. Every story stays free either way.'}</p></article>
+      <article class="board-card"><h3>Advertising</h3><p>${SITE.ads.enabled ? 'Labelled slots, loaded only after consent.' : 'Off. No ad script is loaded and no empty slot is reserved.'}</p></article>
+      <article class="board-card"><h3>The daily email</h3><p>${newsletterLive() ? 'Sending through the email platform.' : 'Launching soon; the subscribe card says so.'}</p></article>
+      <article class="board-card"><h3>Analytics</h3><p>${SITE.analytics.enabled ? 'Consent-gated, loaded only after you allow it.' : 'Off. Nothing counts you.'}</p></article>
     </div>
   </section>
 

@@ -52,8 +52,18 @@ function eventHtml(event, now) {
       <p class="deadline-detail">${esc(event.detail)}</p>
       ${event.article ? `<a class="deadline-link" href="${articleHref(event.article)}">Read the story
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>` : ''}
+      ${event.date ? `<button class="deadline-ics" type="button" data-ics="${esc(event.id)}" title="Add this date to your calendar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        <span>Add to calendar</span>
+      </button>` : ''}
     </div>
   </article>`;
+}
+
+function icsStart(event) {
+  const iso = event.precision === 'month' ? `${event.date}-01` : event.date;
+  const start = new Date(`${iso}T00:00:00Z`);
+  return Number.isNaN(start.getTime()) ? null : start;
 }
 
 function icsText(events) {
@@ -64,7 +74,8 @@ function icsText(events) {
 
   events.forEach((event) => {
     if (!event.date) return;
-    const start = new Date(`${event.date}T00:00:00Z`);
+    const start = icsStart(event);
+    if (!start) return;
     const end = new Date(start.getTime() + 86400000);
     lines.push(
       'BEGIN:VEVENT',
@@ -80,6 +91,18 @@ function icsText(events) {
 
   lines.push('END:VCALENDAR');
   return lines.join('\r\n');
+}
+
+function saveIcs(name, text) {
+  const blob = new Blob([text], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 3000);
 }
 
 export function html(data) {
@@ -135,19 +158,19 @@ export function html(data) {
 export function mount() {
   cleanups = [];
   const button = document.getElementById('ical-download');
-  const onDownload = () => {
-    const blob = new Blob([icsText(getEvents())], { type: 'text/calendar;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'green-ledger-deadlines.ics';
-    document.body.append(link);
-    link.click();
-    link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 3000);
-  };
+  const onDownload = () => saveIcs('green-ledger-deadlines.ics', icsText(getEvents()));
   button?.addEventListener('click', onDownload);
   cleanups.push(() => button?.removeEventListener('click', onDownload));
+
+  const onEventDownload = (event) => {
+    const target = event.target.closest('[data-ics]');
+    if (!target) return;
+    const found = getEvents().find((entry) => entry.id === target.dataset.ics);
+    if (!found) return;
+    saveIcs(`${found.id}.ics`, icsText([found]));
+  };
+  document.addEventListener('click', onEventDownload);
+  cleanups.push(() => document.removeEventListener('click', onEventDownload));
 
   stagger(document);
   reveal(document);

@@ -4,7 +4,7 @@
 const TRIGGER = '[data-drawer-open]';
 
 export function triggerHtml(count = 0) {
-  return `<button class="btn btn--ghost drawer-trigger" type="button" data-drawer-open aria-haspopup="dialog">
+  return `<button class="btn btn--ghost drawer-trigger" type="button" data-drawer-open aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
     <span>Filters</span>
     <span class="drawer-badge" data-drawer-badge${count ? '' : ' hidden'}>${count}</span>
@@ -35,9 +35,16 @@ export function setupDrawer() {
   const dialog = document.getElementById('drawer');
   if (!dialog) return;
 
+  const setExpanded = (open) => {
+    document.querySelectorAll(TRIGGER).forEach((el) => el.setAttribute('aria-expanded', String(open)));
+  };
+
   document.addEventListener('click', (event) => {
     if (!event.target.closest(TRIGGER)) return;
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      dialog.showModal();
+      setExpanded(true);
+    }
   });
 
   document.getElementById('drawer-done')?.addEventListener('click', closeDrawer);
@@ -45,6 +52,7 @@ export function setupDrawer() {
     if (event.target === dialog) closeDrawer();
   });
   dialog.addEventListener('close', () => {
+    setExpanded(false);
     document.querySelector(TRIGGER)?.focus({ preventScroll: true });
   });
   window.addEventListener('hashchange', closeDrawer);

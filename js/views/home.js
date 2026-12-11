@@ -18,7 +18,8 @@ import {
   parallaxOnScroll,
   formatDate,
   relativeTime,
-  articleHref
+  articleHref,
+  slugFor
 } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
 import { adSlot, newsletterHtml, sponsorHtml } from '../ads.js';
@@ -132,7 +133,11 @@ function gridHtml(data) {
   return cards + inlineAd + rows + tail;
 }
 
+let lastFilterHash = '';
+
 function applyRequestedFilter() {
+  if (location.hash === lastFilterHash) return;
+  lastFilterHash = location.hash;
   const requested = new URLSearchParams(location.hash.split('?')[1] || '').get('filter');
   if (requested && (requested === 'saved' || CATEGORY_ORDER.includes(requested))) {
     state.filter = requested;
@@ -217,7 +222,8 @@ function countdownLabel(event, data) {
 function railPair(data) {
   const read = mostRead(data);
   const deadlines = upcomingDeadlines(data);
-  return `<section class="rail-pair">
+  const railAd = adSlot('rail-desktop');
+  return `<section class="rail-pair${railAd ? ' rail-pair--with-ad' : ''}">
     <div class="rail-block" data-reveal>
       <div class="rule-head">
         <p class="eyebrow">Most read</p>
@@ -259,6 +265,7 @@ function railPair(data) {
           : '<p class="rule-note">No dated deadlines in this issue.</p>'
       }
     </div>
+    ${railAd ? `<div class="rail-block ad-rail" data-reveal>${railAd}</div>` : ''}
   </section>`;
 }
 
@@ -266,7 +273,7 @@ function sectionRails(data) {
   return CATEGORY_ORDER.map((category) => {
     const list = data.articles.filter((article) => article.category === category).slice(0, 4);
     if (list.length < 2) return '';
-    return `<section class="section" aria-label="${esc(category)}">
+    return `<section class="section" id="section-${esc(slugFor(category))}" aria-label="${esc(category)}">
       <div class="section-head">
         <div>
           <p class="eyebrow">Section</p>

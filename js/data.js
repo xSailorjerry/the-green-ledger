@@ -8,6 +8,9 @@ const CALENDAR_URL = new URL('../data/calendar.json', import.meta.url);
 const GLOSSARY_URL = new URL('../data/glossary.json', import.meta.url);
 const DETAILS_URL = new URL('../data/state-details.json', import.meta.url);
 const IMAGES_URL = new URL('../data/images.json', import.meta.url);
+const SUPPORTERS_URL = new URL('../data/supporters.json', import.meta.url);
+const LETTERS_URL = new URL('../data/letters.json', import.meta.url);
+const WIRE_META_URL = new URL('../data/wire-meta.json', import.meta.url);
 
 export const CATEGORY_ORDER = ['Federal', 'States', 'Hemp & THC', 'Science', 'Business'];
 export const STATUS_ORDER = ['adult-use', 'medical', 'cbd', 'prohibited'];
@@ -28,6 +31,9 @@ const store = {
   byId: new Map(),
   statesByCode: new Map(),
   counts: {},
+  supporters: { names: [] },
+  letters: [],
+  feedCount: 0,
   freshIds: new Set(),
   liveIds: new Set(),
   loaded: null
@@ -119,10 +125,16 @@ export function loadData() {
     fetchJson(CALENDAR_URL),
     fetchJson(GLOSSARY_URL),
     fetchJson(DETAILS_URL),
-    fetchJson(IMAGES_URL)
-  ]).then(([news, states, bills, calendar, glossary, details, images]) => {
+    fetchJson(IMAGES_URL),
+    fetchJson(SUPPORTERS_URL).catch(() => ({ names: [] })),
+    fetchJson(LETTERS_URL).catch(() => ({ letters: [] })),
+    fetchJson(WIRE_META_URL).catch(() => ({ feeds: [] }))
+  ]).then(([news, states, bills, calendar, glossary, details, images, supporters, letters, wireMeta]) => {
     store.articles = (news.articles || []).map(normalizeArticle).sort(byDate);
     applyImageMap(store.articles, images.images || []);
+    store.supporters = supporters && Array.isArray(supporters.names) ? supporters : { names: [] };
+    store.letters = letters.letters || [];
+    store.feedCount = Array.isArray(wireMeta.feeds) ? wireMeta.feeds.length : 0;
     store.states = (states.states || []).slice().sort((a, b) => a.name.localeCompare(b.name));
     store.bills = bills.bills || [];
     store.events = calendar.events || [];
@@ -193,6 +205,18 @@ export function getEvents() {
 
 export function getTerms() {
   return store.terms;
+}
+
+export function getSupporters() {
+  return store.supporters;
+}
+
+export function getLetters() {
+  return store.letters;
+}
+
+export function getFeedCount() {
+  return store.feedCount;
 }
 
 export function getDetails(code) {

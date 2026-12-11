@@ -1,8 +1,8 @@
-import { SITE } from '../config.js';
+import { SITE, contactLink, contactLive } from '../config.js';
 import { esc, reveal, stagger } from '../ui.js';
 
 export function html() {
-  const mail = `mailto:${SITE.email}`;
+  const mail = contactLink('Corrections and tips');
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>About</p>
@@ -12,7 +12,7 @@ export function html() {
 
   <section class="section policy">
     <h2>What it is</h2>
-    <p>An independent daily reader. The wire refreshes every thirty minutes from Marijuana Moment, NORML, Bing News and Google News, and every item keeps its publisher, its link and its image credit. Alongside the wire sit the trackers: fifty jurisdictions, the bills in play, the deadline calendar, the glossary and the research desk.</p>
+    <p>An independent daily reader. The wire refreshes every thirty minutes from Marijuana Moment, NORML, Bing News and Google News, and every item keeps its publisher, its link and its image credit. Alongside the wire sit the trackers: 51 jurisdictions, the bills in play, the deadline calendar, the glossary and the research desk.</p>
 
     <h2>How it is funded</h2>
     <p>By readers. Memberships pay for reporting time, the feed refresh and the tracker upkeep. Advertising and sponsorship are possible, are always labelled, and are kept out of the reporting. Every story stays free, and there is no paywall on the horizon.</p>
@@ -27,7 +27,9 @@ export function html() {
     <p>A zero-build static site: HTML, one stylesheet and ES modules. No framework, no server, no tracking by default. The feed pipeline runs in a public repository, and its health is reported on the sources page.</p>
 
     <h2>Who to write to</h2>
-    <p>Corrections, tips, sponsorship and permissions: <a href="${esc(mail)}">${esc(SITE.email)}</a>.</p>
+    <p>${contactLive()
+      ? `Corrections, tips, sponsorship and permissions: <a href="${esc(mail)}">${esc(SITE.email)}</a>.`
+      : 'Corrections, tips, sponsorship and permissions: a contact address is being set up. Until it exists, corrections are logged on the <a href="#/sources">sources page</a>.'}</p>
 
     <p class="policy-note">The Green Ledger is independent and is not a law firm, a lobbyist or a licensed operator.</p>
   </section>`;

@@ -1,5 +1,6 @@
+import { SITE } from './config.js';
 import { loadData, mergeWire, getTerms, search, STATUS_META } from './data.js';
-import { loadWire, startPolling, wireLabel, wireState } from './live.js';
+import { loadWire, startPolling, wireLabel, wireState, wireAge } from './live.js';
 import { start, currentRoute, go } from './router.js';
 import { setupTheme } from './theme.js';
 import { setupConsent } from './consent.js';
@@ -16,6 +17,7 @@ import * as compare from './views/compare.js';
 import * as glossary from './views/glossary.js';
 import * as sources from './views/sources.js';
 import * as support from './views/support.js';
+import * as members from './views/members.js';
 import * as advertise from './views/advertise.js';
 import * as about from './views/about.js';
 import * as privacy from './views/privacy.js';
@@ -29,6 +31,7 @@ import {
   animateArt,
   countUps,
   wireImages,
+  resetObservers,
   reducedMotion,
   toggleSaved,
   savedCount,
@@ -47,6 +50,7 @@ const views = {
   glossary,
   sources,
   support,
+  members,
   advertise,
   about,
   privacy,
@@ -66,6 +70,7 @@ const TITLES = {
   glossary: 'Glossary \u2014 The Green Ledger',
   sources: 'Sources & corrections \u2014 The Green Ledger',
   support: 'Support the Ledger',
+  members: 'The members\u2019 edition \u2014 The Green Ledger',
   advertise: 'Advertise \u2014 The Green Ledger',
   about: 'About \u2014 The Green Ledger',
   privacy: 'Privacy \u2014 The Green Ledger',
@@ -145,6 +150,30 @@ function updateDateline(data) {
   });
 }
 
+// One address per view, once a domain is set. Nothing is emitted while SITE.origin is empty.
+function syncHead() {
+  if (!SITE.origin) return;
+  const base = SITE.origin.replace(/\/+$/, '');
+  const hash = location.hash || '#/';
+  const href = `${base}/${hash}`;
+
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.append(canonical);
+  }
+  canonical.href = href;
+
+  let ogUrl = document.querySelector('meta[property="og:url"]');
+  if (!ogUrl) {
+    ogUrl = document.createElement('meta');
+    ogUrl.setAttribute('property', 'og:url');
+    document.head.append(ogUrl);
+  }
+  ogUrl.content = href;
+}
+
 function updateProgress() {
   const bar = document.getElementById('page-progress');
   if (!bar) return;
@@ -186,8 +215,14 @@ function updateLiveChrome() {
   if (label) label.textContent = wireLabel();
   const chip = document.getElementById('live-chip');
   if (chip) {
+    // The page repolls every few minutes; if it has stopped succeeding, say so on the chip.
+    const minutesSince = Math.round(wireAge() / 60000);
+    const stale = wireState.ok && minutesSince > 15;
     chip.classList.toggle('is-live', wireState.ok);
-    chip.setAttribute('title', wireState.ok ? 'Reading the live wire file' : 'Bundled snapshot');
+    chip.classList.toggle('is-stale', stale);
+    chip.setAttribute('title', stale
+      ? `The wire file has not refreshed in ${minutesSince} minutes; showing the last copy read`
+      : wireState.ok ? 'Reading the live wire file' : 'Bundled snapshot');
   }
   const wireStatus = document.getElementById('wire-status');
   if (wireStatus) wireStatus.textContent = wireLabel();
@@ -518,6 +553,7 @@ async function render(route, options = {}) {
   const main = document.getElementById('app');
 
   const paint = () => {
+    resetObservers();
     main.innerHTML = markup;
     main.className = `app view view--${route.name}`;
     currentView = view;
@@ -535,6 +571,7 @@ async function render(route, options = {}) {
     wireImages(main);
     document.title = typeof view.title === 'function' ? view.title(data, route) : TITLES[route.name] || TITLES.home;
     setActiveNav(route);
+    syncHead();
     updateDateline(data);
     updateSavedCount();
     updateLiveChrome();
@@ -562,10 +599,10 @@ async function render(route, options = {}) {
 async function init() {
   setupChrome();
   window.addEventListener('error', (event) => {
-    if (!document.querySelector('.view .hero, .view .page-head')) showError(event.error || event.message);
+    if (!document.querySelector('.view .front, .view .page-head')) showError(event.error || event.message);
   });
   window.addEventListener('unhandledrejection', (event) => {
-    if (!document.querySelector('.view .hero, .view .page-head')) showError(event.reason);
+    if (!document.querySelector('.view .front, .view .page-head')) showError(event.reason);
   });
 
   try {

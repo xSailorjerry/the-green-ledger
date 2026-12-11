@@ -166,16 +166,31 @@ export function saveButtonHtml(article, label = 'Save story') {
 /* ---------------------------------------------------------------- story cards */
 
 export function wrapTerms(text, terms, used = new Set()) {
-  let out = esc(text);
+  const source = String(text);
+  const marks = [];
+
   terms.forEach((item) => {
     if (used.has(item.term)) return;
     const needle = item.term.toLowerCase();
-    const index = out.toLowerCase().indexOf(needle);
+    const index = source.toLowerCase().indexOf(needle);
     if (index < 0) return;
-    const found = out.slice(index, index + needle.length);
-    out = `${out.slice(0, index)}<button class="term" type="button" data-term="${esc(item.term)}">${found}</button>${out.slice(index + needle.length)}`;
+    const end = index + item.term.length;
+    const overlaps = marks.some((mark) => index < mark.end && end > mark.start);
+    if (overlaps) return;
+    marks.push({ start: index, end, term: item.term });
     used.add(item.term);
   });
+
+  marks.sort((a, b) => a.start - b.start);
+
+  let out = '';
+  let cursor = 0;
+  marks.forEach((mark) => {
+    out += esc(source.slice(cursor, mark.start));
+    out += `<button class="term" type="button" data-term="${esc(mark.term)}">${esc(source.slice(mark.start, mark.end))}</button>`;
+    cursor = mark.end;
+  });
+  out += esc(source.slice(cursor));
   return out;
 }
 
@@ -416,6 +431,21 @@ export function toast(message) {
 }
 
 /* ------------------------------------------------------- FLIP for filtered grids */
+
+export function resetObservers() {
+  if (revealObserver) {
+    revealObserver.disconnect();
+    revealObserver = null;
+  }
+  if (artObserver) {
+    artObserver.disconnect();
+    artObserver = null;
+  }
+  if (countObserver) {
+    countObserver.disconnect();
+    countObserver = null;
+  }
+}
 
 export function flipGrid(container, mutate) {
   if (!container) {

@@ -14,7 +14,7 @@ let cleanups = [];
 function legend(data) {
   const counts = getCounts();
   const all = `<button class="legend-item${view.filter === 'all' ? ' is-active' : ''}" type="button" data-legend="all">
-    <span class="dot" data-status="adult-use"></span>All jurisdictions <b>${data.states.length}</b>
+    <span class="dot" aria-hidden="true"></span>All jurisdictions <b>${data.states.length}</b>
   </button>`;
   return (
     all +
@@ -71,9 +71,10 @@ function detailHtml(data) {
 
 export function html(data) {
   const counts = getCounts();
+  const jurisdictions = getStates().length;
   return `
   <div class="page-head">
-    <p class="eyebrow" data-reveal>Fifty jurisdictions</p>
+    <p class="eyebrow" data-reveal>${esc(String(jurisdictions))} jurisdictions</p>
     <h1 class="page-title" data-reveal>States</h1>
     <p class="lede" data-reveal>${counts['adult-use'] || 0} adult-use jurisdictions, ${counts.medical || 0} medical-only programs, and the bills moving everywhere else. Select a jurisdiction to see its status and coverage.</p>
   </div>

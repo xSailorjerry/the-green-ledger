@@ -14,9 +14,12 @@ export const LIVE_META_URLS = LIVE_BASE.map((base) => `${base}/wire-meta.json`);
 export const SITE = {
   name: 'The Green Ledger',
   origin: '',
-  email: 'hello@thegreenledger.example',
+  email: '',
   newsletterName: 'The Morning Ledger',
   newsletterUrl: '',
+  // The members' edition of the Brief, once it exists somewhere to link to.
+  membersUrl: '',
+  pollUrl: '',
   stripe: {
     monthly: '',
     yearly: '',
@@ -42,6 +45,21 @@ export function newsletterLive() {
   return Boolean(SITE.newsletterUrl);
 }
 
+export function contactLive() {
+  return Boolean(SITE.email);
+}
+
+// Empty until an address exists, so no view ever renders a mailto: with nothing after it.
+export function contactLink(subject = '') {
+  if (!SITE.email) return '';
+  const query = subject ? `?subject=${encodeURIComponent(subject)}` : '';
+  return `mailto:${SITE.email}${query}`;
+}
+
+export function supportOpen() {
+  return Boolean(supportLink('monthly') || supportLink('founding'));
+}
+
 export function monetizationLive() {
-  return Boolean(SITE.newsletterUrl || supportLink('monthly') || SITE.ads.enabled);
+  return Boolean(SITE.newsletterUrl || supportOpen() || SITE.ads.enabled);
 }

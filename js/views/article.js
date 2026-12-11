@@ -10,7 +10,8 @@ import {
   reveal,
   stagger,
   wrapTerms,
-  articleHref
+  articleHref,
+  dekText
 } from '../ui.js';
 
 function categoryHref(category) {
@@ -35,10 +36,11 @@ export function html(data, route) {
     </div>`;
   }
 
+  const dek = dekText(article);
   const paragraphs = article.body.length
     ? article.body
-    : article.dek
-      ? [article.dek]
+    : dek
+      ? [dek]
       : [`This is an excerpt from ${article.source}. Read the full story at the original publisher.`];
   const quoteAt = article.quote ? Math.min(2, paragraphs.length - 1) : -1;
   const usedTerms = new Set();
@@ -77,7 +79,7 @@ export function html(data, route) {
         ${statePills}
       </div>
       <h1 class="article-title">${esc(article.title)}</h1>
-      <p class="article-dek">${esc(article.dek)}</p>
+      <p class="article-dek">${esc(dek)}</p>
       <div class="article-meta">
         <span><b>${esc(article.author)}</b></span>
         <span>${esc(article.source)}</span>

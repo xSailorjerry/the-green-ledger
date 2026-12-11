@@ -1,6 +1,7 @@
-import { SITE, supportLink } from '../config.js';
+import { SITE, contactLink, supportLink } from '../config.js';
 import { esc, reveal, stagger } from '../ui.js';
 import { newsletterHtml } from '../ads.js';
+import { getFeedCount, getLetters, getStates, getSupporters } from '../data.js';
 
 const TIERS = [
   {
@@ -30,15 +31,48 @@ const TIERS = [
 ];
 
 function tierAction(tier) {
+  if (tier.key === 'free') return '<a class="btn btn--ghost" href="#/">Keep reading</a>';
   const href = supportLink(tier.key);
-  if (tier.key === 'free') return `<a class="btn btn--ghost" href="#/">Keep reading</a>`;
   if (href) {
     return `<a class="btn btn--primary" href="${esc(href)}" target="_blank" rel="noopener">Become a ${esc(tier.name.toLowerCase())}</a>`;
   }
-  return `<a class="btn btn--ghost" href="mailto:${esc(SITE.email)}?subject=${encodeURIComponent(`${tier.name} tier`)}">Ask about this tier</a>`;
+  const mail = contactLink(`${tier.name} tier`);
+  return mail
+    ? `<a class="btn btn--ghost" href="${esc(mail)}">Ask about this tier</a>`
+    : `<span class="btn btn--quiet is-disabled">${esc(tier.name)} tier opening soon</span>`;
+}
+
+function foundersHtml() {
+  const supporting = getSupporters();
+  const names = supporting.names || [];
+  return `<section class="section">
+    <div class="section-head"><div><p class="eyebrow">Founding readers</p><h2 class="section-title">The first names</h2></div></div>
+    ${
+      names.length
+        ? `<ul class="supporters-list">${names.map((name) => `<li>${esc(name)}</li>`).join('')}</ul>`
+        : `<p class="lede">${esc(supporting.note || 'Founding readers are listed here once memberships open.')}</p>`
+    }
+    <p class="page-meta">As of ${esc(supporting.asOf || 'this month')}.</p>
+  </section>`;
+}
+
+function voteHtml() {
+  const latest = getLetters()[0];
+  return `<section class="section">
+    <div class="section-head"><div><p class="eyebrow">The vote</p><h2 class="section-title">Where the tracker goes next</h2></div></div>
+    <p class="lede">Founding readers pick the jurisdiction the tracker expands into. The ballot opens with the first members’ letter and stays open for a month.</p>
+    ${
+      SITE.pollUrl
+        ? `<a class="btn btn--primary" href="${esc(SITE.pollUrl)}" target="_blank" rel="noopener">Open the current ballot</a>`
+        : '<span class="btn btn--quiet is-disabled">Ballot opens with the first letter</span>'
+    }
+    ${latest ? `<p class="page-meta">Letters so far: <a href="#/members">${esc(latest.title)}</a>, ${esc(latest.date)}.</p>` : ''}
+  </section>`;
 }
 
 export function html() {
+  const feedCount = getFeedCount();
+  const stateCount = getStates().length || 51;
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>Support</p>
@@ -70,9 +104,19 @@ export function html() {
     <div class="section-head"><div><p class="eyebrow">Where it goes</p><h2 class="section-title">What your money pays for</h2></div></div>
     <div class="board">
       <article class="board-card"><h3>Reporting time</h3><p>Reading the bills, the guidance and the studies, and writing the Brief every weekday.</p></article>
-      <article class="board-card"><h3>The wire refresh</h3><p>Five feeds, twice an hour, with images resolved and duplicates merged, running on GitHub Actions.</p></article>
-      <article class="board-card"><h3>The trackers</h3><p>Fifty jurisdictions, the bill list, the deadline calendar and the comparison data, checked by hand.</p></article>
+      <article class="board-card"><h3>The wire refresh</h3><p>${esc(String(feedCount))} feeds, every half hour, with images resolved and duplicates merged, running on GitHub Actions.</p></article>
+      <article class="board-card"><h3>The trackers</h3><p>${esc(String(stateCount))} jurisdictions, the bill list, the deadline calendar and the comparison data, checked by hand.</p></article>
     </div>
+  </section>
+
+  ${foundersHtml()}
+
+  ${voteHtml()}
+
+  <section class="section">
+    <div class="section-head"><div><p class="eyebrow">Already a member</p><h2 class="section-title">The members’ edition</h2></div></div>
+    <p class="lede">The Brief’s members’ edition and every policy letter sit in one place, with no sign-in while memberships are being set up.</p>
+    <a class="btn btn--ghost" href="#/members">Read the members’ edition</a>
   </section>
 
   <section class="section">

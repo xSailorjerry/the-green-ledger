@@ -10,6 +10,7 @@ const SECTIONS = new Set([
   'glossary',
   'sources',
   'support',
+  'members',
   'advertise',
   'about',
   'privacy',

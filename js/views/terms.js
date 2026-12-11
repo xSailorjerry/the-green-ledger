@@ -1,8 +1,8 @@
-import { SITE } from '../config.js';
+import { SITE, contactLink, contactLive } from '../config.js';
 import { esc, reveal, stagger } from '../ui.js';
 
 export function html() {
-  const mail = `mailto:${SITE.email}`;
+  const mail = contactLink('Terms question');
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>Terms</p>
@@ -30,7 +30,9 @@ export function html() {
     <p>The site is provided as it is, with no warranty of uninterrupted access. Feeds fail, hosts restart and statuses change. These terms may be updated; material changes are recorded in the changelog on the sources page.</p>
 
     <h2>Contact</h2>
-    <p>Corrections, permissions and questions: <a href="${esc(mail)}">${esc(SITE.email)}</a>.</p>
+    <p>${contactLive()
+      ? `Corrections, permissions and questions: <a href="${esc(mail)}">${esc(SITE.email)}</a>.`
+      : 'Corrections, permissions and questions: a contact address is being set up. Corrections are logged on the <a href="#/sources">sources page</a> in the meantime.'}</p>
 
     <p class="policy-note">Last updated December 2026.</p>
   </section>`;

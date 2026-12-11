@@ -1,5 +1,6 @@
-import { SITE } from '../config.js';
+import { contactLink } from '../config.js';
 import { esc, reveal, stagger } from '../ui.js';
+import { getArticles, getFeedCount, getStates } from '../data.js';
 
 const PACKAGES = [
   {
@@ -34,9 +35,11 @@ const PACKAGES = [
   }
 ];
 
-const MAIL = `mailto:${SITE.email}?subject=${encodeURIComponent('Advertising on The Green Ledger')}`;
+const MAIL = contactLink('Advertising on The Green Ledger');
 
 export function html() {
+  const stories = getArticles().length;
+  const states = getStates().length || 51;
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>Advertise</p>
@@ -47,10 +50,10 @@ export function html() {
   <section class="section">
     <div class="section-head"><div><p class="eyebrow">The audience</p><h2 class="section-title">Who is here</h2></div></div>
     <div class="stat-band stat-band--inline">
-      <div class="stat"><span class="stat-value">80</span><span class="stat-label">Stories per issue</span></div>
-      <div class="stat"><span class="stat-value">51</span><span class="stat-label">Jurisdictions tracked</span></div>
+      <div class="stat"><span class="stat-value">${esc(String(stories))}</span><span class="stat-label">Stories per issue</span></div>
+      <div class="stat"><span class="stat-value">${esc(String(states))}</span><span class="stat-label">Jurisdictions tracked</span></div>
       <div class="stat"><span class="stat-value">30m</span><span class="stat-label">Wire refresh</span></div>
-      <div class="stat"><span class="stat-value">5</span><span class="stat-label">Feeds read</span></div>
+      <div class="stat"><span class="stat-value">${esc(String(getFeedCount()))}</span><span class="stat-label">Feeds read</span></div>
     </div>
     <p class="lede" style="margin-top:1rem">Reach and traffic figures are shared on request. No third-party ad tech runs here without consent, and no audience data is sold.</p>
   </section>
@@ -81,7 +84,11 @@ export function html() {
   <section class="section">
     <div class="source-card">
       <p><b>Talk to us.</b> Tell us what you want to reach and we will send the rate card, the audience figures and the two-week notice period for any placement.</p>
-      <a class="btn btn--primary" href="${esc(MAIL)}">Email about sponsorship</a>
+      ${
+        MAIL
+          ? `<a class="btn btn--primary" href="${esc(MAIL)}">Email about sponsorship</a>`
+          : '<span class="btn btn--quiet is-disabled">Contact address opening soon</span>'
+      }
     </div>
   </section>`;
 }

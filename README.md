@@ -26,7 +26,8 @@ js/views/calendar.js          deadlines with countdowns and .ics export
 js/views/compare.js           two jurisdictions side by side
 js/views/glossary.js          the 20-term glossary
 js/views/sources.js           feeds, refresh health, changelog
-js/views/support.js           membership tiers and what they pay for
+js/views/support.js           membership tiers, founding readers, the ballot
+js/views/members.js           the members' edition and the policy letter archive
 js/views/advertise.js         rate card, audience and the sponsor firewall
 js/views/about.js             standards, funding and contact
 js/views/privacy.js           what the site stores and loads
@@ -43,6 +44,8 @@ data/bills.json               tracked bills and rules
 data/calendar.json            dated deadlines
 data/glossary.json             policy terms
 data/wire-meta.json           written by the Action: feed health and run time
+data/supporters.json          founding readers, listed by hand once memberships open
+data/letters.json             the monthly policy letters, shown in full on #/members
 data/ads.json                 ad slots, switched off by default
 data/sponsors.json            house sponsors, switched off by default
 ads.txt                       authorized ad sellers (empty until a network approves)
@@ -50,7 +53,7 @@ ads.txt                       authorized ad sellers (empty until a network appro
 
 ## How the wire stays current
 
-`.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads Marijuana Moment and NORML directly plus Bing News and Google News searches for outlet breadth; Bing carries real thumbnails and publisher links, so most cards get a photograph. It normalizes everything into the `data/news.json` shape, merges it with the existing stories, and commits only when something changed. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
+`.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads twelve feeds: Marijuana Moment and NORML directly, seven Bing News searches and two Google News searches for outlet breadth. Bing carries real thumbnails and publisher links, so most cards get a photograph. It normalizes everything into the `data/news.json` shape, merges it with the existing stories, and writes `data/news.json` and `data/wire-meta.json` only when the stories or the feed health actually changed, so an idle run leaves the repository untouched. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
 
@@ -58,16 +61,17 @@ At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/
 
 Every story stays free. Three layers are built, and only the first two are live at launch:
 
-- **Memberships.** `#/support` sells Supporter ($5/month or $48/year) and Founding ($120 once) tiers through Stripe Payment Links. The URLs live in `SITE.stripe` in `js/config.js`; an empty value shows "Ask about this tier" instead of a dead button. Members get the members' edition of the Brief, deadline alerts and the policy letter, never a say over coverage.
-- **Newsletter.** `SITE.newsletterUrl` holds the Beehiiv subscribe link. Until it is set, the cards say the daily email is launching soon and offer a mailto. Capture points are under the Brief, at the end of an article and in the footer.
-- **Advertising and sponsorship, off by default.** `data/ads.json` defines four slots with reserved heights, and `data/sponsors.json` holds house sponsors. Set `SITE.ads.enabled` and `SITE.ads.script` to go live; `?ads=preview` shows labelled placeholders with no script. `ads.txt` is ready for a network's seller line.
+- **Memberships.** `#/support` sells Supporter ($5/month or $48/year) and Founding ($120 once) tiers through Stripe Payment Links. The URLs live in `SITE.stripe` in `js/config.js`; an empty value shows the tier as opening soon, dashed and inert, rather than a dead button. Members get the members' edition of the Brief, deadline alerts and the policy letter, never a say over coverage; `#/members` shows the edition and every letter, with no sign-in.
+- **Newsletter.** `SITE.newsletterUrl` holds the Beehiiv subscribe link. Until it is set, the cards say the daily email is launching soon and the button reads "List opening soon". Capture points are under the Brief, at the end of an article, on `#/support` and `#/members`, and in the footer.
+- **Advertising and sponsorship, off by default.** `data/ads.json` defines four slots with reserved heights, and `data/sponsors.json` holds house sponsors. Set `SITE.ads.enabled` and `SITE.ads.script` to go live; `?ads=preview` shows labelled placeholders with no script. `ads.txt` is ready for a network's seller line. The right-rail slot is desktop inventory, so it is only built above 900px.
 
 Google restricts cannabis content, so AdSense is unlikely to fill; the expected partners are an endemic network or a direct sponsor. The firewall is published on `#/advertise` and `#/about`: no sponsor inside a story body, no sponsor influence on tracker data, every paid placement labelled.
 
 The 21+ notice and the ad consent bar are stored in `localStorage` and asked once. Nothing loads from an ad network before consent, and no audience data is sold.
 
-**Custom domain:** set `SITE.origin` in `js/config.js`, point the domain at the published site, keep `ads.txt` at its root, then re-verify with the network. Nothing in the code assumes the `freemilk.app` address.
+**Custom domain:** set `SITE.origin` in `js/config.js`, point the domain at the published site, keep `ads.txt` at its root, then re-verify with the network. Once it is set the site writes a canonical link and an `og:url` for the view you are on; until then it writes neither. Nothing in the code assumes the `freemilk.app` address.
 
+## Look and feel
 
 Paper is the default: a newsprint ground (`#f6f3ea`), ink text, green accent, hairline rules, square labels and a shared type scale in which headings are Fraunces and everything else is Inter. The dark newsroom theme is kept in full and toggled from the nameplate; the choice is stored in `localStorage` under `gl.theme` and set before first paint by a small inline script, so there is no flash.
 
@@ -85,10 +89,13 @@ If the workflow cannot run — for example while GitHub has the account locked f
 
 ## Routes
 
-- `#/` front page (`?filter=saved` or `?filter=Science`), `#/wire`
+- `#/` front page (`?filter=saved` or `?filter=Science`, `?ads=preview`), `#/wire`
 - `#/laws`, `#/bills` (`?state=TX`), `#/states` (`?id=PA`), `#/calendar`, `#/science`
 - `#/compare` (`?a=PA&b=OH`), `#/glossary`, `#/sources`
+- `#/support`, `#/members`, `#/advertise`, `#/about`, `#/privacy`, `#/terms`
 - `#/article/<id>` any story
+
+The deadline calendar exports a single `.ics` for every dated entry and one file for the whole calendar, both with the same UID per event, so re-importing updates a date instead of duplicating it.
 
 ## Adding a story by hand
 

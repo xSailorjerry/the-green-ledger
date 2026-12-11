@@ -3600,6 +3600,7 @@ html.is-ready .hero-aside {
   --fs-kicker: 0.7rem;
   --fs-meta: 0.76rem;
   --fs-dek: 0.95rem;
+  color-scheme: dark;
 }
 
 html[data-theme="paper"] {
@@ -3611,7 +3612,7 @@ html[data-theme="paper"] {
   --line-strong: rgba(23, 27, 22, 0.32);
   --text: #151814;
   --muted: #4b5249;
-  --dim: #6d7469;
+  --dim: #59615a;
   --leaf: #1d6b3c;
   --leaf-deep: #123f27;
   --amber: #8a5a14;
@@ -4402,6 +4403,7 @@ a.rule-note:hover {
 .article .ad-slot,
 .article .newsletter,
 .newsletter--support,
+.newsletter--members,
 .newsletter--article {
   margin-left: 0;
   margin-right: 0;
@@ -5031,3 +5033,148 @@ html[data-theme="paper"] .deadline {
   border-color: var(--line);
 }
 
+
+
+/* =============================================== members, letters, small fixes */
+
+/* A span standing in for a button that has nothing to link to yet. It must not look tappable. */
+.btn.is-disabled {
+  opacity: 0.68;
+  border-style: dashed;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* The neutral dot: "all jurisdictions", and any dot without a status. */
+.dot {
+  background: var(--muted);
+}
+
+.live-chip.is-stale {
+  color: var(--amber);
+  border-color: var(--amber);
+}
+
+.deadline-ics {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+  padding: 0.32rem 0.62rem;
+  font: inherit;
+  font-size: 0.74rem;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.deadline-ics svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.deadline-ics:hover,
+.deadline-ics:focus-visible {
+  color: var(--leaf);
+  border-color: var(--leaf);
+}
+
+.supporters-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.supporters-list li {
+  padding: 0.32rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.letters {
+  display: grid;
+  gap: clamp(1.4rem, 3vw, 2rem);
+  margin-top: 1.2rem;
+}
+
+.page-meta {
+  margin-top: 0.9rem;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--dim);
+}
+
+.page-meta .btn {
+  margin-top: 0.3rem;
+}
+
+.letter {
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  max-width: 68ch;
+}
+
+.letter-meta {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.letter-title {
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  font-weight: 500;
+  margin: 0.35rem 0 0.6rem;
+}
+
+.letter p {
+  margin-bottom: 0.85rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--body-ink);
+}
+
+/* The right-rail slot is desktop inventory, so it is only built on a wide screen. */
+.ad-rail {
+  display: none;
+  min-width: 0;
+}
+
+@media (min-width: 900px) {
+  .ad-rail {
+    display: block;
+  }
+
+  .rail-pair--with-ad {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 240px);
+  }
+}
+
+.ad-rail .ad-slot {
+  margin: 0;
+  padding: 0.6rem;
+}
+
+.ad-rail .ad-frame {
+  min-height: 600px;
+}
+
+html[data-theme="paper"] .deadline-ics {
+  border-color: var(--line-strong);
+}
+
+html[data-theme="paper"] .letter p {
+  color: var(--body-ink);
+}

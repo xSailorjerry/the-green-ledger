@@ -1,8 +1,8 @@
-import { SITE } from '../config.js';
+import { SITE, contactLink, contactLive } from '../config.js';
 import { esc, reveal, stagger } from '../ui.js';
 
 export function html() {
-  const mail = `mailto:${SITE.email}`;
+  const mail = contactLink('Privacy question');
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>Privacy</p>
@@ -27,7 +27,9 @@ export function html() {
     <p>This is a cannabis policy publication, so we ask once whether you are 21 or older. The answer stays in your browser and is not sent anywhere.</p>
 
     <h2>Corrections and contact</h2>
-    <p>Write to <a href="${esc(mail)}">${esc(SITE.email)}</a>. Corrections to published stories are logged on the <a href="#/sources">sources page</a>.</p>
+    <p>${contactLive()
+      ? `Write to <a href="${esc(mail)}">${esc(SITE.email)}</a>. Corrections to published stories are logged on the <a href="#/sources">sources page</a>.`
+      : 'A contact address is being set up. Until it exists, corrections to published stories are logged on the <a href="#/sources">sources page</a>.'}</p>
 
     <p class="policy-note">Last updated December 2026. If this policy changes materially, the changelog on the sources page records it.</p>
   </section>`;
