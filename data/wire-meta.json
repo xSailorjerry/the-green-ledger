@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-11T01:46:15.650Z",
-  "generatedAt": "2026-12-11T01:46:15.650Z",
+  "lastRun": "2026-12-11T01:48:17.623Z",
+  "generatedAt": "2026-12-11T01:48:17.623Z",
   "total": 80,
-  "fetched": 192,
-  "images": 0,
+  "fetched": 204,
+  "images": 1,
   "feeds": [
     {
       "name": "Marijuana Moment",
@@ -18,6 +18,24 @@
       "count": 10
     },
     {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=cannabis%20legalization&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=marijuana%20legalization%20bill&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
@@ -28,12 +46,6 @@
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "count": 78
-    },
-    {
-      "name": "Google News",
-      "url": "https://news.google.com/rss/search?q=marijuana%20legalization%20bill%20when:3d&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 30
     }
   ]
 }
