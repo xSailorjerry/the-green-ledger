@@ -3622,7 +3622,19 @@ html[data-theme="paper"] {
   --surface-3: rgba(23, 27, 22, 0.07);
   --on-accent: #fbf9f2;
   --body-ink: #24281f;
+  --r-lg: 10px;
+  --r-md: 8px;
+  --r-sm: 6px;
   color-scheme: light;
+}
+
+html[data-theme="paper"] .pill,
+html[data-theme="paper"] .chip {
+  border-radius: 3px;
+}
+
+html[data-theme="paper"] .breaking {
+  border-radius: 0;
 }
 
 html[data-theme="paper"] body {

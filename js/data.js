@@ -39,11 +39,21 @@ async function fetchJson(url) {
 }
 
 function normalizeArticle(raw) {
+  const title = raw.title || 'Untitled';
+  const clean = (value) =>
+    String(value)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  let body = Array.isArray(raw.body) ? raw.body.filter(Boolean) : [];
+  if (body.length === 1 && clean(body[0]).startsWith(clean(title))) body = [];
+
   return {
     id: String(raw.id),
-    title: raw.title || 'Untitled',
+    title,
     dek: raw.dek || '',
-    body: Array.isArray(raw.body) ? raw.body : [],
+    body,
     quote: raw.quote || '',
     author: raw.author || 'The Green Ledger',
     source: raw.source || 'The Green Ledger',

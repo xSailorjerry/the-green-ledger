@@ -272,10 +272,14 @@ async function main() {
     const previous = existingByKey.get(key);
     const previousBody = previous ? previous.body.join(' ') : '';
     const keepPreviousBody = previousBody.length > article.body.join(' ').length * 1.4;
+    const chosen = keepPreviousBody ? previous : article;
+    let body = chosen.body || [];
+    if (body.length === 1 && normalize(body[0]).startsWith(normalize(chosen.title))) body = [];
     merged.push({
-      ...(keepPreviousBody ? previous : article),
+      ...chosen,
       category: previous?.category || article.category,
       dek: article.dek || '',
+      body
     });
   }
 
