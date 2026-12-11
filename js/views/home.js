@@ -138,8 +138,9 @@ function numberItem(data) {
   for (const article of data.articles.slice(0, 8)) {
     const match = article.body.join(' ').match(/\b(\d{1,3}(?:\.\d+)?)\s?(billion|million|milligrams?|mg|kilograms?|kg|percent|%)\b/i);
     if (match) {
-      const unit = match[2].toLowerCase().replace('percent', '%').replace(/s$/, '');
-      return { value: `${match[1]}${unit === '%' ? '%' : ` ${unit}`}`, article };
+      let unit = match[2].toLowerCase();
+      if (unit === 'percent') unit = '%';
+      return { value: unit === '%' ? `${match[1]}%` : `${match[1]} ${unit}`, article };
     }
   }
   return { value: String(data.counts['adult-use'] || 0), label: 'adult-use jurisdictions, tracked in this issue', article: null };
