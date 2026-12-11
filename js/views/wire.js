@@ -1,8 +1,21 @@
 import { getArticles, isFresh } from '../data.js';
 import { esc, relativeTime, reveal, stagger, animateArt } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
+import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
-const view = { source: 'all', limit: 40 };
+const SORTS = [
+  ['newest', 'Newest first'],
+  ['oldest', 'Oldest first'],
+  ['source', 'By source']
+];
+const RANGES = [
+  ['all', 'All time'],
+  ['day', 'Last 24 hours'],
+  ['week', 'Last 3 days']
+];
+const RANGE_DAYS = { day: 1, week: 3 };
+
+const view = { source: 'all', limit: 40, q: '', sort: 'newest', range: 'all' };
 let cleanups = [];
 
 function dayLabel(iso) {
@@ -15,15 +28,31 @@ function sources() {
   return [...new Set(getArticles().map((a) => a.source))].sort();
 }
 
+function activeCount() {
+  return [view.source !== 'all', view.sort !== 'newest', view.range !== 'all'].filter(Boolean).length;
+}
+
 function filtered() {
-  const list = getArticles();
-  return view.source === 'all' ? list : list.filter((a) => a.source === view.source);
+  let list = getArticles().slice();
+  const days = RANGE_DAYS[view.range];
+  if (days) {
+    const since = Date.now() - days * 86400000;
+    list = list.filter((a) => new Date(a.publishedAt).getTime() >= since);
+  }
+  if (view.source !== 'all') list = list.filter((a) => a.source === view.source);
+  const time = (a) => new Date(a.publishedAt).getTime();
+  if (view.sort === 'oldest') list.sort((a, b) => time(a) - time(b));
+  else if (view.sort === 'source') list.sort((a, b) => a.source.localeCompare(b.source) || time(b) - time(a));
+  else list.sort((a, b) => time(b) - time(a));
+  return list;
 }
 
 function listHtml() {
   const list = filtered();
   if (!list.length) {
-    return `<div class="empty-state"><h3>Nothing on the wire yet</h3><p>Stories appear here as the feeds publish them.</p></div>`;
+    return activeCount()
+      ? `<div class="empty-state"><h3>No stories match these filters</h3><p>Open Filters to widen them.</p></div>`
+      : `<div class="empty-state"><h3>Nothing on the wire yet</h3><p>Stories appear here as the feeds publish them.</p></div>`;
   }
 
   const shown = list.slice(0, view.limit);
@@ -52,17 +81,49 @@ function listHtml() {
   return rows;
 }
 
+function sourceChip(value, label, count) {
+  return `<button class="chip${view.source === value ? ' is-active' : ''}" type="button" data-source="${esc(value)}">${esc(label)} <span>${count}</span></button>`;
+}
+
+function sourceListHtml() {
+  const all = getArticles();
+  const q = view.q.trim().toLowerCase();
+  const names = sources().filter((name) => !q || name.toLowerCase().includes(q));
+  const chips = [
+    sourceChip('all', 'All sources', all.length),
+    ...names.map((name) => sourceChip(name, name, all.filter((a) => a.source === name).length))
+  ].join('');
+  return names.length ? chips : `${chips}<p class="muted">No source matches \u201c${esc(view.q)}\u201d.</p>`;
+}
+
+function optionChips(attr, options, current) {
+  return options
+    .map(([value, label]) => `<button class="chip${current === value ? ' is-active' : ''}" type="button" ${attr}="${value}">${esc(label)}</button>`)
+    .join('');
+}
+
+function drawerHtml() {
+  return `
+  <label class="search-field drawer-search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+    <input id="wire-source-search" type="search" placeholder="Find a source…" autocomplete="off" spellcheck="false" aria-label="Find a source" value="${esc(view.q)}">
+  </label>
+  <div class="drawer-group">
+    <p class="drawer-label">Source</p>
+    <div class="filters filters--drawer" id="wire-sources">${sourceListHtml()}</div>
+  </div>
+  <div class="drawer-group">
+    <p class="drawer-label">Time</p>
+    <div class="filters filters--drawer">${optionChips('data-range', RANGES, view.range)}</div>
+  </div>
+  <div class="drawer-group">
+    <p class="drawer-label">Sort</p>
+    <div class="filters filters--drawer">${optionChips('data-sort', SORTS, view.sort)}</div>
+  </div>`;
+}
+
 export function html(data) {
   const all = getArticles();
-  const chips = [
-    `<button class="chip${view.source === 'all' ? ' is-active' : ''}" type="button" data-source="all">All sources <span>${all.length}</span></button>`,
-    ...sources().map(
-      (source) => `<button class="chip${view.source === source ? ' is-active' : ''}" type="button" data-source="${esc(source)}">
-        ${esc(source)} <span>${all.filter((a) => a.source === source).length}</span>
-      </button>`
-    )
-  ].join('');
-
   return `
   <div class="page-head">
     <p class="eyebrow" data-reveal>Live wire</p>
@@ -76,7 +137,7 @@ export function html(data) {
   </div>
 
   <section class="section">
-    <div class="filters" id="wire-filters" role="group" aria-label="Filter by source">${chips}</div>
+    <div class="filter-row">${triggerHtml(activeCount())}</div>
     <div class="wire-list" id="wire-list">${listHtml()}</div>
   </section>
 
@@ -90,8 +151,9 @@ export function html(data) {
 
 export function mount() {
   cleanups = [];
-  const filters = document.getElementById('wire-filters');
   const list = document.getElementById('wire-list');
+  const body = fillDrawer('Filter the wire', drawerHtml());
+  setBadge(activeCount());
 
   let moreObserver = null;
 
@@ -116,27 +178,48 @@ export function mount() {
     watchMore();
   };
 
-  const onClick = (event) => {
-    const more = event.target.closest('[data-more]');
-    if (more) {
-      view.limit += 40;
-      repaintList();
-      return;
-    }
-    const chip = event.target.closest('[data-source]');
-    if (!chip) return;
-    view.source = chip.dataset.source;
-    view.limit = 40;
-    filters.querySelectorAll('[data-source]').forEach((el) => {
-      el.classList.toggle('is-active', el.dataset.source === view.source);
+  const syncDrawer = () => {
+    body.querySelector('#wire-sources').innerHTML = sourceListHtml();
+    body.querySelectorAll('[data-range]').forEach((el) => {
+      el.classList.toggle('is-active', el.dataset.range === view.range);
     });
+    body.querySelectorAll('[data-sort]').forEach((el) => {
+      el.classList.toggle('is-active', el.dataset.sort === view.sort);
+    });
+    setBadge(activeCount());
+  };
+
+  const onDrawerClick = (event) => {
+    const source = event.target.closest('[data-source]');
+    const range = event.target.closest('[data-range]');
+    const sort = event.target.closest('[data-sort]');
+    if (!source && !range && !sort) return;
+    if (source) view.source = source.dataset.source;
+    if (range) view.range = range.dataset.range;
+    if (sort) view.sort = sort.dataset.sort;
+    view.limit = 40;
+    syncDrawer();
     repaintList();
   };
 
-  filters?.addEventListener('click', onClick);
-  list?.addEventListener('click', onClick);
-  cleanups.push(() => filters?.removeEventListener('click', onClick));
-  cleanups.push(() => list?.removeEventListener('click', onClick));
+  const onDrawerInput = (event) => {
+    if (event.target.id !== 'wire-source-search') return;
+    view.q = event.target.value;
+    body.querySelector('#wire-sources').innerHTML = sourceListHtml();
+  };
+
+  const onMore = (event) => {
+    if (!event.target.closest('[data-more]')) return;
+    view.limit += 40;
+    repaintList();
+  };
+
+  body.addEventListener('click', onDrawerClick);
+  body.addEventListener('input', onDrawerInput);
+  list?.addEventListener('click', onMore);
+  cleanups.push(() => body.removeEventListener('click', onDrawerClick));
+  cleanups.push(() => body.removeEventListener('input', onDrawerInput));
+  cleanups.push(() => list?.removeEventListener('click', onMore));
   cleanups.push(() => moreObserver?.disconnect());
   contextLabel();
   stagger(document);

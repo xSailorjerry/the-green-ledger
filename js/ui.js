@@ -178,8 +178,42 @@ export function wrapTerms(text, terms, used = new Set()) {
   return out;
 }
 
+export function dekText(article) {
+  const norm = (value) =>
+    String(value || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  const title = String(article.title || '');
+  const source = String(article.source || '');
+  const titleNorm = norm(title);
+  let text = String(article.dek || '').trim();
+
+  if (!text || (titleNorm && norm(text).startsWith(titleNorm))) {
+    const firstParagraph = (article.body || []).find((paragraph) => paragraph && paragraph.length > 40);
+    text = firstParagraph || '';
+  }
+
+  if (titleNorm && text && norm(text).startsWith(titleNorm)) {
+    const index = text.toLowerCase().indexOf(title.toLowerCase().slice(0, Math.min(24, title.length)));
+    if (index === 0) text = text.slice(title.length).trim();
+  }
+
+  if (source && text.toLowerCase().endsWith(source.toLowerCase())) {
+    text = text.slice(0, -source.length).trim();
+  }
+
+  text = text.replace(/^[-–—:·\s]+/, '').replace(/\s+/g, ' ').trim();
+  if (!text || (titleNorm && norm(text) === titleNorm)) return '';
+  if (norm(text).length < 24) return '';
+  return text.length > 168 ? `${text.slice(0, 158).replace(/\s+\S*$/, '')}…` : text;
+}
+
 export function cardHtml(article, opts = {}) {
   const statePills = (article.states || []).map((code) => `<span class="pill pill--state">${esc(code)}</span>`).join('');
+  const dek = dekText(article);
   return `<article class="card${opts.wide ? ' card--wide' : ''}" data-card-id="${esc(article.id)}" data-cat="${esc(article.category)}" data-reveal>
     <a class="card-link" href="${articleHref(article.id)}">
       ${artHtml(article)}
@@ -190,11 +224,64 @@ export function cardHtml(article, opts = {}) {
           ${statePills}
         </div>
         <h3 class="card-title">${esc(article.title)}</h3>
-        <p class="card-dek">${esc(article.dek)}</p>
+        ${dek ? `<p class="card-dek">${esc(dek)}</p>` : ''}
         <p class="card-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
       </div>
     </a>
     ${saveButtonHtml(article)}
+  </article>`;
+}
+
+export function leadHtml(article) {
+  const dek = dekText(article);
+  const states = (article.states || []).map((code) => `<span class="pill pill--state">${esc(code)}</span>`).join('');
+  return `<article class="lead" data-card-id="${esc(article.id)}" data-reveal>
+    <div class="lead-art">
+      ${artHtml(article)}
+      ${saveButtonHtml(article)}
+    </div>
+    <div class="lead-body">
+      <p class="kicker">
+        <span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span>
+        ${isFresh(article.id) ? '<span class="pill pill--new">New</span>' : ''}
+        ${states}
+      </p>
+      <h2 class="lead-title"><a href="${articleHref(article.id)}">${esc(article.title)}</a></h2>
+      ${dek ? `<p class="lead-dek">${esc(dek)}</p>` : ''}
+      <p class="lead-meta">By ${esc(article.author)} <span aria-hidden="true">·</span> ${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+    </div>
+  </article>`;
+}
+
+export function rowHtml(article) {
+  const dek = dekText(article);
+  const states = (article.states || []).map((code) => `<span class="pill pill--state">${esc(code)}</span>`).join('');
+  return `<article class="row-card" data-card-id="${esc(article.id)}" data-reveal>
+    <a class="row-link" href="${articleHref(article.id)}">
+      <div class="row-body">
+        <p class="kicker">
+          <span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span>
+          ${isFresh(article.id) ? '<span class="pill pill--new">New</span>' : ''}
+          ${states}
+        </p>
+        <h3 class="row-title">${esc(article.title)}</h3>
+        ${dek ? `<p class="row-dek">${esc(dek)}</p>` : ''}
+        <p class="row-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+      </div>
+      <div class="row-art">${artHtml(article)}</div>
+    </a>
+    ${saveButtonHtml(article)}
+  </article>`;
+}
+
+export function railCardHtml(article) {
+  return `<article class="rail-card" data-card-id="${esc(article.id)}" data-reveal>
+    <a href="${articleHref(article.id)}">
+      <div class="rail-art">${artHtml(article)}</div>
+      <p class="kicker"><span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span></p>
+      <h3 class="rail-title">${esc(article.title)}</h3>
+      <p class="rail-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+    </a>
   </article>`;
 }
 

@@ -1,6 +1,8 @@
 import { loadData, mergeWire, getTerms, search, STATUS_META } from './data.js';
 import { loadWire, startPolling, wireLabel, wireState } from './live.js';
 import { start, currentRoute, go } from './router.js';
+import { setupTheme } from './theme.js';
+import { setupDrawer } from './drawer.js';
 import * as home from './views/home.js';
 import * as wireView from './views/wire.js';
 import * as laws from './views/laws.js';
@@ -104,11 +106,25 @@ function runPaint(paint, animate) {
 /* --------------------------------------------------------------------- chrome */
 
 function setActiveNav(route) {
-  document.querySelectorAll('.nav-links a[data-route]').forEach((link) => {
+  document.querySelectorAll('[data-route]').forEach((link) => {
     const active = link.dataset.route === route.name;
     link.classList.toggle('is-active', active);
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
+  });
+}
+
+function updateDateline(data) {
+  const el = document.getElementById('dateline-date');
+  if (!el) return;
+  const newest = data?.articles?.[0]?.publishedAt;
+  const date = newest ? new Date(newest) : new Date();
+  const safe = Number.isNaN(date.getTime()) ? new Date() : date;
+  el.textContent = safe.toLocaleDateString('en-US', {
+    weekday: 'long',
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric'
   });
 }
 
@@ -352,9 +368,42 @@ function setupTerms() {
   window.addEventListener('scroll', hide, { passive: true });
 }
 
+function setupMore() {
+  const sheet = document.getElementById('more-sheet');
+  const button = document.getElementById('more-btn');
+  if (!sheet || !button) return;
+
+  button.addEventListener('click', () => {
+    if (sheet.open) return;
+    sheet.showModal();
+    button.setAttribute('aria-expanded', 'true');
+  });
+
+  const close = () => {
+    if (sheet.open) sheet.close();
+  };
+
+  document.getElementById('more-close')?.addEventListener('click', close);
+  sheet.addEventListener('click', (event) => {
+    if (event.target === sheet) close();
+  });
+  sheet.addEventListener('close', () => button.setAttribute('aria-expanded', 'false'));
+  sheet.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
+}
+
 function setupChrome() {
+  setupTheme();
+  setupMore();
   setupPalette();
   setupTerms();
+
+  const nav = document.getElementById('nav');
+  const onNavScroll = () => {
+    if (nav) nav.classList.toggle('is-compact', window.scrollY > 56);
+  };
+  onNavScroll();
+  window.addEventListener('scroll', onNavScroll, { passive: true });
+  setupDrawer();
 
   document.getElementById('saved-btn')?.addEventListener('click', () => {
     go('#/?filter=saved');
@@ -468,6 +517,7 @@ async function render(route, options = {}) {
     wireImages(main);
     document.title = typeof view.title === 'function' ? view.title(data, route) : TITLES[route.name] || TITLES.home;
     setActiveNav(route);
+    updateDateline(data);
     updateSavedCount();
     updateLiveChrome();
     if (!options.fromLive) window.scrollTo(0, scrollMemory.get(route.key) || 0);

@@ -5,9 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Green Ledger — Cannabis law, hemp policy, and the science in between</title>
 <meta name="description" content="Daily national reporting on marijuana legalization, hemp and THC regulation, state laws, and the research underneath it all.">
-<meta name="theme-color" content="#080B09">
+<meta name="theme-color" content="#F6F3EA">
 <meta property="og:title" content="The Green Ledger">
 <meta property="og:description" content="Cannabis law, hemp policy, and the science in between.">
+<script>
+  (function () {
+    var theme = 'paper';
+    try {
+      theme = localStorage.getItem('gl.theme') === 'ink' ? 'ink' : 'paper';
+    } catch (error) {
+      theme = 'paper';
+    }
+    document.documentElement.dataset.theme = theme;
+  })();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,13 +30,40 @@
 <div class="progress" aria-hidden="true"><span id="page-progress"></span></div>
 
 <header class="nav" id="nav">
-  <div class="nav-inner">
-    <a class="brand" href="#/" aria-label="The Green Ledger, home">
-      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 2.6c1.9 2.2 3 5 3 7.6 0 .7-.1 1.4-.3 2 1.6-1 3.1-2.5 4.2-4.3.5 2.6-.2 5.3-2 7.2-1.4 1.5-3.2 2.3-5.1 2.4V22h-1.6v-4.5c-1.9-.1-3.7-.9-5.1-2.4C3 13.2 2.3 10.5 2.8 7.9c1.1 1.8 2.6 3.3 4.2 4.3-.2-.6-.3-1.3-.3-2 0-2.6 1.1-5.4 3-7.6z"/>
-      </svg>
-      <span class="brand-text">The Green <em>Ledger</em></span>
-    </a>
+  <div class="masthead">
+    <div class="masthead-top">
+      <a class="brand" href="#/" aria-label="The Green Ledger, home">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.6c1.9 2.2 3 5 3 7.6 0 .7-.1 1.4-.3 2 1.6-1 3.1-2.5 4.2-4.3.5 2.6-.2 5.3-2 7.2-1.4 1.5-3.2 2.3-5.1 2.4V22h-1.6v-4.5c-1.9-.1-3.7-.9-5.1-2.4C3 13.2 2.3 10.5 2.8 7.9c1.1 1.8 2.6 3.3 4.2 4.3-.2-.6-.3-1.3-.3-2 0-2.6 1.1-5.4 3-7.6z"/>
+        </svg>
+        <span class="brand-text">The Green <em>Ledger</em></span>
+      </a>
+
+      <div class="masthead-tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 14.6A7.8 7.8 0 0 1 9.4 4.6a7.9 7.9 0 1 0 10 10z"/></svg>
+        </button>
+        <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        </button>
+        <button class="icon-btn" id="saved-btn" type="button" aria-label="Saved stories" title="Saved">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8h12v17l-6-4.3-6 4.3z"/></svg>
+          <span class="saved-count" id="saved-count">0</span>
+        </button>
+        <button class="icon-btn icon-btn--more" id="more-btn" type="button" aria-label="More sections" aria-haspopup="dialog" aria-controls="more-sheet" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="dateline-row">
+      <p class="dateline" id="dateline-date">The Green Ledger</p>
+      <p class="dateline-live" id="live-chip">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="live-label">Snapshot</span>
+      </p>
+    </div>
 
     <nav class="nav-links" id="nav-links" aria-label="Sections">
       <a href="#/" data-route="home">Home</a>
@@ -33,26 +71,7 @@
       <a href="#/laws" data-route="laws">Laws</a>
       <a href="#/bills" data-route="bills">Bills</a>
       <a href="#/states" data-route="states">States</a>
-      <a href="#/calendar" data-route="calendar">Calendar</a>
-      <a href="#/science" data-route="science">Science</a>
     </nav>
-
-    <div class="nav-actions">
-      <span class="live-chip" id="live-chip" title="Live wire status">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span id="live-label">Snapshot</span>
-      </span>
-      <button class="nav-btn" id="search-btn" type="button" aria-label="Search stories">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-        <span class="nav-btn-label">Search</span>
-        <kbd>⌘K</kbd>
-      </button>
-      <button class="nav-btn nav-btn--saved" id="saved-btn" type="button" aria-label="Saved stories">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8h12v17l-6-4.3-6 4.3z"/></svg>
-        <span class="nav-btn-label">Saved</span>
-        <span class="saved-count" id="saved-count">0</span>
-      </button>
-    </div>
   </div>
 </header>
 
@@ -110,6 +129,32 @@
     </div>
     <ul class="palette-results" id="palette-results" role="listbox" aria-label="Search results"></ul>
     <p class="palette-hint" id="palette-hint">↑↓ to move · ↵ to open · esc to close</p>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="more-sheet" aria-labelledby="more-title">
+  <div class="sheet-inner">
+    <div class="sheet-head">
+      <h2 id="more-title">Sections</h2>
+      <button class="btn btn--ghost" id="more-close" type="button">Done</button>
+    </div>
+    <div class="sheet-body">
+      <a href="#/calendar" data-route="calendar"><span>Calendar</span><em>Deadlines and countdowns</em></a>
+      <a href="#/science" data-route="science"><span>Science</span><em>Charts and studies</em></a>
+      <a href="#/compare" data-route="compare"><span>Compare states</span><em>Two jurisdictions, side by side</em></a>
+      <a href="#/glossary" data-route="glossary"><span>Glossary</span><em>Twenty policy terms</em></a>
+      <a href="#/sources" data-route="sources"><span>Sources &amp; corrections</span><em>Feeds, health and changelog</em></a>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="drawer" aria-labelledby="drawer-title">
+  <div class="drawer-inner">
+    <div class="drawer-head">
+      <h2 id="drawer-title">Filters</h2>
+      <button class="btn btn--ghost" id="drawer-done" type="button">Done</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
   </div>
 </dialog>
 

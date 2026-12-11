@@ -150,6 +150,37 @@ async function fetchText(url) {
   return res.text();
 }
 
+function cleanDek(title, raw, publisher) {
+  let text = stripHtml(raw);
+  if (!text) return '';
+
+  const norm = (value) =>
+    String(value)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  const titleNorm = norm(title);
+  const lowText = text.toLowerCase();
+  const lowTitle = title.toLowerCase();
+
+  if (titleNorm && norm(text).startsWith(titleNorm)) {
+    const index = lowText.indexOf(lowTitle.slice(0, Math.min(28, lowTitle.length)));
+    if (index >= 0 && index < 8) text = text.slice(index + lowTitle.length).trim();
+  }
+
+  if (publisher && text.toLowerCase().endsWith(publisher.toLowerCase())) {
+    text = text.slice(0, -publisher.length).trim();
+  }
+
+  text = text.replace(/^[\s\-–—:·]+/, '').replace(/\s+/g, ' ').trim();
+  if (!text || (titleNorm && norm(text) === titleNorm)) return '';
+  if (norm(text).length < 24) return '';
+
+  return text.length > 240 ? `${text.slice(0, 230).replace(/\s+\S*$/, '')}\u2026` : text;
+}
+
 function parseFeed(xml, feed) {
   const items = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
   const articles = [];
@@ -178,7 +209,7 @@ function parseFeed(xml, feed) {
     articles.push({
       id: `${slugify(title)}-${shortHash(link)}`,
       title,
-      dek: stripHtml(description).slice(0, 240),
+      dek: cleanDek(title, description, publisher),
       author: stripHtml(pick(block, 'dc:creator')) || sourceName,
       source: sourceName,
       sourceUrl: link,
@@ -236,11 +267,13 @@ async function main() {
   const merged = [];
   for (const [key, article] of byKey) {
     const previous = existingByKey.get(key);
-    if (previous && previous.body.join(' ').length > article.body.join(' ').length * 1.4) {
-      merged.push({ ...previous, category: previous.category || article.category });
-    } else {
-      merged.push(article);
-    }
+    const previousBody = previous ? previous.body.join(' ') : '';
+    const keepPreviousBody = previousBody.length > article.body.join(' ').length * 1.4;
+    merged.push({
+      ...(keepPreviousBody ? previous : article),
+      category: previous?.category || article.category,
+      dek: article.dek || previous?.dek || ''
+    });
   }
 
   for (const [key, article] of existingByKey) {

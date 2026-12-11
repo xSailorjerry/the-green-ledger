@@ -1,5 +1,6 @@
 import { getBills } from '../data.js';
 import { esc, reveal, stagger, articleHref } from '../ui.js';
+import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
 const view = { q: '', level: 'all', status: 'all' };
 let cleanups = [];
@@ -12,6 +13,10 @@ const STATUSES = [
   ['effective', 'Effective'],
   ['failed', 'Failed']
 ];
+
+function activeCount() {
+  return [view.level !== 'all', view.status !== 'all'].filter(Boolean).length;
+}
 
 function filtered() {
   const q = view.q.trim().toLowerCase();
@@ -52,6 +57,25 @@ function listHtml() {
   return list.map(rowHtml).join('');
 }
 
+function drawerHtml() {
+  return `<div class="drawer-group">
+    <p class="drawer-label">Level</p>
+    <div class="filters filters--drawer" id="bill-filters">
+      <button class="chip${view.level === 'all' ? ' is-active' : ''}" type="button" data-level="all">All levels</button>
+      <button class="chip${view.level === 'Federal' ? ' is-active' : ''}" type="button" data-level="Federal">Federal</button>
+      <button class="chip${view.level === 'State' ? ' is-active' : ''}" type="button" data-level="State">State</button>
+    </div>
+  </div>
+  <div class="drawer-group">
+    <label class="sort drawer-sort">
+      <span>Status</span>
+      <select id="bill-status">
+        ${STATUSES.map(([value, label]) => `<option value="${value}"${view.status === value ? ' selected' : ''}>${label}</option>`).join('')}
+      </select>
+    </label>
+  </div>`;
+}
+
 export function html(data) {
   const bills = getBills();
   return `
@@ -67,17 +91,7 @@ export function html(data) {
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
         <input id="bill-search" type="search" placeholder="Search bills, sponsors, states…" autocomplete="off" spellcheck="false" aria-label="Search bills">
       </label>
-      <div class="filters" id="bill-filters">
-        <button class="chip${view.level === 'all' ? ' is-active' : ''}" type="button" data-level="all">All levels</button>
-        <button class="chip${view.level === 'Federal' ? ' is-active' : ''}" type="button" data-level="Federal">Federal</button>
-        <button class="chip${view.level === 'State' ? ' is-active' : ''}" type="button" data-level="State">State</button>
-      </div>
-      <label class="sort">
-        <span>Status</span>
-        <select id="bill-status">
-          ${STATUSES.map(([value, label]) => `<option value="${value}"${view.status === value ? ' selected' : ''}>${label}</option>`).join('')}
-        </select>
-      </label>
+      ${triggerHtml(activeCount())}
     </div>
 
     <div class="bill-count muted" id="bill-count">${bills.length} tracked</div>
@@ -95,13 +109,14 @@ export function mount() {
   const list = document.getElementById('bill-list');
   const count = document.getElementById('bill-count');
   const search = document.getElementById('bill-search');
-  const levelFilters = document.getElementById('bill-filters');
+  const levelFilters = fillDrawer('Filter bills', drawerHtml());
   const status = document.getElementById('bill-status');
 
   const repaint = () => {
     const rows = filtered();
     list.innerHTML = listHtml();
     if (count) count.textContent = `${rows.length} of ${getBills().length} tracked`;
+    setBadge(activeCount());
     reveal(list);
     stagger(list);
   };
@@ -141,6 +156,7 @@ export function mount() {
     list.innerHTML = listHtml();
     if (count) count.textContent = `${rows.length} of ${getBills().length} tracked`;
   }
+  setBadge(activeCount());
 
   stagger(document);
   reveal(document);

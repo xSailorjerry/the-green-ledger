@@ -1,6 +1,9 @@
-import { categoryCounts, CATEGORY_ORDER, clusters } from '../data.js';
+import { categoryCounts, CATEGORY_ORDER, clusters, getEvents } from '../data.js';
 import {
   cardHtml,
+  leadHtml,
+  rowHtml,
+  railCardHtml,
   esc,
   reveal,
   stagger,
@@ -18,6 +21,7 @@ import {
   articleHref
 } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
+import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
 const state = { filter: 'all', sort: 'newest', shown: 18 };
 const FEED_BATCH = 18;
@@ -71,6 +75,23 @@ function chips(data) {
     .join('');
 }
 
+function activeCount() {
+  return (state.filter !== 'all' ? 1 : 0) + (state.sort !== 'newest' ? 1 : 0);
+}
+
+function drawerHtml(data) {
+  return `<div class="drawer-group">
+    <p class="drawer-label">Section</p>
+    <div class="filters filters--drawer" role="group" aria-label="Filter stories by section">${chips(data)}</div>
+  </div>
+  <div class="drawer-group">
+    <label class="sort drawer-sort" for="feed-sort">
+      <span>Sort</span>
+      <select id="feed-sort"><option value="newest">Newest first</option><option value="source">By source</option></select>
+    </label>
+  </div>`;
+}
+
 function emptyHtml() {
   if (state.filter === 'saved') {
     return `<div class="empty-state"><h3>Your shelf is empty</h3>
@@ -97,6 +118,8 @@ function gridHtml(data) {
   if (!list.length) return emptyHtml();
   const shown = list.slice(0, state.shown);
   const rest = list.length - shown.length;
+  const cards = shown.slice(0, 3).map((article) => cardHtml(article)).join('');
+  const rows = shown.slice(3).map((article) => rowHtml(article)).join('');
   const tail =
     rest > 0
       ? `<div class="feed-sentinel" id="feed-sentinel"><button class="btn btn--ghost" type="button" data-more-feed>
@@ -104,7 +127,7 @@ function gridHtml(data) {
         </button></div>`
       : `<div class="feed-more"><a class="btn btn--ghost" href="#/wire">All ${list.length} stories on the wire
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>`;
-  return shown.map((article) => cardHtml(article, { wide: false })).join('') + tail;
+  return cards + rows + tail;
 }
 
 function applyRequestedFilter() {
@@ -128,19 +151,125 @@ function breakingHtml(data) {
 }
 
 function briefItems(data) {
-  const picked = [];
   const lead = data.articles[0];
-  if (lead) picked.push(lead);
+  const picked = [];
   for (const cat of CATEGORY_ORDER) {
     if (picked.length >= 5) break;
-    const item = data.articles.find((article) => article.category === cat && !picked.includes(article));
+    const item = data.articles.find((article) => article.category === cat && article.id !== lead?.id);
     if (item) picked.push(item);
   }
   for (const item of data.articles) {
     if (picked.length >= 5) break;
-    if (!picked.includes(item)) picked.push(item);
+    if (item.id !== lead?.id && !picked.includes(item)) picked.push(item);
   }
   return picked.slice(0, 5);
+}
+
+function mostRead(data) {
+  const groups = clusters(4);
+  const covered = new Map();
+  groups.forEach((group) => group.forEach((article) => covered.set(article.id, group.length)));
+  const now = Date.now();
+  return data.articles
+    .slice(0, 30)
+    .map((article) => {
+      const age = Math.max(0, (now - new Date(article.publishedAt).getTime()) / 86400000);
+      const score = (covered.get(article.id) || 1) * 2 + Math.max(0, 4 - age);
+      return { article, score };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5)
+    .map((entry) => entry.article);
+}
+
+function upcomingDeadlines(data, limit = 3) {
+  const now = data.generatedAt ? new Date(data.generatedAt) : new Date();
+  return getEvents()
+    .filter((event) => event.date)
+    .slice()
+    .sort((a, b) => new Date(a.date) - new Date(b.date))
+    .filter((event) => new Date(`${event.date}T00:00:00Z`) >= new Date(new Date(now).toISOString().slice(0, 10)))
+    .slice(0, limit);
+}
+
+function countdownLabel(event, data) {
+  if (!event.date) return 'Ongoing';
+  const now = data.generatedAt ? new Date(data.generatedAt) : new Date();
+  const target = event.precision === 'month'
+    ? new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`)
+    : new Date(`${event.date}T00:00:00Z`);
+  const days = Math.ceil((target - now) / 86400000);
+  if (days < 0) return 'Passed';
+  if (days === 0) return 'Today';
+  if (days === 1) return 'Tomorrow';
+  return `In ${days} days`;
+}
+
+function railPair(data) {
+  const read = mostRead(data);
+  const deadlines = upcomingDeadlines(data);
+  return `<section class="rail-pair">
+    <div class="rail-block" data-reveal>
+      <div class="rule-head">
+        <p class="eyebrow">Most read</p>
+        <h2>Most read in this issue</h2>
+        <p class="rule-note">Ranked by recency and how many outlets carried the story.</p>
+      </div>
+      <ol class="most-read">
+        ${read
+          .map(
+            (article, index) => `<li>
+              <span class="most-num">${index + 1}</span>
+              <a href="${articleHref(article.id)}">${esc(article.title)}</a>
+            </li>`
+          )
+          .join('')}
+      </ol>
+    </div>
+    <div class="rail-block" data-reveal>
+      <div class="rule-head">
+        <p class="eyebrow">On the calendar</p>
+        <h2>Deadlines ahead</h2>
+        <a class="rule-note" href="#/calendar">All deadlines</a>
+      </div>
+      ${
+        deadlines.length
+          ? `<ul class="deadline-rail">
+            ${deadlines
+              .map(
+                (event) => `<li>
+                  <span class="deadline-count" data-tone="soon">${esc(countdownLabel(event, data))}</span>
+                  <div>
+                    <a href="${event.article ? articleHref(event.article) : '#/calendar'}">${esc(event.title)}</a>
+                    <span>${esc(formatDate(`${event.date.slice(0, 7)}-01T00:00:00Z`))} · ${esc(event.who)}</span>
+                  </div>
+                </li>`
+              )
+              .join('')}
+          </ul>`
+          : '<p class="rule-note">No dated deadlines in this issue.</p>'
+      }
+    </div>
+  </section>`;
+}
+
+function sectionRails(data) {
+  return CATEGORY_ORDER.map((category) => {
+    const list = data.articles.filter((article) => article.category === category).slice(0, 4);
+    if (list.length < 2) return '';
+    return `<section class="section" aria-label="${esc(category)}">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Section</p>
+          <h2 class="section-title">${esc(category)}</h2>
+        </div>
+        <a class="btn btn--quiet" href="#/?filter=${encodeURIComponent(category)}">More in ${esc(category)}</a>
+      </div>
+      <div class="rail-scroller">
+        ${list.map((article) => railCardHtml(article)).join('')}
+      </div>
+    </section>`;
+  }).join('');
 }
 
 function numberItem(data) {
@@ -239,57 +368,33 @@ function clusterSection() {
 
 export function html(data) {
   applyRequestedFilter();
-  const issue = data.articles.length ? formatDate(data.articles[0].publishedAt) : '';
   const lead = data.articles[0];
   return `
-  <section class="hero">
+  <section class="front">
     <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
-    ${breakingHtml(data)}
-    <div class="hero-inner">
-      <div class="hero-lead">
-        <p class="eyebrow">Issue ${esc(issue)} &middot; ${data.articles.length} stories</p>
-        <p class="hero-live">
-          <span class="live-dot${wireState.ok ? ' is-live' : ''}" aria-hidden="true"></span>
-          <span id="home-wire-label">${esc(wireLabel())}</span>
-          <span class="hero-live-sep" aria-hidden="true">&#183;</span>
-          <a href="#/wire">All stories</a>
-        </p>
-        <h1 class="hero-title">
-          <span class="line" style="--l:0">Cannabis policy,</span>
-          <span class="line" style="--l:1">on the <em>record</em>.</span>
-        </h1>
-        <p class="hero-sub">Daily national reporting on legalization, hemp and THC rules, state law, and the research underneath it all.</p>
-        <div class="hero-cta">
-          <a class="btn btn--primary" href="#/states">Track the states
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-          </a>
-          <a class="btn btn--ghost" href="#/laws">Federal timeline</a>
-        </div>
-      </div>
-      <aside class="hero-aside">
-        <p class="hero-aside-label"><span>Lead story</span><span>${esc(lead.source)}</span></p>
-        ${cardHtml(lead, { wide: true })}
-      </aside>
+    <div class="front-inner">
+      ${breakingHtml(data)}
+      ${lead ? leadHtml(lead) : ''}
+      ${statBand(data)}
     </div>
-    ${statBand(data)}
-    ${ticker(data)}
-    ${digest(data)}
   </section>
 
+  ${ticker(data)}
+  ${digest(data)}
+  ${railPair(data)}
+  ${sectionRails(data)}
   ${clusterSection()}
 
-  <section class="section">
+  <section class="section" id="latest">
     <div class="feed-head">
       <div>
         <p class="eyebrow">The wire</p>
         <h2 class="section-title">Latest reporting</h2>
       </div>
-      <div class="filters" id="feed-filters" role="group" aria-label="Filter stories by section">
-        ${chips(data)}
-      </div>
+      ${triggerHtml(activeCount())}
     </div>
     <p class="lede" id="feed-note">Every story links back to its publisher in full.</p>
-    <div class="card-grid card-grid--feed" id="feed-grid">
+    <div class="card-grid card-grid--feed feed-mix" id="feed-grid">
       ${gridHtml(data)}
     </div>
   </section>`;
@@ -298,7 +403,8 @@ export function html(data) {
 export function mount(data) {
   cleanups = [];
   const grid = document.getElementById('feed-grid');
-  const filters = document.getElementById('feed-filters');
+  const filters = fillDrawer('Filter the front page', drawerHtml(data));
+  setBadge(activeCount());
   const note = document.getElementById('feed-note');
 
   let sentinelObserver = null;
@@ -356,6 +462,7 @@ export function mount(data) {
       else if (key === 'saved') el.textContent = String(getSaved().length);
       else el.textContent = String(counts.get(key) || 0);
     });
+    setBadge(activeCount());
   }
 
   const applyFilter = (value) => {
@@ -379,19 +486,12 @@ export function mount(data) {
   cleanups.push(() => filters?.removeEventListener('click', onFilterClick));
   cleanups.push(() => grid?.removeEventListener('click', onFilterClick));
 
-  const sort = document.getElementById('feed-sort');
-  if (!sort) {
-    const tools = document.createElement('div');
-    tools.className = 'sort';
-    tools.innerHTML = `<label for="feed-sort">Sort</label>
-      <select id="feed-sort"><option value="newest">Newest first</option><option value="source">By source</option></select>`;
-    filters?.after(tools);
-  }
   const select = document.getElementById('feed-sort');
   if (select) select.value = state.sort;
   const onSort = () => {
     state.sort = select.value;
     state.shown = FEED_BATCH;
+    setBadge(activeCount());
     repaintGrid(false);
   };
   select?.addEventListener('change', onSort);

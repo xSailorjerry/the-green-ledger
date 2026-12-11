@@ -9,10 +9,12 @@ index.html                    app shell: nav, main, footer, palette, term popove
 styles.css                    design system, layout, artwork, motion
 js/app.js                     routing glue, saved stories, palette, live polling
 js/router.js                  hash routes for every view
+js/theme.js                   paper and ink themes, stored choice
 js/data.js                    loads the snapshot + reference data, merges the live wire
 js/live.js                    fetches the live JSON, falls back to the snapshot, polls
 js/config.js                  the repo the live wire is read from
 js/ui.js                      escaping, cards, artwork, relative time, term wrapping
+js/drawer.js                  the filter drawer shared by Wire, Home and Bills
 js/views/home.js              hero, breaking banner, Brief, number/quote, clusters, feed
 js/views/wire.js              chronological wire with source filters
 js/views/laws.js              status board, federal timeline, explainers, agencies, milestones
@@ -40,6 +42,14 @@ data/wire-meta.json           written by the Action: feed health and run time
 `.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads Marijuana Moment and NORML directly plus Google News RSS searches for outlet breadth, normalizes everything into the `data/news.json` shape, merges it with the existing stories, and commits only when something changed. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
+
+## Look and feel
+
+Paper is the default: a newsprint ground (`#f6f3ea`), ink text, green accent, hairline rules, square labels and a shared type scale in which headings are Fraunces and everything else is Inter. The dark newsroom theme is kept in full and toggled from the nameplate; the choice is stored in `localStorage` under `gl.theme` and set before first paint by a small inline script, so there is no flash.
+
+The nameplate is a two-row masthead — wordmark, tools, then a dateline rule with the issue date and the live status — and it compacts to a single row once you scroll. Five sections stay inline; Calendar, Science, Compare, Glossary and Sources live in the More sheet, so nothing is hidden off the edge of the screen.
+
+The front page reads as a newspaper: breaking line, lead story, a four-column stat strip, the state ticker, the Brief, a most-read rail, a deadlines rail from `data/calendar.json`, per-section rails of three or four stories, cross-source clusters, and a mixed feed that runs three cards then compact rows with progressive loading.
 
 ## Rendering and motion
 
