@@ -284,6 +284,50 @@ async function resolveImages(articles) {
   return found;
 }
 
+function headlineTokens(title) {
+  const stop = new Set([
+    'the', 'and', 'for', 'from', 'with', 'that', 'this', 'into', 'over', 'after', 'about', 'their', 'they',
+    'will', 'says', 'said', 'more', 'than', 'what', 'when', 'amid', 'could', 'would', 'new', 'news'
+  ]);
+  return new Set(
+    normalize(title)
+      .split(' ')
+      .filter((word) => word.length > 3 && !stop.has(word))
+  );
+}
+
+function applyBingMatches(articles, index) {
+  let applied = 0;
+  for (const article of articles) {
+    if (article.image) continue;
+    const tokens = headlineTokens(article.title);
+    if (tokens.size < 3) continue;
+
+    let best = null;
+    let bestScore = 0;
+    for (const entry of index) {
+      let shared = 0;
+      entry.tokens.forEach((token) => {
+        if (tokens.has(token)) shared += 1;
+      });
+      if (!shared) continue;
+      const score = shared / Math.min(tokens.size, entry.tokens.size);
+      if (score > bestScore) {
+        bestScore = score;
+        best = entry;
+      }
+    }
+
+    if (best && bestScore >= 0.6) {
+      article.image = best.image;
+      article.imageCredit = best.source || article.source;
+      if (/news\.google\.com/i.test(article.sourceUrl || '') && best.link) article.sourceUrl = best.link;
+      applied += 1;
+    }
+  }
+  return applied;
+}
+
 function applyImageMap(articles, imageMap) {
   let applied = 0;
   for (const article of articles) {
@@ -480,6 +524,17 @@ async function main() {
 
   merged.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
 
+  // Borrow the photograph a Bing item has for the same story when the headline matches.
+  const bingIndex = fetched
+    .filter((article) => article.image)
+    .map((article) => ({
+      tokens: headlineTokens(article.title),
+      image: article.image,
+      link: article.sourceUrl,
+      source: article.source
+    }));
+  const borrowedImages = applyBingMatches(merged, bingIndex);
+
   // Keep the issue fresh, but reserve a third of it for stories that carry a photograph.
   const newest = merged.slice(0, 50);
   const withImages = merged.filter((article) => article.image && !newest.includes(article)).slice(0, 30);
@@ -497,6 +552,7 @@ async function main() {
     total: articles.length,
     fetched: fetched.length,
     images: articles.filter((article) => article.image).length,
+    borrowed: borrowedImages,
     resolved: mappedImages + resolvedImages,
     feeds
   };
