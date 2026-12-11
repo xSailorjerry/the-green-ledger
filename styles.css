@@ -4325,15 +4325,18 @@ a.rule-note:hover {
 }
 
 .row-card .save-btn {
-  top: 1rem;
-  right: 0.85rem;
-  width: 28px;
-  height: 28px;
+  position: static;
+  width: 26px;
+  height: 26px;
+  margin-top: 0.55rem;
+  border-color: transparent;
+  background: transparent;
+  color: var(--dim);
 }
 
 .row-card .save-btn svg {
-  width: 12px;
-  height: 12px;
+  width: 13px;
+  height: 13px;
 }
 
 @media (max-width: 420px) {

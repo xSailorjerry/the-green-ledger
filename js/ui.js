@@ -267,10 +267,10 @@ export function rowHtml(article) {
         <h3 class="row-title">${esc(article.title)}</h3>
         ${dek ? `<p class="row-dek">${esc(dek)}</p>` : ''}
         <p class="row-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+        ${saveButtonHtml(article)}
       </div>
       <div class="row-art">${artHtml(article)}</div>
     </a>
-    ${saveButtonHtml(article)}
   </article>`;
 }
 
