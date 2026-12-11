@@ -34,7 +34,11 @@ export function html(data, route) {
     </div>`;
   }
 
-  const paragraphs = article.body.length ? article.body : [article.dek];
+  const paragraphs = article.body.length
+    ? article.body
+    : article.dek
+      ? [article.dek]
+      : [`This is an excerpt from ${article.source}. Read the full story at the original publisher.`];
   const quoteAt = article.quote ? Math.min(2, paragraphs.length - 1) : -1;
   const usedTerms = new Set();
   const terms = getTerms();

@@ -150,17 +150,19 @@ async function fetchText(url) {
   return res.text();
 }
 
+function normalize(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function cleanDek(title, raw, publisher) {
   let text = stripHtml(raw);
   if (!text) return '';
 
-  const norm = (value) =>
-    String(value)
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
-
+  const norm = normalize;
   const titleNorm = norm(title);
   const lowText = text.toLowerCase();
   const lowTitle = title.toLowerCase();
@@ -200,7 +202,8 @@ function parseFeed(xml, feed) {
     const description = pick(block, 'description');
     const content = pick(block, 'content:encoded');
     const text = stripHtml(`${title} ${description} ${content}`);
-    const body = paragraphsFrom(content || description);
+    let body = paragraphsFrom(content || description);
+    if (body.length === 1 && normalize(body[0]).startsWith(normalize(title))) body = [];
     const dateRaw = pick(block, 'pubDate') || pick(block, 'dc:date');
     const date = new Date(dateRaw);
     const publishedAt = Number.isNaN(date.getTime()) ? new Date().toISOString() : date.toISOString();
@@ -272,7 +275,7 @@ async function main() {
     merged.push({
       ...(keepPreviousBody ? previous : article),
       category: previous?.category || article.category,
-      dek: article.dek || previous?.dek || ''
+      dek: article.dek || '',
     });
   }
 
