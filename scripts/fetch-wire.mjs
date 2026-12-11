@@ -36,6 +36,24 @@ const FEEDS = [
     direct: false
   },
   {
+    id: 'bing-laws',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=cannabis%20laws&format=RSS&count=30',
+    direct: false
+  },
+  {
+    id: 'bing-medical',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=medical%20marijuana&format=RSS&count=30',
+    direct: false
+  },
+  {
+    id: 'bing-thc',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=THC%20drinks&format=RSS&count=30',
+    direct: false
+  },
+  {
     id: 'gn-legalization',
     name: 'Google News',
     url: 'https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en',
@@ -318,7 +336,7 @@ function applyBingMatches(articles, index) {
       }
     }
 
-    if (best && bestScore >= 0.6) {
+    if (best && bestScore >= 0.5) {
       article.image = best.image;
       article.imageCredit = best.source || article.source;
       if (/news\.google\.com/i.test(article.sourceUrl || '') && best.link) article.sourceUrl = best.link;
