@@ -50,7 +50,7 @@ function metaHtml(meta) {
   if (!meta) {
     return `<p class="muted">The scheduled refresh has not reported yet. The site is running on its bundled snapshot${wireState.fetchedAt ? ', with a live file read at page load' : ''}.</p>`;
   }
-  return `<p class="muted">Last refresh ${esc(formatDate(meta.lastRun))} · ${esc(meta.total)} stories kept from ${esc(meta.fetched)} fetched.</p>
+  return `<p class="muted">Last refresh ${esc(formatDate(meta.lastRun))} · ${esc(meta.total)} stories kept from ${esc(meta.fetched)} fetched · ${esc(meta.images ?? 0)} with a publisher image.</p>
   <div class="feed-list">
     ${meta.feeds
       .map(

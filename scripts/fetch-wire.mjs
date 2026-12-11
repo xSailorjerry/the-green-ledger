@@ -24,6 +24,18 @@ const FEEDS = [
     direct: false
   },
   {
+    id: 'bing-policy',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=marijuana%20policy&format=RSS&count=30',
+    direct: false
+  },
+  {
+    id: 'bing-regulation',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=cannabis%20regulation&format=RSS&count=30',
+    direct: false
+  },
+  {
     id: 'gn-legalization',
     name: 'Google News',
     url: 'https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en',
@@ -467,7 +479,14 @@ async function main() {
   }
 
   merged.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
-  const articles = merged.slice(0, 80);
+
+  // Keep the issue fresh, but reserve a third of it for stories that carry a photograph.
+  const newest = merged.slice(0, 50);
+  const withImages = merged.filter((article) => article.image && !newest.includes(article)).slice(0, 30);
+  const articles = [...newest, ...withImages]
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+    .slice(0, 80);
+
   const mappedImages = applyImageMap(articles, imageMap);
   const resolvedImages = await resolveImages(articles);
 
@@ -477,7 +496,8 @@ async function main() {
     generatedAt: new Date().toISOString(),
     total: articles.length,
     fetched: fetched.length,
-    images: mappedImages + resolvedImages,
+    images: articles.filter((article) => article.image).length,
+    resolved: mappedImages + resolvedImages,
     feeds
   };
 
