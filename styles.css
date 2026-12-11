@@ -111,7 +111,8 @@ svg {
   inset: 0;
   z-index: 60;
   pointer-events: none;
-  opacity: 0.035;
+  opacity: 0.045;
+  mix-blend-mode: soft-light;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -343,6 +344,49 @@ svg {
   animation: viewIn 0.55s var(--ease-out);
 }
 
+@supports (view-transition-name: none) {
+  .view {
+    animation: none;
+  }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.34s;
+  animation-timing-function: var(--ease-out);
+}
+
+::view-transition-old(root) {
+  animation-name: vtOut;
+}
+
+::view-transition-new(root) {
+  animation-name: vtIn;
+}
+
+::view-transition-group(root) {
+  animation: none;
+}
+
+@keyframes vtOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vtIn {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
+
 .noscript {
   padding: 2rem;
   color: var(--amber);
@@ -548,11 +592,16 @@ svg {
   inset: -20%;
   background: conic-gradient(from var(--art-angle, 130deg), rgba(255, 255, 255, 0.06), transparent 40%, rgba(255, 255, 255, 0.05), transparent 75%);
   mix-blend-mode: soft-light;
+  animation: slowSpin 40s linear infinite;
+  animation-play-state: paused;
 }
 
-.hero-aside .art-wash,
-.article-hero .art-wash {
-  animation: slowSpin 40s linear infinite;
+.art.is-animated .art-wash {
+  animation-play-state: running;
+}
+
+.art {
+  contain: paint;
 }
 
 .art-grid {
@@ -2176,9 +2225,11 @@ html.is-ready .hero-aside {
 @keyframes viewIn {
   from {
     opacity: 0;
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
+    transform: none;
   }
 }
 
@@ -3381,13 +3432,20 @@ html.is-ready .hero-aside {
   padding: 0.75rem 0 0.25rem;
 }
 
+.feed-sentinel {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0 0.5rem;
+}
+
 .wire-more {
   display: block;
   margin: 1.5rem auto 0;
 }
 
 .save-btn {
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  background: rgba(9, 13, 10, 0.72);
+  background: rgba(8, 11, 9, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }

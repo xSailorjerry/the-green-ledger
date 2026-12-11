@@ -17,6 +17,7 @@ import {
   articleHref,
   reveal,
   stagger,
+  animateArt,
   countUps,
   wireImages,
   reducedMotion,
@@ -57,7 +58,33 @@ let currentKey = null;
 let currentRouteName = 'home';
 let renderToken = 0;
 let stopPolling = null;
+let activeTransition = null;
+let hasPainted = false;
 const scrollMemory = new Map();
+
+/* ------------------------------------------------------- view transition glue */
+
+function runPaint(paint, animate) {
+  if (!animate || !document.startViewTransition || reducedMotion() || document.hidden) {
+    paint();
+    return;
+  }
+  if (activeTransition) {
+    try {
+      activeTransition.skipTransition();
+    } catch {
+      /* already finished */
+    }
+    activeTransition = null;
+  }
+  const transition = document.startViewTransition(paint);
+  activeTransition = transition;
+  transition.finished
+    .catch(() => {})
+    .finally(() => {
+      if (activeTransition === transition) activeTransition = null;
+    });
+}
 
 /* --------------------------------------------------------------------- chrome */
 
@@ -361,7 +388,7 @@ function syncLive(route) {
     updateLiveChrome();
     if (fresh.length) {
       toast(`${fresh.length} new ${fresh.length === 1 ? 'story' : 'stories'} from the wire`);
-      render(currentRoute());
+      render(currentRoute(), { fromLive: true });
     }
   });
 }
@@ -387,7 +414,7 @@ function revealFallback() {
   }, 1100);
 }
 
-async function render(route) {
+async function render(route, options = {}) {
   const token = ++renderToken;
   const data = await loadData();
   if (token !== renderToken) return;
@@ -421,24 +448,30 @@ async function render(route) {
     }
     stagger(main);
     reveal(main);
+    animateArt(main);
     countUps(main);
     wireImages(main);
     document.title = typeof view.title === 'function' ? view.title(data, route) : TITLES[route.name] || TITLES.home;
     setActiveNav(route);
     updateSavedCount();
     updateLiveChrome();
-    window.scrollTo(0, scrollMemory.get(route.key) || 0);
+    if (!options.fromLive) window.scrollTo(0, scrollMemory.get(route.key) || 0);
     updateProgress();
     revealFallback();
     syncLive(route);
   };
 
-  try {
-    paint();
-  } catch (error) {
-    console.error('Could not paint view', route.name, error);
-    showError(error);
-  }
+  const guarded = () => {
+    try {
+      paint();
+    } catch (error) {
+      console.error('Could not paint view', route.name, error);
+      showError(error);
+    }
+  };
+
+  runPaint(guarded, hasPainted && !options.fromLive);
+  hasPainted = true;
 
   currentKey = route.key;
 }
@@ -477,7 +510,7 @@ async function init() {
     const fresh = mergeWire(live);
     if (fresh.length) {
       toast(`${fresh.length} new ${fresh.length === 1 ? 'story' : 'stories'} from the wire`);
-      if (currentRouteName === 'home' || currentRouteName === 'wire') render(currentRoute());
+      if (currentRouteName === 'home' || currentRouteName === 'wire') render(currentRoute(), { fromLive: true });
     }
   }, 2500);
 }

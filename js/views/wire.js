@@ -1,5 +1,5 @@
 import { getArticles, isFresh } from '../data.js';
-import { esc, relativeTime, reveal, stagger } from '../ui.js';
+import { esc, relativeTime, reveal, stagger, animateArt } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
 
 const view = { source: 'all', limit: 40 };
@@ -93,13 +93,34 @@ export function mount() {
   const filters = document.getElementById('wire-filters');
   const list = document.getElementById('wire-list');
 
+  let moreObserver = null;
+
+  const watchMore = () => {
+    const more = list?.querySelector('[data-more]');
+    if (!more || !('IntersectionObserver' in window)) return;
+    if (moreObserver) moreObserver.disconnect();
+    moreObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        moreObserver.disconnect();
+        more.click();
+      }
+    }, { rootMargin: '400px 0px' });
+    moreObserver.observe(more);
+  };
+
+  const repaintList = () => {
+    list.innerHTML = listHtml();
+    animateArt(list);
+    reveal(list);
+    stagger(list);
+    watchMore();
+  };
+
   const onClick = (event) => {
     const more = event.target.closest('[data-more]');
     if (more) {
       view.limit += 40;
-      list.innerHTML = listHtml();
-      reveal(list);
-      stagger(list);
+      repaintList();
       return;
     }
     const chip = event.target.closest('[data-source]');
@@ -109,16 +130,19 @@ export function mount() {
     filters.querySelectorAll('[data-source]').forEach((el) => {
       el.classList.toggle('is-active', el.dataset.source === view.source);
     });
-    list.innerHTML = listHtml();
-    reveal(list);
-    stagger(list);
+    repaintList();
   };
 
   filters?.addEventListener('click', onClick);
+  list?.addEventListener('click', onClick);
   cleanups.push(() => filters?.removeEventListener('click', onClick));
+  cleanups.push(() => list?.removeEventListener('click', onClick));
+  cleanups.push(() => moreObserver?.disconnect());
   contextLabel();
   stagger(document);
   reveal(document);
+  animateArt(document);
+  watchMore();
 }
 
 export function contextLabel() {

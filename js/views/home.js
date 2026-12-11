@@ -4,6 +4,7 @@ import {
   esc,
   reveal,
   stagger,
+  animateArt,
   countUps,
   wireImages,
   flipGrid,
@@ -18,8 +19,8 @@ import {
 } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
 
-const state = { filter: 'all', sort: 'newest' };
-const FEED_LIMIT = 18;
+const state = { filter: 'all', sort: 'newest', shown: 18 };
+const FEED_BATCH = 18;
 let cleanups = [];
 
 function statBand(data) {
@@ -94,13 +95,16 @@ function filteredArticles(data) {
 function gridHtml(data) {
   const list = filteredArticles(data);
   if (!list.length) return emptyHtml();
-  const shown = list.slice(0, FEED_LIMIT);
-  const more =
-    list.length > shown.length
-      ? `<div class="feed-more"><a class="btn btn--ghost" href="#/wire">All ${list.length} stories on the wire
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>`
-      : '';
-  return shown.map((article) => cardHtml(article, { wide: false })).join('') + more;
+  const shown = list.slice(0, state.shown);
+  const rest = list.length - shown.length;
+  const tail =
+    rest > 0
+      ? `<div class="feed-sentinel" id="feed-sentinel"><button class="btn btn--ghost" type="button" data-more-feed>
+          Load ${Math.min(FEED_BATCH, rest)} more stories
+        </button></div>`
+      : `<div class="feed-more"><a class="btn btn--ghost" href="#/wire">All ${list.length} stories on the wire
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>`;
+  return shown.map((article) => cardHtml(article, { wide: false })).join('') + tail;
 }
 
 function applyRequestedFilter() {
@@ -297,6 +301,28 @@ export function mount(data) {
   const filters = document.getElementById('feed-filters');
   const note = document.getElementById('feed-note');
 
+  let sentinelObserver = null;
+
+  function loadMore() {
+    const list = filteredArticles(data);
+    if (state.shown >= list.length) return;
+    state.shown += FEED_BATCH;
+    repaintGrid(false);
+  }
+
+  function watchSentinel() {
+    const sentinel = document.getElementById('feed-sentinel');
+    if (!sentinel || !('IntersectionObserver' in window)) return;
+    if (sentinelObserver) sentinelObserver.disconnect();
+    sentinelObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        sentinelObserver.disconnect();
+        loadMore();
+      }
+    }, { rootMargin: '500px 0px' });
+    sentinelObserver.observe(sentinel);
+  }
+
   function repaintGrid(useFlip = true) {
     if (!grid) return;
     const paint = () => {
@@ -305,6 +331,7 @@ export function mount(data) {
     if (useFlip) flipGrid(grid, paint);
     else paint();
     wireImages(grid);
+    animateArt(grid);
     stagger(grid);
     reveal(grid);
     countUps(grid);
@@ -314,6 +341,7 @@ export function mount(data) {
         ? `${list.length} ${list.length === 1 ? 'story' : 'stories'}${state.filter === 'all' ? '' : ` in ${state.filter === 'saved' ? 'your shelf' : state.filter}`} \u00b7 every story links back to its publisher in full.`
         : 'Every story links back to its publisher in full.';
     }
+    watchSentinel();
   }
 
   function syncChips() {
@@ -333,11 +361,16 @@ export function mount(data) {
   const applyFilter = (value) => {
     if (!value || value === state.filter) return;
     state.filter = value;
+    state.shown = FEED_BATCH;
     syncChips();
     repaintGrid(true);
   };
 
   const onFilterClick = (event) => {
+    if (event.target.closest('[data-more-feed]')) {
+      loadMore();
+      return;
+    }
     const target = event.target.closest('[data-filter]');
     if (target) applyFilter(target.dataset.filter);
   };
@@ -358,6 +391,7 @@ export function mount(data) {
   if (select) select.value = state.sort;
   const onSort = () => {
     state.sort = select.value;
+    state.shown = FEED_BATCH;
     repaintGrid(false);
   };
   select?.addEventListener('change', onSort);
@@ -370,6 +404,7 @@ export function mount(data) {
   cleanups.push(offSaved);
 
   cleanups.push(parallaxOnScroll(document, '[data-parallax]'));
+  cleanups.push(() => sentinelObserver?.disconnect());
 
   if (!reducedMotion()) {
     const canvas = document.getElementById('hero-canvas');
@@ -381,12 +416,14 @@ export function mount(data) {
 
   stagger(document);
   reveal(document);
+  animateArt(document);
   countUps(document);
   wireImages(document);
+  watchSentinel();
 }
 
 function runParticles(canvas, ctx) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
   let width = 0;
   let height = 0;
   let raf = 0;
@@ -396,7 +433,7 @@ function runParticles(canvas, ctx) {
 
   function seed() {
     leaves.length = 0;
-    const count = Math.min(48, Math.max(14, Math.round(width / 28)));
+    const count = Math.min(70, Math.max(18, Math.round(width / 20)));
     for (let i = 0; i < count; i += 1) {
       leaves.push({
         x: Math.random() * width,

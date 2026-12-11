@@ -41,6 +41,10 @@ data/wire-meta.json           written by the Action: feed health and run time
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
 
+## Rendering and motion
+
+Route changes use the View Transitions API when the browser has it: one transition at a time, never on the first paint, and skipped for background live refreshes, with the group animation disabled so tall pages do not get scaled snapshots. Live updates repaint without a transition and without moving the reader's scroll. Artwork keeps its slow gradient motion, paused for cards that are off screen; the feed and the wire render in batches that load automatically as you scroll.
+
 If the workflow cannot run — for example while GitHub has the account locked for billing — the repository file stops changing and the site quietly keeps the bundled snapshot. Nothing breaks; fix the account, then run the workflow once from the Actions tab.
 
 **Changing the repo:** edit `WIRE_REPO` in `js/config.js`. The repository must be public for the browser to read the file.

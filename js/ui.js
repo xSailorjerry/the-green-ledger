@@ -228,6 +228,31 @@ export function stagger(root = document, selector = '[data-reveal]') {
   });
 }
 
+// Keep the artwork's slow spin, but only run it where it can be seen.
+let artObserver = null;
+
+export function animateArt(root = document) {
+  const targets = root.querySelectorAll('.art');
+  if (!targets.length) return;
+  if (reducedMotion()) {
+    targets.forEach((el) => el.classList.add('is-animated'));
+    return;
+  }
+  if (!artObserver) {
+    artObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => entry.target.classList.toggle('is-animated', entry.isIntersecting));
+    }, { rootMargin: '180px 0px' });
+  }
+  const viewport = window.innerHeight;
+  targets.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (!el.classList.contains('is-animated') && rect.top < viewport + 180 && rect.bottom > -180) {
+      el.classList.add('is-animated');
+    }
+    artObserver.observe(el);
+  });
+}
+
 let countObserver = null;
 
 export function countUps(root = document) {
