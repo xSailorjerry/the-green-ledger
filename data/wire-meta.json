@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-11T01:51:21.336Z",
-  "generatedAt": "2026-12-11T01:51:21.336Z",
+  "lastRun": "2026-12-11T01:52:08.581Z",
+  "generatedAt": "2026-12-11T01:52:08.581Z",
   "total": 80,
-  "fetched": 233,
-  "images": 39,
-  "borrowed": 2,
+  "fetched": 264,
+  "images": 50,
+  "borrowed": 14,
   "resolved": 0,
   "feeds": [
     {
@@ -29,7 +29,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30",
       "ok": true,
-      "count": 14
+      "count": 2
     },
     {
       "name": "Bing News",
@@ -50,16 +50,34 @@
       "count": 14
     },
     {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=cannabis%20laws&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=medical%20marijuana&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "Bing News",
+      "url": "https://www.bing.com/news/search?q=THC%20drinks&format=RSS&count=30",
+      "ok": true,
+      "count": 14
+    },
+    {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 64
+      "count": 66
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 79
+      "count": 78
     }
   ]
 }

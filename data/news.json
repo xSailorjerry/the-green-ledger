@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-11T01:51:21.337Z",
+  "generatedAt": "2026-12-11T01:52:08.581Z",
   "sources": [
     "The Marijuana Herald",
     "Ogletree",
     "Wisevoter",
     "TribLIVE.com",
-    "FOX 7 Austin",
     "NewsBreak: Local News & Alerts",
     "ABC11 News",
     "www.kera.org",
@@ -29,31 +28,30 @@
     "Milwaukee Journal Sentinel",
     "NC Newsline",
     "BBC",
+    "FOX 7 Austin",
     "ProPublica",
     "Forbes",
     "Yahoo",
     "Savannah Morning News",
     "GBH",
-    "Bergen Record",
     "USA TODAY",
     "NBC News",
     "Chron",
     "KHOU",
     "Madison.com",
     "St. Louis Post-Dispatch",
+    "The Post and Courier",
     "WTVC NewsChannel 9",
+    "PR Newswire",
+    "The Rio Times",
+    "cleveland.com",
     "Erie News Now",
     "KTVZ",
-    "cleveland.com",
+    "BeverageDaily",
+    "Scientific American",
+    "NorthJersey.com",
     "WRAL",
-    "Loudoun Now",
-    "Newsweek",
-    "CNBC",
-    "ABC27",
-    "High Times",
-    "The Tennessean",
-    "KCEN-TV",
-    "WGAL"
+    "Loudoun Now"
   ],
   "articles": [
     {
@@ -139,24 +137,6 @@
       "imageTried": "2026-12-11T01:40:33.688Z"
     },
     {
-      "id": "texas-regulators-to-keep-enforcing-current-hemp-rules-despite-ne-755b07",
-      "title": "Texas regulators to keep enforcing current hemp rules despite new federal THC ban",
-      "dek": "",
-      "author": "FOX 7 Austin",
-      "source": "FOX 7 Austin",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWi1ORVNCTVhZUFVScks1U2E1VjFpUHJjLUhQdHJWRWZndWpmcl96ZHRQVV9ON3lPTmJOVVJSREU1eWx6ak1TVURQYlFfQWRlN0pRdlhJZmowN25uSk5wd3VXRFpGMFpYajVlTThKT0hxajZxNGdQeTZkaWhyajlOTDZYeG5WclRjYU1RR2hXN1lyZ2pQZnFBNHF4ckNuLVZzYndaMUlmZlYtRGFiZ2tZ0gG0AUFVX3lxTFBCUlZOdzZSNEVna1VrdjlYRHFEdml0OHBHNGt1M2hfZDcxOVZzLVlaTnVuVDc3R2RhTWs5TW44cnNkVmxSNkpOYzVpOEx2cUNEbVN3WnN4OGxQMjFxNnhhVE9ySXExZmdqaFRCNGFGdzlGUnFkNU9rTE9HanB1SkwtMC00YUszQXVKRW5zSUVMbjNsVnlVb3hFZnJJQjE2dlFjMS1NUENBUjFwemxrcWlwWUpaZA?oc=5",
-      "publishedAt": "2026-12-11T00:35:05.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "",
-      "body": [],
-      "quote": "",
-      "imageTried": "2026-12-11T01:40:33.747Z"
-    },
-    {
       "id": "daily-cannabis-news-brief-for-12-10-2026-993387",
       "title": "Daily Cannabis News Brief for 12/10/2026",
       "dek": "",
@@ -178,17 +158,18 @@
       "dek": "",
       "author": "ABC11 News",
       "source": "ABC11 News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVW0wXzJwY1Rsd1Y4ZXhRMldKMjl5SVVscjZvUW9vUmJTZ0dYZmRwTVBXMHdkTjFhRVcxSXRlNHpKMzU3bnhucnVsVmRwbkM5Rm9wMlQzbmxsZGxiblFOT3RIQkVYalE0b2ZSeldqX2hlVzFHOEl2bFNQQzBiV3JfN2NtRXk0U1RKOWhoTWxRUHVuTTZxOW0xNmJ5b0xzUzA0c3Jjc25pTTAxSXM3QXVhT0VuX3RfVkFDbUHSAboBQVVfeXFMUFVtMF8ycGNUbHdWOGV4UTJXSjI5eUlVbHI2b1Fvb1JiU2dHWGZkcE1QVzB3ZE4xYUVXMUl0ZTR6SjM1N254bnJ1bFZkcG5DOUZvcDJUM25sbGRsYm5RTk90SEJFWGpRNG9mUnpXal9oZVcxRzhJdmxTUEMwYldyXzdjbUV5NFNUSjloaE1sUVB1bk02cTltMTZieW9Mc1MwNHNyY3NuaU0wMUlzN0F1YU9Fbl90X1ZBQ21B?oc=5",
+      "sourceUrl": "https://www.usatoday.com/story/news/2026/12/10/federal-thc-hemp-restrictions-friday/93172178007/",
       "publishedAt": "2026-12-10T23:54:56.000Z",
       "category": "Federal",
       "states": [
         "NC"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.s90XyyzVgFNQK52lvMRJYQ&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:40:33.880Z"
+      "imageTried": "2026-12-11T01:40:33.880Z",
+      "imageCredit": "USA TODAY"
     },
     {
       "id": "texas-will-not-enforce-the-federal-prohibition-of-hemp-derived-t-71da7d",
@@ -196,17 +177,18 @@
       "dek": "",
       "author": "www.kera.org",
       "source": "www.kera.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd2MwVjZYWUt2QjZSdWxiengtb1pVaEl1TTIwVmN5Snc5aUVoRmRJM2ZMaDdNa1RKbXU0QmVOQ0FkUDdqS201SlR4Q0o5V0FRbm9lSkJLaWR1Q0tnMXYxSjZ6MUdkZXBNeldVN0ZvMEpBY20zRU1HTjBvNVNYc1Q3RXB6cjVYNUZWWFNhSlFWT2tpTVlMRVFYazV4a2VSWmM3?oc=5",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-derived-thc-drinks-face-federal-ban-starting-friday/ar-AA2jhXEi",
       "publishedAt": "2026-12-10T23:49:35.000Z",
       "category": "Hemp & THC",
       "states": [
         "TX"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.WIjUcS2kHMRnku9B7hn6SQ&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:40:33.913Z"
+      "imageTried": "2026-12-11T01:40:33.913Z",
+      "imageCredit": "cleveland.com"
     },
     {
       "id": "trulieve-applauds-trump-administration-for-issuing-updated-marij-47f6df",
@@ -332,15 +314,16 @@
       "dek": "",
       "author": "WSMV",
       "source": "WSMV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelduZnBUU0dvXzhhV2Y0emtSVVdZTVV4MzFtUHR3Z3pRVE05dF9nYkpQd1lfZFRKbzJxc3l3NVBMSlktb1hqUWtwMUhGRkRvUWloUDd3bUllRFZ4dm41alVhRlpxNkxpbjBCcXRUbWdwZFc5ZVBVWkxfTU1ZTjdHOWFZOVlnRTB1VFl1aHZRU1JHVE8xZld0SFRXcUYwLXk5NlJvVi1xQy14TVJXcWhRLXpWYw?oc=5",
+      "sourceUrl": "https://www.kcur.org/environment-agriculture/2026-12-08/hemp-industry-ban-federal-deadline",
       "publishedAt": "2026-12-10T22:23:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.jjm1Tp7YKKlUv6wqWqLTrg&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:40:34.223Z"
+      "imageTried": "2026-12-11T01:40:34.223Z",
+      "imageCredit": "KCUR"
     },
     {
       "id": "fincen-banking-guidance",
@@ -395,17 +378,18 @@
       "dek": "",
       "author": "WFAA",
       "source": "WFAA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0p4N2J2R2FYaFJvY0hSRHJuMWVkd2treGM1QVhtcnBabGVMeWkwSHFMWmoyUVU3V0YtR25pQUpPLUFqdVVveXpmNXpsaldkR1k5YlBHRi1GTXItZU45dUZadXk0Ql8xTloybllycW8xblg3MzhFd2ZFY3BoOFhGQXEzam1PUkg4bkg3OTNid1JWTWpDeHJqU1FzSkdNSXlmWXFZTWpRaFE4NnBWcUlPQ2dZcEJBMHV3RFdmTW1jZzE4TlRfeVRLX1BIX2tSTW8?oc=5",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/texas-regulators-to-keep-enforcing-current-hemp-rules-despite-new-federal-thc-ban/ar-AA2jjawg",
       "publishedAt": "2026-12-10T22:01:46.000Z",
       "category": "Hemp & THC",
       "states": [
         "TX"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.LmB3T8q_mhdg-DffhyCAUg&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:40:34.347Z"
+      "imageTried": "2026-12-11T01:40:34.347Z",
+      "imageCredit": "FOX 7 Austin"
     },
     {
       "id": "new-york-to-cut-many-cannabis-licensing-fees-in-half-cf9d0b",
@@ -529,17 +513,18 @@
       "dek": "",
       "author": "NBC 5 Dallas-Fort Worth",
       "source": "NBC 5 Dallas-Fort Worth",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1BiZjBDZnJMQWNMSl9nMjZlYThuY2dBMnJYZ1hncE1zdmR1YUkzV2k0X0o3d0VIZlpCN0RwdWNhZG9OZDM1UjRRTVQtSWd1MU1yYzVwZjRYeUd1X0VnQm1kRzNJTlQ0Z3UyTm5Idnhoajg2Q0N2WldlcUdKT1RBcjlzVzFDSWo1QjlBUUplRjhYU3lJWDVxMlBLTjZDeTFWcnRpYndleV9UTm1CdjI4V2VxdVRNUGJ0WGFBRnFR0gHGAUFVX3lxTE54V2tXR2dkeHBVNlJTdGl0MnFlM1AtTHVpTTREM0w0ZmFseDJ2VnpXREl5MDY2Y1h6ZFpKTFNuMHM0cTJ1Y0JZYkJyWWRaa21FVHhOOWxhRFp0bmJkdmlrTHlEVmFEcmZjeDZjSWVILXJtbnM2SnB3YnNWZDRpalBqTUhWVmVkcHJqZW1WUGktR3NhMF9RWEJpRHA1dXljM0JnTDZZOGlBWWdCN3F5LTN4NWlrNElKc01VTF9vS1Rub3BSRWV2dw?oc=5",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/texas-regulators-to-keep-enforcing-current-hemp-rules-despite-new-federal-thc-ban/ar-AA2jjawg",
       "publishedAt": "2026-12-10T19:35:10.000Z",
       "category": "Hemp & THC",
       "states": [
         "TX"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.LmB3T8q_mhdg-DffhyCAUg&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:43.323Z"
+      "imageTried": "2026-12-11T01:41:43.323Z",
+      "imageCredit": "FOX 7 Austin"
     },
     {
       "id": "russia-tells-un-panel-cannabis-is-the-world-s-most-abused-drug-b-577c97",
@@ -643,17 +628,18 @@
       "dek": "",
       "author": "KERA News Breakthroughs",
       "source": "KERA News Breakthroughs",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSXpMWF9LLUFxYldfNzNnSzJSSExUV1VDWHQ4Z0UzZUFCM01RSHNUdjZJNmpSTjdCNlJ3ZjgtQ2l5RkdkNTdpV0lndkJoRjdMV3U4d2FxaGRaMnhaUGdnbkRhX0lJODNTVXF6MmZ3?oc=5",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/texas-regulators-to-keep-enforcing-current-hemp-rules-despite-new-federal-thc-ban/ar-AA2jjawg",
       "publishedAt": "2026-12-10T18:17:46.000Z",
       "category": "Hemp & THC",
       "states": [
         "TX"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.LmB3T8q_mhdg-DffhyCAUg&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:43.725Z"
+      "imageTried": "2026-12-11T01:41:43.725Z",
+      "imageCredit": "FOX 7 Austin"
     },
     {
       "id": "sen-marty-flynn-to-introduce-recreational-weed-legislation-726821",
@@ -677,15 +663,16 @@
       "dek": "",
       "author": "NewsBreak: Local News & Alerts",
       "source": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVWRJYVAzcTNBcjZxUVFtNHBVYkxER0tOVUlzUXZQSXZaRDZNMjE4MXlhcS1NczF5TWQtVTRBUTlLUXk5RmtMR2Eza1R3LXk5TVZ3QndMQ01SZ0IzMG96NjZEaEtMNVo3UzdSSWRiQmVFSUV2UnBJbjF1Q3hOemFBd3V3MEthcTh2aFVBVUs2Z1E3LWdKOG84T3FwRndwQ3ZMTVdjMmJOU3JUZEIxVGpNMk8zNHRpQnhsaXFha1UyY3p4R2pRTURWS3c2UnFqeVdGbjlTREFreWJvd3JuWkZqY0VxRDJuUTZQZTZuMllIVXBFb2daUnVnZnUtcFVocjdT?oc=5",
+      "sourceUrl": "https://www.timesobserver.com/news/local-news/2026/12/new-marijuana-legalization-proposal-to-be-introduced/",
       "publishedAt": "2026-12-10T18:02:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.nIxiOIoWHLzFC9aQKCbL-w&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:43.810Z"
+      "imageTried": "2026-12-11T01:41:43.810Z",
+      "imageCredit": "Times Observer"
     },
     {
       "id": "hemp-thc-drinks-op-ed",
@@ -758,15 +745,16 @@
       "dek": "",
       "author": "NORML",
       "source": "NORML",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFJJRVdudFJHb3BMa0dXS1ZzYllOeF9GejZGNjZBRmgtMUFFbzI3dl9lZUpPYTJ5Z2ZaTlEzSUlwS1VYYXJZMmdrWmM1NnRFMktNd0hmZWg0SUpfVWxzTi1OSFhKdjNOWURYcHhQY2wxU0kyLWxmSWhDLWJmSkYzazhhMG9telZIZndYQ3hGbjJmN2JJcHRZTVAtQTRyR1V1a2p3TWt3?oc=5",
+      "sourceUrl": "https://www.timesobserver.com/news/local-news/2026/12/new-marijuana-legalization-proposal-to-be-introduced/",
       "publishedAt": "2026-12-10T17:20:57.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.nIxiOIoWHLzFC9aQKCbL-w&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:44.106Z"
+      "imageTried": "2026-12-11T01:41:44.106Z",
+      "imageCredit": "Times Observer"
     },
     {
       "id": "new-vape-cbd-shop-struggles-to-remain-open-due-to-hemp-law-171a48",
@@ -790,17 +778,18 @@
       "dek": "",
       "author": "Milwaukee Journal Sentinel",
       "source": "Milwaukee Journal Sentinel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1hEYlFGOHdJdWNaZW51UkN6dTA2dTAzV2J1ZkQ0VWRvTXF3UXhRVjFjaWhuRTFVaWt4bElfV2pEbmhNalFwOE40T1NmeHVhNlhhX1JDOExMSGlNNE82bjd2NkpxVFp2MWVadjVPWUhGUmZmR21ZMUo5bWtlaDNvclRkcHlwTWZJWUFkVDFPSmZvVFNBZHA4RVFqSU12RHRhRVlrb0hNTFlqdGxCNXUwdDlnUlFXQm9LZGNQRVAxaGltWjNDVlZ2UlhTcw?oc=5",
+      "sourceUrl": "https://madison.com/news/state-regional/government-politics/article_b8a8d1b8-b9c7-4f6c-bc39-7544b73f759a.html",
       "publishedAt": "2026-12-10T17:14:00.000Z",
       "category": "Hemp & THC",
       "states": [
         "WI"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.DM-8oKncgV2wQQLYPS0dLQ&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:44.205Z"
+      "imageTried": "2026-12-11T01:41:44.205Z",
+      "imageCredit": "Madison.com"
     },
     {
       "id": "veterans-who-consume-cannabis-use-fewer-prescription-drugs-6dea74",
@@ -837,12 +826,12 @@
       "imageTried": "2026-12-11T01:42:56.350Z"
     },
     {
-      "id": "what-to-know-about-the-new-us-ban-on-popular-hemp-products-4b386f",
+      "id": "what-to-know-about-the-new-us-ban-on-popular-hemp-products-64b85a",
       "title": "What to know about the new US ban on popular hemp products",
       "dek": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
       "author": "BBC",
       "source": "BBC",
-      "sourceUrl": "https://www.msn.com/en-xl/news/other/what-to-know-about-the-new-us-ban-on-popular-hemp-products/ar-AA2jjas4",
+      "sourceUrl": "https://www.msn.com/en-xl/news/other/what-to-know-about-the-new-us-ban-on-popular-hemp-products/ar-AA2jjas4?ocid=BingNewsVerp",
       "publishedAt": "2026-12-10T16:50:27.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -853,6 +842,26 @@
       ],
       "quote": "",
       "imageTried": ""
+    },
+    {
+      "id": "texas-regulators-to-keep-enforcing-current-hemp-rules-despite-ne-6045b3",
+      "title": "Texas regulators to keep enforcing current hemp rules despite new federal THC ban",
+      "dek": "Texas regulators told hemp businesses on Thursday that they will continue enforcing existing state rules as tighter federal THC limits are set to take effect Friday, Dec. 11.",
+      "author": "FOX 7 Austin",
+      "source": "FOX 7 Austin",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/texas-regulators-to-keep-enforcing-current-hemp-rules-despite-new-federal-thc-ban/ar-AA2jjawg",
+      "publishedAt": "2026-12-10T16:35:05.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LmB3T8q_mhdg-DffhyCAUg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas regulators told hemp businesses on Thursday that they will continue enforcing existing state rules as tighter federal THC limits are set to take effect Friday, Dec. 11."
+      ],
+      "quote": "",
+      "imageTried": "2026-12-11T01:40:33.747Z"
     },
     {
       "id": "a-federal-ban-may-shut-down-the-wild-west-of-colorado-s-lucrativ-adc8a7",
@@ -943,20 +952,22 @@
       "imageTried": ""
     },
     {
-      "id": "what-happens-to-gummies-drinks-and-weed-under-federal-thc-ban-b55dd2",
-      "title": "What happens to gummies, drinks and weed under federal THC ban?",
-      "dek": "",
-      "author": "Bergen Record",
-      "source": "Bergen Record",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN21WVmJVSHFYSXlQNWhZMUpTclMzQ3ZOTFdBa0NDUS02cTc5TkhLYnR4NHAzUXpPTWNPbmJBYnNMeVhBY2FMM21NZ0VwLTl5VDY0NHJTVjJ5REdzRE5Vc3JmenhhNG5WTGRSWG4wYWxLM3g0dEJkR1l2LTQ3ZXVHajVpaGpKYk1kUVhHSTY3dVVVd2hWVE1qU0VqckJUak5FVnRYYUhRQVNLc1haRVlkYVB3WlljMHU0eW5ldy1PR0g0anBQa2tlQ1hkZlpXMGtUY2ZhbHB4aGZEbWg0?oc=5",
-      "publishedAt": "2026-12-10T15:51:34.000Z",
+      "id": "memo-warned-whitmer-of-job-losses-from-new-marijuana-tax-c3d656",
+      "title": "Memo warned Whitmer of job losses from new marijuana tax",
+      "dek": "An unredacted memo Gov. Gretchen Whitmer's administration sought to keep secret reveals she was warned of job losses if she imposed a new tax on pot.",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/politics/2026/12/10/michigan-marijuana-wholesale-tax-gretchen-whitmer-warned-by-regulators-of-industry-harm/93172190007/",
+      "publishedAt": "2026-12-10T15:31:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "",
-      "body": [],
+      "image": "https://www.bing.com/th?id=ONUT.ub3JtMd1DlX_EJWT8Ahh2A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "An unredacted memo Gov. Gretchen Whitmer's administration sought to keep secret reveals she was warned of job losses if she imposed a new tax on pot."
+      ],
       "quote": "",
-      "imageTried": "2026-12-11T01:42:56.662Z"
+      "imageTried": ""
     },
     {
       "id": "pennsylvania-2027-legalization",
@@ -1179,6 +1190,26 @@
       "imageTried": "2026-12-11T01:42:57.104Z"
     },
     {
+      "id": "goodbye-thc-hemp-drinks-and-gummies-layoffs-sales-and-free-drink-378be6",
+      "title": "Goodbye THC hemp drinks and gummies: layoffs, sales and free drinks lead into Dec. 11 prohibition",
+      "dek": "The day before a change in federal law would make hemp-derived THC products illegal in South Carolina and many other states, independent pharmacies were among the businesses clearing their shelves.",
+      "author": "The Post and Courier",
+      "source": "The Post and Courier",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/goodbye-thc-hemp-drinks-and-gummies-layoffs-sales-and-free-drinks-lead-into-dec-11-prohibition/ar-AA2ji8Ck",
+      "publishedAt": "2026-12-10T13:01:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "SC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.XlqBraVgp6dF8wPL76hZ7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The day before a change in federal law would make hemp-derived THC products illegal in South Carolina and many other states, independent pharmacies were among the businesses clearing their shelves."
+      ],
+      "quote": "",
+      "imageTried": ""
+    },
+    {
       "id": "hemp-businesses-sue-to-block-federal-thc-product-ban-scheduled-t-80645c",
       "title": "Hemp Businesses Sue To Block Federal THC Product Ban Scheduled To Take Effect On Friday",
       "dek": "With the federal recriminalization of hemp THC products set to go into effect on Friday, a coalition of hemp farmers, manufacturers, retailers, distributors and advocacy groups has filed a lawsuit asking a federal court to stop…",
@@ -1200,6 +1231,26 @@
       ],
       "quote": "",
       "imageTried": "2026-12-11T01:42:57.296Z"
+    },
+    {
+      "id": "r-i-p-to-thc-drinks-why-south-florida-restaurants-shops-may-stop-bc4b0c",
+      "title": "R.I.P. to THC drinks? Why South Florida restaurants, shops may stop carrying cannabis beverages this week",
+      "dek": "It’s last call for cannabis-infused beverages across South Florida as some local producers and stores halt sales of intoxicating drinks ahead of a looming federal hemp ban on Dec. 11. Under the ban, ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/r-p-thc-drinks-why-205100784.html",
+      "publishedAt": "2026-12-10T12:51:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YyNMcPxreolC-M8Dr9M48A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "It’s last call for cannabis-infused beverages across South Florida as some local producers and stores halt sales of intoxicating drinks ahead of a looming federal hemp ban on Dec. 11. Under the ban, ..."
+      ],
+      "quote": "",
+      "imageTried": ""
     },
     {
       "id": "new-hemp-laws-could-force-georgia-stores-to-remove-thc-products-6788f5",
@@ -1245,6 +1296,102 @@
       "imageTried": ""
     },
     {
+      "id": "cannabis-expert-shellie-grammer-of-roseburg-clarifies-oregon-pub-798324",
+      "title": "Cannabis Expert Shellie Grammer of Roseburg Clarifies Oregon Public Use Laws",
+      "dek": "Can you legally use cannabis in public spaces across Oregon? That's the central question explored in a HelloNation article featuring ...",
+      "author": "PR Newswire",
+      "source": "PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/cannabis-expert-shellie-grammer-of-roseburg-clarifies-oregon-public-use-laws-302963815.html",
+      "publishedAt": "2026-12-10T11:05:00.000Z",
+      "category": "Federal",
+      "states": [
+        "OR"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.eS5zM25eTPVWkq9EVOWOAQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Can you legally use cannabis in public spaces across Oregon? That's the central question explored in a HelloNation article featuring ..."
+      ],
+      "quote": "",
+      "imageTried": ""
+    },
+    {
+      "id": "federal-law-banning-most-hemp-derived-thc-products-to-effect-fri-467b23",
+      "title": "Federal law banning most hemp-derived THC products to effect Friday",
+      "dek": "A federal law is set to take effect Friday that will ban most hemp-derived THC products from a lot of store shelves.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/federal-law-banning-most-hemp-185539376.html",
+      "publishedAt": "2026-12-10T10:55:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.WIjUcS2kHMRnku9B7hn6SQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal law is set to take effect Friday that will ban most hemp-derived THC products from a lot of store shelves."
+      ],
+      "quote": "",
+      "imageTried": "",
+      "imageCredit": "cleveland.com"
+    },
+    {
+      "id": "us-hemp-law-threatens-brazil-s-cannabis-oils-b5c222",
+      "title": "US Hemp Law Threatens Brazil’s Cannabis Oils",
+      "dek": "A US hemp law caps THC at 0.4 mg per container from 11 December, putting cannabis oils that Brazilian patients import at risk.",
+      "author": "The Rio Times",
+      "source": "The Rio Times",
+      "sourceUrl": "https://www.riotimesonline.com/us-hemp-law-threatens-brazil-cannabis-oils/",
+      "publishedAt": "2026-12-10T10:29:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ORi7bKDF6kGjkiz3KNNJqQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A US hemp law caps THC at 0.4 mg per container from 11 December, putting cannabis oils that Brazilian patients import at risk."
+      ],
+      "quote": "",
+      "imageTried": ""
+    },
+    {
+      "id": "gop-state-senator-says-he-ll-reintroduce-cannabis-legalization-b-32f62d",
+      "title": "GOP state senator says he’ll reintroduce cannabis legalization bill",
+      "dek": "The new legislation could address criticisms of Laughlin's previous bill that would have legalized recreational cannabis.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/gop-state-senator-says-ll-182216560.html",
+      "publishedAt": "2026-12-10T10:22:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.qgwhVwBmNL-2btIegufadQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The new legislation could address criticisms of Laughlin's previous bill that would have legalized recreational cannabis."
+      ],
+      "quote": "",
+      "imageTried": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "hemp-derived-thc-drinks-face-federal-ban-starting-friday-51614b",
+      "title": "Hemp-derived THC drinks face federal ban starting Friday",
+      "dek": "Time is running out for hemp-derived THC beverages in Ohio, with federal restrictions taking effect Friday that could force intoxicating products off store shelves nationwide.",
+      "author": "cleveland.com",
+      "source": "cleveland.com",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-derived-thc-drinks-face-federal-ban-starting-friday/ar-AA2jhXEi",
+      "publishedAt": "2026-12-10T10:18:24.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.WIjUcS2kHMRnku9B7hn6SQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Time is running out for hemp-derived THC beverages in Ohio, with federal restrictions taking effect Friday that could force intoxicating products off store shelves nationwide."
+      ],
+      "quote": "",
+      "imageTried": ""
+    },
+    {
       "id": "laughlin-to-reintroduce-legislation-legalizing-cannabis-in-pa-4b0c0e",
       "title": "Laughlin to Reintroduce Legislation Legalizing Cannabis in Pa.",
       "dek": "State Senator Dan Laughlin plans to reintroduce adult-use cannabis legalization in Pennsylvania's 2027-28 session, aiming to regulate the market, ensure product safety, and create jobs while retaining ...",
@@ -1285,22 +1432,58 @@
       "imageTried": ""
     },
     {
-      "id": "house-lawmakers-reverse-course-on-key-marijuana-impaired-driving-a958d9",
-      "title": "House lawmakers reverse course on key marijuana-impaired driving reforms",
-      "dek": "Senate Bill 55 initially sought to overhaul the state’s marijuana-related impaired driving laws by eliminating automatic violations based on the presence of lingering marijuana byproducts and giving m ...",
-      "author": "cleveland.com",
-      "source": "cleveland.com",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/house-lawmakers-reverse-course-on-key-marijuana-impaired-driving-reforms/ar-AA2jimie",
-      "publishedAt": "2026-12-10T09:12:27.000Z",
-      "category": "Federal",
+      "id": "us-hemp-ban-won-t-stop-thc-drinks-growth-industry-executive-pred-e0622f",
+      "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts",
+      "dek": "US hemp restrictions threaten THC drinks in mainstream retail, but BeLeaf Medical CEO Mitch Meyers believes consumer demand will drive a comeback.",
+      "author": "BeverageDaily",
+      "source": "BeverageDaily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/10/us-hemp-ban-wont-stop-thc-drinks-growth-executive-predicts/",
+      "publishedAt": "2026-12-10T08:18:00.000Z",
+      "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.T80sB4LHaDAjjeZAuM_vxQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.cTUnw3LQD3c6ITb7csSfXQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "Senate Bill 55 initially sought to overhaul the state’s marijuana-related impaired driving laws by eliminating automatic violations based on the presence of lingering marijuana byproducts and giving m ..."
+        "US hemp restrictions threaten THC drinks in mainstream retail, but BeLeaf Medical CEO Mitch Meyers believes consumer demand will drive a comeback."
       ],
       "quote": "",
       "imageTried": ""
+    },
+    {
+      "id": "thc-drinks-are-everywhere-and-about-to-become-illegal-here-s-wha-cb1f26",
+      "title": "THC drinks are everywhere—and about to become illegal. Here’s what to know",
+      "dek": "Marijuana and products made from it, including marijuana-derived THC drinks, can only be sold in authorized dispensaries in states that have legalized the drug. Hemp, on the other hand, which contains ...",
+      "author": "Scientific American",
+      "source": "Scientific American",
+      "sourceUrl": "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/",
+      "publishedAt": "2026-12-10T07:37:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.UX4G9KLXbpNbot3xq7Oy5A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Marijuana and products made from it, including marijuana-derived THC drinks, can only be sold in authorized dispensaries in states that have legalized the drug. Hemp, on the other hand, which contains ..."
+      ],
+      "quote": "",
+      "imageTried": ""
+    },
+    {
+      "id": "what-happens-to-gummies-drinks-and-weed-under-federal-thc-ban-cfb402",
+      "title": "What happens to gummies, drinks and weed under federal THC ban?",
+      "dek": "The federal THC ban starts Dec. 11. Will gummies, drinks and legal marijuana disappear? Here's what changes and what shoppers can still buy.",
+      "author": "NorthJersey.com",
+      "source": "NorthJersey.com",
+      "sourceUrl": "https://www.northjersey.com/story/news/2026/12/10/federal-thc-ban-2026-dec-11-gummies-drinks-legal-weed-hemp-cbd-products-explained/93173469007/",
+      "publishedAt": "2026-12-10T07:34:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.mVILl2UUrq6Kp_6Tf5wgOg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The federal THC ban starts Dec. 11. Will gummies, drinks and legal marijuana disappear? Here's what changes and what shoppers can still buy."
+      ],
+      "quote": "",
+      "imageTried": "2026-12-11T01:42:56.662Z"
     },
     {
       "id": "does-the-proposed-federal-thc-ban-affect-new-jersey-dispensaries-3f41e9",
@@ -1323,21 +1506,19 @@
       "imageTried": "2026-12-11T01:41:43.686Z"
     },
     {
-      "id": "hemp-derived-thc-drinks-face-federal-ban-starting-friday-bd8b5f",
-      "title": "Hemp-derived THC drinks face federal ban starting Friday",
-      "dek": "Time is running out for hemp-derived THC beverages in Ohio, with federal restrictions taking effect Friday that could force intoxicating products off store shelves nationwide.",
+      "id": "house-lawmakers-reverse-course-on-key-marijuana-impaired-driving-e67d6d",
+      "title": "House lawmakers reverse course on key marijuana-impaired driving reforms",
+      "dek": "Senate Bill 55 initially sought to overhaul the state’s marijuana-related impaired driving laws by eliminating automatic violations based on the presence of lingering marijuana byproducts and giving m ...",
       "author": "cleveland.com",
       "source": "cleveland.com",
-      "sourceUrl": "https://www.cleveland.com/news/2026/12/hemp-derived-thc-drinks-face-federal-ban-starting-friday.html",
-      "publishedAt": "2026-12-10T05:17:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "OH"
-      ],
+      "sourceUrl": "https://www.cleveland.com/news/2026/12/house-lawmakers-reverse-course-on-key-marijuana-impaired-driving-reforms.html",
+      "publishedAt": "2026-12-10T04:11:00.000Z",
+      "category": "Federal",
+      "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.1EDuLW109YOoJb9BJ5jRRQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.9F9EuzBOBial0FtSZoUmdw&pid=News&w=900&h=520&c=7",
       "body": [
-        "Time is running out for hemp-derived THC beverages in Ohio, with federal restrictions taking effect Friday that could force intoxicating products off store shelves nationwide."
+        "Senate Bill 55 initially sought to overhaul the state’s marijuana-related impaired driving laws by eliminating automatic violations based on the presence of lingering marijuana byproducts and giving m ..."
       ],
       "quote": "",
       "imageTried": ""
@@ -1399,180 +1580,6 @@
       ],
       "quote": "",
       "imageTried": "2026-12-11T01:40:34.324Z"
-    },
-    {
-      "id": "pennsylvania-senator-to-reintroduce-bill-that-would-legalize-adu-3ab7c7",
-      "title": "Pennsylvania senator to reintroduce bill that would legalize adult-use marijuana",
-      "dek": "Sen. Dan Laughlin (R-Erie) plans to reintroduce legislation that would legalize and regulate adult-use cannabis in Pennsylvania. Adult-use cannabis has been legalized in ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/pennsylvania-senator-reintroduce-bill-legalize-231448683.html",
-      "publishedAt": "2026-12-09T15:13:00.000Z",
-      "category": "Federal",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.qgwhVwBmNL-2btIegufadQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Sen. Dan Laughlin (R-Erie) plans to reintroduce legislation that would legalize and regulate adult-use cannabis in Pennsylvania. Adult-use cannabis has been legalized in ..."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "thc-hemp-ban-map-shows-which-states-could-be-hit-hardest-d9535e",
-      "title": "THC hemp ban map shows which states could be hit hardest",
-      "dek": "States across the U.S. could face significant economic disruption from the looming federal ban on intoxicating hemp products.",
-      "author": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/thc-hemp-ban-map-shows-which-states-could-be-hit-hardest/ar-AA2jdFKq",
-      "publishedAt": "2026-12-09T12:46:39.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.n5VDWFyBgISuJ2N0rmVVZA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "States across the U.S. could face significant economic disruption from the looming federal ban on intoxicating hemp products."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "federal-hemp-ban-puts-thc-drinks-brewers-and-farmers-in-limbo-2d260f",
-      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "dek": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-      "author": "CNBC",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "publishedAt": "2026-12-09T11:04:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.7ddKiaVU2vByQo5rVX547g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "does-the-federal-thc-ban-affect-dispensaries-in-legal-states-lik-2af3bc",
-      "title": "Does the federal THC ban affect dispensaries in legal states like NJ?",
-      "dek": "A federal hemp ban starts Friday. Will it affect marijuana dispensaries in New Jersey and other states where cannabis is legal?",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/2026/12/09/federal-thc-ban-2026-legal-states-dispensaries-nationawide-thc-ban-what-is-hemp-derived-thc-gummies/93157370007/",
-      "publishedAt": "2026-12-09T09:05:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NJ"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LKYdTVZHeRRV8rBkPZk4RQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal hemp ban starts Friday. Will it affect marijuana dispensaries in New Jersey and other states where cannabis is legal?"
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "pennsylvania-lawmakers-propose-legalizing-recreational-cannabis-12bbe6",
-      "title": "Pennsylvania lawmakers propose legalizing recreational cannabis",
-      "dek": "HARRISBURG, Pa. (WHTM) — Two Pennsylvania lawmakers are once again making a bipartisan effort to legalize and regulate adult-use cannabis, and things could play out differently this time around. State ...",
-      "author": "ABC27",
-      "source": "ABC27",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/pennsylvania-lawmakers-propose-legalizing-recreational-cannabis/ar-AA2jcXHk",
-      "publishedAt": "2026-12-09T07:56:07.000Z",
-      "category": "States",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.f574f52bad0ee917dd85974cc0c6e659&pid=News&w=900&h=520&c=7",
-      "body": [
-        "HARRISBURG, Pa. (WHTM) — Two Pennsylvania lawmakers are once again making a bipartisan effort to legalize and regulate adult-use cannabis, and things could play out differently this time around. State ..."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "does-smoking-cannabis-cause-cancer-breaking-down-the-who-s-new-c-c204cb",
-      "title": "Does Smoking Cannabis Cause Cancer? Breaking Down the WHO’s New Classification",
-      "dek": "The WHO's cancer agency now classifies smoking cannabis as \"probably carcinogenic,\" based on limited evidence tied to testicular cancer and strong biological evidence. Here's what the ruling means, ...",
-      "author": "High Times",
-      "source": "High Times",
-      "sourceUrl": "https://hightimes.com/analysis/does-smoking-cannabis-cause-cancer-breaking-down-the-whos-new-classification/",
-      "publishedAt": "2026-12-09T03:08:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KzgnYLQmtiMWBQ3gxzx90w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The WHO's cancer agency now classifies smoking cannabis as \"probably carcinogenic,\" based on limited evidence tied to testicular cancer and strong biological evidence. Here's what the ruling means, ..."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "advocates-appeal-to-medical-cannabis-commission-ahead-of-final-v-b01184",
-      "title": "Advocates appeal to Medical Cannabis Commission ahead of final vote",
-      "dek": "As federal agencies work to reclassify cannabis for medical use, Tennessee officials are working to finalize a bill that would legalize medical marijuana here.",
-      "author": "The Tennessean",
-      "source": "The Tennessean",
-      "sourceUrl": "https://www.tennessean.com/story/news/politics/2026/12/09/medical-marijuana-bill-legislature/93067328007/",
-      "publishedAt": "2026-12-09T03:03:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Xh8pldToZMDWET7wXVAQPA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "As federal agencies work to reclassify cannabis for medical use, Tennessee officials are working to finalize a bill that would legalize medical marijuana here."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "state-senator-s-bill-would-legalize-marijuana-for-adults-in-texa-9b7c39",
-      "title": "State senator’s bill would legalize marijuana for adults in Texas and give counties a vote",
-      "dek": "Senate Bill 237 would create a state licensing system and let county voters decide whether licensed cannabis businesses could operate locally.",
-      "author": "KCEN-TV",
-      "source": "KCEN-TV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/state-senator-s-bill-would-legalize-marijuana-for-adults-in-texas-and-give-counties-a-vote/ar-AA2jeKd8",
-      "publishedAt": "2026-12-08T15:48:04.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yTKd2L7rnLQhn9kcIS6O8A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Senate Bill 237 would create a state licensing system and let county voters decide whether licensed cannabis businesses could operate locally."
-      ],
-      "quote": "",
-      "imageTried": ""
-    },
-    {
-      "id": "pennsylvania-lawmakers-face-cannabis-legalization-debate-469534",
-      "title": "Pennsylvania lawmakers face cannabis legalization debate",
-      "dek": "Marijuana legalization proposal sparks debate over taxes, decriminalization and safety.",
-      "author": "WGAL",
-      "source": "WGAL",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/pennsylvania-lawmakers-face-cannabis-legalization-debate/ar-AA2j9kCk",
-      "publishedAt": "2026-12-08T13:19:00.000Z",
-      "category": "States",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.c86df58add015fd45d8faf02f6abf62b&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Marijuana legalization proposal sparks debate over taxes, decriminalization and safety."
-      ],
-      "quote": "",
-      "imageTried": ""
     }
   ]
 }
