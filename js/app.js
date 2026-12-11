@@ -366,6 +366,27 @@ function syncLive(route) {
   });
 }
 
+function showError(error) {
+  const main = document.getElementById('app');
+  if (!main) return;
+  const message = error && error.message ? error.message : String(error);
+  main.innerHTML = `<div class="page-head">
+    <p class="eyebrow">Something broke</p>
+    <h1 class="page-title">This view could not finish rendering</h1>
+    <p class="lede">${esc(message)}</p>
+    <p style="margin-top:1.4rem"><a class="btn btn--primary" id="error-reload" href="#/">Back to the front page</a></p>
+  </div>`;
+  document.getElementById('error-reload')?.addEventListener('click', () => location.reload());
+}
+
+function revealFallback() {
+  window.setTimeout(() => {
+    document.querySelectorAll('[data-reveal]:not(.is-in)').forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.6) el.classList.add('is-in');
+    });
+  }, 1100);
+}
+
 async function render(route) {
   const token = ++renderToken;
   const data = await loadData();
@@ -376,7 +397,15 @@ async function render(route) {
   const view = views[route.name] || views.home;
   if (currentView && typeof currentView.unmount === 'function') currentView.unmount();
 
-  const markup = view.html(data, route);
+  let markup;
+  try {
+    markup = view.html(data, route);
+  } catch (error) {
+    console.error('Could not render view', route.name, error);
+    showError(error);
+    return;
+  }
+
   const main = document.getElementById('app');
 
   const paint = () => {
@@ -388,6 +417,7 @@ async function render(route) {
       if (typeof view.mount === 'function') view.mount(data, route);
     } catch (error) {
       console.error('Could not mount view', route.name, error);
+      toast('Part of this page did not load');
     }
     stagger(main);
     reveal(main);
@@ -399,13 +429,15 @@ async function render(route) {
     updateLiveChrome();
     window.scrollTo(0, scrollMemory.get(route.key) || 0);
     updateProgress();
+    revealFallback();
     syncLive(route);
   };
 
-  if (document.startViewTransition && !reducedMotion()) {
-    document.startViewTransition(paint);
-  } else {
+  try {
     paint();
+  } catch (error) {
+    console.error('Could not paint view', route.name, error);
+    showError(error);
   }
 
   currentKey = route.key;
@@ -413,6 +445,13 @@ async function render(route) {
 
 async function init() {
   setupChrome();
+  window.addEventListener('error', (event) => {
+    if (!document.querySelector('.view .hero, .view .page-head')) showError(event.error || event.message);
+  });
+  window.addEventListener('unhandledrejection', (event) => {
+    if (!document.querySelector('.view .hero, .view .page-head')) showError(event.reason);
+  });
+
   try {
     await loadData();
   } catch (error) {
@@ -428,6 +467,7 @@ async function init() {
   }
   updateSavedCount();
   start(render);
+  window.setTimeout(() => document.documentElement.classList.add('is-ready'), 1800);
   window.addEventListener('scroll', updateProgress, { passive: true });
   window.addEventListener('resize', updateProgress, { passive: true });
 
@@ -439,7 +479,7 @@ async function init() {
       toast(`${fresh.length} new ${fresh.length === 1 ? 'story' : 'stories'} from the wire`);
       if (currentRouteName === 'home' || currentRouteName === 'wire') render(currentRoute());
     }
-  }, 1200);
+  }, 2500);
 }
 
 init();

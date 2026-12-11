@@ -1,5 +1,5 @@
 // Loads the newsroom snapshot, the reference data, and — when it is fast — the live wire.
-import { loadWire, wireState } from './live.js';
+import { wireState } from './live.js';
 
 const NEWS_URL = new URL('../data/news.json', import.meta.url);
 const STATES_URL = new URL('../data/states.json', import.meta.url);
@@ -82,9 +82,8 @@ export function loadData() {
     fetchJson(BILLS_URL),
     fetchJson(CALENDAR_URL),
     fetchJson(GLOSSARY_URL),
-    fetchJson(DETAILS_URL),
-    Promise.race([loadWire(), new Promise((resolve) => setTimeout(() => resolve(null), 2500))])
-  ]).then(([news, states, bills, calendar, glossary, details, live]) => {
+    fetchJson(DETAILS_URL)
+  ]).then(([news, states, bills, calendar, glossary, details]) => {
     store.articles = (news.articles || []).map(normalizeArticle).sort(byDate);
     store.states = (states.states || []).slice().sort((a, b) => a.name.localeCompare(b.name));
     store.bills = bills.bills || [];
@@ -101,7 +100,6 @@ export function loadData() {
     store.billsAsOf = bills.asOf || '';
     store.calendarAsOf = calendar.asOf || '';
     store.detailsAsOf = details.asOf || '';
-    if (live) mergeWire(live);
     reindex();
     return store;
   });
@@ -124,7 +122,7 @@ export function mergeWire(live) {
   }
   if (!fresh.length) return [];
 
-  store.articles = [...fresh, ...store.articles].sort(byDate).slice(0, 120);
+  store.articles = [...fresh, ...store.articles].sort(byDate).slice(0, 80);
   store.liveIds = new Set(live.articles.map((a) => String(a.id)));
   fresh.forEach((a) => store.freshIds.add(a.id));
   reindex();
@@ -221,7 +219,7 @@ function titleWords(title) {
 export function clusters(limit = 3) {
   const groups = [];
   const used = new Set();
-  const pool = store.articles.slice(0, 40);
+  const pool = store.articles.slice(0, 24);
 
   for (const article of pool) {
     if (used.has(article.id)) continue;

@@ -19,6 +19,7 @@ import {
 import { wireLabel, wireState } from '../live.js';
 
 const state = { filter: 'all', sort: 'newest' };
+const FEED_LIMIT = 18;
 let cleanups = [];
 
 function statBand(data) {
@@ -93,9 +94,13 @@ function filteredArticles(data) {
 function gridHtml(data) {
   const list = filteredArticles(data);
   if (!list.length) return emptyHtml();
-  return list
-    .map((article, index) => cardHtml(article, { wide: false }))
-    .join('');
+  const shown = list.slice(0, FEED_LIMIT);
+  const more =
+    list.length > shown.length
+      ? `<div class="feed-more"><a class="btn btn--ghost" href="#/wire">All ${list.length} stories on the wire
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>`
+      : '';
+  return shown.map((article) => cardHtml(article, { wide: false })).join('') + more;
 }
 
 function applyRequestedFilter() {
@@ -381,7 +386,7 @@ export function mount(data) {
 }
 
 function runParticles(canvas, ctx) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   let width = 0;
   let height = 0;
   let raf = 0;
@@ -391,7 +396,7 @@ function runParticles(canvas, ctx) {
 
   function seed() {
     leaves.length = 0;
-    const count = Math.min(70, Math.max(18, Math.round(width / 20)));
+    const count = Math.min(48, Math.max(14, Math.round(width / 28)));
     for (let i = 0; i < count; i += 1) {
       leaves.push({
         x: Math.random() * width,

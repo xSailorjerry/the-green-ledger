@@ -111,8 +111,7 @@ svg {
   inset: 0;
   z-index: 60;
   pointer-events: none;
-  opacity: 0.045;
-  mix-blend-mode: soft-light;
+  opacity: 0.035;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -341,7 +340,7 @@ svg {
 }
 
 .view {
-  animation: viewIn 0.55s var(--ease-out) both;
+  animation: viewIn 0.55s var(--ease-out);
 }
 
 .noscript {
@@ -549,6 +548,10 @@ svg {
   inset: -20%;
   background: conic-gradient(from var(--art-angle, 130deg), rgba(255, 255, 255, 0.06), transparent 40%, rgba(255, 255, 255, 0.05), transparent 75%);
   mix-blend-mode: soft-light;
+}
+
+.hero-aside .art-wash,
+.article-hero .art-wash {
   animation: slowSpin 40s linear infinite;
 }
 
@@ -802,9 +805,7 @@ svg {
 .hero-title .line {
   display: block;
   padding-bottom: 0.06em;
-  opacity: 0;
-  transform: translateY(0.55em) rotate(0.6deg);
-  animation: lineIn 1s var(--ease-out) forwards;
+  animation: lineIn 1s var(--ease-out) backwards;
   animation-delay: calc(0.12s + var(--l, 0) * 0.11s);
 }
 
@@ -819,8 +820,7 @@ svg {
   color: var(--muted);
   font-size: clamp(0.95rem, 1.3vw, 1.06rem);
   line-height: 1.7;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease-out) 0.55s forwards;
+  animation: fadeUp 0.9s var(--ease-out) 0.45s backwards;
 }
 
 .hero-cta {
@@ -828,14 +828,21 @@ svg {
   display: flex;
   flex-wrap: wrap;
   gap: 0.7rem;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease-out) 0.7s forwards;
+  animation: fadeUp 0.9s var(--ease-out) 0.6s backwards;
 }
 
 .hero-aside {
   position: relative;
-  opacity: 0;
-  animation: fadeUp 1s var(--ease-out) 0.4s forwards;
+  animation: fadeUp 1s var(--ease-out) 0.35s backwards;
+}
+
+html.is-ready .hero-title .line,
+html.is-ready .hero-sub,
+html.is-ready .hero-cta,
+html.is-ready .hero-aside {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
 }
 
 .hero-aside .card {
@@ -2145,6 +2152,10 @@ svg {
 /* -------------------------------------------------------------- animations */
 
 @keyframes lineIn {
+  from {
+    opacity: 0;
+    transform: translateY(0.55em) rotate(0.6deg);
+  }
   to {
     opacity: 1;
     transform: none;
@@ -3363,4 +3374,22 @@ svg {
   text-transform: uppercase;
   color: var(--dim);
   margin-left: 0.4rem;
+}
+
+.feed-more {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 0.75rem 0 0.25rem;
+}
+
+.wire-more {
+  display: block;
+  margin: 1.5rem auto 0;
+}
+
+.save-btn {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background: rgba(9, 13, 10, 0.72);
 }

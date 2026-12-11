@@ -2,7 +2,7 @@ import { getArticles, isFresh } from '../data.js';
 import { esc, relativeTime, reveal, stagger } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
 
-const view = { source: 'all' };
+const view = { source: 'all', limit: 40 };
 let cleanups = [];
 
 function dayLabel(iso) {
@@ -26,9 +26,10 @@ function listHtml() {
     return `<div class="empty-state"><h3>Nothing on the wire yet</h3><p>Stories appear here as the feeds publish them.</p></div>`;
   }
 
+  const shown = list.slice(0, view.limit);
   let lastDay = '';
   let rows = '';
-  list.forEach((article, index) => {
+  shown.forEach((article, index) => {
     const day = dayLabel(article.publishedAt);
     if (day !== lastDay) {
       rows += `<p class="wire-day">${esc(day)}</p>`;
@@ -44,6 +45,10 @@ function listHtml() {
       </span>
     </a>`;
   });
+
+  if (list.length > shown.length) {
+    rows += `<button class="btn btn--ghost wire-more" type="button" data-more>Show ${Math.min(40, list.length - shown.length)} more of ${list.length}</button>`;
+  }
   return rows;
 }
 
@@ -89,9 +94,18 @@ export function mount() {
   const list = document.getElementById('wire-list');
 
   const onClick = (event) => {
+    const more = event.target.closest('[data-more]');
+    if (more) {
+      view.limit += 40;
+      list.innerHTML = listHtml();
+      reveal(list);
+      stagger(list);
+      return;
+    }
     const chip = event.target.closest('[data-source]');
     if (!chip) return;
     view.source = chip.dataset.source;
+    view.limit = 40;
     filters.querySelectorAll('[data-source]').forEach((el) => {
       el.classList.toggle('is-active', el.dataset.source === view.source);
     });
