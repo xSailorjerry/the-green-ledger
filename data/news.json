@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:50:09.720Z",
+  "generatedAt": "2026-12-11T01:51:21.337Z",
   "sources": [
     "The Marijuana Herald",
     "Ogletree",
@@ -447,17 +447,18 @@
       "dek": "",
       "author": "The Marijuana Herald",
       "source": "The Marijuana Herald",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lV1pTYnFuRGZENFdCMjFab3JZUGRtQWZLTC1NLVRJWGtEZml5azFpLUZtdU56YmlDRkRMSTlGUVl6Y0htcXZXeEZyR3piaTN4TTV6ZGRnZy1CYmpzZG04?oc=5",
+      "sourceUrl": "https://www.khou.com/article/news/politics/texas-thc-law-2026-hemp-weed-marijuana-federal-ban/287-b619269c-cb07-4efc-9670-501f0ae9a5ca",
       "publishedAt": "2026-12-10T21:32:45.000Z",
       "category": "Hemp & THC",
       "states": [
         "TX"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.1bPG-LQaDFqWQbcNoCpQqw&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:43.062Z"
+      "imageTried": "2026-12-11T01:41:43.062Z",
+      "imageCredit": "KHOU"
     },
     {
       "id": "intoxicating-hemp-what-changes-on-december-11-2026-and-how-to-pr-796af0",
@@ -578,17 +579,18 @@
       "dek": "",
       "author": "Facebook",
       "source": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTm1vMS0yRHUycUNCWGk4S0xSMVFxVUN4MnlGNlhHbHEtUnpwYWcyTUtzN2dITDRzVmVIV0NoSFBaTG1UckVWTHBNRTM1LS1MVEFLOFBTN2hnemNoNnhYeDNYbXRiSlR3a2N5NE9nUzRQT0QzQk8tQmVGS0hLMmZ6YnNraVNnZnBMYThYUTY1c21xalc3LV9FdDhoRFZYNnlRSGM2cXp1aHFMTDR6MW8xZ0lGc3oyRmZMQmlUNEJUSjBaZndWM3dwZF9XLWZkS1A0VkRMakozdC12OTdkeF9kZC13?oc=5",
+      "sourceUrl": "https://www.cleveland.com/news/2026/12/hemp-derived-thc-drinks-face-federal-ban-starting-friday.html",
       "publishedAt": "2026-12-10T18:43:19.000Z",
       "category": "Hemp & THC",
       "states": [
         "FL"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.1EDuLW109YOoJb9BJ5jRRQ&pid=News&w=900&h=520&c=7",
       "body": [],
       "quote": "",
-      "imageTried": "2026-12-11T01:41:43.492Z"
+      "imageTried": "2026-12-11T01:41:43.492Z",
+      "imageCredit": "cleveland.com"
     },
     {
       "id": "central-nc-consumers-stores-brace-for-federal-hemp-ban-friday-fbcec4",
