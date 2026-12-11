@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-11T01:26:13.207Z",
-  "generatedAt": "2026-12-11T01:26:13.207Z",
+  "lastRun": "2026-12-11T01:27:30.164Z",
+  "generatedAt": "2026-12-11T01:27:30.164Z",
   "total": 80,
   "fetched": 188,
   "feeds": [
@@ -26,13 +26,13 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 77
+      "count": 76
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=marijuana%20legalization%20bill%20when:3d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 29
+      "count": 30
     }
   ]
 }
