@@ -25,6 +25,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Sync to the latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
       - name: Fetch feeds
         run: node scripts/fetch-wire.mjs
       - name: Commit changed data
