@@ -128,6 +128,7 @@ function cleanImage(url) {
   if (!/^https?:\/\//i.test(value)) return '';
   if (/\.svg(?:$|\?)/i.test(value)) return '';
   if (/(pixel|feedburner|doubleclick|gravatar|spacer|sprite|emoji|1x1)/i.test(value)) return '';
+  if (/(mm_bill_tracker|placeholder|noimage|no-image|default-image|blank\.(?:jpg|png)|logo|favicon)/i.test(value)) return '';
   return value;
 }
 
@@ -158,6 +159,8 @@ async function fetchHtml(url) {
   return res.text();
 }
 
+let debugCount = 0;
+
 async function resolveImage(link) {
   if (!/^https?:\/\//i.test(String(link || ''))) return '';
 
@@ -169,8 +172,13 @@ async function resolveImage(link) {
     const match =
       html.match(/data-n-au="([^"]+)"/i) ||
       html.match(/<a[^>]+href="(https?:\/\/(?!news\.google)[^"]+)"/i);
-    if (process.env.WIRE_DEBUG === '1') {
-      console.log('GOOGLE MISS', link.slice(0, 60), 'len', html.length, 'head', html.slice(0, 400).replace(/\s+/g, ' '));
+    if (!match && process.env.WIRE_DEBUG === '1' && debugCount < 3) {
+      debugCount += 1;
+      const urls = [...html.matchAll(/https?:\/\/[^"'\\\s<>]+/g)]
+        .map((entry) => entry[0])
+        .filter((url) => !/google|gstatic|googleusercontent|schema\.org|w3\.org/.test(url))
+        .slice(0, 8);
+      console.log('URLS', link.slice(0, 40), urls.join(' | '));
     }
     if (!match) return '';
     target = decode(match[1]);
@@ -180,9 +188,6 @@ async function resolveImage(link) {
   }
 
   const tag = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|og:image:url|twitter:image)["'][^>]*>/i);
-  if (process.env.WIRE_DEBUG === '1' && !tag) {
-    console.log('OG MISS', target.slice(0, 90), 'len', html.length, 'head', html.slice(0, 300).replace(/\s+/g, ' '));
-  }
   if (!tag) return '';
   const content = tag[0].match(/content=["']([^"']+)["']/i);
   return content ? cleanImage(content[1]) : '';
