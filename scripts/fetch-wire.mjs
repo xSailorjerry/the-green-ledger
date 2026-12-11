@@ -277,14 +277,13 @@ async function resolveImage(link, title = '') {
 
 async function resolveImages(articles) {
   const queue = articles
-    .filter((article) => !article.image && !article.imageTried && !/news\.google\.com/i.test(article.sourceUrl || ''))
+    .filter((article) => !article.image && !/news\.google\.com/i.test(article.sourceUrl || ''))
     .slice(0, 24);
   let found = 0;
 
   const worker = async () => {
     while (queue.length) {
       const article = queue.shift();
-      article.imageTried = new Date().toISOString();
       try {
         const image = await resolveImage(article.sourceUrl, article.title);
         if (image) {
@@ -489,6 +488,14 @@ async function main() {
     existing = { articles: [] };
   }
 
+  const existingMetaRaw = await readFile('data/wire-meta.json', 'utf8').catch(() => '');
+  let existingMeta = {};
+  try {
+    existingMeta = JSON.parse(existingMetaRaw) || {};
+  } catch {
+    existingMeta = {};
+  }
+
   const feeds = [];
   const fetched = [];
 
@@ -528,11 +535,13 @@ async function main() {
     if (body.length === 1 && normalize(body[0]).startsWith(normalize(chosen.title))) body = [];
     merged.push({
       ...chosen,
+      id: previous?.id || chosen.id,
       category: previous?.category || article.category,
-      dek: article.dek || '',
+      dek: article.dek || previous?.dek || '',
       body,
       image: article.image || previous?.image || '',
-      imageTried: article.imageTried || previous?.imageTried || ''
+      imageCredit: article.image ? article.imageCredit || article.source : previous?.imageCredit || '',
+      imageTried: undefined
     });
   }
 
@@ -564,9 +573,12 @@ async function main() {
   const resolvedImages = await resolveImages(articles);
 
   const names = [...new Set(articles.map((article) => article.source))];
+  const now = new Date().toISOString();
+  const contentChanged = JSON.stringify(articles) !== JSON.stringify(existing.articles || []);
+  const feedsChanged = JSON.stringify(feeds) !== JSON.stringify(existingMeta.feeds || []);
   const meta = {
-    lastRun: new Date().toISOString(),
-    generatedAt: new Date().toISOString(),
+    lastRun: contentChanged || feedsChanged ? now : existingMeta.lastRun || now,
+    generatedAt: contentChanged ? now : existing.generatedAt || now,
     total: articles.length,
     fetched: fetched.length,
     images: articles.filter((article) => article.image).length,
@@ -576,16 +588,23 @@ async function main() {
   };
 
   await mkdir('data', { recursive: true });
-  await writeFile('data/wire-meta.json', `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
+  if (contentChanged || feedsChanged) {
+    await writeFile('data/wire-meta.json', `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
+  }
 
   if (fetched.length < 5) {
     console.error(`Only ${fetched.length} stories parsed; keeping the existing snapshot.`);
-    process.exit(0);
+    return;
+  }
+
+  if (!contentChanged) {
+    console.log(`No new stories (${articles.length} in the issue); nothing written.`);
+    return;
   }
 
   await writeFile(
     'data/news.json',
-    `${JSON.stringify({ generatedAt: new Date().toISOString(), sources: names, articles }, null, 2)}\n`,
+    `${JSON.stringify({ generatedAt: now, sources: names, articles }, null, 2)}\n`,
     'utf8'
   );
   console.log(`Wrote ${articles.length} stories (${fetched.length} fetched) from ${feeds.filter((feed) => feed.ok).length}/${feeds.length} feeds.`);

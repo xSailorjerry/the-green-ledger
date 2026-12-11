@@ -31,6 +31,8 @@ jobs:
           git reset --hard origin/main
       - name: Fetch feeds
         run: node scripts/fetch-wire.mjs
+      - name: Check the data
+        run: node scripts/check-data.mjs
       - name: Commit changed data
         run: |
           if [ -z "$(git status --porcelain data)" ]; then
