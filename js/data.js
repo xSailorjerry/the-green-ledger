@@ -7,6 +7,7 @@ const BILLS_URL = new URL('../data/bills.json', import.meta.url);
 const CALENDAR_URL = new URL('../data/calendar.json', import.meta.url);
 const GLOSSARY_URL = new URL('../data/glossary.json', import.meta.url);
 const DETAILS_URL = new URL('../data/state-details.json', import.meta.url);
+const IMAGES_URL = new URL('../data/images.json', import.meta.url);
 
 export const CATEGORY_ORDER = ['Federal', 'States', 'Hemp & THC', 'Science', 'Business'];
 export const STATUS_ORDER = ['adult-use', 'medical', 'cbd', 'prohibited'];
@@ -38,6 +39,30 @@ async function fetchJson(url) {
   return res.json();
 }
 
+function normTitle(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function applyImageMap(articles, map) {
+  const entries = (map || [])
+    .map((entry) => ({ ...entry, norm: normTitle(entry.match) }))
+    .filter((entry) => entry.norm && entry.image);
+  if (!entries.length) return;
+  articles.forEach((article) => {
+    if (article.image) return;
+    const title = normTitle(article.title);
+    const hit = entries.find((entry) => title.includes(entry.norm));
+    if (hit) {
+      article.image = hit.image;
+      article.imageCredit = hit.credit || article.source;
+    }
+  });
+}
+
 function normalizeArticle(raw) {
   const title = raw.title || 'Untitled';
   const clean = (value) =>
@@ -62,7 +87,8 @@ function normalizeArticle(raw) {
     category: raw.category || 'Federal',
     states: Array.isArray(raw.states) ? raw.states : [],
     tags: Array.isArray(raw.tags) ? raw.tags : [],
-    image: raw.image || ''
+    image: raw.image || '',
+    imageCredit: raw.imageCredit || ''
   };
 }
 
@@ -92,9 +118,11 @@ export function loadData() {
     fetchJson(BILLS_URL),
     fetchJson(CALENDAR_URL),
     fetchJson(GLOSSARY_URL),
-    fetchJson(DETAILS_URL)
-  ]).then(([news, states, bills, calendar, glossary, details]) => {
+    fetchJson(DETAILS_URL),
+    fetchJson(IMAGES_URL)
+  ]).then(([news, states, bills, calendar, glossary, details, images]) => {
     store.articles = (news.articles || []).map(normalizeArticle).sort(byDate);
+    applyImageMap(store.articles, images.images || []);
     store.states = (states.states || []).slice().sort((a, b) => a.name.localeCompare(b.name));
     store.bills = bills.bills || [];
     store.events = calendar.events || [];

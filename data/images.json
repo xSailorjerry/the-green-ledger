@@ -1,0 +1,55 @@
+{
+  "note": "Publisher images for stories whose feed exposes none. Matched on a lower-cased title fragment and applied after every refresh, so a curated image survives. Add a line here for any story you want a photograph on; anything unmatched keeps the generated artwork.",
+  "images": [
+    {
+      "match": "feds issue new marijuana banking guidance",
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Money-4.webp",
+      "credit": "Marijuana Moment"
+    },
+    {
+      "match": "bipartisan pennsylvania lawmakers announce separate",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/11/pennsylvania-marijuana-sign.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "pennsylvania: senate flip",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/11/pennsylvania-marijuana-sign.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "meta-analysis: no differences in overall neurocognitive",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2021/08/marijuana-brain.jpg?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "florida: ag sues state-licensed medical",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2024/04/florida-flag.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "texas: lawmakers pre-file adult-use",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2025/05/austin-texas-marijuana.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "norml op-ed: as more states regulate cannabis",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/02/teen-marijuana-decline.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "wisconsin: lawmakers announce intentions",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2022/11/green-light-legalization-1.jpg?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "congressional shake-up bolsters prospects",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2020/07/us-capitol-green-flag.jpg?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    },
+    {
+      "match": "idaho voters reject effort",
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/11/idaho-marijuana-vote.png?fit=730%2C411&ssl=1",
+      "credit": "NORML"
+    }
+  ]
+}

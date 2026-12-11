@@ -29,6 +29,10 @@ const FEEDS = [
 const CORRECTIONS = [
   {
     date: '2026-12-11',
+    note: 'Card images now come from the publisher where the feed exposes one; data/images.json carries a curated image for stories whose feed has none.'
+  },
+  {
+    date: '2026-12-11',
     note: 'Added the live wire, bill tracker, deadline calendar, comparison and glossary. News data now refreshes from the feeds every 30 minutes.'
   },
   {

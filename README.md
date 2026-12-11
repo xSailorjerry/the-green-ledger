@@ -29,6 +29,7 @@ js/views/article.js           story page, glossary popovers, coverage elsewhere
 scripts/fetch-wire.mjs        the feed fetcher the Action runs
 .github/workflows/wire.yml    the 30-minute refresh
 data/news.json                the stories, with attribution
+data/images.json              curated publisher images for stories whose feed has none
 data/states.json              status and a note for 50 states + DC
 data/state-details.json       reference values for the comparison view
 data/bills.json               tracked bills and rules

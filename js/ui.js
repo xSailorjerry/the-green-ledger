@@ -123,11 +123,11 @@ const MARK_SVG = {
   document: '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>'
 };
 
-export function artHtml(article, extraClass = '') {
+export function artHtml(article, extraClass = '', eager = false) {
   const variant = artVariant(article.id);
   const source = /^https?:\/\//i.test(article.image || '') ? article.image : '';
   const image = source
-    ? `<img class="art-img" src="${esc(source)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
+    ? `<img class="art-img" src="${esc(source)}" alt="" loading="${eager ? 'eager' : 'lazy'}" decoding="async" ${eager ? 'fetchpriority="high"' : ''} referrerpolicy="no-referrer">`
     : '';
   return `<div class="art ${source ? 'art--photo' : ''} ${extraClass}" style="${artStyle(article.id)}" data-variant="${variant}">
       <span class="art-wash" aria-hidden="true"></span>
@@ -238,7 +238,7 @@ export function leadHtml(article) {
   const states = (article.states || []).map((code) => `<span class="pill pill--state">${esc(code)}</span>`).join('');
   return `<article class="lead" data-card-id="${esc(article.id)}" data-reveal>
     <div class="lead-art">
-      ${artHtml(article)}
+      ${artHtml(article, '', true)}
       ${saveButtonHtml(article)}
     </div>
     <div class="lead-body">

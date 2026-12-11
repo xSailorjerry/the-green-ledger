@@ -159,9 +159,37 @@ async function fetchHtml(url) {
   return res.text();
 }
 
-let debugCount = 0;
+function guessTarget(html, title) {
+  const urls = [...String(html).matchAll(/https?:\/\/[^"'\\\s<>]+/g)]
+    .map((entry) => decode(entry[0]))
+    .filter(
+      (url) =>
+        !/google|gstatic|googleusercontent|schema\.org|w3\.org|facebook\.com|twitter\.com|t\.co/i.test(url) &&
+        !/\.(?:css|js|png|jpe?g|webp|svg|gif|ico|woff2?)(?:\?|$)/i.test(url)
+    );
 
-async function resolveImage(link) {
+  const words = normalize(title).split(' ').filter((word) => word.length > 4);
+  let best = '';
+  let bestScore = 0;
+
+  for (const url of urls) {
+    const hay = url.toLowerCase();
+    let score = 0;
+    words.forEach((word) => {
+      if (hay.includes(word)) score += 2;
+    });
+    if (/\/20\d\d\//.test(url)) score += 2;
+    if (/\/[a-z0-9-]{12,}\/?$/i.test(url)) score += 1;
+    if (score > bestScore) {
+      bestScore = score;
+      best = url;
+    }
+  }
+
+  return bestScore >= 2 ? best : '';
+}
+
+async function resolveImage(link, title = '') {
   if (!/^https?:\/\//i.test(String(link || ''))) return '';
 
   let html = await fetchHtml(link);
@@ -172,16 +200,7 @@ async function resolveImage(link) {
     const match =
       html.match(/data-n-au="([^"]+)"/i) ||
       html.match(/<a[^>]+href="(https?:\/\/(?!news\.google)[^"]+)"/i);
-    if (!match && process.env.WIRE_DEBUG === '1' && debugCount < 3) {
-      debugCount += 1;
-      const urls = [...html.matchAll(/https?:\/\/[^"'\\\s<>]+/g)]
-        .map((entry) => entry[0])
-        .filter((url) => !/google|gstatic|googleusercontent|schema\.org|w3\.org/.test(url))
-        .slice(0, 8);
-      console.log('URLS', link.slice(0, 40), urls.join(' | '));
-    }
-    if (!match) return '';
-    target = decode(match[1]);
+    target = match ? decode(match[1]) : guessTarget(html, title);
     if (!/^https?:\/\//i.test(target)) return '';
     html = await fetchHtml(target);
     if (!html) return '';
@@ -194,7 +213,9 @@ async function resolveImage(link) {
 }
 
 async function resolveImages(articles) {
-  const queue = articles.filter((article) => !article.image && !article.imageTried).slice(0, 24);
+  const queue = articles
+    .filter((article) => !article.image && !article.imageTried && !/news\.google\.com/i.test(article.sourceUrl || ''))
+    .slice(0, 24);
   let found = 0;
 
   const worker = async () => {
@@ -202,9 +223,10 @@ async function resolveImages(articles) {
       const article = queue.shift();
       article.imageTried = new Date().toISOString();
       try {
-        const image = await resolveImage(article.sourceUrl);
+        const image = await resolveImage(article.sourceUrl, article.title);
         if (image) {
           article.image = image;
+          article.imageCredit = article.source;
           found += 1;
         }
       } catch {
@@ -215,6 +237,21 @@ async function resolveImages(articles) {
 
   await Promise.all([worker(), worker(), worker()]);
   return found;
+}
+
+function applyImageMap(articles, imageMap) {
+  let applied = 0;
+  for (const article of articles) {
+    if (article.image) continue;
+    const title = normalize(article.title);
+    const hit = imageMap.find((entry) => title.includes(entry.norm));
+    if (hit) {
+      article.image = hit.image;
+      article.imageCredit = hit.credit || article.source;
+      applied += 1;
+    }
+  }
+  return applied;
 }
 
 function paragraphsFrom(html) {
@@ -320,6 +357,14 @@ function parseFeed(xml, feed) {
 }
 
 async function main() {
+  const imagesRaw = await readFile('data/images.json', 'utf8').catch(() => '');
+  let imageMap = [];
+  try {
+    imageMap = (JSON.parse(imagesRaw).images || []).map((entry) => ({ ...entry, norm: normalize(entry.match) }));
+  } catch {
+    imageMap = [];
+  }
+
   const existingRaw = await readFile('data/news.json', 'utf8').catch(() => '');
   let existing = { articles: [] };
   try {
@@ -381,6 +426,7 @@ async function main() {
 
   merged.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
   const articles = merged.slice(0, 80);
+  const mappedImages = applyImageMap(articles, imageMap);
   const resolvedImages = await resolveImages(articles);
 
   const names = [...new Set(articles.map((article) => article.source))];
@@ -389,7 +435,7 @@ async function main() {
     generatedAt: new Date().toISOString(),
     total: articles.length,
     fetched: fetched.length,
-    images: resolvedImages,
+    images: mappedImages + resolvedImages,
     feeds
   };
 

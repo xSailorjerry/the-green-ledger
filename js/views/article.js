@@ -93,8 +93,8 @@ export function html(data, route) {
     </header>
 
     <figure class="article-hero">
-      ${artHtml(article)}
-      <figcaption>${article.image ? `Image via ${esc(article.source)}.` : 'Illustration for The Green Ledger.'}</figcaption>
+      ${artHtml(article, '', true)}
+      <figcaption>${article.image ? `${article.imageCredit ? `Image: ${esc(article.imageCredit)}.` : `Image via ${esc(article.source)}.`}` : 'Illustration for The Green Ledger.'}</figcaption>
     </figure>
 
     <div class="article-body">${bodyHtml}</div>
