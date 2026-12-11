@@ -15,6 +15,11 @@ const FEEDS = [
     note: 'Primary feed for advocacy, state legislation and research summaries, attributed per item.'
   },
   {
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=cannabis&format=RSS',
+    note: 'Supplement with real article thumbnails and publisher links. Each item keeps its publisher name; Bing’s terms limit the feed to personal, non-commercial reading.'
+  },
+  {
     name: 'Google News',
     url: 'https://news.google.com/rss',
     note: 'Supplement for outlet breadth, used as a personal reader. Each item keeps its publisher name and links to the publisher; Google’s feed terms limit it to non-commercial reading.'

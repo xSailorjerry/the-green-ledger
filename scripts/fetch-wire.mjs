@@ -6,6 +6,24 @@ const FEEDS = [
   { id: 'mm', name: 'Marijuana Moment', url: 'https://www.marijuanamoment.net/feed/', direct: true },
   { id: 'norml', name: 'NORML', url: 'https://norml.org/feed/', direct: true },
   {
+    id: 'bing-legalization',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=cannabis%20legalization&format=RSS&count=30',
+    direct: false
+  },
+  {
+    id: 'bing-hemp',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30',
+    direct: false
+  },
+  {
+    id: 'bing-bills',
+    name: 'Bing News',
+    url: 'https://www.bing.com/news/search?q=marijuana%20legalization%20bill&format=RSS&count=30',
+    direct: false
+  },
+  {
     id: 'gn-legalization',
     name: 'Google News',
     url: 'https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en',
@@ -15,12 +33,6 @@ const FEEDS = [
     id: 'gn-hemp',
     name: 'Google News',
     url: 'https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en',
-    direct: false
-  },
-  {
-    id: 'gn-bills',
-    name: 'Google News',
-    url: 'https://news.google.com/rss/search?q=marijuana%20legalization%20bill%20when:3d&hl=en-US&gl=US&ceid=US:en',
     direct: false
   }
 ];
@@ -121,6 +133,27 @@ function findCategory(text) {
 }
 
 const USER_AGENT = 'TheGreenLedger/1.0 (wire refresh; +https://github.com/xSailorjerry/the-green-ledger)';
+
+function publisherLink(link) {
+  try {
+    const url = new URL(decode(link));
+    if (/bing\.com$/i.test(url.hostname)) {
+      const target = url.searchParams.get('url');
+      if (target) return target;
+    }
+    return url.toString();
+  } catch {
+    return decode(link);
+  }
+}
+
+function bingImage(block) {
+  const raw = stripHtml(pick(block, 'News:Image'));
+  if (!raw) return '';
+  let url = decode(raw).replace(/^http:/i, 'https:');
+  if (!/[?&]w=/.test(url)) url += `${url.includes('?') ? '&' : '?'}w=900&h=520&c=7`;
+  return cleanImage(url);
+}
 
 function cleanImage(url) {
   let value = decode(String(url || '')).trim().replace(/^['"]|['"]$/g, '');
@@ -318,13 +351,16 @@ function parseFeed(xml, feed) {
     const rawTitle = stripHtml(pick(block, 'title'));
     if (!rawTitle) continue;
 
-    const publisher = stripHtml(pick(block, 'source')) || feed.name;
+    const bingSource = stripHtml(pick(block, 'News:Source'));
+    const isBing = Boolean(bingSource) || /bing\.com\/news\/apiclick/i.test(block);
+    const publisher = (isBing ? bingSource.replace(/\s+on\s+MSN$/i, '') : stripHtml(pick(block, 'source'))) || feed.name;
     const title = feed.direct
       ? rawTitle
       : rawTitle.replace(new RegExp(`\\s+[-\\u2013|]\\s+${publisher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'i'), '').trim();
 
-    const link = decode(pick(block, 'link')) || decode(pick(block, 'guid'));
-    if (!link) continue;
+    const rawLink = decode(pick(block, 'link')) || decode(pick(block, 'guid'));
+    if (!rawLink) continue;
+    const link = isBing ? publisherLink(rawLink) : rawLink;
 
     const description = pick(block, 'description');
     const content = pick(block, 'content:encoded');
@@ -335,6 +371,12 @@ function parseFeed(xml, feed) {
     const date = new Date(dateRaw);
     const publishedAt = Number.isNaN(date.getTime()) ? new Date().toISOString() : date.toISOString();
     const sourceName = feed.direct ? feed.name : publisher || feed.name;
+    const fallbackBody = stripHtml(description);
+    const bodyOut = body.length
+      ? body
+      : normalize(fallbackBody).startsWith(normalize(title))
+        ? []
+        : [fallbackBody].filter(Boolean);
 
     articles.push({
       id: `${slugify(title)}-${shortHash(link)}`,
@@ -347,8 +389,8 @@ function parseFeed(xml, feed) {
       category: findCategory(text),
       states: findStates(`${title} ${stripHtml(description)}`),
       tags: [...new Set((block.match(/<category>[\s\S]*?<\/category>/gi) || []).map((tag) => stripHtml(tag)).filter(Boolean))].slice(0, 6),
-      image: findImage(`${content} ${description}`, block),
-      body: body.length ? body : [stripHtml(description)].filter(Boolean),
+      image: (isBing ? bingImage(block) : '') || findImage(`${content} ${description}`, block),
+      body: bodyOut,
       quote: ''
     });
   }

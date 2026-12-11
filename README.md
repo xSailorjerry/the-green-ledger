@@ -40,7 +40,7 @@ data/wire-meta.json           written by the Action: feed health and run time
 
 ## How the wire stays current
 
-`.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads Marijuana Moment and NORML directly plus Google News RSS searches for outlet breadth, normalizes everything into the `data/news.json` shape, merges it with the existing stories, and commits only when something changed. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
+`.github/workflows/wire.yml` runs `scripts/fetch-wire.mjs` every 30 minutes (and on demand). The script reads Marijuana Moment and NORML directly plus Bing News and Google News searches for outlet breadth; Bing carries real thumbnails and publisher links, so most cards get a photograph. It normalizes everything into the `data/news.json` shape, merges it with the existing stories, and commits only when something changed. It refuses to overwrite the file if it parsed fewer than five stories, so a bad fetch leaves the site intact.
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
 
