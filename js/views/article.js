@@ -1,4 +1,5 @@
 import { articleById, related, getTerms, clusters, eventsForArticle } from '../data.js';
+import { adSlot, newsletterHtml, supportStripHtml } from '../ads.js';
 import {
   artHtml,
   cardHtml,
@@ -143,6 +144,10 @@ export function html(data, route) {
           </section>`
         : ''
     }
+
+    ${supportStripHtml()}
+    ${newsletterHtml('article')}
+    ${adSlot('article-end')}
 
     <p style="margin-top:2.5rem"><a class="btn btn--ghost" href="${categoryHref(article.category)}">Back to ${esc(article.category === 'Federal' ? 'Laws & Regulation' : article.category)}</a></p>
   </article>`;

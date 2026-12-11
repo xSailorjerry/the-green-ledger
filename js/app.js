@@ -2,6 +2,8 @@ import { loadData, mergeWire, getTerms, search, STATUS_META } from './data.js';
 import { loadWire, startPolling, wireLabel, wireState } from './live.js';
 import { start, currentRoute, go } from './router.js';
 import { setupTheme } from './theme.js';
+import { setupConsent } from './consent.js';
+import { setupAds, setupMonetization } from './ads.js';
 import { setupDrawer } from './drawer.js';
 import * as home from './views/home.js';
 import * as wireView from './views/wire.js';
@@ -13,6 +15,11 @@ import * as science from './views/science.js';
 import * as compare from './views/compare.js';
 import * as glossary from './views/glossary.js';
 import * as sources from './views/sources.js';
+import * as support from './views/support.js';
+import * as advertise from './views/advertise.js';
+import * as about from './views/about.js';
+import * as privacy from './views/privacy.js';
+import * as terms from './views/terms.js';
 import * as article from './views/article.js';
 import {
   esc,
@@ -39,6 +46,11 @@ const views = {
   compare,
   glossary,
   sources,
+  support,
+  advertise,
+  about,
+  privacy,
+  terms,
   article
 };
 
@@ -52,7 +64,12 @@ const TITLES = {
   science: 'Science \u2014 The Green Ledger',
   compare: 'Compare states \u2014 The Green Ledger',
   glossary: 'Glossary \u2014 The Green Ledger',
-  sources: 'Sources & corrections \u2014 The Green Ledger'
+  sources: 'Sources & corrections \u2014 The Green Ledger',
+  support: 'Support the Ledger',
+  advertise: 'Advertise \u2014 The Green Ledger',
+  about: 'About \u2014 The Green Ledger',
+  privacy: 'Privacy \u2014 The Green Ledger',
+  terms: 'Terms \u2014 The Green Ledger'
 };
 
 let currentView = null;
@@ -394,6 +411,7 @@ function setupMore() {
 function setupChrome() {
   setupTheme();
   setupMore();
+  setupConsent();
   setupPalette();
   setupTerms();
 
@@ -564,6 +582,8 @@ async function init() {
     return;
   }
   updateSavedCount();
+  await setupMonetization();
+  setupAds();
   start(render);
   window.setTimeout(() => document.documentElement.classList.add('is-ready'), 1800);
   window.addEventListener('scroll', updateProgress, { passive: true });

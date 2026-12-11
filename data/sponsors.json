@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "note": "House sponsors. Add an entry and its slot renders with a Sponsored label and rel=sponsored. Sponsors never appear inside a story body and never influence tracker data.",
+  "sponsors": []
+}

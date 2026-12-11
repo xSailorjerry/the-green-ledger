@@ -21,6 +21,7 @@ import {
   articleHref
 } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
+import { adSlot, newsletterHtml, sponsorHtml } from '../ads.js';
 import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
 const state = { filter: 'all', sort: 'newest', shown: 18 };
@@ -119,6 +120,7 @@ function gridHtml(data) {
   const shown = list.slice(0, state.shown);
   const rest = list.length - shown.length;
   const cards = shown.slice(0, 3).map((article) => cardHtml(article)).join('');
+  const inlineAd = shown.length > 3 ? adSlot('feed-inline') : '';
   const rows = shown.slice(3).map((article) => rowHtml(article)).join('');
   const tail =
     rest > 0
@@ -127,7 +129,7 @@ function gridHtml(data) {
         </button></div>`
       : `<div class="feed-more"><a class="btn btn--ghost" href="#/wire">All ${list.length} stories on the wire
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>`;
-  return cards + rows + tail;
+  return cards + inlineAd + rows + tail;
 }
 
 function applyRequestedFilter() {
@@ -388,11 +390,14 @@ export function html(data) {
 
   ${ticker(data)}
   ${digest(data)}
+  ${newsletterHtml('home')}
+  ${adSlot('home-leaderboard')}
   ${railPair(data)}
   ${sectionRails(data)}
   ${clusterSection()}
 
   <section class="section" id="latest">
+    ${sponsorHtml('feed-top')}
     <div class="feed-head">
       <div>
         <p class="eyebrow">The wire</p>

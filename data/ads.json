@@ -1,0 +1,30 @@
+{
+  "enabled": false,
+  "note": "Ad slots are built but switched off until a network approves the site. Set SITE.ads.enabled in js/config.js and add the network script there. Preview them with ?ads=preview.",
+  "slots": [
+    {
+      "id": "home-leaderboard",
+      "placement": "Above the feed on the front page",
+      "size": "970 × 250 desktop, 320 × 100 phone",
+      "enabled": false
+    },
+    {
+      "id": "feed-inline",
+      "placement": "In the feed after the third story",
+      "size": "Fluid, 300 × 250 minimum",
+      "enabled": false
+    },
+    {
+      "id": "article-end",
+      "placement": "Under an article, above the related stories",
+      "size": "Fluid, 300 × 250",
+      "enabled": false
+    },
+    {
+      "id": "rail-desktop",
+      "placement": "Right rail on wide screens",
+      "size": "300 × 600",
+      "enabled": false
+    }
+  ]
+}

@@ -12,9 +12,11 @@ js/router.js                  hash routes for every view
 js/theme.js                   paper and ink themes, stored choice
 js/data.js                    loads the snapshot + reference data, merges the live wire
 js/live.js                    fetches the live JSON, falls back to the snapshot, polls
-js/config.js                  the repo the live wire is read from
+js/config.js                  the repo, money links, ad switch and site origin
 js/ui.js                      escaping, cards, artwork, relative time, term wrapping
 js/drawer.js                  the filter drawer shared by Wire, Home and Bills
+js/ads.js                     newsletter card, support strip, sponsor line, ad slots
+js/consent.js                 the 21+ notice and ad consent, stored locally
 js/views/home.js              hero, breaking banner, Brief, number/quote, clusters, feed
 js/views/wire.js              chronological wire with source filters
 js/views/laws.js              status board, federal timeline, explainers, agencies, milestones
@@ -24,6 +26,11 @@ js/views/calendar.js          deadlines with countdowns and .ics export
 js/views/compare.js           two jurisdictions side by side
 js/views/glossary.js          the 20-term glossary
 js/views/sources.js           feeds, refresh health, changelog
+js/views/support.js           membership tiers and what they pay for
+js/views/advertise.js         rate card, audience and the sponsor firewall
+js/views/about.js             standards, funding and contact
+js/views/privacy.js           what the site stores and loads
+js/views/terms.js             the terms of use
 js/views/science.js           charts and claim/evidence flip cards
 js/views/article.js           story page, glossary popovers, coverage elsewhere
 scripts/fetch-wire.mjs        the feed fetcher the Action runs
@@ -34,8 +41,11 @@ data/states.json              status and a note for 50 states + DC
 data/state-details.json       reference values for the comparison view
 data/bills.json               tracked bills and rules
 data/calendar.json            dated deadlines
-data/glossary.json            policy terms
+data/glossary.json             policy terms
 data/wire-meta.json           written by the Action: feed health and run time
+data/ads.json                 ad slots, switched off by default
+data/sponsors.json            house sponsors, switched off by default
+ads.txt                       authorized ad sellers (empty until a network approves)
 ```
 
 ## How the wire stays current
@@ -44,7 +54,20 @@ data/wire-meta.json           written by the Action: feed health and run time
 
 At runtime `js/live.js` reads that file from `https://raw.githubusercontent.com/<repo>/main/data/news.json`, with jsDelivr as a mirror and the bundled snapshot as the last resort. Home and the wire poll every five minutes while visible; new stories are prepended with a "New" pill and announced in a toast.
 
-## Look and feel
+## How it is paid for
+
+Every story stays free. Three layers are built, and only the first two are live at launch:
+
+- **Memberships.** `#/support` sells Supporter ($5/month or $48/year) and Founding ($120 once) tiers through Stripe Payment Links. The URLs live in `SITE.stripe` in `js/config.js`; an empty value shows "Ask about this tier" instead of a dead button. Members get the members' edition of the Brief, deadline alerts and the policy letter, never a say over coverage.
+- **Newsletter.** `SITE.newsletterUrl` holds the Beehiiv subscribe link. Until it is set, the cards say the daily email is launching soon and offer a mailto. Capture points are under the Brief, at the end of an article and in the footer.
+- **Advertising and sponsorship, off by default.** `data/ads.json` defines four slots with reserved heights, and `data/sponsors.json` holds house sponsors. Set `SITE.ads.enabled` and `SITE.ads.script` to go live; `?ads=preview` shows labelled placeholders with no script. `ads.txt` is ready for a network's seller line.
+
+Google restricts cannabis content, so AdSense is unlikely to fill; the expected partners are an endemic network or a direct sponsor. The firewall is published on `#/advertise` and `#/about`: no sponsor inside a story body, no sponsor influence on tracker data, every paid placement labelled.
+
+The 21+ notice and the ad consent bar are stored in `localStorage` and asked once. Nothing loads from an ad network before consent, and no audience data is sold.
+
+**Custom domain:** set `SITE.origin` in `js/config.js`, point the domain at the published site, keep `ads.txt` at its root, then re-verify with the network. Nothing in the code assumes the `freemilk.app` address.
+
 
 Paper is the default: a newsprint ground (`#f6f3ea`), ink text, green accent, hairline rules, square labels and a shared type scale in which headings are Fraunces and everything else is Inter. The dark newsroom theme is kept in full and toggled from the nameplate; the choice is stored in `localStorage` under `gl.theme` and set before first paint by a small inline script, so there is no flash.
 

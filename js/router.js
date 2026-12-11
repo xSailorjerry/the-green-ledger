@@ -8,7 +8,12 @@ const SECTIONS = new Set([
   'science',
   'compare',
   'glossary',
-  'sources'
+  'sources',
+  'support',
+  'advertise',
+  'about',
+  'privacy',
+  'terms'
 ]);
 
 export function parseHash() {
