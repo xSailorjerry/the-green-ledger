@@ -150,8 +150,15 @@ function breakingHtml(data) {
   </a>`;
 }
 
+function leadArticle(data) {
+  return (
+    data.articles.find((article) => (article.dek && article.dek.length > 40) || article.body.length >= 2) ||
+    data.articles[0]
+  );
+}
+
 function briefItems(data) {
-  const lead = data.articles[0];
+  const lead = leadArticle(data);
   const picked = [];
   for (const cat of CATEGORY_ORDER) {
     if (picked.length >= 5) break;
@@ -368,7 +375,7 @@ function clusterSection() {
 
 export function html(data) {
   applyRequestedFilter();
-  const lead = data.articles[0];
+  const lead = leadArticle(data);
   return `
   <section class="front">
     <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>

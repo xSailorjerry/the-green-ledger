@@ -3650,6 +3650,10 @@ html[data-theme="paper"] .grain {
   mix-blend-mode: multiply;
 }
 
+html[data-theme="paper"] .brand-mark {
+  filter: none;
+}
+
 html[data-theme="paper"] .cursor-glow {
   opacity: 0;
 }
