@@ -150,6 +150,16 @@ Every story, bill, state and outlet links to a page of its own, and every page i
 
 The story pages, the tracker pages and the change log carry their own head: title, description, a share image where the story has one, a canonical address, `og:` tags and `NewsArticle` structured data once a domain exists.
 
+## The iOS app
+
+A native SwiftUI app, **The Green Ledger**, lives in its own project beside this one. It reads the same JSON from `https://the-green-ledger.freemilk.app/data/` (falling back to `https://raw.githubusercontent.com/xSailorjerry/the-green-ledger/main/data/` and to a bundled snapshot) and carries every page here: Home, Wire, Laws, Bills, States, Calendar, Science, Compare, Glossary, Sources, Support, Members, Advertise, About, Privacy, Terms, a story, a bill, a state, a topic, a publisher, Search, Since your last visit and the change log, plus saved stories, deadline notifications and an `.ics` share.
+
+It is free, collects nothing and has no ads or tracking. Memberships open in the app later through StoreKit, which is the only way to sell them there; until then `#/support` in the app explains the tiers and points at the web. Deadlines the reader saves get a local notification, scheduled on the phone; a status change cannot arrive without a server, so it shows in the app as the New pill.
+
+**To publish:** use Publish in Project Details, then check that `SITE.origin` in `js/config.js` is the address it published to. The canonical links, `og:url`, `sitemap.xml` and the app's data all read that address. Point the custom domain at it later and change `SITE.origin` once.
+
+**App Store:** 17+ for frequent references to drugs, category News, the privacy policy at `#/privacy`, "no data collected" in App Privacy, availability restricted to the territories where cannabis is legal, and review notes that say it is a news reader with no sales and no user content. Apple's 5.1.1(ix) prefers apps in highly regulated fields to come from a legal entity, so an individual account may be refused; the fallback is enrolling as an organization.
+
 ## Reference data
 
 Bills, calendar entries, comparison values, the topics and the tracker change log are authored snapshots with an `asOf` date and a source link; they are not legal advice, and the interface says so. Bill actions come from `data/bills.json`, state moves that a bill row cannot carry from `data/changes.json`, and the topic words from `data/topics.json`. Update them when the record changes, and add a line to the changelog in `js/views/sources.js`.

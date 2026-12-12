@@ -13,7 +13,10 @@ export const LIVE_META_URLS = LIVE_BASE.map((base) => `${base}/wire-meta.json`);
 // soon instead of showing a dead link. Nothing here is a secret.
 export const SITE = {
   name: 'The Green Ledger',
-  origin: '',
+  tagline: 'Cannabis law, hemp policy, and the science in between.',
+  // The published site. Canonical links, og:url, sitemap.xml and the iOS app all
+  // read this address; change it here if the published slug differs.
+  origin: 'https://the-green-ledger.freemilk.app',
   email: '',
   newsletterName: 'The Morning Ledger',
   newsletterUrl: '',
