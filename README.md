@@ -48,6 +48,8 @@ js/views/since.js             what changed since the last visit
 js/views/changes.js           the tracker change log
 scripts/fetch-wire.mjs        the feed fetcher the Action runs
 scripts/build-static.mjs       writes feed.xml, sitemap.xml and robots.txt
+feed.xml                      written by the Action: the thirty newest stories
+robots.txt                    written by the Action: allow all, plus the sitemap once a domain exists
 .github/workflows/wire.yml    the 30-minute refresh
 data/news.json                the stories, with attribution
 data/images.json              curated publisher images for stories whose feed has none
@@ -145,6 +147,8 @@ Every story, bill, state and outlet links to a page of its own, and every page i
 ## The feed and the sitemap
 
 `scripts/build-static.mjs` runs in the Action after `check-data.mjs` and writes `feed.xml` with the thirty newest stories (title, link, publisher, category, date, excerpt), `robots.txt`, and `sitemap.xml` once `SITE.origin` is set. Without a domain the feed's links stay relative and no sitemap is written, because a sitemap cannot be relative. `index.html` links the feed as an alternate.
+
+The story pages, the tracker pages and the change log carry their own head: title, description, a share image where the story has one, a canonical address, `og:` tags and `NewsArticle` structured data once a domain exists.
 
 ## Reference data
 
