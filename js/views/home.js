@@ -1,4 +1,11 @@
-import { categoryCounts, CATEGORY_ORDER, clusters, getEvents } from '../data.js';
+import {
+  categoryCounts,
+  CATEGORY_ORDER,
+  clusters,
+  getEvents,
+  getChanges,
+  storiesSince
+} from '../data.js';
 import {
   cardHtml,
   leadHtml,
@@ -22,6 +29,7 @@ import {
   slugFor
 } from '../ui.js';
 import { wireLabel, wireState } from '../live.js';
+import { lastVisit } from '../visits.js';
 import { adSlot, newsletterHtml, sponsorHtml } from '../ads.js';
 import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
@@ -391,6 +399,24 @@ function clusterSection() {
   </section>`;
 }
 
+// What has happened since the reader was last here, for the return visit.
+function sinceStrip() {
+  const cut = lastVisit();
+  if (!cut) return '';
+  const stories = storiesSince(cut);
+  const changes = getChanges().filter((change) => new Date(change.date).getTime() > new Date(cut).getTime());
+  const total = stories.length + changes.length;
+  if (!total) return '';
+  const first = stories[0];
+  return `<aside class="since-strip" data-reveal>
+    <div>
+      <p class="eyebrow">Since your last visit</p>
+      <p class="since-line">${esc(String(total))} ${total === 1 ? 'change' : 'changes'} since ${esc(formatDate(cut))}${first ? `, starting with ${esc(first.title)}` : ''}.</p>
+    </div>
+    <a class="btn btn--ghost" href="#/since">See what is new</a>
+  </aside>`;
+}
+
 export function html(data) {
   applyRequestedFilter();
   const lead = leadArticle(data);
@@ -405,6 +431,7 @@ export function html(data) {
   </section>
 
   ${ticker(data)}
+  ${sinceStrip(data)}
   ${digest(data)}
   ${newsletterHtml('home')}
   ${adSlot('home-leaderboard')}

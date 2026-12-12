@@ -34,8 +34,26 @@ for (const article of articles) {
 const referenceFiles = [
   { path: 'data/bills.json', key: 'bills' },
   { path: 'data/calendar.json', key: 'events' },
-  { path: 'data/glossary.json', key: 'terms' }
+  { path: 'data/glossary.json', key: 'terms' },
+  { path: 'data/changes.json', key: 'changes' }
 ];
+
+const billIds = new Set();
+const stateCodes = new Set();
+
+try {
+  const bills = await read('data/bills.json');
+  (bills.bills || []).forEach((bill) => billIds.add(String(bill.id)));
+} catch {
+  problems.push('data/bills.json is not valid JSON');
+}
+
+try {
+  const states = await read('data/states.json');
+  (states.states || []).forEach((state) => stateCodes.add(String(state.code)));
+} catch {
+  problems.push('data/states.json is not valid JSON');
+}
 
 for (const file of referenceFiles) {
   let data;
@@ -45,12 +63,41 @@ for (const file of referenceFiles) {
     problems.push(`${file.path} is not valid JSON: ${error.message}`);
     continue;
   }
-  for (const entry of data[file.key] || []) {
+  const entries = data[file.key] || [];
+  if (new Set(entries.map((entry) => entry.id)).size !== entries.length) {
+    problems.push(`${file.path} has duplicate ids`);
+  }
+  for (const entry of entries) {
     const link = entry.article || entry.see;
     if (link && !ids.has(String(link))) {
       problems.push(`${file.path} points at missing story "${link}"`);
     }
+    if (file.key === 'changes') {
+      if (!entry.date || Number.isNaN(new Date(entry.date).getTime())) {
+        problems.push(`${file.path} entry ${entry.id} has no readable date`);
+      }
+      if (entry.kind === 'bill' && !billIds.has(String(entry.entity))) {
+        problems.push(`${file.path} points at missing bill "${entry.entity}"`);
+      }
+      if (entry.kind === 'state' && !stateCodes.has(String(entry.entity))) {
+        problems.push(`${file.path} points at missing state "${entry.entity}"`);
+      }
+    }
   }
+}
+
+try {
+  const topics = await read('data/topics.json');
+  const slugs = new Set();
+  for (const topic of topics.topics || []) {
+    if (!topic.slug || !/^[a-z0-9-]+$/.test(topic.slug)) {
+      problems.push(`data/topics.json has an unusable slug "${topic.slug}"`);
+    }
+    if (slugs.has(topic.slug)) problems.push(`data/topics.json repeats the slug "${topic.slug}"`);
+    slugs.add(topic.slug);
+  }
+} catch (error) {
+  problems.push(`data/topics.json is not valid JSON: ${error.message}`);
 }
 
 try {

@@ -14,8 +14,20 @@ const SECTIONS = new Set([
   'advertise',
   'about',
   'privacy',
-  'terms'
+  'terms',
+  'search',
+  'since',
+  'changes'
 ]);
+
+// A route with one id after it opens the page for that thing.
+const DETAILS = {
+  article: 'article',
+  bills: 'bill',
+  states: 'state',
+  topic: 'topic',
+  source: 'publisher'
+};
 
 export function parseHash() {
   const raw = location.hash.replace(/^#\/?/, '');
@@ -27,9 +39,12 @@ export function parseHash() {
 
 export function currentRoute() {
   const { segments, query } = parseHash();
-  const name = segments[0] || 'home';
-  if (name === 'article' && segments[1]) {
-    return { name: 'article', id: decodeURIComponent(segments[1]), query, key: `article:${segments[1]}` };
+  const [name, id] = segments;
+  if (!name) return { name: 'home', query, key: 'home' };
+
+  if (DETAILS[name] && id) {
+    const detail = DETAILS[name];
+    return { name: detail, id: decodeURIComponent(id), query, key: `${detail}:${id}` };
   }
   if (SECTIONS.has(name)) return { name, query, key: name };
   return { name: 'home', query, key: 'home' };

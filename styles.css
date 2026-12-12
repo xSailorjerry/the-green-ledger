@@ -5388,3 +5388,615 @@ html.is-keyboard .nav-links a:focus-visible {
 .is-sheet-open body {
   overflow: hidden;
 }
+
+
+/* ============================================ depth pages, search and the ledger */
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+}
+
+.article-topics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.article-topics-label {
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-right: 0.2rem;
+}
+
+.pill--topic {
+  padding: 0.18rem 0.62rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  color: var(--muted);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.pill--topic:hover {
+  color: var(--leaf);
+  border-color: var(--leaf);
+}
+
+.fact-list {
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-top: 0.6rem;
+}
+
+.fact-list > div {
+  display: grid;
+  gap: 0.2rem 1.2rem;
+  padding: 0.85rem 0.9rem;
+  background: var(--bg-soft);
+}
+
+.fact-list dt {
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.fact-list dd {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.fact-list dd a {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.fact-date {
+  display: block;
+  margin-top: 0.28rem;
+  font-size: 0.74rem;
+  color: var(--dim);
+}
+
+@media (min-width: 640px) {
+  .fact-list > div {
+    grid-template-columns: minmax(0, 14ch) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+.change-list {
+  display: grid;
+}
+
+.change-row {
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.95rem 0.1rem;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+  color: inherit;
+  transition: background 0.2s ease;
+}
+
+.change-row:hover {
+  background: var(--surface-1);
+}
+
+.change-row time {
+  font-size: 0.74rem;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1rem;
+}
+
+.change-kind {
+  margin-bottom: 0.4rem;
+}
+
+.change-kind .pill {
+  font-size: 0.62rem;
+}
+
+.change-field {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.35;
+  margin-bottom: 0.2rem;
+}
+
+.change-field a {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.change-to {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.change-from {
+  font-size: 0.78rem;
+  color: var(--dim);
+}
+
+.change-note {
+  margin-top: 0.35rem;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.change-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--leaf);
+}
+
+.change-link svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+
+@media (max-width: 560px) {
+  .change-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+}
+
+.link-list {
+  display: grid;
+}
+
+.link-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0.1rem;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+}
+
+.link-row svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin-top: 0.35rem;
+  fill: none;
+  stroke: var(--dim);
+  stroke-width: 1.7;
+}
+
+.link-row:hover svg {
+  stroke: var(--leaf);
+}
+
+.link-row--static {
+  cursor: default;
+}
+
+.link-title {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.35;
+  transition: color 0.2s ease;
+}
+
+.link-row:hover .link-title {
+  color: var(--leaf);
+}
+
+.link-meta {
+  margin-top: 0.2rem;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--dim);
+}
+
+.link-count {
+  flex: none;
+  padding-top: 0.15rem;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--leaf);
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.search-field--wide {
+  flex: 1 1 16rem;
+}
+
+.results {
+  display: grid;
+  gap: 1.7rem;
+}
+
+.result-group {
+  display: grid;
+}
+
+.result-head {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.2rem;
+  border-bottom: 2px solid var(--text);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.result-head span {
+  color: var(--leaf);
+  font-variant-numeric: tabular-nums;
+}
+
+.result-row {
+  display: grid;
+  grid-template-columns: 5.4rem minmax(0, 1fr);
+  gap: 0.8rem;
+  padding: 0.75rem 0.1rem;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+}
+
+.result-kind {
+  padding-top: 0.2rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.result-title {
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  line-height: 1.35;
+  transition: color 0.2s ease;
+}
+
+.result-row:hover .result-title {
+  color: var(--leaf);
+}
+
+.result-meta {
+  margin-top: 0.2rem;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--dim);
+}
+
+.since-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin: 1.6rem var(--gutter) 0;
+  padding: 0.9rem 1rem;
+  border-left: 2px solid var(--leaf);
+  background: var(--surface-1);
+}
+
+.since-strip .eyebrow {
+  margin: 0;
+}
+
+.since-line {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.textsize {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.1rem 0.3rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.textsize-label {
+  margin-right: 0.15rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.textsize-btn {
+  padding: 0.1rem 0.34rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.textsize-btn:hover {
+  color: var(--leaf);
+}
+
+.textsize-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.share-btn svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+
+.bill-story {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--leaf);
+}
+
+.bill-story svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+
+.state-detail-actions {
+  margin-top: 1rem;
+}
+
+.card-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* The reader's text size scales the prose, never the cards or the trackers. */
+.article-body p {
+  font-size: calc(clamp(1.02rem, 1.5vw, 1.13rem) * var(--reader-scale, 1));
+}
+
+.letter p {
+  font-size: calc(0.95rem * var(--reader-scale, 1));
+}
+
+.print-source {
+  display: none;
+}
+
+/* ====================================================== the printed story page */
+
+@media print {
+  :root,
+  html[data-theme="paper"] {
+    --bg: #fff;
+    --bg-soft: #fff;
+    --panel: #fff;
+    --text: #000;
+    --muted: #333;
+    --dim: #555;
+    --body-ink: #000;
+    --line: rgba(0, 0, 0, 0.25);
+    --line-strong: rgba(0, 0, 0, 0.55);
+  }
+
+  .grain,
+  .cursor-glow,
+  .progress,
+  .nav,
+  .footer,
+  .sheet,
+  .sheet-scrim,
+  .drawer,
+  .palette,
+  .toast,
+  .age-gate,
+  .consent,
+  .ad-slot,
+  .newsletter,
+  .support-strip,
+  .source-card,
+  .related,
+  .article-actions,
+  .term-pop {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .article {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .article-head,
+  .article-body,
+  .article-hero {
+    max-width: none;
+  }
+
+  .article-title,
+  .article-dek,
+  .article-body p {
+    color: #000 !important;
+  }
+
+  .article-body p {
+    font-size: 11.5pt;
+    line-height: 1.55;
+    opacity: 1;
+    transform: none;
+  }
+
+  .article-hero figcaption,
+  .crumbs {
+    color: #444;
+  }
+
+  .print-source {
+    display: block;
+    margin-top: 1.2rem;
+    font-size: 9pt;
+    color: #444;
+    word-break: break-all;
+  }
+
+  .article-body a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #555;
+  }
+
+  figure,
+  blockquote,
+  .pull-quote {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
+
+
+/* The story's actions are four controls wide: they wrap rather than run off the page. */
+.article-actions,
+.article-meta {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .article-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+/* A two-sided filter row puts its count on the left and its button on the right. */
+.filter-row--split {
+  justify-content: space-between;
+}
+
+.filter-row--split .muted {
+  margin: 0;
+}
+
+/* A sheet row with two lines keeps its description aligned to the label's first line. */
+.sheet-body a {
+  align-items: baseline;
+}
+
+
+/* A source name can be longer than a phone: its pill wraps its own wording rather
+   than running past the page edge. */
+.article-actions .btn {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* A single unbroken word in a headline must not widen the whole page. */
+.result-title,
+.result-meta,
+.link-title,
+.link-meta,
+.change-field,
+.change-to,
+.change-note,
+.card-title,
+.card-dek,
+.article-title,
+.article-dek,
+.page-title,
+.lede {
+  overflow-wrap: anywhere;
+}
+
+/* The sticky masthead would cover the panel a tile scrolls to. */
+.state-detail {
+  scroll-margin-top: 5.5rem;
+}
+
+/* The bill tools stack on a phone instead of dropping one control to its own row. */
+@media (max-width: 560px) {
+  .bill-tools {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bill-tools .search-field {
+    width: 100%;
+  }
+}
+
+
+/* Under 16px a text field makes iOS zoom the whole page on focus, and the zoom
+   survives the next route change. Fields stay at 16px on a phone. */
+@media (max-width: 720px) {
+  input,
+  select,
+  textarea,
+  .search-field input,
+  .sort select,
+  .compare-picker select {
+    font-size: 1rem;
+  }
+}
+
+/* A phone has no Esc key, so the palette gives its width to the search words,
+   and a result's title gets the room its category was taking. */
+@media (max-width: 560px) {
+  .palette-esc,
+  .palette-item .palette-sub {
+    display: none;
+  }
+
+  .palette-item .palette-title {
+    min-width: 0;
+  }
+}

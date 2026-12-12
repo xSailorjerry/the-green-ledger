@@ -1,0 +1,28 @@
+{
+  "asOf": "December 2026",
+  "note": "Status moves that a bill row cannot carry on its own: a program's status or how it is being run. Bill actions come from data/bills.json, deadlines from data/calendar.json. Hand-kept, not legal advice.",
+  "changes": [
+    {
+      "id": "fl-ag-suit",
+      "date": "2026-12-10",
+      "kind": "state",
+      "entity": "FL",
+      "field": "Program administration",
+      "from": "Licensed providers operating",
+      "to": "The attorney general is suing licensed providers",
+      "note": "Florida's medical market still runs, but the state's top lawyer is now suing the companies it licenses, which puts every operator's licence in question.",
+      "article": "florida-ag-lawsuit"
+    },
+    {
+      "id": "id-hjr-4-rejected",
+      "date": "2026-11-03",
+      "kind": "state",
+      "entity": "ID",
+      "field": "Adult-use ballot",
+      "from": "HJR 4 on the ballot",
+      "to": "Rejected by voters; prohibition stands",
+      "note": "Idaho remains one of the states with no legal cannabis at all after voters rejected the adult-use measure.",
+      "article": "idaho-hjr-4"
+    }
+  ]
+}

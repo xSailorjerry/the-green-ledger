@@ -6,6 +6,11 @@ import { setupTheme } from './theme.js';
 import { setupConsent } from './consent.js';
 import { setupAds, setupMonetization } from './ads.js';
 import { setupDrawer } from './drawer.js';
+import { setupShare } from './share.js';
+import { setupTextSize } from './textsize.js';
+import { startVisits } from './visits.js';
+import { setMeta } from './meta.js';
+import { setupIcs } from './ics.js';
 import * as home from './views/home.js';
 import * as wireView from './views/wire.js';
 import * as laws from './views/laws.js';
@@ -23,6 +28,13 @@ import * as about from './views/about.js';
 import * as privacy from './views/privacy.js';
 import * as terms from './views/terms.js';
 import * as article from './views/article.js';
+import * as bill from './views/bill.js';
+import * as state from './views/state.js';
+import * as topic from './views/topic.js';
+import * as publisher from './views/publisher.js';
+import * as searchView from './views/search.js';
+import * as since from './views/since.js';
+import * as changes from './views/changes.js';
 import {
   esc,
   articleHref,
@@ -55,6 +67,13 @@ const views = {
   about,
   privacy,
   terms,
+  search: searchView,
+  since,
+  changes,
+  bill,
+  state,
+  topic,
+  publisher,
   article
 };
 
@@ -74,7 +93,14 @@ const TITLES = {
   advertise: 'Advertise \u2014 The Green Ledger',
   about: 'About \u2014 The Green Ledger',
   privacy: 'Privacy \u2014 The Green Ledger',
-  terms: 'Terms \u2014 The Green Ledger'
+  terms: 'Terms \u2014 The Green Ledger',
+  search: 'Search \u2014 The Green Ledger',
+  since: 'Since your last visit \u2014 The Green Ledger',
+  changes: 'Tracker changes \u2014 The Green Ledger',
+  bill: 'Bill \u2014 The Green Ledger',
+  state: 'State \u2014 The Green Ledger',
+  topic: 'Topic \u2014 The Green Ledger',
+  publisher: 'Publisher \u2014 The Green Ledger'
 };
 
 let currentView = null;
@@ -125,11 +151,19 @@ function runPaint(paint, animate) {
 
 /* --------------------------------------------------------------------- chrome */
 
+// A detail page still marks the section it belongs to in the navigation.
+const SECTION_OF = {
+  bill: 'bills',
+  state: 'states',
+  publisher: 'wire'
+};
+
 function setActiveNav(route) {
+  const active = SECTION_OF[route.name] || route.name;
   document.querySelectorAll('[data-route]').forEach((link) => {
-    const active = link.dataset.route === route.name;
-    link.classList.toggle('is-active', active);
-    if (active) link.setAttribute('aria-current', 'page');
+    const isActive = link.dataset.route === active;
+    link.classList.toggle('is-active', isActive);
+    if (isActive) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
 }
@@ -151,28 +185,27 @@ function updateDateline(data) {
   });
 }
 
-// One address per view, once a domain is set. Nothing is emitted while SITE.origin is empty.
-function syncHead() {
-  if (!SITE.origin) return;
-  const base = SITE.origin.replace(/\/+$/, '');
-  const hash = location.hash || '#/';
-  const href = `${base}/${hash}`;
-
-  let canonical = document.querySelector('link[rel="canonical"]');
-  if (!canonical) {
-    canonical = document.createElement('link');
-    canonical.rel = 'canonical';
-    document.head.append(canonical);
+// The head describes the view that is on screen, using what the view declares for
+// itself and nothing left over from the view before it.
+function syncHead(view, data, route) {
+  const title = typeof view.title === 'function' ? view.title(data, route) : TITLES[route.name] || TITLES.home;
+  let extra = {};
+  if (typeof view.meta === 'function') {
+    try {
+      extra = view.meta(data, route) || {};
+    } catch (error) {
+      console.error('Could not build the page meta', route.name, error);
+      extra = {};
+    }
   }
-  canonical.href = href;
-
-  let ogUrl = document.querySelector('meta[property="og:url"]');
-  if (!ogUrl) {
-    ogUrl = document.createElement('meta');
-    ogUrl.setAttribute('property', 'og:url');
-    document.head.append(ogUrl);
-  }
-  ogUrl.content = href;
+  setMeta({
+    title,
+    description: extra.description || '',
+    image: extra.image || '',
+    type: extra.type || (route.name === 'article' ? 'article' : 'website'),
+    url: `${location.origin}${location.pathname}${location.hash || '#/'}`,
+    jsonLd: extra.jsonLd || null
+  });
 }
 
 function updateProgress() {
@@ -255,6 +288,12 @@ function setupPalette() {
     const query = input.value.trim();
     const findings = search(query);
     items = [
+      ...(query ? [{
+        kind: 'Search',
+        title: `Everything matching \u201c${query}\u201d`,
+        sub: 'Stories, bills, states, topics, terms',
+        href: `#/search?q=${encodeURIComponent(query)}`
+      }] : []),
       ...findings.articles.map((entry) => ({
         kind: 'Story',
         title: entry.title,
@@ -476,6 +515,9 @@ function setupChrome() {
   setupConsent();
   setupPalette();
   setupTerms();
+  setupShare();
+  setupTextSize();
+  setupIcs();
 
   const nav = document.getElementById('nav');
   const onNavScroll = () => {
@@ -560,6 +602,13 @@ function revealFallback() {
 
 async function render(route, options = {}) {
   const token = ++renderToken;
+
+  // An older address for a state page still lands on the page itself.
+  if (route.name === 'states' && route.query?.get('id')) {
+    go(`#/states/${encodeURIComponent(route.query.get('id').toUpperCase())}`);
+    return;
+  }
+
   const data = await loadData();
   if (token !== renderToken) return;
 
@@ -595,8 +644,8 @@ async function render(route, options = {}) {
     countUps(main);
     wireImages(main);
     document.title = typeof view.title === 'function' ? view.title(data, route) : TITLES[route.name] || TITLES.home;
+    syncHead(view, data, route);
     setActiveNav(route);
-    syncHead();
     updateDateline(data);
     updateSavedCount();
     updateLiveChrome();
@@ -631,7 +680,9 @@ function scrollToTop() {
 
 async function init() {
   setupChrome();
-  // Every offset is set by hand, so the browser must not restore a hash entry's scroll.
+  // The previous visit is read before this one is stamped, so "since your last
+  // visit" is what changed between the two.
+  startVisits();
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('keydown', (event) => {
     // Focus rings are for the keyboard; a tap should leave the layout alone.

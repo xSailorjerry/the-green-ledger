@@ -1,5 +1,5 @@
 import { getBills } from '../data.js';
-import { esc, reveal, stagger, articleHref } from '../ui.js';
+import { esc, reveal, stagger, articleHref, formatDate } from '../ui.js';
 import { triggerHtml, fillDrawer, setBadge } from '../drawer.js';
 
 const view = { q: '', level: 'all', status: 'all' };
@@ -37,14 +37,16 @@ function rowHtml(bill) {
       <span class="bill-chamber">${esc(bill.chamber)}</span>
     </div>
     <div class="bill-main">
-      <h3 class="bill-title"><a href="${bill.article ? articleHref(bill.article) : '#/bills'}">${esc(bill.title)}</a></h3>
+      <h3 class="bill-title"><a href="#/bills/${encodeURIComponent(bill.id)}">${esc(bill.title)}</a></h3>
       <p class="bill-summary">${esc(bill.summary)}</p>
       <p class="bill-sponsors">${esc(bill.sponsors)}</p>
+      ${bill.article ? `<a class="bill-story" href="${articleHref(bill.article)}">Read the story
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>` : ''}
     </div>
     <div class="bill-state">
       <span class="pill bill-status" data-status="${esc(bill.status)}">${esc(bill.statusLabel)}</span>
       <p class="bill-action">${esc(bill.lastAction)}</p>
-      <time datetime="${esc(bill.lastActionDate)}">${esc(bill.lastActionDate)}</time>
+      <time datetime="${esc(bill.lastActionDate)}">${esc(formatDate(bill.lastActionDate))}</time>
     </div>
   </article>`;
 }
@@ -149,13 +151,10 @@ export function mount() {
   cleanups.push(() => status?.removeEventListener('change', onStatus));
 
   const requested = new URLSearchParams(location.hash.split('?')[1] || '').get('state');
-  if (requested) {
-    view.q = requested.toUpperCase();
-    if (search) search.value = view.q;
-    const rows = filtered();
-    list.innerHTML = listHtml();
-    if (count) count.textContent = `${rows.length} of ${getBills().length} tracked`;
-  }
+  if (requested) view.q = requested.toUpperCase();
+  // The field and the list always agree, including after iOS restores a field value.
+  if (search) search.value = view.q;
+  repaint();
   setBadge(activeCount());
 
   stagger(document);

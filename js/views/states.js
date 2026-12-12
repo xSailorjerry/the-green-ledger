@@ -66,6 +66,9 @@ function detailHtml(data) {
     }
     <h4>Status as of</h4>
     <p class="state-detail-note">${esc(data.statesAsOf)}. Statuses reflect enacted law; pending bills are covered in the stories.</p>
+    <p class="state-detail-actions">
+      <a class="btn btn--ghost" href="#/states/${esc(s.code)}">Open the full page</a>
+    </p>
   </div>`;
 }
 
@@ -144,13 +147,17 @@ export function mount(data) {
     panel.innerHTML = detailHtml(data);
     const next = panel.firstElementChild;
     if (current) current.replaceWith(next);
-    if (!reducedMotion()) {
+    if (!reducedMotion() && next) {
       next.animate(
         [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
         { duration: 360, easing: 'cubic-bezier(.22,.61,.36,1)' }
       );
     }
-    reveal(next);
+    // On a phone the panel sits below the grid, so bring it into view.
+    if (window.innerWidth < 960 && next) {
+      next.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+    }
+    if (next) reveal(next);
   };
 
   const onLegendClick = (event) => {

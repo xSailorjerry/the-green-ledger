@@ -1,0 +1,53 @@
+{
+  "note": "Topics group stories by their tags, or by the words in a headline when the feed gave no tags. Hand-kept, like the bill list: a slug that is not here still gets a page.",
+  "topics": [
+    {
+      "slug": "hemp-thc",
+      "name": "Hemp & THC",
+      "line": "The federal hemp ban, intoxicating THC products and the states caught in between.",
+      "match": ["hemp", "THC", "delta-8", "delta 8", "intoxicating", "CBD"]
+    },
+    {
+      "slug": "banking",
+      "name": "Banking & money",
+      "line": "FinCEN guidance, the Treasury, credit unions and the businesses that still cannot bank.",
+      "match": ["bank", "FinCEN", "Treasury", "credit union", "money"]
+    },
+    {
+      "slug": "rescheduling",
+      "name": "Rescheduling",
+      "line": "Schedule III, the DEA rulemaking and what still counts as federal prohibition.",
+      "match": ["reschedul", "Schedule III", "DEA", "controlled substances act"]
+    },
+    {
+      "slug": "legalization",
+      "name": "Legalization",
+      "line": "Adult-use bills, ballot measures and the sessions where they move.",
+      "match": ["legaliz", "adult-use", "adult use", "recreational", "ballot"]
+    },
+    {
+      "slug": "medical",
+      "name": "Medical cannabis",
+      "line": "Patient programs, licensed providers and the disputes over who may sell.",
+      "match": ["medical", "patient", "dispensar", "cardholder"]
+    },
+    {
+      "slug": "expungement",
+      "name": "Expungement",
+      "line": "Clearing records, pardons and what a legal market does about the past.",
+      "match": ["expunge", "pardon", "record clearing", "criminal record"]
+    },
+    {
+      "slug": "regulation",
+      "name": "Regulation",
+      "line": "Rules, bans and the guidance agencies issue to the people who have to follow them.",
+      "match": ["regulat", "rule", "guidance", "ban", "enforce"]
+    },
+    {
+      "slug": "science",
+      "name": "The science",
+      "line": "Studies, trials and the research behind the policy claims.",
+      "match": ["study", "studies", "research", "clinical", "trial", "meta-analysis", "cognition"]
+    }
+  ]
+}

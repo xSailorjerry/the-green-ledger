@@ -11,6 +11,8 @@ const IMAGES_URL = new URL('../data/images.json', import.meta.url);
 const SUPPORTERS_URL = new URL('../data/supporters.json', import.meta.url);
 const LETTERS_URL = new URL('../data/letters.json', import.meta.url);
 const WIRE_META_URL = new URL('../data/wire-meta.json', import.meta.url);
+const TOPICS_URL = new URL('../data/topics.json', import.meta.url);
+const CHANGES_URL = new URL('../data/changes.json', import.meta.url);
 
 export const CATEGORY_ORDER = ['Federal', 'States', 'Hemp & THC', 'Science', 'Business'];
 export const STATUS_ORDER = ['adult-use', 'medical', 'cbd', 'prohibited'];
@@ -33,6 +35,8 @@ const store = {
   counts: {},
   supporters: { names: [] },
   letters: [],
+  topics: [],
+  changes: [],
   feedCount: 0,
   freshIds: new Set(),
   liveIds: new Set(),
@@ -128,12 +132,31 @@ export function loadData() {
     fetchJson(IMAGES_URL),
     fetchJson(SUPPORTERS_URL).catch(() => ({ names: [] })),
     fetchJson(LETTERS_URL).catch(() => ({ letters: [] })),
-    fetchJson(WIRE_META_URL).catch(() => ({ feeds: [] }))
-  ]).then(([news, states, bills, calendar, glossary, details, images, supporters, letters, wireMeta]) => {
+    fetchJson(WIRE_META_URL).catch(() => ({ feeds: [] })),
+    fetchJson(TOPICS_URL).catch(() => ({ topics: [] })),
+    fetchJson(CHANGES_URL).catch(() => ({ changes: [] }))
+  ]).then(([news, states, bills, calendar, glossary, details, images, supporters, letters, wireMeta, topics, changes]) => {
     store.articles = (news.articles || []).map(normalizeArticle).sort(byDate);
     applyImageMap(store.articles, images.images || []);
     store.supporters = supporters && Array.isArray(supporters.names) ? supporters : { names: [] };
     store.letters = letters.letters || [];
+    store.topics = (topics.topics || []).map((topic) => ({
+      slug: String(topic.slug || ''),
+      name: topic.name || topic.slug || '',
+      line: topic.line || '',
+      match: Array.isArray(topic.match) ? topic.match : []
+    })).filter((topic) => topic.slug);
+    store.changes = (changes.changes || []).map((change) => ({
+      id: String(change.id || ''),
+      date: change.date || '',
+      kind: change.kind || 'state',
+      entity: String(change.entity || ''),
+      field: change.field || 'Status',
+      from: change.from || '',
+      to: change.to || '',
+      note: change.note || '',
+      article: change.article || ''
+    })).filter((change) => change.id && change.date);
     store.feedCount = Array.isArray(wireMeta.feeds) ? wireMeta.feeds.length : 0;
     store.states = (states.states || []).slice().sort((a, b) => a.name.localeCompare(b.name));
     store.bills = bills.bills || [];
@@ -150,6 +173,8 @@ export function loadData() {
     store.billsAsOf = bills.asOf || '';
     store.calendarAsOf = calendar.asOf || '';
     store.detailsAsOf = details.asOf || '';
+    store.changesAsOf = changes.asOf || '';
+    store.changesNote = changes.note || '';
     reindex();
     return store;
   });
@@ -347,4 +372,199 @@ export function search(query) {
 
 export function liveGeneratedAt() {
   return wireState.generatedAt;
+}
+
+
+/* ------------------------------------------------ depth: bills, states, topics */
+
+export function billById(id) {
+  return store.bills.find((bill) => bill.id === String(id)) || null;
+}
+
+export function stateBills(code) {
+  const upper = String(code).toUpperCase();
+  return store.bills.filter((bill) => bill.state === upper);
+}
+
+export function eventsForState(code) {
+  const upper = String(code).toUpperCase();
+  const state = stateByCode(upper);
+  const name = state ? state.name.toLowerCase() : '';
+  return store.events.filter((event) => {
+    const who = String(event.who || '');
+    if (who === 'Federal') return false;
+    if (who === upper) return true;
+    if (name && who.toLowerCase() === name) return true;
+    return name.length > 4 && who.toLowerCase().includes(name);
+  });
+}
+
+export function sourceSlug(name) {
+  return String(name)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+export function publishers() {
+  const bySlug = new Map();
+  store.articles.forEach((article) => {
+    const slug = sourceSlug(article.source);
+    if (!slug) return;
+    const entry = bySlug.get(slug) || {
+      slug,
+      name: article.source,
+      url: '',
+      articles: []
+    };
+    if (!entry.url && article.sourceUrl) entry.url = article.sourceUrl;
+    entry.articles.push(article);
+    bySlug.set(slug, entry);
+  });
+  return [...bySlug.values()].sort((a, b) => b.articles.length - a.articles.length || a.name.localeCompare(b.name));
+}
+
+export function publisherBySlug(slug) {
+  const wanted = String(slug).toLowerCase();
+  return publishers().find((entry) => entry.slug === wanted) || null;
+}
+
+export function getTopics() {
+  return store.topics;
+}
+
+export function topicBySlug(slug) {
+  const wanted = String(slug).toLowerCase();
+  return store.topics.find((topic) => topic.slug === wanted) || null;
+}
+
+export function topicStories(slug) {
+  const topic = topicBySlug(slug);
+  // "muscle-strength", "Muscle Strength" and "muscle strength" are one topic.
+  const norm = (value) =>
+    String(value || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  const words = [String(slug), ...(topic ? topic.match : [])]
+    .map(norm)
+    .filter(Boolean);
+  if (!words.length) return [];
+
+  return store.articles.filter((article) => {
+    const tags = article.tags.map(norm).filter(Boolean);
+    if (tags.some((tag) => words.some((word) => tag.includes(word) || word.includes(tag)))) return true;
+    const text = norm(`${article.title} ${article.dek}`);
+    return words.some((word) => text.includes(word));
+  });
+}
+
+export function topicCounts() {
+  return store.topics
+    .map((topic) => ({ ...topic, count: topicStories(topic.slug).length }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+}
+
+/* ------------------------------------------------------ tracker change log */
+
+export function getChanges() {
+  return store.changes
+    .slice()
+    .sort((a, b) => new Date(b.date) - new Date(a.date) || a.id.localeCompare(b.id));
+}
+
+export function getChangesNote() {
+  return store.changesNote;
+}
+
+export function billChanges(id) {
+  const wanted = String(id);
+  return getChanges().filter((change) => change.entity === wanted);
+}
+
+export function stateChanges(code) {
+  const upper = String(code).toUpperCase();
+  return getChanges().filter((change) => String(change.entity).toUpperCase() === upper);
+}
+
+export function changesSince(cut) {
+  if (!cut) return getChanges();
+  const since = new Date(cut).getTime();
+  if (Number.isNaN(since)) return getChanges();
+  return getChanges().filter((change) => new Date(change.date).getTime() > since);
+}
+
+export function storiesSince(cut) {
+  if (!cut) return [];
+  const since = new Date(cut).getTime();
+  if (Number.isNaN(since)) return [];
+  return store.articles.filter((article) => new Date(article.publishedAt).getTime() > since);
+}
+
+// The bill actions a bill row already carries, in the change log's shape.
+export function billActionChanges(bill) {
+  if (!bill || !bill.lastActionDate) return [];
+  return [{
+    id: `${bill.id}-action`,
+    date: bill.lastActionDate,
+    kind: 'bill',
+    entity: bill.id,
+    field: bill.title,
+    from: '',
+    to: bill.statusLabel || bill.status,
+    note: bill.lastAction,
+    article: bill.article || ''
+  }];
+}
+
+/* --------------------------------------------------------- full-text search */
+
+export function searchAll(query) {
+  const norm = (value) =>
+    String(value || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  const q = norm(query);
+  if (!q) {
+    return { articles: [], states: [], bills: [], terms: [], topics: [], total: 0 };
+  }
+  const text = norm;
+  // "muscle-strength" and "Muscle Strength" are one query.
+  const hits = (value) => text(value).includes(q);
+
+  const articles = store.articles
+    .map((article) => {
+      let score = 0;
+      if (text(article.title).includes(q)) score += 6;
+      if (text(article.dek).includes(q)) score += 3;
+      if (text(article.author).includes(q) || text(article.source).includes(q)) score += 2;
+      if (article.tags.some((tag) => text(tag).includes(q))) score += 3;
+      if (text(article.category).includes(q)) score += 2;
+      if (article.states.some((code) => text(code) === q)) score += 3;
+      if (hits(article.body.join(' '))) score += 1;
+      return { article, score };
+    })
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score || byDate(a.article, b.article))
+    .map((entry) => entry.article);
+
+  const states = store.states.filter((state) =>
+    hits(`${state.name} ${state.code} ${state.status} ${state.note}`));
+  const bills = store.bills.filter((bill) =>
+    hits(`${bill.title} ${bill.state} ${bill.chamber} ${bill.sponsors} ${bill.statusLabel} ${bill.summary}`));
+  const terms = store.terms.filter((term) =>
+    hits(`${term.term} ${term.definition}`));
+  const topics = topicCounts().filter((topic) =>
+    hits(`${topic.name} ${topic.slug} ${topic.line}`));
+
+  return {
+    articles,
+    states,
+    bills,
+    terms,
+    topics,
+    total: articles.length + states.length + bills.length + terms.length + topics.length
+  };
 }

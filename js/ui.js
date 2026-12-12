@@ -1,6 +1,7 @@
 // Shared rendering helpers: escaping, editorial artwork, reveal + count animations,
 // the saved-stories store, and the story card every view reuses.
 import { isFresh } from './data.js';
+import { isSince, lastVisit } from './visits.js';
 
 const SAVED_KEY = 'greenledger.saved';
 
@@ -24,6 +25,20 @@ export function formatDate(iso) {
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return '';
   return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+}
+
+// A dated entry's label: a month-level entry has no day, so it says the month
+// rather than inventing the first.
+export function eventWhen(event) {
+  if (!event) return '';
+  if (event.ongoing) return 'Ongoing';
+  if (!event.date) return 'Date TBA';
+  if (event.precision === 'month') {
+    const month = new Date(`${String(event.date).slice(0, 7)}-01T00:00:00Z`);
+    if (Number.isNaN(month.getTime())) return '';
+    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  }
+  return formatDate(`${event.date}T00:00:00Z`);
 }
 
 export function relativeTime(iso) {
@@ -229,21 +244,40 @@ export function dekText(article) {
   return text.length > 168 ? `${text.slice(0, 158).replace(/\s+\S*$/, '')}…` : text;
 }
 
+/* -------------------------------------------------------------- reading aids */
+
+// A reading time only where the body is real prose; an excerpt links out instead
+// of claiming a length it does not have.
+export function readingTime(article) {
+  const paragraphs = Array.isArray(article?.body) ? article.body : [];
+  const words = paragraphs.join(' ').trim().split(/\s+/).filter(Boolean).length;
+  if (words < 60) return '';
+  return `${Math.max(1, Math.round(words / 220))} min read`;
+}
+
+// A story is new when the live wire just brought it, or when it was published
+// after the reader's last visit.
+export function newForReader(article) {
+  if (!article) return false;
+  return isFresh(article.id) || isSince(article.publishedAt, lastVisit());
+}
+
 export function cardHtml(article, opts = {}) {
   const statePills = (article.states || []).map((code) => `<span class="pill pill--state">${esc(code)}</span>`).join('');
   const dek = dekText(article);
+  const minutes = readingTime(article);
   return `<article class="card${opts.wide ? ' card--wide' : ''}" data-card-id="${esc(article.id)}" data-cat="${esc(article.category)}" data-reveal>
     <a class="card-link" href="${articleHref(article.id)}">
       ${artHtml(article)}
       <div class="card-body">
         <div class="card-top">
           <span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span>
-          ${isFresh(article.id) ? '<span class="pill pill--new">New</span>' : ''}
+          ${newForReader(article) ? '<span class="pill pill--new">New</span>' : ''}
           ${statePills}
         </div>
         <h3 class="card-title">${esc(article.title)}</h3>
         ${dek ? `<p class="card-dek">${esc(dek)}</p>` : ''}
-        <p class="card-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+        <p class="card-meta">${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time>${minutes ? ` <span aria-hidden="true">·</span> ${esc(minutes)}` : ''}</p>
       </div>
     </a>
     ${saveButtonHtml(article)}
@@ -261,12 +295,12 @@ export function leadHtml(article) {
     <div class="lead-body">
       <p class="kicker">
         <span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span>
-        ${isFresh(article.id) ? '<span class="pill pill--new">New</span>' : ''}
+        ${newForReader(article) ? '<span class="pill pill--new">New</span>' : ''}
         ${states}
       </p>
       <h2 class="lead-title"><a href="${articleHref(article.id)}">${esc(article.title)}</a></h2>
       ${dek ? `<p class="lead-dek">${esc(dek)}</p>` : ''}
-      <p class="lead-meta">By ${esc(article.author)} <span aria-hidden="true">·</span> ${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time></p>
+      <p class="lead-meta">By ${esc(article.author)} <span aria-hidden="true">·</span> ${esc(article.source)} <span aria-hidden="true">·</span> <time datetime="${esc(article.publishedAt)}">${relativeTime(article.publishedAt)}</time>${readingTime(article) ? ` <span aria-hidden="true">·</span> ${esc(readingTime(article))}` : ''}</p>
     </div>
   </article>`;
 }
@@ -279,7 +313,7 @@ export function rowHtml(article) {
       <div class="row-body">
         <p class="kicker">
           <span class="pill pill--cat" data-category="${esc(article.category)}">${esc(article.category)}</span>
-          ${isFresh(article.id) ? '<span class="pill pill--new">New</span>' : ''}
+          ${newForReader(article) ? '<span class="pill pill--new">New</span>' : ''}
           ${states}
         </p>
         <h3 class="row-title">${esc(article.title)}</h3>

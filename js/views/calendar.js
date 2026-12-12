@@ -1,5 +1,6 @@
 import { getEvents } from '../data.js';
-import { esc, reveal, stagger, articleHref, formatDate } from '../ui.js';
+import { esc, reveal, stagger, articleHref, formatDate, eventWhen } from '../ui.js';
+import { icsButtonHtml, icsText, saveIcs } from '../ics.js';
 
 const KINDS = {
   effective: 'Takes effect',
@@ -32,20 +33,11 @@ function countdown(event, now) {
   return { label: `In ${days} days`, tone: 'soon' };
 }
 
-function when(event) {
-  if (event.ongoing) return 'Ongoing';
-  if (event.precision === 'month') {
-    const month = new Date(`${event.date.slice(0, 7)}-01T00:00:00Z`);
-    return month.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-  }
-  return formatDate(`${event.date}T00:00:00Z`);
-}
-
 function eventHtml(event, now) {
   const timer = countdown(event, now);
   return `<article class="deadline" data-kind="${esc(event.kind)}" data-reveal>
     <div class="deadline-when">
-      <p class="deadline-date">${esc(when(event))}</p>
+      <p class="deadline-date">${esc(eventWhen(event))}</p>
       <span class="deadline-count" data-tone="${esc(timer.tone)}">${esc(timer.label)}</span>
     </div>
     <div class="deadline-body">
@@ -54,57 +46,9 @@ function eventHtml(event, now) {
       <p class="deadline-detail">${esc(event.detail)}</p>
       ${event.article ? `<a class="deadline-link" href="${articleHref(event.article)}">Read the story
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>` : ''}
-      ${event.date ? `<button class="deadline-ics" type="button" data-ics="${esc(event.id)}" title="Add this date to your calendar">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        <span>Add to calendar</span>
-      </button>` : ''}
+      ${icsButtonHtml(event)}
     </div>
   </article>`;
-}
-
-function icsStart(event) {
-  const iso = event.precision === 'month' ? `${event.date}-01` : event.date;
-  const start = new Date(`${iso}T00:00:00Z`);
-  return Number.isNaN(start.getTime()) ? null : start;
-}
-
-function icsText(events) {
-  const pad = (value) => String(value).padStart(2, '0');
-  const stamp = (date) => `${date.getUTCFullYear()}${pad(date.getUTCMonth() + 1)}${pad(date.getUTCDate())}`;
-  const clean = (value) => String(value).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Green Ledger//Deadlines//EN', 'CALSCALE:GREGORIAN'];
-
-  events.forEach((event) => {
-    if (!event.date) return;
-    const start = icsStart(event);
-    if (!start) return;
-    const end = new Date(start.getTime() + 86400000);
-    lines.push(
-      'BEGIN:VEVENT',
-      `UID:${event.id}@the-green-ledger`,
-      `DTSTAMP:${stamp(new Date())}T000000Z`,
-      `DTSTART;VALUE=DATE:${stamp(start)}`,
-      `DTEND;VALUE=DATE:${stamp(end)}`,
-      `SUMMARY:${clean(event.title)}`,
-      `DESCRIPTION:${clean(event.detail)}`,
-      'END:VEVENT'
-    );
-  });
-
-  lines.push('END:VCALENDAR');
-  return lines.join('\r\n');
-}
-
-function saveIcs(name, text) {
-  const blob = new Blob([text], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = name;
-  document.body.append(link);
-  link.click();
-  link.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 3000);
 }
 
 export function html(data) {
@@ -163,16 +107,6 @@ export function mount() {
   const onDownload = () => saveIcs('green-ledger-deadlines.ics', icsText(getEvents()));
   button?.addEventListener('click', onDownload);
   cleanups.push(() => button?.removeEventListener('click', onDownload));
-
-  const onEventDownload = (event) => {
-    const target = event.target.closest('[data-ics]');
-    if (!target) return;
-    const found = getEvents().find((entry) => entry.id === target.dataset.ics);
-    if (!found) return;
-    saveIcs(`${found.id}.ics`, icsText([found]));
-  };
-  document.addEventListener('click', onEventDownload);
-  cleanups.push(() => document.removeEventListener('click', onEventDownload));
 
   stagger(document);
   reveal(document);
