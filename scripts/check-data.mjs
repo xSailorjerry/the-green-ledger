@@ -32,10 +32,10 @@ for (const article of articles) {
 }
 
 const referenceFiles = [
-  { path: 'data/bills.json', key: 'bills' },
-  { path: 'data/calendar.json', key: 'events' },
-  { path: 'data/glossary.json', key: 'terms' },
-  { path: 'data/changes.json', key: 'changes' }
+  { path: 'data/bills.json', key: 'bills', id: 'id' },
+  { path: 'data/calendar.json', key: 'events', id: 'id' },
+  { path: 'data/glossary.json', key: 'terms', id: 'term' },
+  { path: 'data/changes.json', key: 'changes', id: 'id' }
 ];
 
 const billIds = new Set();
@@ -64,9 +64,9 @@ for (const file of referenceFiles) {
     continue;
   }
   const entries = data[file.key] || [];
-  if (new Set(entries.map((entry) => entry.id)).size !== entries.length) {
-    problems.push(`${file.path} has duplicate ids`);
-  }
+  const entryIds = entries.map((entry) => String(entry[file.id] || ''));
+  if (entryIds.some((id) => !id)) problems.push(`${file.path} has an entry without an id`);
+  else if (new Set(entryIds).size !== entries.length) problems.push(`${file.path} has duplicate ids`);
   for (const entry of entries) {
     const link = entry.article || entry.see;
     if (link && !ids.has(String(link))) {
