@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-13T09:53:11.013Z",
+  "generatedAt": "2026-12-14T01:33:04.863Z",
   "sources": [
+    "Marijuana Moment",
+    "Yahoo",
+    "Idaho Learning News",
     "WAVE Louisville",
     "Inland Valley Daily Bulletin",
-    "Marijuana Moment",
     "Hoodline",
     "The New York Times",
     "WHAS11",
@@ -24,7 +26,6 @@
     "WGAL",
     "Bangor Daily News",
     "KTTC",
-    "Yahoo",
     "LAist",
     "TheStreet",
     "KCCI 8 News",
@@ -52,13 +53,95 @@
     "NBC New York",
     "Axios",
     "cleveland.com",
-    "Click2Houston",
-    "Tampa Bay Times",
-    "NJ.com",
-    "NPR",
-    "WTNH Hartford"
+    "Click2Houston"
   ],
   "articles": [
+    {
+      "id": "virginia-launches-screening-portal-for-marijuana-social-equity-b-e985c6",
+      "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
+      "dek": "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.” By Markus Schmidt, Virginia Mercury Charlene Morring and her husband Brent have lined up a…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
+      "publishedAt": "2026-12-13T17:34:12.000Z",
+      "category": "Science",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/WCF-Outdoor_Max-Jackson_ILCE-7RM3_0091.webp",
+      "body": [
+        "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.”",
+        "Charlene Morring and her husband Brent have lined up a site to grow marijuana in Hampton Roads, identified financing and secured preliminary zoning approval. Even so, Morring estimates cultivation could take 12 to 18 months. She wants to have her own product ready before opening her store.",
+        "On Monday, the Virginia Cannabis Control Authority opened a verification portal for entrepreneurs like Morring, who hope to enter the state’s marijuana retail market through a program designed to expand business ownership in communities disproportionately affected by marijuana prohibition.",
+        "Prospective applicants can establish their eligibility for the program before February 1, when applications for microbusiness licenses open. They will still need to apply separately for a license.",
+        "Small business owners hoping to open by July 1 have just months to get licensed and ready to sell. Those who will secure licenses will be competing with established medical marijuana companies that already have production facilities, stores and employees.",
+        "Morring, a Norfolk native and attorney, said she and her husband, a military veteran who also grew up in Hampton Roads, want their business, Rooted in Virginia, to grow marijuana for sale across the state and eventually open a retail store."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "newsom-pledges-to-legalize-marijuana-nationally-if-elected-presi-dcde79",
+      "title": "Newsom Pledges To Legalize Marijuana Nationally If Elected President, Crediting Snoop Dogg With Normalizing Cannabis Culture",
+      "dek": "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
+      "publishedAt": "2026-12-13T15:40:51.000Z",
+      "category": "Science",
+      "states": [
+        "CA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.pzWv1KBEsqH13NWQVdS2CQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid widespread expectations that he will seek the 2028 Democratic presidential nomination.",
+        "Newsom made the comments in an interview with State Affairs on Thursday on the red carpet at the California Hall of Fame induction ceremony in Sacramento, where entertainer Snoop Dogg was among the governor’s picks for the state’s newest class of inductees.",
+        "When asked whether continuing the movement to legalize marijuana nationally would be part of his federal agenda if elected president, Newsom said “it has to be.”",
+        "“It’s ridiculous,” he said, referring to cannabis criminalization. “Come on.”",
+        "The governor then pointed to Proposition 64, the 2016 ballot measure he championed that legalized marijuana for adults 21 and older in California, and the expungement of past cannabis convictions that followed.",
+        "“This is one of the things that I’m most proud of that initiative, is how many records we expunged—hundreds of thousands of records we expunged—so people don’t have to sign off on a check saying a felon in order to get a job,” he said . “That was a big principal part of that whole initiative.”"
+      ],
+      "quote": "",
+      "imageCredit": "Politico"
+    },
+    {
+      "id": "new-federal-law-further-restricts-hemp-sales-adding-to-wa-laws-92d17a",
+      "title": "New federal law further restricts hemp sales, adding to WA laws",
+      "dek": "New federal restrictions on hemp products took effect Friday, narrowing the legal definition of hemp and THC levels.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/federal-law-further-restricts-hemp-225520410.html",
+      "publishedAt": "2026-12-13T14:54:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://s.yimg.com/lo/mysterio/api/52527be2e8f5b75780caee788f2a1694b236bf767a6a8c20caf6ef10e8b06d21/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkiro_cox_articles_720%2Fde9899fc2f6a0c69aba7f8c11d57f82c.jpg",
+      "body": [
+        "New federal restrictions on hemp products took effect Friday, narrowing the legal definition of hemp and THC levels."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "hemp-thc-ban-takes-effect-dec-11-which-gummies-and-drinks-surviv-029921",
+      "title": "Hemp THC ban takes effect Dec. 11: which gummies and drinks survive the 0.4 mg cap",
+      "dek": "The federal crackdown on hemp-derived THC took effect Dec. 11, 2026. See which gummies and drinks are affected, what stays legal, and whether the rules could st ...",
+      "author": "Idaho Learning News",
+      "source": "Idaho Learning News",
+      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/hemp-thc-ban-takes-effect-dec-11-which-gummies-and-drinks-survive-the-0-4-mg-cap/ar-AA2jt6rC",
+      "publishedAt": "2026-12-13T08:50:46.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.2ToTsARQzF3F1zReq_XTvw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The federal crackdown on hemp-derived THC took effect Dec. 11, 2026. See which gummies and drinks are affected, what stays legal, and whether the rules could st ..."
+      ],
+      "quote": "",
+      "imageCredit": "Idaho Learning News"
+    },
     {
       "id": "kentucky-hemp-business-prepares-to-restart-thc-drink-production--8cf31e",
       "title": "Kentucky hemp business prepares to restart THC drink production after Gov. Beshear’s order",
@@ -723,7 +806,7 @@
       "dek": "Raman shared plans during her campaign that included cutting city cannabis taxes and cracking down on unlicensed shops.",
       "author": "LAist",
       "source": "LAist",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/cannabis-owners-in-la-look-to-mayor-elect-raman-for-help-to-keep-legal-shops-operating/ar-AA2jnR7V",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-owners-in-la-look-to-mayor-elect-raman-for-help-to-keep-legal-shops-operating/ar-AA2jnR7V",
       "publishedAt": "2026-12-11T15:49:58.000Z",
       "category": "Federal",
       "states": [],
@@ -1100,6 +1183,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "your-thc-drinks-and-gummies-may-now-be-illegal-could-you-be-arre-5df525",
+      "title": "Your THC drinks and gummies may now be illegal. Could you be arrested?",
+      "dek": "Bought THC gummies before the federal ban? Learn whether they're still legal to possess in Florida and what penalties could apply.",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/2026/12/11/thc-restrictions-legal-penalties/93188124007/",
+      "publishedAt": "2026-12-11T10:45:00.000Z",
+      "category": "Federal",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZaEEfZoPnkuG3vfn4ZMDSA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Bought THC gummies before the federal ban? Learn whether they're still legal to possess in Florida and what penalties could apply."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
+    {
       "id": "minnesota-thc-drinks-gummies-now-can-t-be-shipped-across-state-l-7fc111",
       "title": "Minnesota THC drinks, gummies now can't be shipped across state lines under federal ban",
       "dek": "Out-of-state shipments are off the table, credit cards can't be used and extra taxes could follow, leaving Minnesota hemp sellers to adjust quickly.",
@@ -1232,6 +1335,24 @@
       ],
       "quote": "",
       "imageCredit": "Newsweek"
+    },
+    {
+      "id": "a-new-federal-law-bans-hemp-thc-what-you-should-know-c4f207",
+      "title": "A New Federal Law Bans Hemp THC—What You Should Know",
+      "dek": "Effective today, December 11, the law requires THC products to meet stricter criteria to be considered hemp and closes a loophole that previously allowed for wider marketing of these products. Now, ...",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/health/cbd/federal-hemp-thc-ban-law-lmandp5/",
+      "publishedAt": "2026-12-11T08:24:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._OeAW0-9SUHNYa7P6mq__A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Effective today, December 11, the law requires THC products to meet stricter criteria to be considered hemp and closes a loophole that previously allowed for wider marketing of these products. Now, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "federal-hemp-thc-ban-takes-effect-texas-to-enforce-own-laws-74cdc3",
@@ -1538,122 +1659,6 @@
       ],
       "quote": "",
       "imageCredit": "Austin American-Statesman"
-    },
-    {
-      "id": "the-federal-hemp-ban-is-here-what-does-it-mean-for-florida-1e9f99",
-      "title": "The federal hemp ban is here. What does it mean for Florida?",
-      "dek": "Friday marks the first day of the federal hemp ban signed by President Donald Trump last year. The law prohibits the sale of hemp products that contain more than 0.4 milligrams of THC per container — ...",
-      "author": "Tampa Bay Times",
-      "source": "Tampa Bay Times",
-      "sourceUrl": "https://www.tampabay.com/news/florida-politics/2026/12/11/florida-hemp-ban-explained-thc-delta-8-marijuana-cannabis/",
-      "publishedAt": "2026-12-11T02:59:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.EtjZwdN9-E1IeZrU4NgrIw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Friday marks the first day of the federal hemp ban signed by President Donald Trump last year. The law prohibits the sale of hemp products that contain more than 0.4 milligrams of THC per container — ..."
-      ],
-      "quote": "",
-      "imageCredit": "Tampa Bay Times"
-    },
-    {
-      "id": "federal-hemp-thc-ban-could-disrupt-colorado-businesses-as-deadli-197084",
-      "title": "Federal hemp THC ban could disrupt Colorado businesses as deadline approaches",
-      "dek": "A federal crackdown on hemp-derived THC products could dramatically change what's available on store shelves across Colorado by the end of the week.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.cbsnews.com/colorado/news/federal-hemp-thc-ban-disrupt-colorado-businesses/",
-      "publishedAt": "2026-12-11T02:11:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "CO"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.R9yUSGk7DhlS-bpHpboyuA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal crackdown on hemp-derived THC products could dramatically change what's available on store shelves across Colorado by the end of the week."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "your-drinks-and-gummies-could-exceed-the-new-federal-thc-ban-lim-87424c",
-      "title": "Your drinks and gummies could exceed the new federal THC ban limit. How to check",
-      "dek": "The new 0.4-milligram threshold applies to entire packages, not individual servings, making product labels especially important.",
-      "author": "NJ.com",
-      "source": "NJ.com",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/your-drinks-and-gummies-could-exceed-the-new-federal-thc-ban-limit-how-to-check/ar-AA2jkEl8",
-      "publishedAt": "2026-12-11T02:01:01.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.0b43cb0048c039e35608b07017e9809f&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The new 0.4-milligram threshold applies to entire packages, not individual servings, making product labels especially important."
-      ],
-      "quote": "",
-      "imageCredit": "NJ.com"
-    },
-    {
-      "id": "it-s-un-american-austin-hemp-business-owner-heads-to-dc-to-fight-65ced7",
-      "title": "It's un-American: Austin hemp business owner heads to DC to fight federal THC ban",
-      "dek": "Green Cross ATX owner John Elmore joined hemp businesses and advocates in Washington as federal THC restrictions near.",
-      "author": "Austin American-Statesman",
-      "source": "Austin American-Statesman",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/it-s-un-american-austin-hemp-business-owner-heads-to-dc-to-fight-federal-thc-ban/ar-AA2jl3IA",
-      "publishedAt": "2026-12-11T02:00:12.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "WA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.w5VyDrfeaBLSsT_i04I1dg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Green Cross ATX owner John Elmore joined hemp businesses and advocates in Washington as federal THC restrictions near."
-      ],
-      "quote": "",
-      "imageCredit": "Austin American-Statesman"
-    },
-    {
-      "id": "a-federal-thc-ban-is-a-buzzkill-for-customers-and-businesses-53a41c",
-      "title": "A federal THC ban is a buzzkill for customers and businesses",
-      "dek": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
-      "author": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-      "publishedAt": "2026-12-11T02:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bO7s_TOrQ3EckX0YnBEbWg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles."
-      ],
-      "quote": "",
-      "imageCredit": "NPR"
-    },
-    {
-      "id": "what-does-federal-ban-on-hemp-derived-thc-products-mean-for-conn-a37324",
-      "title": "What does federal ban on hemp-derived THC products mean for Connecticut?",
-      "dek": "New federal restrictions on hemp-derived THC products take effect Dec. 11, raising questions about how the ban will affect Connecticut businesses and consumers.",
-      "author": "WTNH Hartford",
-      "source": "WTNH Hartford",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/what-does-federal-ban-on-hemp-derived-thc-products-mean-for-connecticut/ar-AA2jkwnp",
-      "publishedAt": "2026-12-11T01:28:07.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "CT"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.clX9w8GLNwxa5tzz57nnEg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal restrictions on hemp-derived THC products take effect Dec. 11, raising questions about how the ban will affect Connecticut businesses and consumers."
-      ],
-      "quote": "",
-      "imageCredit": "WTNH Hartford"
     },
     {
       "id": "fincen-banking-guidance",
