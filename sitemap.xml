@@ -2,83 +2,158 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/wire</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/laws</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/bills</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/calendar</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/science</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/compare</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/glossary</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/sources</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/support</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/members</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/advertise</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/about</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/privacy</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/terms</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-21b74a</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/with-federal-hemp-ban-in-effect-it-s-time-for-cannabis-reformers-36f1a4</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-new-91fc57</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/thc-ban-kills-the-buzz-for-cincinnati-breweries-and-bars-984d54</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/what-s-next-for-hemp-marijuana-in-nc-stein-s-cannabis-task-force-28b149</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/painful-decisions-are-ahead-for-some-ky-hemp-businesses-navigati-68d378</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/ny-cannabis-office-warns-hemp-businesses-about-new-federal-thc-b-136433</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/missouri-s-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring--adc153</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/trump-says-his-position-on-legalizing-drugs-is-very-in-the-middl-e8579e</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/nebraska-attorney-general-oks-medical-marijuana-rules-changes-in-c5b633</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-fcc9d2</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/new-bill-in-congress-would-expunge-marijuana-records-while-letti-ed274e</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/congressional-hemp-supporters-look-to-next-steps-after-amendment-a45011</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/hemp-industry-lawyers-see-roadmap-to-victory-in-judge-s-ruling-t-1dac0a</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/hemp-stores-close-in-metro-atlanta-after-federal-ban-on-most-hem-ae4e95</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/indiana-s-gop-governor-and-attorney-general-are-split-over-enfor-d17402</loc>
@@ -86,7 +161,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/louisiana-congressman-reintroduces-bill-to-clear-low-level-marij-038f91</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/great-lakes-brewing-to-destroy-110-000-in-inventory-after-federa-5bfaa8</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/feds-calls-out-medical-marijuana-business-suing-dea-over-out-of--7fbec2</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/a-psychiatrist-s-prescription-for-pennsylvania-legalize-cannabis-abdfc8</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
@@ -97,6 +187,16 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year--e724ce</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-ffdfea</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/what-the-new-hemp-ban-means-for-thc-infused-products-c8809f</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
@@ -116,17 +216,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/farm-bill-s-senate-test-1b52b7</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/absolutely-devastating-hemp-ban-pulls-rug-out-from-thc-beverage--7a0e71</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/texas-hemp-and-thc-advocates-lose-hope-of-easing-restrictions-on-ba52f6</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-e9d84c</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
@@ -141,7 +241,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/missouri-s-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring--adc153</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/wisconsin-libertarians-push-for-recreational-marijuana-legalizat-dff967</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
@@ -161,7 +261,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/what-does-the-announcement-that-texas-won-t-enforce-the-federal--f561ca</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/virginia-launches-screening-portal-for-marijuana-social-equity-b-e985c6</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-e9d84c</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
@@ -341,17 +451,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/federal-ban-on-most-hemp-thc-products-takes-effect-0da149</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/aroostook-county-businesses-see-highs-and-lows-of-new-federal-he-a46905</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/federal-hemp-law-change-prompts-cash-only-thc-sales-at-little-th-d9c893</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/federal-ban-on-most-hemp-thc-products-takes-effect-0da149</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
@@ -367,116 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/friday-marks-day-1-of-hemp-based-products-ban-e-cigarette-restri-76a977</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/nc-hemp-industry-looks-to-state-lawmakers-for-relief-as-federal--c87b38</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/what-the-federal-hemp-thc-ban-means-for-businesses-and-consumers-241044</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-sa-76b320</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/utica-firefighter-fired-months-before-retirement-over-medical-ma-1dd79e</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/state-vs-federal-law-what-does-a-thc-hemp-ban-mean-for-north-tex-8af538</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/hemp-gummies-are-now-banned-as-congress-ignores-trump-107008</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/wisconsin-senate-leader-pledges-state-level-action-to-help-hemp--cdd1d2</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/what-a-new-federal-hemp-ban-means-for-california-s-marijuana-mar-927c21</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/what-the-new-hemp-ban-means-for-thc-infused-products-c8809f</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/federal-thc-ban-takes-effect-what-happens-now-20f10c</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-der-908be5</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-an-e0c7da</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/thc-hemp-ban-goes-into-effect-products-that-are-now-banned-48e6d0</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/federal-thc-products-ban-begins-take-a-look-at-the-products-bann-d78e07</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/illinois-hemp-law-is-stricter-than-new-federal-ban-lawsuit-tryin-c1e854</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/new-federal-cannabis-banking-guidance-newsletter-december-11-202-e9829b</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/your-thc-drinks-and-gummies-may-now-be-illegal-could-you-be-arre-5df525</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/minnesota-thc-drinks-gummies-now-can-t-be-shipped-across-state-l-7fc111</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/newsom-calls-for-legalizing-cannabis-nationally-531307</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/what-to-know-about-the-new-federal-hemp-ban-impact-on-thc-produc-08d071</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/ban-on-certain-thc-drinks-begins-impacts-maine-businesses-e2fcce</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/banking-cannabis-doesn-t-always-warrant-a-sar-fincen-says-4dd2bd</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
@@ -532,257 +532,257 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/AL</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/AK</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/AZ</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/AR</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/CA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/CO</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/CT</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/DE</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/DC</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/FL</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/GA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/HI</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/ID</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/IL</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/IN</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/IA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/KS</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/KY</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/LA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/ME</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MD</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MI</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MN</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MS</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MO</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/MT</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NE</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NV</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NH</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NJ</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NM</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NY</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/NC</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/ND</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/OH</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/OK</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/OR</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/PA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/RI</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/SC</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/SD</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/TN</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/TX</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/UT</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/VT</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/VA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/WA</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/WV</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/WI</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/states/WY</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -827,272 +827,277 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/hemp-thc</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/banking</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/rescheduling</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/legalization</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/medical</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/expungement</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/regulation</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/topic/science</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/marijuana-moment</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wbiw</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/axios</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/yahoo</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wral</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/yahoo-finance</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/kens-5</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/hoodline</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-baltimore-sun</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/southeast-missourian</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/forbes</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wrtv-indianapolis</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/al-com</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/idaho-learning-news</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/klcc</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/nj-com-true-new-jersey-english-news</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wave-louisville</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/inland-valley-daily-bulletin</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-new-york-times</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/whas11</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-tribune-democrat</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wonderwall</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/ktla-tv-los-angeles</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wfrv-green-bay</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wqad</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/norml</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wpmt-harrisburg</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/washington-examiner</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-58</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-news</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/ksdk-tv-st-louis</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/usa-today</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/rocketcitynow-com</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/news-tribune</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wwsb-tampa</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/norml</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wgal</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/yahoo</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/bangor-daily-news</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wgmb-wvla-baton-rouge</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/kttc</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/cleveland-19-news</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/laist</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-philadelphia-inquirer</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/thestreet</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/northcentralpa-com</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/kcci-8-news</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-news</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wral-news</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/fox-5-washington-dc</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/syracuse-com</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/fort-worth-star-telegram</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wbiw</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/politico</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/los-angeles-magazine</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/kens-5</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/abc-news</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-baltimore-sun</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wcsh-tv-portland-me</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wtmj</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/forbes</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wrtv-indianapolis</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/al-com</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/houston-public-media</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/hoodline</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/idaho-learning-news</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/klcc</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/nj-com-true-new-jersey-english-news</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wave-louisville</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/inland-valley-daily-bulletin</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-new-york-times</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/whas11</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-tribune-democrat</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wonderwall</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/ktla-tv-los-angeles</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wfrv-green-bay</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wqad</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wpmt-harrisburg</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/washington-examiner</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-58</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/ksdk-tv-st-louis</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/rocketcitynow-com</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wwsb-tampa</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wgal</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/bangor-daily-news</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/kttc</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/laist</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/thestreet</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/kcci-8-news</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>

@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-14T16:48:29.315Z",
+  "generatedAt": "2026-12-15T13:09:12.545Z",
   "sources": [
     "Marijuana Moment",
-    "WBIW",
-    "Yahoo",
+    "Axios",
+    "WRAL",
     "Yahoo Finance",
+    "USA TODAY",
+    "News Tribune",
+    "NORML",
+    "Yahoo",
+    "WGMB/WVLA Baton Rouge",
+    "Cleveland 19 News",
+    "The Philadelphia Inquirer",
+    "NorthcentralPA.com",
+    "CBS News",
+    "WBIW",
+    "Politico",
     "KENS 5",
-    "Hoodline",
     "The Baltimore Sun",
-    "Southeast Missourian",
+    "WTMJ",
     "Forbes",
     "WRTV Indianapolis",
     "al.com",
+    "Houston Public Media",
+    "Hoodline",
     "Idaho Learning News",
     "KLCC",
     "NJ.com, True New Jersey (English) - News",
@@ -24,13 +36,10 @@
     "KTLA-TV Los Angeles",
     "WFRV Green Bay",
     "WQAD",
-    "NORML",
     "WPMT Harrisburg",
     "Washington Examiner",
     "CBS 58",
-    "CBS News",
     "KSDK-TV St. Louis",
-    "USA TODAY",
     "rocketcitynow.com",
     "WWSB Tampa",
     "WGAL",
@@ -38,17 +47,330 @@
     "KTTC",
     "LAist",
     "TheStreet",
-    "KCCI 8 News",
-    "WRAL News",
-    "FOX 5 Washington DC",
-    "Syracuse.com",
-    "Fort Worth Star-Telegram",
-    "Politico",
-    "Los Angeles Magazine",
-    "ABC News",
-    "WCSH-TV Portland, ME"
+    "KCCI 8 News"
   ],
   "articles": [
+    {
+      "id": "new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-21b74a",
+      "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
+      "dek": "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions. Gov. Kathy…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
+      "publishedAt": "2026-12-15T12:59:50.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2019/05/IMG_5773-scaled.webp",
+      "body": [
+        "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions.",
+        "Gov. Kathy Hochul (D) gave final approval to the Cannabis Supply Chain Integrity and Anti-Inversion Act, sponsored by Sen. Jeremy Cooney (D) and Assemblymember Landon Dais (D), on Monday.",
+        "“The success of New York’s regulated cannabis market depends on transparency, traceability, and lawful sourcing,” a justification memo attached to the legislation says. “While New York has established a comprehensive regulatory framework for cannabis, gaps remain that allow bad actors to exploit weaknesses in testing, tracking, and accountability.”",
+        "The bill’s legislative findings section says that inversion “threatens consumer health, undermines public confidence, deprives the state of tax revenue, and disadvantages compliant licensees.”",
+        "“It is the intent of the legislature to define cannabis inversion, prohibit such conduct, provide for meaningful penalties and license consequences, and establish accountability for responsible persons and laboratories,” it says.",
+        "Under the new law, cannabis inversion means “any act or omission involving illicit cannabis.” The measure also expands the definition of illicit cannabis to include “cannabis or cannabis products sourced from a person or entity not licensed or authorized to engage in such practices” under state law, as well as “cannabis and cannabis products imported into New York state.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "with-federal-hemp-ban-in-effect-it-s-time-for-cannabis-reformers-36f1a4",
+      "title": "With Federal Hemp Ban In Effect, It’s Time For Cannabis Reformers To Unite Behind A One-Plant Solution (Op-Ed)",
+      "dek": "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.” By Mason Tvert, Strategies 64 For much of the past year, cannabis industry leaders and advocates have been…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/with-federal-hemp-ban-in-effect-its-time-for-cannabis-reformers-to-unite-behind-a-one-plant-solution-op-ed/",
+      "publishedAt": "2026-12-15T12:49:44.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.84Cmzgk4cxD9VdSnsoCKPw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.”",
+        "For much of the past year, cannabis industry leaders and advocates have been engaged in an increasingly contentious debate over the federal ban on most hemp-derived consumable products that took effect last week. It has pitted businesses against businesses, trade associations against trade associations and even longtime allies in the fight to end cannabis prohibition against one another.",
+        "That last dynamic was on display here in Marijuana Moment in October, when two of my former colleagues at the Marijuana Policy Project (MPP) offered markedly different perspectives on the issue. One made the case for closing the federal hemp loophole and highlighted the importance of protecting the integrity of regulated cannabis markets. The other argued against the ban, emphasizing the need to expand legal access to cannabis rather than restrict it.",
+        "Having worked closely with both to advance cannabis policy reform for well over a decade, I know how much they have in common when it comes to their views on cannabis and how our society should treat it. And while their respective op-eds highlighted their differences, they also revealed a fundamental point of agreement: It makes little sense to have two entirely different sets of laws governing the same plant and, in many cases, virtually identical products.",
+        "As of December 11, the change in the federal definition of hemp has taken effect. Regardless of whether you supported or opposed it, we are now operating in a new federal cannabis policy landscape. The most productive discussion we can have at this point is not about whether we should have shut the door on hemp, but about how we can open the door to a sensible, comprehensive federal cannabis policy.",
+        "My colleagues and I have spent considerable time exploring what such a policy could look like. Following extensive research and interviews with stakeholders from across the marijuana and hemp sectors, as well as government officials and policy experts, we released a white paper titled The One-plant Solution . It outlines a pragmatic path toward a unified national cannabis policy and federal regulatory framework."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
+    {
+      "id": "lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-new-91fc57",
+      "title": "Lawmakers talk next steps for hemp & blame Big Alcohol for ban (Newsletter: December 15, 2026)",
+      "dek": "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-newsletter-december-15-2026/",
+      "publishedAt": "2026-12-15T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-30-scaled.webp",
+      "body": [
+        "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
+        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
+        "Congressional hemp supporters are looking to other legislative vehicles to reverse the federal hemp THC product ban after bipartisan amendments to must-pass funding legislation weren’t considered —and Sen. Tim Sheehy (R-MT) and Rep. Thomas Massie (R-KY) are blaming the alcohol industry for the prohibition."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "thc-ban-kills-the-buzz-for-cincinnati-breweries-and-bars-984d54",
+      "title": "THC ban kills the buzz for Cincinnati breweries and bars",
+      "dek": "THC drinks were becoming big business for some Cincinnati breweries before the federal government pulled the plug. Why it matters: The drinks gave breweries and bars another way to make money as more ...",
+      "author": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/thc-ban-kills-the-buzz-for-cincinnati-breweries-and-bars/ar-AA2jAiP3",
+      "publishedAt": "2026-12-15T03:20:31.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.BpYKJp99yH1sNA-rn_StZg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "THC drinks were becoming big business for some Cincinnati breweries before the federal government pulled the plug. Why it matters: The drinks gave breweries and bars another way to make money as more ..."
+      ],
+      "quote": "",
+      "imageCredit": "Axios"
+    },
+    {
+      "id": "what-s-next-for-hemp-marijuana-in-nc-stein-s-cannabis-task-force-28b149",
+      "title": "What's next for hemp, marijuana in NC? Stein's cannabis task force to approve final report",
+      "dek": "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ...",
+      "author": "WRAL",
+      "source": "WRAL",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/whats-next-for-hemp-marijuana-in-nc-steins-cannabis-task-force-to-approve-final-report/ar-AA2jAhC5",
+      "publishedAt": "2026-12-15T02:48:11.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.2ggkDIQ0kk5xdVHMDsh5gA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ..."
+      ],
+      "quote": "",
+      "imageCredit": "WRAL"
+    },
+    {
+      "id": "painful-decisions-are-ahead-for-some-ky-hemp-businesses-navigati-68d378",
+      "title": "‘Painful decisions’ are ahead for some KY hemp businesses navigating federal THC products ban",
+      "dek": "Jim Hidgon, the co-founder of Louisville-based hemp products company Cornbread Hemp, said he likely has “painful decisions” to make this week because of a federal ban on intoxicating hemp-derived ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/painful-decisions-ahead-ky-hemp-103236794.html",
+      "publishedAt": "2026-12-15T02:32:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.krdueC8wJv7t31YJ6UroaQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Jim Hidgon, the co-founder of Louisville-based hemp products company Cornbread Hemp, said he likely has “painful decisions” to make this week because of a federal ban on intoxicating hemp-derived ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "ny-cannabis-office-warns-hemp-businesses-about-new-federal-thc-b-136433",
+      "title": "NY cannabis office warns hemp businesses about new federal THC ban",
+      "dek": "New York cannabis regulators are warning hemp-related businesses that a new federal THC ban, which took effect Dec. 11, could affect their operations.",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/2026/12/15/hemp-producers-face-federal-trafficking-risk-if-products-exceed-new-thc-limits/93240194007/",
+      "publishedAt": "2026-12-15T02:14:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.84Cmzgk4cxD9VdSnsoCKPw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York cannabis regulators are warning hemp-related businesses that a new federal THC ban, which took effect Dec. 11, could affect their operations."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
+    {
+      "id": "missouri-s-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring--adc153",
+      "title": "Missouri’s ban on hemp THC drinks in effect. But push to bring them back is underway",
+      "dek": "Missouri consumers made one last push to buy intoxicating hemp beverages late last week before state and federal restrictions took effect Friday. Several Total Wine & More locations stayed open until ...",
+      "author": "News Tribune",
+      "source": "News Tribune",
+      "sourceUrl": "https://www.newstribune.com/news/2026/dec/15/missouris-ban-on-hemp-thc-drinks-in-effect-but/",
+      "publishedAt": "2026-12-15T02:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MO"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.pIdnwDtfZbriI7lulpzSyA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Missouri consumers made one last push to buy intoxicating hemp beverages late last week before state and federal restrictions took effect Friday. Several Total Wine & More locations stayed open until ..."
+      ],
+      "quote": "",
+      "imageCredit": "News Tribune"
+    },
+    {
+      "id": "trump-says-his-position-on-legalizing-drugs-is-very-in-the-middl-e8579e",
+      "title": "Trump Says His Position On Legalizing Drugs Is ‘Very In The Middle’",
+      "dek": "President Donald Trump says his position on legalizing drugs is “very in the middle,” drawing an analogy between drug policy and the debate over whether the U.S. should sell advanced computer chips to China—and seeming to…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/trump-says-his-position-on-legalizing-drugs-is-very-in-the-middle/",
+      "publishedAt": "2026-12-15T01:29:07.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2020/09/donald-trump-marijuana.webp",
+      "body": [
+        "President Donald Trump says his position on legalizing drugs is “very in the middle,” drawing an analogy between drug policy and the debate over whether the U.S. should sell advanced computer chips to China—and seeming to acknowledge that trying to keep drugs out of the country doesn’t work.",
+        "Trump made the comments on Monday while taking questions from reporters at an event in Doral, Florida, where he signed a trade deal with Vietnam’s leader, Tô Lâm, during the G20 summit being held in the Miami area.",
+        "Asked whether U.S. export controls are sufficient to keep advanced chips out of China’s hands, the president said “it’s very hard to control,” because chips sold to American companies end up in products that anyone can buy.",
+        "When a reporter said it sounded like he was coming down on the side of selling more chips to China, Trump said, “Well, I’m a free market person.”",
+        "“I’m a free market—you know, it’s like drugs. They say, ‘oh, let’s legalize all drugs.’ Some people say, ‘let’s not let any drugs be sold.’ And yet, until I came along, records—you know, we have drug trade way down,” Trump said. “But it’s drugs. So, you have people that say no drugs are going to be allowed into the country. Well, they get into the country. Same thing with a chip, I would imagine.”",
+        "“It’s not a bad analogy, the drug—you know, a lot of people say free up drugs, have no—you know, because it’ll be better,” Trump said. “I don’t—you know, where—my position, I guess, is very in the middle on that one.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "nebraska-attorney-general-oks-medical-marijuana-rules-changes-in-c5b633",
+      "title": "Nebraska Attorney General OKs Medical Marijuana Rules Changes, Including New Business Fees",
+      "dek": "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved. By Zach Wendling, Nebraska Examiner Nebraska Attorney General Mike Hilgers (R) on…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/",
+      "publishedAt": "2026-12-14T21:23:45.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NE"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved.",
+        "Nebraska Attorney General Mike Hilgers (R) on Monday signed off on an amended set of regulations from the state Medical Cannabis Commission . The rules now go to the governor.",
+        "The attorney general reviews proposed agency regulations for constitutional muster under state law. Should Gov. Jim Pillen (R) approve, the amendments will take effect five days after. Pillen signed off on the current regulations July 1 , just one day after Hilgers signed off on legality.",
+        "The amendments make a handful of small tweaks to the regulations and add a fee structure for licensees, including a $5,000 application fee, annual license and renewal fees based on type (between $10,000 and $28,500), a $1,500 relocation fee and a $13,000 fee for participation in the state’s seed-to-sale inventory tracking system. Dispensaries would also need to pay a $250 fee to license a new product, plus a $100 renewal fee.",
+        "The latest changes would also merge transporter licenses with product manufacturers, so transportation would be an optional certification rather than a separate license.",
+        "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the regulations are approved."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-fcc9d2",
+      "title": "Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies",
+      "dek": "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative…",
+      "author": "NORML",
+      "source": "NORML",
+      "sourceUrl": "https://norml.org/blog/2026/12/14/analysis-scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-database-approaching-60000-studies/",
+      "publishedAt": "2026-12-14T20:55:10.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2022/08/cannabis-research-science.jpg?fit=730%2C411&ssl=1",
+      "body": [
+        "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative of all that we do know.\"",
+        "The post Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies appeared first on NORML ."
+      ],
+      "quote": "",
+      "imageCredit": "NORML"
+    },
+    {
+      "id": "new-bill-in-congress-would-expunge-marijuana-records-while-letti-ed274e",
+      "title": "New Bill In Congress Would Expunge Marijuana Records While Letting Courts Recommend Pardons",
+      "dek": "A newly filed bill in Congress would create a process for expunging federal misdemeanor marijuana records while allowing courts to recommend presidential pardons for eligible cases. Rep. Troy Carter (D-LA) introduced the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-bill-in-congress-would-expunge-marijuana-records-while-letting-courts-recommend-pardons/",
+      "publishedAt": "2026-12-14T19:02:29.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A newly filed bill in Congress would create a process for expunging federal misdemeanor marijuana records while allowing courts to recommend presidential pardons for eligible cases.",
+        "Rep. Troy Carter (D-LA) introduced the Marijuana Misdemeanor Expungement Act on Monday. It would require the chief justice of the U.S. Supreme Court to implement rules to facilitate the “review, expungement, sealing, sequester, and redaction” of criminal records for low-level federal cannabis crimes.",
+        "“Marijuana prohibition has failed our communities. It has disproportionately harmed people of color—fueling mass incarceration, tearing families apart, stripping away economic opportunities, and burdening people with lifelong criminal records,” Carter said in a press release.",
+        "“A minor charge for a now legal drug used by millions shouldn’t ruin someone’s life.”",
+        "“The Marijuana Misdemeanor Expungement Act would deliver justice for countless Americans whose lives have been disrupted and deprived because of a misdemeanor marijuana offense,” the congressman said.",
+        "Too many people re-enter society without hope of finding work or housing. They are denied basic rights because of low-level drug charges. It’s time to put an end to this."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "congressional-hemp-supporters-look-to-next-steps-after-amendment-a45011",
+      "title": "Congressional Hemp Supporters Look To Next Steps After Amendments Stall, With Lawmakers Blaming ‘Big Alcohol’ For THC Ban",
+      "dek": "Congressional supporters of hemp are looking ahead to other legislative vehicles to reverse the newly enacted federal ban on THC products derived from the crop after bipartisan amendments filed to must-pass funding legislation…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/congressional-hemp-supporters-look-to-next-steps-after-amendments-stall-with-lawmakers-blaming-big-alcohol-for-thc-ban/",
+      "publishedAt": "2026-12-14T18:36:45.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2023/08/capitol-congress-cannabis.webp",
+      "body": [
+        "Congressional supporters of hemp are looking ahead to other legislative vehicles to reverse the newly enacted federal ban on THC products derived from the crop after bipartisan amendments filed to must-pass funding legislation were left out—and Republican lawmakers in both chambers are calling out the alcohol industry for pushing the prohibition of a competitor.",
+        "Sen. Tim Sheehy (R-MT), who joined Sens. Amy Klobuchar (D-MN) and Tammy Baldwin (D-WI) last week in filing one of the failed amendments, said in a video posted to social media on Monday that “we’re not done fighting for this” and that “there’s more to come here in the 120th Congress when we try to fix this problem.”",
+        "“We made it illegal because a series of obscure legislative maneuvers over multiple years, pushed primarily by the alcohol industry and big weed industry, who wanted to eliminate a competitor,” he said. “They wanted a competitor off the shelves.”",
+        "“The hemp ban is a Christmas gift to Big Alcohol lobbyists and other special interests. It represents Washington at its worst,” the senator wrote in a caption accompanying the video. “The fight’s not over. We’ll be back in the 120th Congress.”",
+        "The hemp ban is a Christmas gift to Big Alcohol lobbyists and other special interests. It represents Washington at its worst.",
+        "The fight’s not over. We’ll be back in the 120th Congress. pic.twitter.com/w2Qhg0cYjP"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "hemp-industry-lawyers-see-roadmap-to-victory-in-judge-s-ruling-t-1dac0a",
+      "title": "Hemp Industry Lawyers See ‘Roadmap To Victory’ In Judge’s Ruling That Rejected Their Bid To Block Federal THC Ban",
+      "dek": "Lawyers for hemp businesses suing to block the newly enacted federal THC product ban say a judge’s ruling that rejected their emergency request last week actually gives them “a clear roadmap to victory”—pointing to a passage…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/hemp-industry-lawyers-see-roadmap-to-victory-in-judges-ruling-that-rejected-their-bid-to-block-federal-thc-ban/",
+      "publishedAt": "2026-12-14T17:22:47.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2019/01/marijuana-legislation-bill-leaf-gavel.webp",
+      "body": [
+        "Lawyers for hemp businesses suing to block the newly enacted federal THC product ban say a judge’s ruling that rejected their emergency request last week actually gives them “a clear roadmap to victory”—pointing to a passage where the court said the government can’t enforce part of the law until the Food and Drug Administration (FDA) completes an overdue task.",
+        "David K. Sergi of Sergi & Associates, P.C., who represents lead plaintiff Smoke Scene Express and other industry stakeholders in the case, said in a press release on Monday that the legal team will now ask the court to spell out which parts of the hemp ban can’t be enforced and to freeze federal enforcement of those provisions.",
+        "“Far from a defeat, Judge Hendrix’s ruling provides our legal team with a clear roadmap to victory in the Preliminary Injunction phase,” Sergi said. “The Court has formally recognized that the federal government cannot enforce key provisions of [the ban] without FDA compliance.”",
+        "“Attempting to criminalize law-abiding hemp manufacturers, distributors, and retailers under an incomplete statutory framework violates fundamental due process,” he said. “We intend to hold the federal government strictly to the Court’s own finding.”",
+        "U.S. District Judge James Wesley Hendrix of the Northern District of Texas, Lubbock Division, rejected the hemp industry’s last-minute bid to block the federal THC product ban on Thursday, writing that “Congress—not this Court—is likely the appropriate forum for the plaintiffs’ grievances, and Congress continues to debate this issue even today.”",
+        "But the lawyers’ release highlights a line from the judge’s 17-page order that said “the federal government cannot enforce this part of Section 781 until the FDA performs its duty,” referring to the section of a large-scale spending bill that Congress included the ban in."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "hemp-stores-close-in-metro-atlanta-after-federal-ban-on-most-hem-ae4e95",
+      "title": "Hemp stores close in metro Atlanta after federal ban on most hemp-derived THC products",
+      "dek": "Hemp retailers across Georgia are closing up. A federal ban, enacted last week, makes most of the products they sell illegal.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/us/articles/hemp-stores-close-metro-atlanta-235753874.html",
+      "publishedAt": "2026-12-14T15:57:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "GA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.skYXibhPG5zffijDvDvr1A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Hemp retailers across Georgia are closing up. A federal ban, enacted last week, makes most of the products they sell illegal."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
     {
       "id": "indiana-s-gop-governor-and-attorney-general-are-split-over-enfor-d17402",
       "title": "Indiana’s GOP Governor And Attorney General Are Split Over Enforcing New Federal Hemp THC Ban",
@@ -75,6 +397,44 @@
       "imageCredit": "CBS News"
     },
     {
+      "id": "louisiana-congressman-reintroduces-bill-to-clear-low-level-marij-038f91",
+      "title": "Louisiana congressman reintroduces bill to clear low-level marijuana offenses",
+      "dek": "Louisiana Congressman Troy Carter reintroduced the Marijuana Misdemeanor Expungement Act to clear certain low-level federal marijuana offenses from criminal records.",
+      "author": "WGMB/WVLA Baton Rouge",
+      "source": "WGMB/WVLA Baton Rouge",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/louisiana-congressman-reintroduces-bill-to-clear-low-level-marijuana-offenses/ar-AA2jyQxo",
+      "publishedAt": "2026-12-14T15:44:38.000Z",
+      "category": "Federal",
+      "states": [
+        "LA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.rTlvKdegtPvIdCxYUSiP2Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Louisiana Congressman Troy Carter reintroduced the Marijuana Misdemeanor Expungement Act to clear certain low-level federal marijuana offenses from criminal records."
+      ],
+      "quote": "",
+      "imageCredit": "WGMB/WVLA Baton Rouge"
+    },
+    {
+      "id": "great-lakes-brewing-to-destroy-110-000-in-inventory-after-federa-5bfaa8",
+      "title": "Great Lakes Brewing to destroy $110,000 in inventory after federal THC drink ban, CEO says",
+      "dek": "Great Lakes Brewing Company will have to destroy $110,000 worth of inventory following a federal ban on hemp-derived THC drinks, CEO Chris Brown said.",
+      "author": "Cleveland 19 News",
+      "source": "Cleveland 19 News",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/great-lakes-brewing-to-destroy-110-000-in-inventory-after-federal-thc-drink-ban-ceo-says/ar-AA2jy1U6",
+      "publishedAt": "2026-12-14T15:25:58.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.wCOPWRcGinY_fiTRCd5ajg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Great Lakes Brewing Company will have to destroy $110,000 worth of inventory following a federal ban on hemp-derived THC drinks, CEO Chris Brown said."
+      ],
+      "quote": "",
+      "imageCredit": "Cleveland 19 News"
+    },
+    {
       "id": "feds-calls-out-medical-marijuana-business-suing-dea-over-out-of--7fbec2",
       "title": "Feds Calls Out Medical Marijuana Business Suing DEA Over Out-Of-State Patient Ban For Having ‘Buyers’ Remorse’",
       "dek": "The Justice Department is urging a federal appeals court to reject an Arkansas medical marijuana company’s request to pause a Drug Enforcement Administration (DEA) restriction at the center of a lawsuit over the business’s right…",
@@ -98,6 +458,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "a-psychiatrist-s-prescription-for-pennsylvania-legalize-cannabis-abdfc8",
+      "title": "A psychiatrist’s prescription for Pennsylvania: Legalize cannabis in 2027",
+      "dek": "Right now, Pennsylvania’s policy of prohibition is a public health failure that defies both logic and the clear will of the people. Polls this year have found that between 56% and 69% of Pennsylvania ...",
+      "author": "The Philadelphia Inquirer",
+      "source": "The Philadelphia Inquirer",
+      "sourceUrl": "https://www.inquirer.com/opinion/commentary/cannabis-legalization-taxes-revenue-prohibition-20261214.html",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Vk5wo74SZJUs8wonliIiDA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Right now, Pennsylvania’s policy of prohibition is a public health failure that defies both logic and the clear will of the people. Polls this year have found that between 56% and 69% of Pennsylvania ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Philadelphia Inquirer"
     },
     {
       "id": "personal-intervention-from-trump-can-help-save-full-spectrum-cbd-a027a8",
@@ -144,6 +524,44 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-ffdfea",
+      "title": "State Sen. Laughlin announces proposal to legalize, regulate adult-use cannabis in Pa.",
+      "dek": "With the rationale that Pa. is surrounded by states with legalized cannabis and the Commonwealth is missing out on job opportunities and tax revenue, Sen. Dan Laughlin is pushing for legalization and ...",
+      "author": "NorthcentralPA.com",
+      "source": "NorthcentralPA.com",
+      "sourceUrl": "https://www.northcentralpa.com/news/state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-use-cannabis-in-pa/article_4c524d97-aa9d-429b-a2ec-0af416775502.html",
+      "publishedAt": "2026-12-14T13:00:00.000Z",
+      "category": "Business",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.fs_6oxggy3E5vRed0NGlJA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "With the rationale that Pa. is surrounded by states with legalized cannabis and the Commonwealth is missing out on job opportunities and tax revenue, Sen. Dan Laughlin is pushing for legalization and ..."
+      ],
+      "quote": "",
+      "imageCredit": "NorthcentralPA.com"
+    },
+    {
+      "id": "what-the-new-hemp-ban-means-for-thc-infused-products-c8809f",
+      "title": "What the new hemp ban means for THC-infused products",
+      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+      "author": "CBS News",
+      "source": "CBS News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/what-the-new-hemp-ban-means-for-thc-infused-products/ar-AA2jn4xf",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
+      ],
+      "quote": "",
+      "imageCredit": "CBS News"
     },
     {
       "id": "lawmakers-eye-hemp-action-following-federal-ban-s-enactment-news-3bf95c",
@@ -207,6 +625,24 @@
       "imageCredit": "Yahoo"
     },
     {
+      "id": "farm-bill-s-senate-test-1b52b7",
+      "title": "Farm bill’s Senate test",
+      "dek": "Senate Majority Leader John Thune has pledged to carve out time for the long-overdue package as legislative days run out in the current Congress.",
+      "author": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/newsletters/weekly-agriculture/2026/12/14/farm-bills-senate-test-01209110",
+      "publishedAt": "2026-12-14T07:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.jQ4jtLz_Wz4hZUKLINp2-A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Senate Majority Leader John Thune has pledged to carve out time for the long-overdue package as legislative days run out in the current Congress."
+      ],
+      "quote": "",
+      "imageCredit": "Politico"
+    },
+    {
       "id": "absolutely-devastating-hemp-ban-pulls-rug-out-from-thc-beverage--7a0e71",
       "title": "‘Absolutely devastating’: Hemp ban pulls rug out from THC beverage industry",
       "dek": "Companies are rethinking their business models and launching alternative products, but remain hopeful the prohibition is only temporary.",
@@ -243,26 +679,6 @@
       ],
       "quote": "",
       "imageCredit": "KENS 5"
-    },
-    {
-      "id": "new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-e9d84c",
-      "title": "New Federal Hemp THC Cap Hits Cincinnati Brewery Already Reeling From Ohio Ban",
-      "dek": "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ...",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-from-ohio-ban/",
-      "publishedAt": "2026-12-14T05:50:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "OH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3V6vchzxXNcy6JmckjQJcQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ..."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
     },
     {
       "id": "gavin-newsom-vows-to-legalize-marijuana-nationally-685ea2",
@@ -305,24 +721,24 @@
       "imageCredit": "The Baltimore Sun"
     },
     {
-      "id": "missouri-s-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring--adc153",
-      "title": "Missouri’s ban on hemp THC drinks in effect, but a push to bring them back is underway",
-      "dek": "Missouri’s ban on intoxicating hemp THC beverages has taken effect, while a proposed state licensing system could open a path for their return.",
-      "author": "Southeast Missourian",
-      "source": "Southeast Missourian",
-      "sourceUrl": "https://www.semissourian.com/news/missouris-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring-them-back-is-underway-d64042b7",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "category": "Hemp & THC",
+      "id": "wisconsin-libertarians-push-for-recreational-marijuana-legalizat-dff967",
+      "title": "Wisconsin Libertarians push for recreational marijuana legalization ahead of Democratic takeover",
+      "dek": "As Democrats prepare to take control of state government in January, the Libertarian Party of Wisconsin (LPWI) is outlining what it wants ...",
+      "author": "WTMJ",
+      "source": "WTMJ",
+      "sourceUrl": "https://wtmj.com/news/2026/12/14/wisconsin-libertarians-push-for-recreational-marijuana-legalization-ahead-of-democratic-takeover/",
+      "publishedAt": "2026-12-14T05:10:00.000Z",
+      "category": "Federal",
       "states": [
-        "MO"
+        "WI"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.1zTrLooDDTay7SUxRt3cww&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.DM4yK42AMAw4upL7akFmxA&pid=News&w=900&h=520&c=7",
       "body": [
-        "Missouri’s ban on intoxicating hemp THC beverages has taken effect, while a proposed state licensing system could open a path for their return."
+        "As Democrats prepare to take control of state government in January, the Libertarian Party of Wisconsin (LPWI) is outlining what it wants ..."
       ],
       "quote": "",
-      "imageCredit": "Southeast Missourian"
+      "imageCredit": "WTMJ"
     },
     {
       "id": "the-federal-hemp-ban-is-here-what-changes-for-workplace-drug-tes-4dd169",
@@ -384,6 +800,26 @@
       "imageCredit": "al.com"
     },
     {
+      "id": "what-does-the-announcement-that-texas-won-t-enforce-the-federal--f561ca",
+      "title": "What does the announcement that Texas won’t enforce the federal hemp ban mean for THC businesses?",
+      "dek": "Hemp, a product of the same cannabis plant from which marijuana comes, was legalized federally with the passage of the 2018 Farm Bill.",
+      "author": "Houston Public Media",
+      "source": "Houston Public Media",
+      "sourceUrl": "https://www.houstonpublicmedia.org/articles/news/politics/2026/12/14/569036/what-does-the-announcement-that-texas-wont-enforce-the-federal-hemp-ban-mean-for-thc-businesses/",
+      "publishedAt": "2026-12-14T00:18:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.2cqDPjMij2XUn9URI8ParA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Hemp, a product of the same cannabis plant from which marijuana comes, was legalized federally with the passage of the 2018 Farm Bill."
+      ],
+      "quote": "",
+      "imageCredit": "Houston Public Media"
+    },
+    {
       "id": "virginia-launches-screening-portal-for-marijuana-social-equity-b-e985c6",
       "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
       "dek": "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.” By Markus Schmidt, Virginia Mercury Charlene Morring and her husband Brent have lined up a…",
@@ -407,6 +843,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-e9d84c",
+      "title": "New Federal Hemp THC Cap Hits Cincinnati Brewery Already Reeling From Ohio Ban",
+      "dek": "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ...",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-from-ohio-ban/",
+      "publishedAt": "2026-12-13T16:04:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3V6vchzxXNcy6JmckjQJcQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ..."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
     },
     {
       "id": "newsom-pledges-to-legalize-marijuana-nationally-if-elected-presi-dcde79",
@@ -1083,12 +1539,12 @@
         "AL"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Changes that will significantly impact the hemp industry across the country, including small businesses in North Alabama, have started."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "federal-hemp-ban-removes-thc-drinks-from-suncoast-shelves-dd67db",
@@ -1129,6 +1585,24 @@
       "imageCredit": "WGAL"
     },
     {
+      "id": "federal-ban-on-most-hemp-thc-products-takes-effect-0da149",
+      "title": "Federal Ban On Most Hemp THC Products Takes Effect",
+      "dek": "A federal ban on most hemp-derived THC products took effect Friday, affecting popular cannabis drinks and gummies as well as some non-intoxicating CBD products.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/11/federal-ban-on-most-hemp-thc-products-takes-effect/",
+      "publishedAt": "2026-12-11T15:59:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.AlWS89a3yOLfCtiPdanXqg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most hemp-derived THC products took effect Friday, affecting popular cannabis drinks and gummies as well as some non-intoxicating CBD products."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
       "id": "aroostook-county-businesses-see-highs-and-lows-of-new-federal-he-a46905",
       "title": "Aroostook County businesses see highs and lows of new federal hemp law",
       "dek": "A new federal hemp ban is taking products off the shelves of some Maine stores and could boost business at others. The ban, which Friday, redefines legal hemp as ...",
@@ -1165,24 +1639,6 @@
       ],
       "quote": "",
       "imageCredit": "KTTC"
-    },
-    {
-      "id": "federal-ban-on-most-hemp-thc-products-takes-effect-0da149",
-      "title": "Federal Ban On Most Hemp THC Products Takes Effect",
-      "dek": "A federal ban on most hemp-derived THC products took effect Friday, affecting popular cannabis drinks and gummies as well as some non-intoxicating CBD products.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/federal-ban-most-hemp-thc-000049641.html",
-      "publishedAt": "2026-12-11T15:59:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LdGaHLootZdFH8LNdcl-Gg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most hemp-derived THC products took effect Friday, affecting popular cannabis drinks and gummies as well as some non-intoxicating CBD products."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
     },
     {
       "id": "cannabis-owners-in-la-look-to-mayor-elect-raman-for-help-to-keep-3953c5",
@@ -1239,446 +1695,6 @@
       ],
       "quote": "",
       "imageCredit": "KCCI 8 News"
-    },
-    {
-      "id": "nc-hemp-industry-looks-to-state-lawmakers-for-relief-as-federal--c87b38",
-      "title": "NC hemp industry looks to state lawmakers for relief as federal THC restrictions take effect",
-      "dek": "A new federal ban on THC gummies, seltzers and other products took effect Friday, threatening a billion-dollar industry in North Carolina. Now, stakeholders are looking to the state for guidance in ...",
-      "author": "WRAL News",
-      "source": "WRAL News",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/nc-hemp-industry-looks-to-state-lawmakers-for-relief-as-federal-thc-restrictions-take-effect/ar-AA2jnzfT",
-      "publishedAt": "2026-12-11T14:43:04.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Vh-Gg5je5zEE-8i7Ai84Hg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new federal ban on THC gummies, seltzers and other products took effect Friday, threatening a billion-dollar industry in North Carolina. Now, stakeholders are looking to the state for guidance in ..."
-      ],
-      "quote": "",
-      "imageCredit": "WRAL News"
-    },
-    {
-      "id": "what-the-federal-hemp-thc-ban-means-for-businesses-and-consumers-241044",
-      "title": "What the federal Hemp THC ban means for businesses and consumers in DC, Maryland and Virginia",
-      "dek": "New federal restrictions took effect, reshaping the market for hemp-derived THC products across D.C., Maryland and Virginia, and threatening revenue for local businesses.",
-      "author": "FOX 5 Washington DC",
-      "source": "FOX 5 Washington DC",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/what-the-federal-hemp-thc-ban-means-for-businesses-and-consumers-in-dc-maryland-and-virginia/ar-AA2jnrZK",
-      "publishedAt": "2026-12-11T14:27:22.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MD",
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.4cW84X_8dp7qZgX1dCiZfA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal restrictions took effect, reshaping the market for hemp-derived THC products across D.C., Maryland and Virginia, and threatening revenue for local businesses."
-      ],
-      "quote": "",
-      "imageCredit": "FOX 5 Washington DC"
-    },
-    {
-      "id": "congress-will-circle-back-immediately-on-hemp-ban-gop-senator-sa-76b320",
-      "title": "Congress Will ‘Circle Back Immediately’ On Hemp Ban, GOP Senator Says, As Another Lawmaker Pushes Trump For Executive Order",
-      "dek": "A Republican senator who has been pushing to keep hemp THC products legal says supporters will “circle back immediately” on the issue in the next Congress after a federal ban on cannabinoid products derived from the plant took…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/congress-will-circle-back-immediately-on-hemp-ban-gop-senator-says-as-another-lawmaker-pushes-trump-for-executive-order/",
-      "publishedAt": "2026-12-11T14:17:28.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Y8gFryk-OSw8DbmKbOl-Aw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Republican senator who has been pushing to keep hemp THC products legal says supporters will “circle back immediately” on the issue in the next Congress after a federal ban on cannabinoid products derived from the plant took effect on Friday—while a top House Republican is calling on President Donald Trump to delay the prohibition by executive order in the meantime.",
-        "Sen. Tim Sheehy (R-MT), who has been leading efforts to enact regulations for hemp as an alternative to prohibition, made the comments on Thursday while speaking with hemp supporters who have been protesting outside the U.S. Capitol.",
-        "“We’re in a good spot. I mean, we’re in a bad spot with this, but we’ve educated a lot of people,” Sheehy said.",
-        "“The good news is we’ve got enough attention on it now, even if it goes dark like two or three days, we’re going to circle back immediately with the next Congress,” he said.",
-        "Update from @SenSheehyPress on the#hempban pic.twitter.com/DUhlIYe0Nq",
-        "— americansforhemp (@americans4hemp_) December 10, 2026"
-      ],
-      "quote": "",
-      "imageCredit": "Politico"
-    },
-    {
-      "id": "utica-firefighter-fired-months-before-retirement-over-medical-ma-1dd79e",
-      "title": "Utica firefighter fired months before retirement over medical marijuana use, union says",
-      "dek": "The mayor said the termination was required by the contract with firefighters' union.",
-      "author": "Syracuse.com",
-      "source": "Syracuse.com",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/utica-firefighter-fired-months-before-retirement-over-medical-marijuana-use-union-says/ar-AA2jn4o9",
-      "publishedAt": "2026-12-11T14:03:30.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.z4lKIEIcUJUMrrWWtfrjsg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The mayor said the termination was required by the contract with firefighters' union."
-      ],
-      "quote": "",
-      "imageCredit": "Syracuse.com"
-    },
-    {
-      "id": "state-vs-federal-law-what-does-a-thc-hemp-ban-mean-for-north-tex-8af538",
-      "title": "State vs. federal law: What does a THC hemp ban mean for North Texas?",
-      "dek": "Will North Texans still be able to get their favorite THC products? Here's what to know.",
-      "author": "Fort Worth Star-Telegram",
-      "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/state-vs-federal-law-what-does-a-thc-hemp-ban-mean-for-north-texas/ar-AA2jnAN7",
-      "publishedAt": "2026-12-11T13:59:12.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.loaybjXtNWoDAkfFaZNRFA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Will North Texans still be able to get their favorite THC products? Here's what to know."
-      ],
-      "quote": "",
-      "imageCredit": "Fort Worth Star-Telegram"
-    },
-    {
-      "id": "hemp-gummies-are-now-banned-as-congress-ignores-trump-107008",
-      "title": "Hemp gummies are now banned, as Congress ignores Trump",
-      "dek": "A ban on intoxicating gummies and drinks with effects like marijuana’s took effect Friday. The president favored regulation.",
-      "author": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-gummies-are-now-banned-as-congress-ignores-trump/ar-AA2jnJ9y",
-      "publishedAt": "2026-12-11T13:53:50.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Y8gFryk-OSw8DbmKbOl-Aw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A ban on intoxicating gummies and drinks with effects like marijuana’s took effect Friday. The president favored regulation."
-      ],
-      "quote": "",
-      "imageCredit": "Politico"
-    },
-    {
-      "id": "wisconsin-senate-leader-pledges-state-level-action-to-help-hemp--cdd1d2",
-      "title": "Wisconsin Senate Leader Pledges State-Level Action To Help Hemp Businesses Hurt By Federal Ban",
-      "dek": "The incoming leader of Wisconsin’s Senate says Democrats who will be taking control of the legislature in 2027 are planning to enact state-level reforms to help hemp industry stakeholders in light of a federal ban on THC products…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/wisconsin-senate-leader-pledges-state-level-action-to-help-hemp-businesses-hurt-by-federal-ban/",
-      "publishedAt": "2026-12-11T13:28:09.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bO7s_TOrQ3EckX0YnBEbWg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The incoming leader of Wisconsin’s Senate says Democrats who will be taking control of the legislature in 2027 are planning to enact state-level reforms to help hemp industry stakeholders in light of a federal ban on THC products derived from the crop that took effect on Friday.",
-        "The federal recriminalization law “will put the future of many Wisconsin farmers and small business owners in jeopardy,” Sen. Dianne Hesselbein (D), who will serve as Senate majority leader in the new session, said in a video posted to social media this week. “We are talking $700 million and nearly 3,500 jobs across our state. Those are jobs that put food on tables, roof over heads and give people the chance to get ahead.”",
-        "The top Democratic lawmaker said she has “heard from people across the state who are deeply concerned about what these federal restrictions could mean for their businesses, their employees and their livelihoods.”",
-        "“I want you to know that my colleagues and I share your concerns,” she said. “Since securing the majority, we have been discussing legislative solutions at the state level to protect small businesses, including the livelihoods of thousands of Wisconsinites who depend on them.”",
-        "Hesselbein said Democrats, who will also control the state Assembly next year, are “committed to establishing a reliable, stable regulatory environment for cannabis and hemp that promotes public safety and encourages small business development.”",
-        "“We have heard you, and we will be prepared to act this session,” she said."
-      ],
-      "quote": "",
-      "imageCredit": "NPR"
-    },
-    {
-      "id": "what-a-new-federal-hemp-ban-means-for-california-s-marijuana-mar-927c21",
-      "title": "What a New Federal Hemp Ban Means for California’s Marijuana Market",
-      "dek": "New federal hemp restrictions tighten THC limits, potentially reshaping California’s multibillion-dollar cannabis industry.",
-      "author": "Los Angeles Magazine",
-      "source": "Los Angeles Magazine",
-      "sourceUrl": "https://lamag.com/cannabis/what-a-new-federal-hemp-ban-means-for-californias-marijuana-market/",
-      "publishedAt": "2026-12-11T13:21:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "CA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.pLOxQcCvzbQShRsZ89XMPQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal hemp restrictions tighten THC limits, potentially reshaping California’s multibillion-dollar cannabis industry."
-      ],
-      "quote": "",
-      "imageCredit": "Los Angeles Magazine"
-    },
-    {
-      "id": "what-the-new-hemp-ban-means-for-thc-infused-products-c8809f",
-      "title": "What the new hemp ban means for THC-infused products",
-      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/what-the-new-hemp-ban-means-for-thc-infused-products/ar-AA2jn4xf",
-      "publishedAt": "2026-12-11T13:02:33.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "federal-thc-ban-takes-effect-what-happens-now-20f10c",
-      "title": "Federal THC ban takes effect. What happens now?",
-      "dek": "A sweeping federal THC ban could pull thousands of gummies and drinks from shelves. Here's what consumers can still legally buy.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.msn.com/en-us/news/money/federal-thc-ban-takes-effect-what-happens-now/ar-AA2jn4ug",
-      "publishedAt": "2026-12-11T12:59:41.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.6d1d2ccf37ad0d2c5b100229f6c7dd3c&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A sweeping federal THC ban could pull thousands of gummies and drinks from shelves. Here's what consumers can still legally buy."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "congress-fails-to-take-action-ahead-of-deadline-banning-hemp-der-908be5",
-      "title": "Congress Fails To Take Action Ahead of Deadline Banning Hemp-Derived Cannabinoid Products",
-      "dek": "\"Outlawing these products isn't going to eliminate market demand for them, nor is it going to make the market for hemp-derived consumable products any safer. Only regulation and education will achieve these goals.\" The post…",
-      "author": "NORML",
-      "source": "NORML",
-      "sourceUrl": "https://norml.org/blog/2026/12/11/congress-fails-to-take-action-ahead-of-deadline-banning-hemp-derived-cannabinoid-products/",
-      "publishedAt": "2026-12-11T12:55:03.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2025/03/hemp-derived-edible.png?fit=730%2C411&ssl=1",
-      "body": [
-        "\"Outlawing these products isn't going to eliminate market demand for them, nor is it going to make the market for hemp-derived consumable products any safer. Only regulation and education will achieve these goals.\"",
-        "The post Congress Fails To Take Action Ahead of Deadline Banning Hemp-Derived Cannabinoid Products appeared first on NORML ."
-      ],
-      "quote": "",
-      "imageCredit": "NORML"
-    },
-    {
-      "id": "federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-an-e0c7da",
-      "title": "Federal Hemp THC Ban Takes Effect After Congress Fails To Act And Judge Rejects Industry’s Last-Minute Bid To Block It",
-      "dek": "The federal recriminalization of hemp THC products took effect on Friday, after Congress declined to act to avert the ban and a federal judge rejected an emergency request from industry stakeholders that sued this week to stop…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/",
-      "publishedAt": "2026-12-11T12:45:59.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.8HaP0o6Zsz5O80nOeG9VCQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The federal recriminalization of hemp THC products took effect on Friday, after Congress declined to act to avert the ban and a federal judge rejected an emergency request from industry stakeholders that sued this week to stop the government from enforcing it.",
-        "U.S. District Judge James Wesley Hendrix of the Northern District of Texas, Lubbock Division, on Thursday denied a motion for a temporary restraining order (TRO) in the case, which a coalition of hemp farmers, manufacturers, retailers, distributors and advocacy groups filed on Wednesday in an effort to block the federal THC product ban from going into force.",
-        "“Congress enacted, and the President signed into law, Section 781. The plaintiffs have not shown that Section 781 is unconstitutional,” Hendrix wrote in a 17-page order. “Rather, Congress—not this Court—is likely the appropriate forum for the plaintiffs’ grievances, and Congress continues to debate this issue even today.”",
-        "“The plaintiffs may disagree with Congress’s choice, in Section 781, to significantly curtail the kind and quantity of hemp-based products that are legal in the United States. But Congress made that choice,” the judge wrote. “And the plaintiffs have not identified any constitutional defects with Section 781 that make the plaintiffs likely to succeed on the merits of their claims.”",
-        "Hemp derivatives with less than 0.3 percent delta-9 THC on a dry-weight basis were federally legalized under the 2018 Farm Bill that President Donald Trump signed during his first term in office. But late last year, the president signed new legislation containing provisions that redefined hemp to make it so only products with 0.4 milligrams of total THC per container would remain legal after November 12.",
-        "Under provisions included in a separate funding bill Trump signed this September, however, the effective date of the ban for most products was pushed back to December 11 to give lawmakers more time to craft regulations for hemp derivatives . There was a carve-out, however, to allow the recriminalization on November 12 of synthetic cannabinoids “that are not capable of being naturally produced by a Cannabis sativa L. plant.”"
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "thc-hemp-ban-goes-into-effect-products-that-are-now-banned-48e6d0",
-      "title": "THC hemp ban goes into effect. Products that are now banned",
-      "dek": "The new law limits the total THC in products to 0.4 milligrams, effectively banning many popular gummies and drinks. This change closes a loophole from the 2018 Farm Bill that allowed for the sale of ...",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/politics/2026/12/11/which-products-are-banned-under-federal-hemp-thc-ban-in-sc/93195483007/",
-      "publishedAt": "2026-12-11T12:34:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IN0oLXGzHSls-D2qkJ9eFQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The new law limits the total THC in products to 0.4 milligrams, effectively banning many popular gummies and drinks. This change closes a loophole from the 2018 Farm Bill that allowed for the sale of ..."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "federal-thc-products-ban-begins-take-a-look-at-the-products-bann-d78e07",
-      "title": "Federal THC products ban begins. Take a look at the products banned",
-      "dek": "Many popular THC products sold in North Carolina are now banned. See which products are gone and what it means for business.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/politics/2026/12/11/what-is-banned-under-new-thc-hemp-laws-drinks-gummies-more/93192945007/",
-      "publishedAt": "2026-12-11T11:33:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IN0oLXGzHSls-D2qkJ9eFQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Many popular THC products sold in North Carolina are now banned. See which products are gone and what it means for business."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "illinois-hemp-law-is-stricter-than-new-federal-ban-lawsuit-tryin-c1e854",
-      "title": "Illinois' hemp law is stricter than new federal ban; lawsuit trying to block state ban still in courts",
-      "dek": "A federal ban on most hemp-derived THC gummies, beverages and edibles is now in effect. But Illinois' ban on intoxicating hemp products is stricter and has been in place longer, and a lawsuit against ...",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/illinois-hemp-law-is-stricter-than-new-federal-ban-lawsuit-trying-to-block-state-ban-still-in-courts/ar-AA2jnjQT",
-      "publishedAt": "2026-12-11T11:20:37.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.8EgU9jonzlR_LCqAJ9WY7g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most hemp-derived THC gummies, beverages and edibles is now in effect. But Illinois' ban on intoxicating hemp products is stricter and has been in place longer, and a lawsuit against ..."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "new-federal-cannabis-banking-guidance-newsletter-december-11-202-e9829b",
-      "title": "New federal cannabis banking guidance (Newsletter: December 11, 2026)",
-      "dek": "Federal hemp ban targeted with lawsuit; IA governor optimistic on legalizing marijuana; PA legalization bills; Study: Marijuana & muscle strength Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-federal-cannabis-banking-guidance-newsletter-december-11-2026/",
-      "publishedAt": "2026-12-11T11:13:03.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517251_1920-e1543923890731.webp",
-      "body": [
-        "Federal hemp ban targeted with lawsuit; IA governor optimistic on legalizing marijuana; PA legalization bills; Study: Marijuana & muscle strength",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "BREAKING : Journalism is often consumed for free, but costs money to produce! While this newsletter is proudly sent without cost to you, our ability to send it each day depends on the financial support of readers who can afford to give it. So if you’ve got a few dollars to spare each month and believe in the work we do, please consider joining us on Patreon today.",
-        "The U.S. Department of the Treasury’s Financial Crimes Enforcement Network issued updated marijuana banking guidance —committing not to penalize financial institutions for serving medical cannabis operators that are registered with the Drug Enforcement Administration.",
-        "Iowa Gov.-elect Rob Sand (D) said he will introduce a bill to legalize marijuana , expressing confidence that “the votes are there in the legislature” to pass it."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "your-thc-drinks-and-gummies-may-now-be-illegal-could-you-be-arre-5df525",
-      "title": "Your THC drinks and gummies may now be illegal. Could you be arrested?",
-      "dek": "Bought THC gummies before the federal ban? Learn whether they're still legal to possess in Florida and what penalties could apply.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/2026/12/11/thc-restrictions-legal-penalties/93188124007/",
-      "publishedAt": "2026-12-11T10:45:00.000Z",
-      "category": "Federal",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZaEEfZoPnkuG3vfn4ZMDSA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Bought THC gummies before the federal ban? Learn whether they're still legal to possess in Florida and what penalties could apply."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "minnesota-thc-drinks-gummies-now-can-t-be-shipped-across-state-l-7fc111",
-      "title": "Minnesota THC drinks, gummies now can't be shipped across state lines under federal ban",
-      "dek": "Out-of-state shipments are off the table, credit cards can't be used and extra taxes could follow, leaving Minnesota hemp sellers to adjust quickly.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.cbsnews.com/minnesota/news/federal-hemp-thc-ban-minnesota-gummies-drinks/",
-      "publishedAt": "2026-12-11T10:26:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yzkla0M6o-jSPjEZFRSIow&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Out-of-state shipments are off the table, credit cards can't be used and extra taxes could follow, leaving Minnesota hemp sellers to adjust quickly."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "newsom-calls-for-legalizing-cannabis-nationally-531307",
-      "title": "Newsom calls for legalizing cannabis nationally",
-      "dek": "The California governor said it’s “ridiculous” that cannabis remains illegal at the federal level.",
-      "author": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/news/2026/12/11/newsom-calls-for-legalizing-cannabis-nationally-01206923",
-      "publishedAt": "2026-12-11T10:23:00.000Z",
-      "category": "States",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.pzWv1KBEsqH13NWQVdS2CQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Newsom has long been a vocal champion for legalization. As lieutenant governor in 2016, he helped lead the campaign for Proposition 64, a ballot initiative that legalized recreational cannabis use in ..."
-      ],
-      "quote": "",
-      "imageCredit": "Politico"
-    },
-    {
-      "id": "what-to-know-about-the-new-federal-hemp-ban-impact-on-thc-produc-08d071",
-      "title": "What to know about the new federal hemp ban, impact on THC products",
-      "dek": "A new federal policy went into effect on Friday that bans ban hemp-derived cannabinoid products containing more than 0.4 mg total THC per container.",
-      "author": "ABC News",
-      "source": "ABC News",
-      "sourceUrl": "https://abcnews.com/GMA/News/new-federal-hemp-ban-impact-thc-products/story?id=138794075",
-      "publishedAt": "2026-12-11T09:18:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.wkbEKggvfuSKD0iUakGESQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new federal policy went into effect on Friday that bans ban hemp-derived cannabinoid products containing more than 0.4 mg total THC per container."
-      ],
-      "quote": "",
-      "imageCredit": "ABC News"
-    },
-    {
-      "id": "ban-on-certain-thc-drinks-begins-impacts-maine-businesses-e2fcce",
-      "title": "Ban on certain THC drinks begins, impacts Maine businesses",
-      "dek": "New federal restrictions on hemp-derived THC drinks, gummies, and other products began Dec. 11.",
-      "author": "WCSH-TV Portland, ME",
-      "source": "WCSH-TV Portland, ME",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/ban-on-certain-thc-drinks-begins-impacts-maine-businesses/ar-AA2jmF19",
-      "publishedAt": "2026-12-11T09:12:40.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "ME"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.SaaqC-XVF2miO6BMos8qvg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal restrictions on hemp-derived THC drinks, gummies, and other products began Dec. 11."
-      ],
-      "quote": "",
-      "imageCredit": "WCSH-TV Portland, ME"
-    },
-    {
-      "id": "banking-cannabis-doesn-t-always-warrant-a-sar-fincen-says-4dd2bd",
-      "title": "Banking cannabis doesn’t always warrant a SAR, FinCEN says",
-      "dek": "Fresh guidance supersedes FinCEN’s most recent cannabis-related rules from 2014, which leaned on the notion that cannabis was a “dangerous drug.” ...",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/banking-cannabis-doesn-t-always-171104974.html",
-      "publishedAt": "2026-12-11T09:11:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RhoZnRsBke84W4Mg-8bVZQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Fresh guidance supersedes FinCEN’s most recent cannabis-related rules from 2014, which leaned on the notion that cannabis was a “dangerous drug.” ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "fincen-banking-guidance",
