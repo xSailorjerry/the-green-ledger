@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-16T17:45:30.883Z",
+  "generatedAt": "2026-12-16T23:43:58.130Z",
   "sources": [
     "Marijuana Moment",
+    "Port City Daily",
+    "Carolina Journal",
+    "MJBizDaily",
+    "WLRN",
+    "WJAC-TV",
     "Inc.com",
     "KSNT",
     "State House News",
+    "News 5 Cleveland WEWS Cleveland, OH",
     "The Royal Gazette",
     "Yahoo",
     "The Hill",
@@ -12,9 +18,11 @@
     "El Paso Times",
     "USA TODAY",
     "WRAL News",
+    "WYDaily",
     "Upper Michigan's Source",
     "WBNG",
     "WECT TV6",
+    "WDBJ",
     "The Daily Reflector",
     "Creative Loafing Tampa Bay",
     "Medical News Today",
@@ -32,18 +40,38 @@
     "The Philadelphia Inquirer",
     "The Daily Pour",
     "NorthcentralPA.com",
+    "CBS News",
     "WBIW",
     "Politico",
     "KENS 5",
-    "The Baltimore Sun",
-    "WTMJ",
-    "Forbes",
-    "al.com",
-    "Houston Public Media",
-    "Hoodline",
-    "Idaho Learning News"
+    "The Baltimore Sun"
   ],
   "articles": [
+    {
+      "id": "hemp-and-marijuana-industries-should-unite-to-ask-congress-to-re-c6946e",
+      "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+      "dek": "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.” By Neil M. Willner, Vicente LLP After a month that left both sides bruised by Washington, it is…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+      "publishedAt": "2026-12-16T19:39:47.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "“Five milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.”",
+        "After a month that left both sides bruised by Washington, it is becoming increasingly clear that the hemp and marijuana industries should join forces and bring Congress a single bargain: regulate THC by dose rather than by source, with a national lane for low-dose products from either crop and federal protection for closed state markets for everything else.",
+        "For the two sides of the cannabis industry I work with, a lawful national market is their Terrapin Station. In the Grateful Dead song, Terrapin is an elusive, almost mythical destination approached only at the song’s climax, when a train brakes into the depot with its whistle screaming and the singer cannot tell whether he has arrived at the end of a journey or the beginning of a new one. For hemp and marijuana, December could be either. A new Congress in 2027 gives them the chance to make it a beginning.",
+        "But long before that train pulls in, the song opens with a firelit parable about two suitors for a mysterious lady who throws her fan into a lion’s den: a reckless sailor who goes in after it and a cautious soldier who holds back. The storyteller declines to say which was wise.",
+        "Hemp and marijuana have taken very different routes toward Terrapin, and this month both found themselves stranded on the same platform, pretending they had nothing in common.",
+        "Hemp played the sailor. Its rise was a slow build that caught fire in 2022, when Minnesota allowed low-dose THC drinks and edibles in ordinary stores. Local breweries made THC seltzers, distributors carried them and more than a dozen states wrote their own versions. Brands crossed state lines and built national businesses in a way no state-licensed marijuana company could."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
     {
       "id": "medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is--3c2056",
       "title": "Medical Marijuana Companies Say Faster Ruling In DEA Lawsuit Is Difference Between Businesses ‘Damaged’ And ‘Gone For Good’",
@@ -141,6 +169,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "it-s-past-time-local-lawmakers-signal-support-of-legalizing-cann-13d6db",
+      "title": "‘It’s past time’: Local lawmakers signal support of legalizing cannabis",
+      "dek": "Some local members of the incoming General Assembly have spoken in favor of marijuana use in North Carolina after the governor’s Advisory Council on Cannabis released its ...",
+      "author": "Port City Daily",
+      "source": "Port City Daily",
+      "sourceUrl": "https://portcitydaily.com/latest-news/2026/12/16/its-past-time-local-lawmakers-signal-support-of-legalizing-cannabis/",
+      "publishedAt": "2026-12-16T14:34:00.000Z",
+      "category": "States",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.8LRlsDwXJ8VsPbn9mOvugQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Some local members of the incoming General Assembly have spoken in favor of marijuana use in North Carolina after the governor’s Advisory Council on Cannabis released its ..."
+      ],
+      "quote": "",
+      "imageCredit": "Port City Daily"
+    },
+    {
       "id": "top-iowa-gop-lawmakers-are-skeptical-of-new-democratic-governor--4fe544",
       "title": "Top Iowa GOP Lawmakers Are Skeptical Of New Democratic Governor’s Marijuana Legalization Plan",
       "dek": "Republican leaders of both chambers of Iowa’s legislature are expressing skepticism about the incoming Democratic governor’s plan to legalize marijuana—with the House speaker saying it is “not going to be the most well-received…",
@@ -164,6 +212,24 @@
       ],
       "quote": "",
       "imageCredit": "Times Observer"
+    },
+    {
+      "id": "nc-cannabis-council-approves-regulated-adult-use-framework-6eb19b",
+      "title": "NC Cannabis Council approves regulated adult-use framework",
+      "dek": "NC Cannabis Council voted to recommend a regulated adult-use market. Report goes to Stein and the General Assembly amid new federal hemp limits.",
+      "author": "Carolina Journal",
+      "source": "Carolina Journal",
+      "sourceUrl": "https://www.carolinajournal.com/nc-cannabis-council-approves-regulated-adult-use-framework/",
+      "publishedAt": "2026-12-16T13:46:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DZn0cNKo38kqsXB6S5S5kw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "NC Cannabis Council voted to recommend a regulated adult-use market. Report goes to Stein and the General Assembly amid new federal hemp limits."
+      ],
+      "quote": "",
+      "imageCredit": "Carolina Journal"
     },
     {
       "id": "anti-cannabis-congressman-says-adults-who-want-thc-should-buy-hi-3fab59",
@@ -214,6 +280,26 @@
       "imageCredit": "Times Observer"
     },
     {
+      "id": "dea-medical-marijuana-registration-creates-standoff-in-virginia--363bba",
+      "title": "DEA medical marijuana registration creates standoff in Virginia: Register, or lose access to adult-use market",
+      "dek": "The marijuana MSOs with Virginia permits risk losing their state licenses if they want to keep their new DEA registrations.",
+      "author": "MJBizDaily",
+      "source": "MJBizDaily",
+      "sourceUrl": "https://mjbizdaily.com/news/dea-medical-marijuana-registration-creates-standoff-in-virginia-register-or-lose-access-to-adult-use-market/619670/",
+      "publishedAt": "2026-12-16T12:28:00.000Z",
+      "category": "Federal",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The marijuana MSOs with Virginia permits risk losing their state licenses if they want to keep their new DEA registrations."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "trump-talks-drug-legalization-newsletter-december-16-2026-f0ba75",
       "title": "Trump talks drug legalization (Newsletter: December 16, 2026)",
       "dek": "DEA on hemp enforcement; NC gov’s cannabis council report; DOJ opposes speeding marijuana biz lawsuit; NY gov signs inversion bill; SC bills Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
@@ -235,6 +321,44 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "a-growing-number-of-states-are-keeping-their-hemp-laws-in-place--7f435c",
+      "title": "A growing number of states are keeping their hemp laws in place, but Florida isn’t one of them",
+      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month.",
+      "author": "WLRN",
+      "source": "WLRN",
+      "sourceUrl": "https://www.wlrn.org/government-politics/2026-12-16/a-growing-number-of-states-are-keeping-their-hemp-laws-in-place-but-florida-isnt-one-of-them",
+      "publishedAt": "2026-12-16T10:27:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3ov68tyc4vcLiO2UJHtA7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month."
+      ],
+      "quote": "",
+      "imageCredit": "WLRN"
+    },
+    {
+      "id": "local-medical-marijuana-dispensary-to-change-locations-70d0f8",
+      "title": "Local medical marijuana dispensary to change locations",
+      "dek": "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ...",
+      "author": "WJAC-TV",
+      "source": "WJAC-TV",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/local-medical-marijuana-dispensary-to-change-locations/ar-AA2jHUXX",
+      "publishedAt": "2026-12-16T09:47:42.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZycvwMJW-TskR_uDWLVT_w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ..."
+      ],
+      "quote": "",
+      "imageCredit": "WJAC-TV"
     },
     {
       "id": "indiana-officials-are-at-odds-over-the-federal-hemp-ban-leaving--9aebbb",
@@ -295,6 +419,24 @@
       "imageCredit": "State House News"
     },
     {
+      "id": "great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-n-46d591",
+      "title": "Great Lakes Brewing forced to destroy $100K in THC drinks under new federal rules",
+      "dek": "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ...",
+      "author": "News 5 Cleveland WEWS Cleveland, OH",
+      "source": "News 5 Cleveland WEWS Cleveland, OH",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-new-federal-rules/vi-AA2jH0b3",
+      "publishedAt": "2026-12-16T06:26:28.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IvuOT7CyJo77HW5hbp6oig&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ..."
+      ],
+      "quote": "",
+      "imageCredit": "News 5 Cleveland WEWS Cleveland, OH"
+    },
+    {
       "id": "draft-medical-cannabis-law-published-for-feedback-9d765a",
       "title": "Draft medical cannabis law published for feedback",
       "dek": "A draft legislative framework for medical cannabis was presented to senators today by the Minister of National Security as he opened public consultation for the proposed Act. Ryan Robinson Perinchief ...",
@@ -335,7 +477,7 @@
     {
       "id": "congress-let-a-hemp-ban-take-effect-now-businesses-are-paying-th-17afc2",
       "title": "Congress let a hemp ban take effect. Now businesses are paying the price",
-      "dek": "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after ...",
+      "dek": "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after",
       "author": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/business/6282318-hemp-industry-faces-billions-loss/",
@@ -345,7 +487,7 @@
       "tags": [],
       "image": "https://www.bing.com/th?id=ONUT.7TSGQgE4xfWTBkvVXxaMNg&pid=News&w=900&h=520&c=7",
       "body": [
-        "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after ..."
+        "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after"
       ],
       "quote": "",
       "imageCredit": "The Hill"
@@ -482,6 +624,26 @@
       ],
       "quote": "",
       "imageCredit": "WRAL News"
+    },
+    {
+      "id": "york-supervisors-approve-marijuana-restrictions-after-questions--40ef52",
+      "title": "York supervisors approve marijuana restrictions after questions over state law",
+      "dek": "YORK COUNTY — A new Virginia law requires every locality to allow marijuana businesses, but the extent of that obligation appeared to surprise some York County supervisors during a discussion Tuesday ...",
+      "author": "WYDaily",
+      "source": "WYDaily",
+      "sourceUrl": "https://wydaily.com/latest/2026/12/16/york-supervisors-approve-marijuana-restrictions-after-questions-over-state-law/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.VL6podoxsCzfsUjms8nw2w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "YORK COUNTY — A new Virginia law requires every locality to allow marijuana businesses, but the extent of that obligation appeared to surprise some York County supervisors during a discussion Tuesday ..."
+      ],
+      "quote": "",
+      "imageCredit": "WYDaily"
     },
     {
       "id": "can-you-still-buy-hemp-thc-it-depends-on-your-state-10f5eb",
@@ -651,6 +813,26 @@
       "imageCredit": "USA TODAY"
     },
     {
+      "id": "pittsylvania-county-works-to-update-zoning-rules-for-legal-marij-697686",
+      "title": "Pittsylvania County works to update zoning rules for legal marijuana market",
+      "dek": "Pittsylvania County is working to update its zoning rules ahead of the opening of Virginia’s legal marijuana retail market next summer.",
+      "author": "WDBJ",
+      "source": "WDBJ",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/pittsylvania-county-works-to-update-zoning-rules-for-legal-marijuana-market/ar-AA2jCurv",
+      "publishedAt": "2026-12-15T13:41:06.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ORMS.13299e2ea77dbd982347a8928a6a0b91&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Pittsylvania County is working to update its zoning rules ahead of the opening of Virginia’s legal marijuana retail market next summer."
+      ],
+      "quote": "",
+      "imageCredit": "WDBJ"
+    },
+    {
       "id": "new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-21b74a",
       "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
       "dek": "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions. Gov. Kathy…",
@@ -773,26 +955,6 @@
       ],
       "quote": "",
       "imageCredit": "Medical News Today"
-    },
-    {
-      "id": "a-growing-number-of-states-are-keeping-their-hemp-laws-in-place--7f435c",
-      "title": "A growing number of states are keeping their hemp laws in place, but Florida isn’t one of them",
-      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again. Officials in at least 10 states insist their hemp ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/growing-number-states-keeping-hemp-191850244.html",
-      "publishedAt": "2026-12-15T11:18:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/e8e79627042543b0190d9b4b00ba4e23872cb55c4ea4319e8a21f9e32ac9106b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fflorida_phoenix_articles_551%2F36af50badf11a6de9dbce8bfd924329d.jpg",
-      "body": [
-        "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again. Officials in at least 10 states insist their hemp ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
     },
     {
       "id": "lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-new-91fc57",
@@ -1381,6 +1543,24 @@
       "imageCredit": "NorthcentralPA.com"
     },
     {
+      "id": "what-the-new-hemp-ban-means-for-thc-infused-products-728592",
+      "title": "What the new hemp ban means for THC-infused products",
+      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+      "author": "CBS News",
+      "source": "CBS News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/what-the-new-hemp-ban-means-for-thc-infused-products/ar-AA2jn4xf",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
+      ],
+      "quote": "",
+      "imageCredit": "CBS News"
+    },
+    {
       "id": "lawmakers-eye-hemp-action-following-federal-ban-s-enactment-news-3bf95c",
       "title": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
       "dek": "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s…",
@@ -1536,193 +1716,6 @@
       ],
       "quote": "",
       "imageCredit": "The Baltimore Sun"
-    },
-    {
-      "id": "wisconsin-libertarians-push-for-recreational-marijuana-legalizat-dff967",
-      "title": "Wisconsin Libertarians push for recreational marijuana legalization ahead of Democratic takeover",
-      "dek": "As Democrats prepare to take control of state government in January, the Libertarian Party of Wisconsin (LPWI) is outlining what it wants ...",
-      "author": "WTMJ",
-      "source": "WTMJ",
-      "sourceUrl": "https://wtmj.com/news/2026/12/14/wisconsin-libertarians-push-for-recreational-marijuana-legalization-ahead-of-democratic-takeover/",
-      "publishedAt": "2026-12-14T05:10:00.000Z",
-      "category": "Federal",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DM4yK42AMAw4upL7akFmxA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "As Democrats prepare to take control of state government in January, the Libertarian Party of Wisconsin (LPWI) is outlining what it wants ..."
-      ],
-      "quote": "",
-      "imageCredit": "WTMJ"
-    },
-    {
-      "id": "the-federal-hemp-ban-is-here-what-changes-for-workplace-drug-tes-4dd169",
-      "title": "The Federal Hemp Ban Is Here. What Changes For Workplace Drug Testing?",
-      "dek": "The federal hemp ban raises new questions for employers about workplace drug testing, THC beverages, CBD products and state employment protections.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/alonzomartinez/2026/12/14/the-federal-hemp-ban-is-here-what-changes-for-workplace-drug-testing/",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-5LC9GlrGdZU4lO6yQmo8A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The federal hemp ban raises new questions for employers about workplace drug testing, THC beverages, CBD products and state employment protections."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "multiple-states-refuse-to-enforce-federal-hemp-ban-can-alabama-d-a1a409",
-      "title": "Multiple states refuse to enforce federal hemp ban, can Alabama do the same?",
-      "dek": "After new federal regulations on hemp went into effect Friday a few states have indicated that they will not enforce the changes and maintain state law. Texas, Kentucky, Indiana and Oregon have all ...",
-      "author": "al.com",
-      "source": "al.com",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/multiple-states-refuse-to-enforce-federal-hemp-ban-can-alabama-do-the-same/ar-AA2jw5Nv",
-      "publishedAt": "2026-12-14T04:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "KY",
-        "AL",
-        "IN",
-        "OR"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.upGF42rLBj8dv50UxTSqOg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After new federal regulations on hemp went into effect Friday a few states have indicated that they will not enforce the changes and maintain state law. Texas, Kentucky, Indiana and Oregon have all ..."
-      ],
-      "quote": "",
-      "imageCredit": "al.com"
-    },
-    {
-      "id": "what-does-the-announcement-that-texas-won-t-enforce-the-federal--f561ca",
-      "title": "What does the announcement that Texas won’t enforce the federal hemp ban mean for THC businesses?",
-      "dek": "Hemp, a product of the same cannabis plant from which marijuana comes, was legalized federally with the passage of the 2018 Farm Bill.",
-      "author": "Houston Public Media",
-      "source": "Houston Public Media",
-      "sourceUrl": "https://www.houstonpublicmedia.org/articles/news/politics/2026/12/14/569036/what-does-the-announcement-that-texas-wont-enforce-the-federal-hemp-ban-mean-for-thc-businesses/",
-      "publishedAt": "2026-12-14T00:18:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2cqDPjMij2XUn9URI8ParA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Hemp, a product of the same cannabis plant from which marijuana comes, was legalized federally with the passage of the 2018 Farm Bill."
-      ],
-      "quote": "",
-      "imageCredit": "Houston Public Media"
-    },
-    {
-      "id": "virginia-launches-screening-portal-for-marijuana-social-equity-b-e985c6",
-      "title": "Virginia Launches Screening Portal For Marijuana Social Equity Business Licenses",
-      "dek": "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.” By Markus Schmidt, Virginia Mercury Charlene Morring and her husband Brent have lined up a…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/",
-      "publishedAt": "2026-12-13T17:34:12.000Z",
-      "category": "Science",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2026/02/WCF-Outdoor_Max-Jackson_ILCE-7RM3_0091.webp",
-      "body": [
-        "“If the authority wants this program to truly work, it has to give the applicants a clear processing timeline and enough time to compete.”",
-        "Charlene Morring and her husband Brent have lined up a site to grow marijuana in Hampton Roads, identified financing and secured preliminary zoning approval. Even so, Morring estimates cultivation could take 12 to 18 months. She wants to have her own product ready before opening her store.",
-        "On Monday, the Virginia Cannabis Control Authority opened a verification portal for entrepreneurs like Morring, who hope to enter the state’s marijuana retail market through a program designed to expand business ownership in communities disproportionately affected by marijuana prohibition.",
-        "Prospective applicants can establish their eligibility for the program before February 1, when applications for microbusiness licenses open. They will still need to apply separately for a license.",
-        "Small business owners hoping to open by July 1 have just months to get licensed and ready to sell. Those who will secure licenses will be competing with established medical marijuana companies that already have production facilities, stores and employees.",
-        "Morring, a Norfolk native and attorney, said she and her husband, a military veteran who also grew up in Hampton Roads, want their business, Rooted in Virginia, to grow marijuana for sale across the state and eventually open a retail store."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-e9d84c",
-      "title": "New Federal Hemp THC Cap Hits Cincinnati Brewery Already Reeling From Ohio Ban",
-      "dek": "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ...",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/new-federal-hemp-thc-cap-hits-cincinnati-brewery-already-reeling-from-ohio-ban/",
-      "publishedAt": "2026-12-13T16:04:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "OH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3V6vchzxXNcy6JmckjQJcQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on impairing hemp drinks and gummies took effect this month, capping THC content at 0.4 milligrams per container — a limit so low it effectively wipes out many of the products that have ..."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
-    },
-    {
-      "id": "newsom-pledges-to-legalize-marijuana-nationally-if-elected-presi-dcde79",
-      "title": "Newsom Pledges To Legalize Marijuana Nationally If Elected President, Crediting Snoop Dogg With Normalizing Cannabis Culture",
-      "dek": "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/",
-      "publishedAt": "2026-12-13T15:40:51.000Z",
-      "category": "Science",
-      "states": [
-        "CA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.pzWv1KBEsqH13NWQVdS2CQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "California Gov. Gavin Newsom (D) says he would move to legalize marijuana nationwide if he’s elected president—calling the continued criminalization of cannabis “ridiculous” as he prepares to leave statewide office amid widespread expectations that he will seek the 2028 Democratic presidential nomination.",
-        "Newsom made the comments in an interview with State Affairs on Thursday on the red carpet at the California Hall of Fame induction ceremony in Sacramento, where entertainer Snoop Dogg was among the governor’s picks for the state’s newest class of inductees.",
-        "When asked whether continuing the movement to legalize marijuana nationally would be part of his federal agenda if elected president, Newsom said “it has to be.”",
-        "“It’s ridiculous,” he said, referring to cannabis criminalization. “Come on.”",
-        "The governor then pointed to Proposition 64, the 2016 ballot measure he championed that legalized marijuana for adults 21 and older in California, and the expungement of past cannabis convictions that followed.",
-        "“This is one of the things that I’m most proud of that initiative, is how many records we expunged—hundreds of thousands of records we expunged—so people don’t have to sign off on a check saying a felon in order to get a job,” he said . “That was a big principal part of that whole initiative.”"
-      ],
-      "quote": "",
-      "imageCredit": "Politico"
-    },
-    {
-      "id": "new-federal-law-further-restricts-hemp-sales-adding-to-wa-laws-92d17a",
-      "title": "New federal law further restricts hemp sales, adding to WA laws",
-      "dek": "New federal restrictions on hemp products took effect Friday, narrowing the legal definition of hemp and THC levels.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/federal-law-further-restricts-hemp-225520410.html",
-      "publishedAt": "2026-12-13T14:54:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/52527be2e8f5b75780caee788f2a1694b236bf767a6a8c20caf6ef10e8b06d21/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkiro_cox_articles_720%2Fde9899fc2f6a0c69aba7f8c11d57f82c.jpg",
-      "body": [
-        "New federal restrictions on hemp products took effect Friday, narrowing the legal definition of hemp and THC levels."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "hemp-thc-ban-takes-effect-dec-11-which-gummies-and-drinks-surviv-029921",
-      "title": "Hemp THC ban takes effect Dec. 11: which gummies and drinks survive the 0.4 mg cap",
-      "dek": "The federal crackdown on hemp-derived THC took effect Dec. 11, 2026. See which gummies and drinks are affected, what stays legal, and whether the rules could st ...",
-      "author": "Idaho Learning News",
-      "source": "Idaho Learning News",
-      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/hemp-thc-ban-takes-effect-dec-11-which-gummies-and-drinks-survive-the-0-4-mg-cap/ar-AA2jt6rC",
-      "publishedAt": "2026-12-13T08:50:46.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2ToTsARQzF3F1zReq_XTvw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The federal crackdown on hemp-derived THC took effect Dec. 11, 2026. See which gummies and drinks are affected, what stays legal, and whether the rules could st ..."
-      ],
-      "quote": "",
-      "imageCredit": "Idaho Learning News"
     },
     {
       "id": "fincen-banking-guidance",
