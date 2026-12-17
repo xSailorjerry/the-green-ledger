@@ -51,21 +51,36 @@ function hoursAgo(hours) {
   return date;
 }
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 async function get(path, params = {}) {
   const url = new URL(`${API}${path}`);
   Object.entries(params).forEach(([key, value]) => {
     if (value === undefined || value === null || value === '') return;
     url.searchParams.set(key, String(value));
   });
-  const res = await fetch(url, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
-      accept: 'application/json'
+
+  for (let attempt = 1; attempt <= 4; attempt += 1) {
+    const res = await fetch(url, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        'Content-Type': 'application/json',
+        accept: 'application/json'
+      }
+    });
+    if (res.status === 429) {
+      // Four requests a second is the limit, counted per address, so a shared
+      // runner can be turned away even when this script is gentle.
+      const reset = Number(res.headers.get('x-rate-limit-reset')) || attempt * 2;
+      await sleep(Math.min(Math.max(reset, 1), 20) * 1000 + 250);
+      continue;
     }
-  });
-  if (!res.ok) throw new Error(`${path} answered ${res.status}`);
-  return res.json();
+    if (!res.ok) throw new Error(`${path} answered ${res.status}`);
+    const body = await res.json();
+    await sleep(300);
+    return body;
+  }
+  throw new Error(`${path} kept answering 429 after four tries`);
 }
 
 function top(list, limit = 10) {
@@ -103,7 +118,6 @@ const days = (total30.stats || [])
 // GoatCounter counts visits, not pageviews: the first time a page is opened in a
 // session counts, and loading it again does not.
 async function windowFor(key, start) {
-  const total = await get('/stats/total', { start: iso(start), end: iso(now) });
   const hits = await get('/stats/hits', { start: iso(start), end: iso(now), limit: 30 });
   const pages = (hits.hits || [])
     .map((hit) => ({
@@ -116,7 +130,7 @@ async function windowFor(key, start) {
     .slice(0, 12);
 
   const referrers = [];
-  for (const page of pages.slice(0, 3)) {
+  for (const page of pages.slice(0, 2)) {
     if (!page.pathId) continue;
     const refs = await optional(
       get(`/stats/hits/${page.pathId}`, { start: iso(start), end: iso(now), limit: 5 })
@@ -130,11 +144,14 @@ async function windowFor(key, start) {
   const systems = await optional(get('/stats/systems', { start: iso(start), end: iso(now), limit: 10 }));
   const locations = await optional(get('/stats/locations', { start: iso(start), end: iso(now), limit: 10 }));
 
+  const since = day(start);
   const entry = {
     key,
-    start: day(start),
+    start: since,
     end: day(now),
-    visits: Number(total.total) || 0,
+    visits: days
+      .filter((entryDay) => entryDay.date >= since)
+      .reduce((sum, entryDay) => sum + entryDay.visits, 0),
     pages: pages.map((page) => ({ path: page.path, visits: page.visits })),
     referrers: top(referrers, 10)
   };
