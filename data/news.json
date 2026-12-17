@@ -1,15 +1,18 @@
 {
-  "generatedAt": "2026-12-17T17:17:43.000Z",
+  "generatedAt": "2026-12-17T21:25:52.528Z",
   "sources": [
     "Marijuana Moment",
+    "The Center Square",
+    "Tampa Bay Times",
+    "The Daily Advance",
     "WBUR",
     "Inc.com",
-    "Forbes",
     "Yahoo",
     "LancasterOnline",
     "The Post and Courier",
     "The Royal Gazette",
     "KWCH",
+    "JD Supra",
     "Community Impact",
     "The Boston Globe",
     "Port City Daily",
@@ -17,7 +20,6 @@
     "Hoodline",
     "MJBizDaily",
     "WBTV",
-    "KSN-TV",
     "WJAC-TV",
     "The New York Times",
     "State House News",
@@ -38,17 +40,40 @@
     "Creative Loafing Tampa Bay",
     "Medical News Today",
     "WITN",
+    "Forbes",
     "WIBC 93.1 FM",
-    "PhillyBurbs.com",
     "Axios",
     "WRAL",
     "Yahoo Finance",
     "News Tribune",
-    "Newsweek",
-    "NORML",
-    "The Motley Fool"
+    "NORML"
   ],
   "articles": [
+    {
+      "id": "one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-v-0f1a6c",
+      "title": "One Plant, One Bill: How Hemp And Marijuana Reform Can Get To 60 Votes In The Senate (Op-Ed)",
+      "dek": "“A unified bill regulating THC from the cannabis plant is ripe because both factions are equally screwed.” By Thomas E. Howard, Collateral Base At our dispensary in Pekin, Illinois, we hold a medical marijuana license and an…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-votes-in-the-senate-op-ed/",
+      "publishedAt": "2026-12-17T18:55:37.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "IL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "“A unified bill regulating THC from the cannabis plant is ripe because both factions are equally screwed.”",
+        "At our dispensary in Pekin, Illinois, we hold a medical marijuana license and an adult-use license. We have one inventory.",
+        "One shipment arrives Tuesday. A registered patient buys a jar Friday. An adult without a medical card buys another Saturday. Which sale was legal? Friday’s? Neither? Both, under the rule of lenity, the legal principle that courts resolve ambiguous criminal laws in a defendant’s favor?",
+        "Under the Justice Department’s April rescheduling order implementing Schedule III medical marijuana under the 1961 Single Convention, selling to an adult without a patient card is unlawful diversion that disqualifies a business from Drug Enforcement Administration (DEA) registration. Because the international treaty requires a state monopoly over medical supply, federal rules cast the government as the nominal wholesaler of harvested medical crops and lock lawful sales inside closed-loop medical channels.",
+        "That is bad law. Roughly half of America’s legal markets run unified medical and adult-use supply chains, and this rule breaks their commerce.",
+        "If we’re comparing broken commerce, look at hemp. Overnight, Congress’s new hemp definition turned most of that sector from a federally legal business into a Schedule I substance subject to Internal Revenue Code Section 280E, the tax code rule barring businesses that sell Schedule I or II drugs from deducting ordinary expenses like rent and payroll, while the April rescheduling order left it outside Schedule III."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
     {
       "id": "florida-hemp-businesses-sue-state-agriculture-officials-over-pla-0c79d9",
       "title": "Florida Hemp Businesses Sue State Agriculture Officials Over Plan To Enforce Federal THC Product Ban",
@@ -219,6 +244,68 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "marijuana-legalization-splits-fetterman-mccormick-26ecb3",
+      "title": "Marijuana legalization splits Fetterman, McCormick",
+      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ...",
+      "author": "The Center Square",
+      "source": "The Center Square",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/marijuana-legalization-splits-fetterman-mccormick/ar-AA2jN6vE",
+      "publishedAt": "2026-12-17T10:38:00.000Z",
+      "category": "Federal",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.lF5SvBUDKcumk-60J5d9Fg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Center Square"
+    },
+    {
+      "id": "florida-hemp-businesses-sue-the-state-over-enforcement-of-federa-e5196a",
+      "title": "Florida hemp businesses sue the state over enforcement of federal ban",
+      "dek": "A collection of Florida hemp businesses on Wednesday filed a lawsuit against the state’s enforcement of a strict federal ban that went into effect last week. The lawsuit, spearheaded by the hemp trade ...",
+      "author": "Tampa Bay Times",
+      "source": "Tampa Bay Times",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/florida-hemp-businesses-sue-the-state-over-enforcement-of-federal-ban/ar-AA2jNNCD",
+      "publishedAt": "2026-12-17T10:19:11.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YRyNXcHZewyzSATHuE_aNg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A collection of Florida hemp businesses on Wednesday filed a lawsuit against the state’s enforcement of a strict federal ban that went into effect last week. The lawsuit, spearheaded by the hemp trade ..."
+      ],
+      "quote": "",
+      "imageCredit": "Tampa Bay Times"
+    },
+    {
+      "id": "mmj-big-marijuana-s-legalization-victory-could-become-a-rico-and-5fdf29",
+      "title": "MMJ: Big Marijuana's Legalization Victory Could Become A Rico and Product Liability Nightmare",
+      "dek": "\"Federal RICO lawsuits in Illinois and Connecticut, coupled with Florida's Attorney General enforcement action, threaten to expose the commercial marijuana industry's regulatory vulnerabilities as MMJ ...",
+      "author": "The Daily Advance",
+      "source": "The Daily Advance",
+      "sourceUrl": "https://www.dailyadvance.com/news/national/mmj-big-marijuanas-legalization-victory-could-become-a-rico-and-product-liability-nightmare/article_062afdad-85a0-5263-84f4-6807cb4e6b5f.html",
+      "publishedAt": "2026-12-17T09:16:00.000Z",
+      "category": "Federal",
+      "states": [
+        "CT",
+        "IL",
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.tFrkf1DGgLSCFrkOZX5xrw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "\"Federal RICO lawsuits in Illinois and Connecticut, coupled with Florida's Attorney General enforcement action, threaten to expose the commercial marijuana industry's regulatory vulnerabilities as MMJ ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Daily Advance"
+    },
+    {
       "id": "new-panel-of-mass-marijuana-regulators-advance-slate-of-rule-cha-26537e",
       "title": "New panel of Mass. marijuana regulators advance slate of rule changes",
       "dek": "The reshaped Cannabis Control Commission voted unanimously this week to approve a slate of draft regulation changes, which include opening the door to out-of-state medical marijuana cardholders and ...",
@@ -257,44 +344,6 @@
       "imageCredit": "Inc.com"
     },
     {
-      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
-      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
-      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/17/new-york-targets-illicit-cannabis-with-new-supply-chain-law/",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Fpy8M6aY_41M0KePAwyggA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "editorial-hemp-loophole-finally-closed-don-t-cry-for-marijuana-i-0884c1",
-      "title": "Editorial: Hemp loophole finally closed; don't cry for marijuana industry",
-      "dek": "The bait-and-switch over supposedly harmless hemp products has led to a litany of legal products targeting children.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/editorial-hemp-loophole-finally-closed-110000045.html",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The bait-and-switch over supposedly harmless hemp products has led to a litany of legal products targeting children."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
       "id": "as-north-carolina-considers-legalizing-marijuana-hemp-businesses-c753ce",
       "title": "As North Carolina considers legalizing marijuana, hemp businesses look for clarity after federal ban",
       "dek": "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ...",
@@ -313,6 +362,44 @@
       ],
       "quote": "",
       "imageCredit": "Los Angeles Magazine"
+    },
+    {
+      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
+      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
+      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/york-targets-illicit-cannabis-supply-110043020.html",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.wnDV_rtk407gajWkrtLJkA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "editorial-hemp-loophole-finally-closed-don-t-cry-for-marijuana-i-0884c1",
+      "title": "Editorial: Hemp loophole finally closed; don't cry for marijuana industry",
+      "dek": "The bait-and-switch over supposedly harmless hemp products has led to a litany of legal products targeting children.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/editorial-hemp-loophole-finally-closed-110000045.html",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The bait-and-switch over supposedly harmless hemp products has led to a litany of legal products targeting children."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
@@ -483,6 +570,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-federal-marijuana-banking-guidance-what-businesses-need-to-k-53ea2a",
+      "title": "New Federal Marijuana Banking Guidance: What Businesses Need to Know",
+      "dek": "On December 10, 2026, the Financial Crimes Enforcement Network (FinCEN) issued new guidance clarifying financial institutions’ obligations under ...",
+      "author": "JD Supra",
+      "source": "JD Supra",
+      "sourceUrl": "https://www.jdsupra.com/legalnews/new-federal-marijuana-banking-guidance-9164117/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "On December 10, 2026, the Financial Crimes Enforcement Network (FinCEN) issued new guidance clarifying financial institutions’ obligations under ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "texas-regulators-say-they-won-t-enforce-a-new-federal-hemp-ban-h-8df0f7",
@@ -742,26 +847,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "cannabis-is-already-here-kansas-governor-elect-cindy-holscher-sh-98c01a",
-      "title": "Cannabis is already here: Kansas governor-elect Cindy Holscher shares marijuana legalization plans ahead of swearing in",
-      "dek": "Governor-elect Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027.",
-      "author": "KSN-TV",
-      "source": "KSN-TV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-is-already-here-kansas-governor-elect-cindy-holscher-shares-marijuana-legalization-plans-ahead-of-swearing-in/ar-AA2jHBSj",
-      "publishedAt": "2026-12-16T10:55:49.000Z",
-      "category": "States",
-      "states": [
-        "KS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DqNj4XQDOMi72in3qMYPlA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Governor-elect Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "KSN-TV"
-    },
-    {
       "id": "local-medical-marijuana-dispensary-to-change-locations-70d0f8",
       "title": "Local medical marijuana dispensary to change locations",
       "dek": "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ...",
@@ -798,6 +883,26 @@
       ],
       "quote": "",
       "imageCredit": "Inc.com"
+    },
+    {
+      "id": "cannabis-is-already-here-kansas-governor-elect-cindy-holscher-sh-98c01a",
+      "title": "‘Cannabis is already here’: Kansas Governor-elect Cindy Holscher shares marijuana legalization plans ahead of swearing in",
+      "dek": "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/cannabis-already-kansas-governor-elect-165758378.html",
+      "publishedAt": "2026-12-16T08:57:00.000Z",
+      "category": "States",
+      "states": [
+        "KS"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DqNj4XQDOMi72in3qMYPlA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "KSN-TV"
     },
     {
       "id": "trump-announces-veto-of-epstein-files-bill-minutes-before-it-was-57d5cc",
@@ -1477,21 +1582,21 @@
       "id": "do-new-hemp-restrictions-affect-pa-medical-marijuana-patients-abc584",
       "title": "Do new hemp restrictions affect PA medical marijuana patients?",
       "dek": "Should medical marijuana patients in Pennsylvania worry about the new hemp restrictions? Here's how the new hemp law will impact dispensaries.",
-      "author": "PhillyBurbs.com",
-      "source": "PhillyBurbs.com",
-      "sourceUrl": "https://www.phillyburbs.com/story/news/2026/12/15/what-pa-medical-marijuana-patients-should-know-about-new-hemp-laws/93242599007/",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/us/articles/hemp-restrictions-affect-pa-medical-132327324.html",
       "publishedAt": "2026-12-15T05:23:00.000Z",
       "category": "Hemp & THC",
       "states": [
         "PA"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-DVJQYJ6fo-guMk9P087kA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.l2o0giwF1-SQKISaQ_jL7A&pid=News&w=900&h=520&c=7",
       "body": [
         "Should medical marijuana patients in Pennsylvania worry about the new hemp restrictions? Here's how the new hemp law will impact dispensaries."
       ],
       "quote": "",
-      "imageCredit": "PhillyBurbs.com"
+      "imageCredit": "Yahoo"
     },
     {
       "id": "thc-ban-kills-the-buzz-for-cincinnati-breweries-and-bars-984d54",
@@ -1609,106 +1714,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "map-shows-states-pushing-back-on-new-federal-thc-rules-b56617",
-      "title": "Map Shows States Pushing Back on New Federal THC Rules",
-      "dek": "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws.",
-      "author": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
-      "publishedAt": "2026-12-15T01:08:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ND2o_84oYKUPLC_dBTVd6Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws."
-      ],
-      "quote": "",
-      "imageCredit": "Newsweek"
-    },
-    {
-      "id": "federal-thc-ban-could-impact-ny-what-state-cannabis-officials-sa-008882",
-      "title": "Federal THC ban could impact NY. What state cannabis officials say now",
-      "dek": "Here's how the federal THC ban could affect New York state. As of Friday, Dec. 11, thousands of hemp-derived THC products, including gummies and drinks, are no longer legal across the U.S. as ...",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/ny-news/2026/12/15/will-federal-thc-ban-impact-cannabis-hemp-in-ny-the-latest/93228958007/",
-      "publishedAt": "2026-12-15T01:04:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.84Cmzgk4cxD9VdSnsoCKPw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Here's how the federal THC ban could affect New York state. As of Friday, Dec. 11, thousands of hemp-derived THC products, including gummies and drinks, are no longer legal across the U.S. as ..."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "nebraska-attorney-general-oks-medical-marijuana-rules-changes-in-c5b633",
-      "title": "Nebraska Attorney General OKs Medical Marijuana Rules Changes, Including New Business Fees",
-      "dek": "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved. By Zach Wendling, Nebraska Examiner Nebraska Attorney General Mike Hilgers (R) on…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/",
-      "publishedAt": "2026-12-14T21:23:45.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NE"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the rules are approved.",
-        "Nebraska Attorney General Mike Hilgers (R) on Monday signed off on an amended set of regulations from the state Medical Cannabis Commission . The rules now go to the governor.",
-        "The attorney general reviews proposed agency regulations for constitutional muster under state law. Should Gov. Jim Pillen (R) approve, the amendments will take effect five days after. Pillen signed off on the current regulations July 1 , just one day after Hilgers signed off on legality.",
-        "The amendments make a handful of small tweaks to the regulations and add a fee structure for licensees, including a $5,000 application fee, annual license and renewal fees based on type (between $10,000 and $28,500), a $1,500 relocation fee and a $13,000 fee for participation in the state’s seed-to-sale inventory tracking system. Dispensaries would also need to pay a $250 fee to license a new product, plus a $100 renewal fee.",
-        "The latest changes would also merge transporter licenses with product manufacturers, so transportation would be an optional certification rather than a separate license.",
-        "Medical cannabis regulators have been reluctant to move forward with licensing product manufacturers or dispensaries until the regulations are approved."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-fcc9d2",
-      "title": "Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies",
-      "dek": "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative…",
-      "author": "NORML",
-      "source": "NORML",
-      "sourceUrl": "https://norml.org/blog/2026/12/14/analysis-scientific-inquiries-into-cannabis-continue-at-a-record-pace-nih-database-approaching-60000-studies/",
-      "publishedAt": "2026-12-14T20:55:10.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2022/08/cannabis-research-science.jpg?fit=730%2C411&ssl=1",
-      "body": [
-        "\"It is time for politicians and others to stop assessing cannabis through the lens of 'what we don't know' and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative of all that we do know.\"",
-        "The post Scientific Inquiries Into Cannabis Continue at a Record Pace – NIH Database Approaching 60,000 Studies appeared first on NORML ."
-      ],
-      "quote": "",
-      "imageCredit": "NORML"
-    },
-    {
-      "id": "trump-changed-the-future-of-marijuana-stocks-here-s-what-could-h-112b5b",
-      "title": "Trump Changed the Future of Marijuana Stocks. Here's What Could Happen Next",
-      "dek": "Marijuana is jumping from a Schedule I drug to Schedule III, which isn't exactly what marijuana companies were hoping for.",
-      "author": "The Motley Fool",
-      "source": "The Motley Fool",
-      "sourceUrl": "https://www.fool.com/investing/2026/12/14/trump-changed-the-future-of-marijuana-stocks-heres-what-could-happen-next/",
-      "publishedAt": "2026-12-14T20:15:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._2jlApgu2hIjm0t0uBqiXg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Marijuana is jumping from a Schedule I drug to Schedule III, which isn't exactly what marijuana companies were hoping for."
-      ],
-      "quote": "",
-      "imageCredit": "The Motley Fool"
     },
     {
       "id": "fincen-banking-guidance",
