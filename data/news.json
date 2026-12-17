@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-17T04:30:15.700Z",
+  "generatedAt": "2026-12-17T11:02:09.063Z",
   "sources": [
+    "The Post and Courier",
+    "LancasterOnline",
+    "KWCH",
     "Marijuana Moment",
     "Community Impact",
     "The Boston Globe",
@@ -8,6 +11,7 @@
     "Carolina Journal",
     "Hoodline",
     "MJBizDaily",
+    "WBTV",
     "WJAC-TV",
     "Inc.com",
     "KSNT",
@@ -36,17 +40,72 @@
     "News Tribune",
     "Newsweek",
     "NORML",
+    "The Motley Fool",
     "WFAA",
     "WOWT",
     "WGMB/WVLA Baton Rouge",
     "Cleveland 19 News",
     "The Philadelphia Inquirer",
     "The Daily Pour",
-    "NorthcentralPA.com",
-    "CBS News",
-    "WBIW"
+    "NorthcentralPA.com"
   ],
   "articles": [
+    {
+      "id": "sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-la-84ae1e",
+      "title": "SLED chief says he won't turn a blind eye to hemp ban. Some SC lawmakers aren’t satisfied.",
+      "dek": "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ...",
+      "author": "The Post and Courier",
+      "source": "The Post and Courier",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-lawmakers-aren-t-satisfied/ar-AA2jLpwc",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.P3cOGHv2PUCEwm4y0VtD_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Post and Courier"
+    },
+    {
+      "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
+      "title": "What does the nationwide hemp ban mean? A cannabis lawyer weighs in [Q&A]",
+      "dek": "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ...",
+      "author": "LancasterOnline",
+      "source": "LancasterOnline",
+      "sourceUrl": "https://lancasteronline.com/news/politics/what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs-in-q-a/article_3b9f4f40-2ad1-4d90-837d-2b85fcda3fac.html",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DaMq7VsPN9oew9H5srvv6Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ..."
+      ],
+      "quote": "",
+      "imageCredit": "LancasterOnline"
+    },
+    {
+      "id": "hemp-farmer-relies-on-state-law-after-national-hemp-ban-9072b8",
+      "title": "Hemp farmer relies on state law after national hemp ban",
+      "dek": "According to state statute, Kansas-grown hemp can be sold in the state.",
+      "author": "KWCH",
+      "source": "KWCH",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-farmer-relies-on-state-law-after-national-hemp-ban/ar-AA2jJn3G",
+      "publishedAt": "2026-12-16T21:53:14.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "KS"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ORMS.2084cfc8e5e9ce820c2fb3372ac30cd4&pid=News&w=900&h=520&c=7",
+      "body": [
+        "According to state statute, Kansas-grown hemp can be sold in the state."
+      ],
+      "quote": "",
+      "imageCredit": "KWCH"
+    },
     {
       "id": "hemp-and-marijuana-industries-should-unite-to-ask-congress-to-re-c6946e",
       "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
@@ -356,6 +415,26 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "north-carolina-cannabis-council-recommends-legal-adult-use-marke-6db814",
+      "title": "North Carolina cannabis council recommends legal adult-use market with state-run stores",
+      "dek": "Nothing about North Carolina’s marijuana laws has changed.",
+      "author": "WBTV",
+      "source": "WBTV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-cannabis-council-recommends-legal-adult-use-market-with-state-run-stores/ar-AA2jInFD",
+      "publishedAt": "2026-12-16T12:05:54.000Z",
+      "category": "Business",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3-n7MLZJOTaTbu1-zZXg4g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Nothing about North Carolina’s marijuana laws has changed."
+      ],
+      "quote": "",
+      "imageCredit": "WBTV"
     },
     {
       "id": "trump-talks-drug-legalization-newsletter-december-16-2026-f0ba75",
@@ -1215,6 +1294,24 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "map-shows-states-pushing-back-on-new-federal-thc-rules-b56617",
+      "title": "Map Shows States Pushing Back on New Federal THC Rules",
+      "dek": "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws.",
+      "author": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
+      "publishedAt": "2026-12-15T01:08:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ND2o_84oYKUPLC_dBTVd6Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws."
+      ],
+      "quote": "",
+      "imageCredit": "Newsweek"
+    },
+    {
       "id": "federal-thc-ban-could-impact-ny-what-state-cannabis-officials-sa-008882",
       "title": "Federal THC ban could impact NY. What state cannabis officials say now",
       "dek": "Here's how the federal THC ban could affect New York state. As of Friday, Dec. 11, thousands of hemp-derived THC products, including gummies and drinks, are no longer legal across the U.S. as ...",
@@ -1233,24 +1330,6 @@
       ],
       "quote": "",
       "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "map-shows-states-pushing-back-on-new-federal-thc-rules-b56617",
-      "title": "Map Shows States Pushing Back on New Federal THC Rules",
-      "dek": "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws.",
-      "author": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://www.newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192",
-      "publishedAt": "2026-12-15T00:18:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ND2o_84oYKUPLC_dBTVd6Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal THC rules are prompting different responses across the U.S., with some states maintaining existing laws."
-      ],
-      "quote": "",
-      "imageCredit": "Newsweek"
     },
     {
       "id": "nebraska-attorney-general-oks-medical-marijuana-rules-changes-in-c5b633",
@@ -1295,6 +1374,24 @@
       ],
       "quote": "",
       "imageCredit": "NORML"
+    },
+    {
+      "id": "trump-changed-the-future-of-marijuana-stocks-here-s-what-could-h-112b5b",
+      "title": "Trump Changed the Future of Marijuana Stocks. Here's What Could Happen Next",
+      "dek": "Marijuana is jumping from a Schedule I drug to Schedule III, which isn't exactly what marijuana companies were hoping for.",
+      "author": "The Motley Fool",
+      "source": "The Motley Fool",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/14/trump-changed-the-future-of-marijuana-stocks-heres-what-could-happen-next/",
+      "publishedAt": "2026-12-14T20:15:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._2jlApgu2hIjm0t0uBqiXg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Marijuana is jumping from a Schedule I drug to Schedule III, which isn't exactly what marijuana companies were hoping for."
+      ],
+      "quote": "",
+      "imageCredit": "The Motley Fool"
     },
     {
       "id": "denton-thc-drink-maker-gets-second-chance-after-texas-declines-t-447a7f",
@@ -1617,103 +1714,6 @@
       ],
       "quote": "",
       "imageCredit": "NorthcentralPA.com"
-    },
-    {
-      "id": "what-the-new-hemp-ban-means-for-thc-infused-products-728592",
-      "title": "What the new hemp ban means for THC-infused products",
-      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/what-the-new-hemp-ban-means-for-thc-infused-products/ar-AA2jn4xf",
-      "publishedAt": "2026-12-14T11:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "a-government-hemp-ban-takes-effect-today-here-s-what-it-means-fo-7311dc",
-      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
-      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
-      "publishedAt": "2026-12-14T11:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.XRUOqb2CDxlqstt4LW1kgw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "lawmakers-eye-hemp-action-following-federal-ban-s-enactment-news-3bf95c",
-      "title": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
-      "dek": "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/lawmakers-eye-hemp-action-following-federal-bans-enactment-newsletter-december-14-2026/",
-      "publishedAt": "2026-12-14T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517251_1920-e1543923890731.webp",
-      "body": [
-        "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
-        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
-        "The federal recriminalization of hemp THC products has officially taken effect after Congress failed to take action to avert the ban and a judge rejected the industry’s last-minute bid to prevent the government from enforcing it."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "attorney-general-todd-rokita-s-office-moves-to-pull-thc-products-27c5ed",
-      "title": "Attorney General Todd Rokita’s Office moves to pull THC products from shelves after state agencies decline enforcement",
-      "dek": "The Indiana Attorney General’s Office says it is actively working to remove hemp-derived THC products from store shelves statewide, stepping in after ...",
-      "author": "WBIW",
-      "source": "WBIW",
-      "sourceUrl": "https://www.wbiw.com/2026/12/14/attorney-general-todd-rokitas-office-moves-to-pull-thc-products-from-shelves-after-state-agencies-decline-enforcement/",
-      "publishedAt": "2026-12-14T08:07:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.coDPEtzC08Csvm_XfNvt5A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Indiana Attorney General’s Office says it is actively working to remove hemp-derived THC products from store shelves statewide, stepping in after ..."
-      ],
-      "quote": "",
-      "imageCredit": "WBIW"
-    },
-    {
-      "id": "hemp-thc-ban-and-local-cannabis-6c164a",
-      "title": "Hemp, THC Ban and Local Cannabis",
-      "dek": "Louie Genovese takes a look at how the new hemp and THC bans are affecting local businesses.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/videos/hemp-thc-ban-local-cannabis-151204093.html",
-      "publishedAt": "2026-12-14T07:12:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.uEBZu_Lnw3x0CO7fTFKhbg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Louie Genovese takes a look at how the new hemp and THC bans are affecting local businesses."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
     },
     {
       "id": "fincen-banking-guidance",
