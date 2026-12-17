@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-16T23:43:58.130Z",
-  "generatedAt": "2026-12-16T23:43:58.130Z",
+  "lastRun": "2026-12-17T04:24:19.129Z",
+  "generatedAt": "2026-12-17T04:24:19.129Z",
   "total": 90,
-  "fetched": 272,
+  "fetched": 282,
   "images": 89,
-  "borrowed": 14,
+  "borrowed": 15,
   "resolved": 0,
   "feeds": [
     {
@@ -29,7 +29,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30",
       "ok": true,
-      "count": 2
+      "count": 14
     },
     {
       "name": "Bing News",
@@ -71,13 +71,13 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 77
+      "count": 76
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 84
+      "count": 83
     }
   ]
 }
