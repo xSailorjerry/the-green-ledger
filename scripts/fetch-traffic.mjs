@@ -1,28 +1,35 @@
 // Writes data/traffic.json from the GoatCounter API: thirty days of daily
 // visits, and for seven and thirty days the top pages, referrers, browsers,
-// systems and countries. No dependencies. Without a code or a token it writes
+// systems and countries. No dependencies. Without a code or a key it writes
 // nothing and says why. Run once a day by .github/workflows/traffic.yml.
 import { readFile, writeFile } from 'node:fs/promises';
 
 const read = async (path, fallback = '') => readFile(path, 'utf8').catch(() => fallback);
 
-async function readCode() {
+// The key is the account's read-only statistics key, either the repository
+// secret GOATCOUNTER_TOKEN or SITE.analytics.key in js/config.js.
+async function readSettings() {
   const text = await read('js/config.js');
   const block = text.match(/analytics:\s*\{[\s\S]*?\}/);
-  if (!block) return '';
-  const match = block[0].match(/code:\s*'([^']*)'/);
-  return match ? match[1].trim() : '';
+  const fromBlock = (name) => {
+    if (!block) return '';
+    const match = block[0].match(new RegExp(`${name}:\\s*'([^']*)'`));
+    return match ? match[1].trim() : '';
+  };
+  return {
+    code: fromBlock('code'),
+    key: (process.env.GOATCOUNTER_TOKEN || fromBlock('key')).trim()
+  };
 }
 
-const code = await readCode();
-const token = (process.env.GOATCOUNTER_TOKEN || '').trim();
+const { code, key: token } = await readSettings();
 
 if (!code) {
   console.log('No GoatCounter code in js/config.js: nothing written.');
   process.exit(0);
 }
 if (!token) {
-  console.log('No GOATCOUNTER_TOKEN secret: nothing written.');
+  console.log('No GoatCounter key (GOATCOUNTER_TOKEN or js/config.js): nothing written.');
   process.exit(0);
 }
 
@@ -127,7 +134,7 @@ async function windowFor(key, start) {
     key,
     start: day(start),
     end: day(now),
-    visits: (total.stats || []).reduce((sum, item) => sum + (Number(item.daily) || 0), 0),
+    visits: Number(total.total) || 0,
     pages: pages.map((page) => ({ path: page.path, visits: page.visits })),
     referrers: top(referrers, 10)
   };

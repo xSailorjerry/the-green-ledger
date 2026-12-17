@@ -36,11 +36,14 @@ export const SITE = {
   },
   // Visits are counted by GoatCounter: no cookies, no personal data, Do Not
   // Track honoured. The code matches the snippet from the GoatCounter account.
+  // The key is a read-only statistics key, so the daily Action can fill
+  // #/traffic; a GOATCOUNTER_TOKEN secret in the repository wins over it.
   analytics: {
     enabled: true,
     provider: 'goatcounter',
     code: 'tgl',
-    script: 'https://gc.zgo.at/count.js'
+    script: 'https://gc.zgo.at/count.js',
+    key: '12z8ki6z7rnjo13t0w70u86zw21g63xtd82gviouckkznj4nucc'
   }
 };
 

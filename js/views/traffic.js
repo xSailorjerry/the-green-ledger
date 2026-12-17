@@ -149,6 +149,10 @@ export function html() {
   const traffic = getTraffic();
   const code = analyticsCode();
   const days = traffic && Array.isArray(traffic.days) ? traffic.days.slice(-30) : [];
+  // A file full of zeros is the same as no file: say nothing has been recorded.
+  const hasVisits =
+    days.some((entry) => (Number(entry.visits) || 0) > 0) ||
+    (traffic?.windows || []).some((entry) => (Number(entry.visits) || 0) > 0);
 
   return `<div class="subject">
     <div class="page-head">
@@ -162,7 +166,7 @@ export function html() {
     </div>
 
     ${
-      traffic
+      traffic && hasVisits
         ? `<section class="section">
             <div class="section-head">
               <div><p class="eyebrow">The last thirty days</p><h2 class="section-title">Daily visits</h2></div>
