@@ -34,13 +34,12 @@ export const SITE = {
     client: '',
     script: ''
   },
-  // Pageviews are counted by GoatCounter: no cookies, no personal data, Do Not
-  // Track honoured. Put the account's code here and counting starts; empty, the
-  // site loads nothing and #/traffic says it is being set up.
+  // Visits are counted by GoatCounter: no cookies, no personal data, Do Not
+  // Track honoured. The code matches the snippet from the GoatCounter account.
   analytics: {
     enabled: true,
     provider: 'goatcounter',
-    code: '',
+    code: 'tgl',
     script: 'https://gc.zgo.at/count.js'
   }
 };

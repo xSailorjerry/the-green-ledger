@@ -1,6 +1,7 @@
 import { getTraffic, pathLabel } from '../data.js';
 import { esc, reveal, stagger, formatDate } from '../ui.js';
-import { analyticsCode, analyticsOn } from '../analytics.js';
+import { analyticsCode, analyticsOn, countingHere, publishedHost } from '../analytics.js';
+import { SITE } from '../config.js';
 
 const PERIODS = [
   ['today', 'Today'],
@@ -14,6 +15,9 @@ function statusLine() {
   }
   if (!analyticsOn()) {
     return 'Counting is switched off in this browser: the counter honours Do Not Track and Global Privacy Control.';
+  }
+  if (!publishedHost()) {
+    return `Counting runs on the published site${SITE.origin ? ` (${SITE.origin.replace(/^https?:\/\//, '')})` : ''}, so visits to this preview are not counted.`;
   }
   return 'Counting is on. Visits are counted without cookies, and Do Not Track is honoured.';
 }
@@ -152,7 +156,7 @@ export function html() {
       <h1 class="page-title" data-reveal>What gets read</h1>
       <p class="lede" data-reveal>Visits counted by GoatCounter: a visit is the first time someone opens a page, and reloading or coming back to it does not count again. No cookies, no personal profile, no cross-site tracking, and nothing is loaded when the browser asks not to be tracked. Bots are excluded and ad blockers hide some readers, so treat the numbers as close, not exact.</p>
       <p class="support-status" data-reveal>
-        <span class="live-dot${analyticsOn() && code ? ' is-live' : ''}" aria-hidden="true"></span>
+        <span class="live-dot${countingHere() && code ? ' is-live' : ''}" aria-hidden="true"></span>
         ${esc(statusLine())}
       </p>
     </div>

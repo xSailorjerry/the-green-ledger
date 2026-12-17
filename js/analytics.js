@@ -44,6 +44,16 @@ function counting() {
   return analyticsOn() && isPublishedHost();
 }
 
+// Whether this host counts right now: the preview host does not, so the traffic
+// page can say so instead of claiming a visit is being counted.
+export function countingHere() {
+  return counting();
+}
+
+export function publishedHost() {
+  return isPublishedHost();
+}
+
 // The path GoatCounter sees: the hash router's route, without its query, so
 // /search?q=hemp is one page and a filter never invents a new one.
 export function publicPath(route = currentRoute()) {
