@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-16T23:43:58.130Z",
-  "generatedAt": "2026-12-16T23:43:58.130Z",
+  "lastRun": "2026-12-17T04:30:15.700Z",
+  "generatedAt": "2026-12-17T04:30:15.700Z",
   "total": 90,
-  "fetched": 272,
+  "fetched": 284,
   "images": 89,
   "borrowed": 14,
   "resolved": 0,
@@ -29,7 +29,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=hemp%20THC%20ban&format=RSS&count=30",
       "ok": true,
-      "count": 2
+      "count": 14
     },
     {
       "name": "Bing News",

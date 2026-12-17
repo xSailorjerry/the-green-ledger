@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-16T23:43:58.130Z",
+  "generatedAt": "2026-12-17T04:30:15.700Z",
   "sources": [
     "Marijuana Moment",
+    "Community Impact",
+    "The Boston Globe",
     "Port City Daily",
     "Carolina Journal",
+    "Hoodline",
     "MJBizDaily",
-    "WLRN",
     "WJAC-TV",
     "Inc.com",
     "KSNT",
@@ -27,6 +29,7 @@
     "Creative Loafing Tampa Bay",
     "Medical News Today",
     "WITN",
+    "Forbes",
     "WIBC 93.1 FM",
     "Axios",
     "Yahoo Finance",
@@ -41,10 +44,7 @@
     "The Daily Pour",
     "NorthcentralPA.com",
     "CBS News",
-    "WBIW",
-    "Politico",
-    "KENS 5",
-    "The Baltimore Sun"
+    "WBIW"
   ],
   "articles": [
     {
@@ -144,6 +144,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "texas-regulators-say-they-won-t-enforce-a-new-federal-hemp-ban-h-8df0f7",
+      "title": "Texas regulators say they won't enforce a new federal hemp ban. Here's what that means for Texans.",
+      "dek": "Some Texas hemp businesses are resuming production and sales of low-dose THC products after Texas officials announced Dec. 10 that they would not enforce a new federal hemp ban.",
+      "author": "Community Impact",
+      "source": "Community Impact",
+      "sourceUrl": "https://communityimpact.com/central-austin/texas-legislature/texas-regulators-say-they-won-t-enforce-a-new-federal-hemp-ban-here-s-what-that-means-for-texans/",
+      "publishedAt": "2026-12-16T15:25:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.NBClUfPDyxqBBA1kafCONg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Some Texas hemp businesses are resuming production and sales of low-dose THC products after Texas officials announced Dec. 10 that they would not enforce a new federal hemp ban."
+      ],
+      "quote": "",
+      "imageCredit": "Community Impact"
+    },
+    {
       "id": "south-carolina-gop-senator-files-medical-marijuana-bill-for-2027-dcf24d",
       "title": "South Carolina GOP Senator Files Medical Marijuana Bill For 2027, Citing State Officials’ Inaction Following Federal Rescheduling",
       "dek": "A Republican South Carolina lawmaker whose medical marijuana legislation has twice passed the Senate has filed a new version for 2027 that faults state health officials for failing to act in conjunction with federal cannabis…",
@@ -167,6 +187,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "mass-cannabis-regulators-advance-new-testing-advertising-rules-148548",
+      "title": "Mass. cannabis regulators advance new testing, advertising rules",
+      "dek": "The package the CCC approved includes a new regulatory section with more comprehensive testing rules and requirements for licensed Independent Testing Labs.",
+      "author": "The Boston Globe",
+      "source": "The Boston Globe",
+      "sourceUrl": "https://www.bostonglobe.com/2026/12/16/business/massachusetts-cannabis-regulators-new-testing-advertising-rules/",
+      "publishedAt": "2026-12-16T14:36:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.91dGjKo542X4X2Jd_fQb-Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The package the CCC approved includes a new regulatory section with more comprehensive testing rules and requirements for licensed Independent Testing Labs."
+      ],
+      "quote": "",
+      "imageCredit": "The Boston Globe"
     },
     {
       "id": "it-s-past-time-local-lawmakers-signal-support-of-legalizing-cann-13d6db",
@@ -230,6 +268,26 @@
       ],
       "quote": "",
       "imageCredit": "Carolina Journal"
+    },
+    {
+      "id": "hochul-signs-law-targeting-illegal-weed-sneaking-into-new-york-s-1e48dc",
+      "title": "Hochul Signs Law Targeting Illegal Weed Sneaking Into New York's Licensed Shops",
+      "dek": "The Cannabis Supply Chain Integrity and Anti-Inversion Act strengthens enforcement against businesses or individuals who introduce illicit products into the regulated market and is meant to add ...",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/hochul-signs-law-targeting-illegal-weed-sneaking-into-new-york-s-licensed-shops/",
+      "publishedAt": "2026-12-16T13:41:00.000Z",
+      "category": "Business",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IpxRhYC8wXMCkjAhzENH0w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Cannabis Supply Chain Integrity and Anti-Inversion Act strengthens enforcement against businesses or individuals who introduce illicit products into the regulated market and is meant to add ..."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
     },
     {
       "id": "anti-cannabis-congressman-says-adults-who-want-thc-should-buy-hi-3fab59",
@@ -321,26 +379,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "a-growing-number-of-states-are-keeping-their-hemp-laws-in-place--7f435c",
-      "title": "A growing number of states are keeping their hemp laws in place, but Florida isn’t one of them",
-      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month.",
-      "author": "WLRN",
-      "source": "WLRN",
-      "sourceUrl": "https://www.wlrn.org/government-politics/2026-12-16/a-growing-number-of-states-are-keeping-their-hemp-laws-in-place-but-florida-isnt-one-of-them",
-      "publishedAt": "2026-12-16T10:27:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3ov68tyc4vcLiO2UJHtA7A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month."
-      ],
-      "quote": "",
-      "imageCredit": "WLRN"
     },
     {
       "id": "local-medical-marijuana-dispensary-to-change-locations-70d0f8",
@@ -957,6 +995,26 @@
       "imageCredit": "Medical News Today"
     },
     {
+      "id": "a-growing-number-of-states-are-keeping-their-hemp-laws-in-place--7f435c",
+      "title": "A growing number of states are keeping their hemp laws in place, but Florida isn’t one of them",
+      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again. Officials in at least 10 states insist their hemp ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/growing-number-states-keeping-hemp-191850244.html",
+      "publishedAt": "2026-12-15T11:18:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3ov68tyc4vcLiO2UJHtA7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again. Officials in at least 10 states insist their hemp ..."
+      ],
+      "quote": "",
+      "imageCredit": "WLRN"
+    },
+    {
       "id": "lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-new-91fc57",
       "title": "Lawmakers talk next steps for hemp & blame Big Alcohol for ban (Newsletter: December 15, 2026)",
       "dek": "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
@@ -998,6 +1056,24 @@
       ],
       "quote": "",
       "imageCredit": "WRAL"
+    },
+    {
+      "id": "loophole-or-letter-of-the-law-inside-the-federal-hemp-ban-23b61a",
+      "title": "Loophole Or Letter Of The Law? Inside The Federal Hemp Ban",
+      "dek": "Was the federal hemp ban closing a real loophole? Industry experts examine whether intoxicating hemp-derived THC was ever legal.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/15/loophole-or-letter-of-the-law-inside-the-federal-hemp-ban/",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3PMktEy44L-pzgGMixQICg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Was the federal hemp ban closing a real loophole? Industry experts examine whether intoxicating hemp-derived THC was ever legal."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "the-federal-delta-8-and-hemp-thc-ban-explained-93-1-wibc-7655e0",
@@ -1561,6 +1637,24 @@
       "imageCredit": "CBS News"
     },
     {
+      "id": "a-government-hemp-ban-takes-effect-today-here-s-what-it-means-fo-7311dc",
+      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
+      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+      "author": "CBS News",
+      "source": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.XRUOqb2CDxlqstt4LW1kgw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
+      ],
+      "quote": "",
+      "imageCredit": "CBS News"
+    },
+    {
       "id": "lawmakers-eye-hemp-action-following-federal-ban-s-enactment-news-3bf95c",
       "title": "Lawmakers eye hemp action following federal ban’s enactment (Newsletter: December 14, 2026)",
       "dek": "Medical marijuana biz lawsuit vs. DEA; KY, CO & WI officials on state hemp action; Newsom’s cannabis pledge; Fed study: Teen use down Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s…",
@@ -1620,102 +1714,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
-    },
-    {
-      "id": "farm-bill-s-senate-test-1b52b7",
-      "title": "Farm bill’s Senate test",
-      "dek": "Senate Majority Leader John Thune has pledged to carve out time for the long-overdue package as legislative days run out in the current Congress.",
-      "author": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/newsletters/weekly-agriculture/2026/12/14/farm-bills-senate-test-01209110",
-      "publishedAt": "2026-12-14T07:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.jQ4jtLz_Wz4hZUKLINp2-A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Senate Majority Leader John Thune has pledged to carve out time for the long-overdue package as legislative days run out in the current Congress."
-      ],
-      "quote": "",
-      "imageCredit": "Politico"
-    },
-    {
-      "id": "absolutely-devastating-hemp-ban-pulls-rug-out-from-thc-beverage--7a0e71",
-      "title": "‘Absolutely devastating’: Hemp ban pulls rug out from THC beverage industry",
-      "dek": "Companies are rethinking their business models and launching alternative products, but remain hopeful the prohibition is only temporary.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/small-business/articles/absolutely-devastating-hemp-ban-pulls-142900651.html",
-      "publishedAt": "2026-12-14T06:29:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.72xOyLlAodQgazqRuDyOmQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Companies are rethinking their business models and launching alternative products, but remain hopeful the prohibition is only temporary."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "texas-hemp-and-thc-advocates-lose-hope-of-easing-restrictions-on-ba52f6",
-      "title": "Texas hemp and THC advocates lose hope of easing restrictions on industry with federal ban",
-      "dek": "A federal ban on the majority of hemp-derived THC products is expected to wipe out a multibillion-dollar industry, with only a few businesses remaining in Texas.",
-      "author": "KENS 5",
-      "source": "KENS 5",
-      "sourceUrl": "https://www.kens5.com/article/news/local/texas/texas-hemp-thc-advocates-lose-hope-easing-restrictions-industry-federal-ban/273-8ce1e4fb-9e0c-4b2e-82dc-f86705622471",
-      "publishedAt": "2026-12-14T05:59:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.u3yXP4I0yEORc1ntGV3sCA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on the majority of hemp-derived THC products is expected to wipe out a multibillion-dollar industry, with only a few businesses remaining in Texas."
-      ],
-      "quote": "",
-      "imageCredit": "KENS 5"
-    },
-    {
-      "id": "gavin-newsom-vows-to-legalize-marijuana-nationally-685ea2",
-      "title": "Gavin Newsom vows to legalize marijuana nationally",
-      "dek": "California Gov. Gavin Newsom is preparing to leave office next month, and he’s widely expected to launch a run for the 2028 Democratic presidential nomination. He has long championed marijuana ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/gavin-newsom-vows-legalize-marijuana-133658550.html",
-      "publishedAt": "2026-12-14T05:36:00.000Z",
-      "category": "Federal",
-      "states": [
-        "CA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.rvH1L1RU_uwgLEmUfsC5fA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "California Gov. Gavin Newsom is preparing to leave office next month, and he’s widely expected to launch a run for the 2028 Democratic presidential nomination. He has long championed marijuana ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "kentucky-governor-signs-order-shielding-state-hemp-industry-from-7e0149",
-      "title": "Kentucky governor signs order shielding state hemp industry from federal ban",
-      "dek": "Kentucky Gov. Andy Beshear, a Democrat, said he hopes his order will help protect around 3,400 jobs and nearly 500 businesses that depend on the hemp industry. The decision received praise from the ...",
-      "author": "The Baltimore Sun",
-      "source": "The Baltimore Sun",
-      "sourceUrl": "https://www.baltimoresun.com/2026/12/14/kentucky-governor-signs-order-shielding-state-hemp-industry-from-federal-ban/",
-      "publishedAt": "2026-12-14T05:28:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "KY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.BimRpbmDEkwgrdzbEvrl9A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Kentucky Gov. Andy Beshear, a Democrat, said he hopes his order will help protect around 3,400 jobs and nearly 500 businesses that depend on the hemp industry. The decision received praise from the ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Baltimore Sun"
     },
     {
       "id": "fincen-banking-guidance",
