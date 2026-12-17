@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-17T11:05:14.614Z",
+  "generatedAt": "2026-12-17T11:26:27.834Z",
   "sources": [
-    "LancasterOnline",
-    "The Post and Courier",
-    "KWCH",
     "Marijuana Moment",
+    "Forbes",
+    "Yahoo",
+    "The Post and Courier",
+    "LancasterOnline",
+    "KWCH",
     "Community Impact",
     "The Boston Globe",
     "Port City Daily",
@@ -12,13 +14,13 @@
     "Hoodline",
     "MJBizDaily",
     "WBTV",
+    "KSN-TV",
     "WJAC-TV",
     "Inc.com",
-    "KSNT",
     "State House News",
     "News 5 Cleveland WEWS Cleveland, OH",
+    "WTKR",
     "The Royal Gazette",
-    "Yahoo",
     "The Hill",
     "KCUR",
     "El Paso Times",
@@ -32,7 +34,6 @@
     "Creative Loafing Tampa Bay",
     "Medical News Today",
     "WITN",
-    "Forbes",
     "WIBC 93.1 FM",
     "Axios",
     "WRAL",
@@ -45,28 +46,71 @@
     "WOWT",
     "Madison.com",
     "WGMB/WVLA Baton Rouge",
-    "Cleveland 19 News",
-    "The Philadelphia Inquirer",
-    "The Daily Pour"
+    "Cleveland 19 News"
   ],
   "articles": [
     {
-      "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
-      "title": "What does the nationwide hemp ban mean? A cannabis lawyer weighs in [Q&A]",
-      "dek": "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ...",
-      "author": "LancasterOnline",
-      "source": "LancasterOnline",
-      "sourceUrl": "https://lancasteronline.com/news/politics/what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs-in-q-a/article_3b9f4f40-2ad1-4d90-837d-2b85fcda3fac.html",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "id": "anti-cannabis-congressman-talks-benefits-of-legal-regulation-new-4c6eb7",
+      "title": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
+      "dek": "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
+      "publishedAt": "2026-12-17T11:10:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DaMq7VsPN9oew9H5srvv6Q&pid=News&w=900&h=520&c=7",
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
       "body": [
-        "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ..."
+        "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Before you dig into today’s cannabis news, I wanted you to know you can keep this resource free and published daily by subscribing to Marijuana Moment on Patreon. We’re a small independent publication diving deep into the cannabis world and rely on readers like you to keep going.",
+        "Join us at https://www.patreon.com/marijuanamoment",
+        "Anti-marijuana Rep. Andy Harris (R-MD) touted state-legal cannabis markets as a better option for adults who want to use THC than hemp products , saying that “marijuana is available” and “highly regulated”—despite his longtime work to block Washington, D.C. from legalizing sales and his opposition to federal rescheduling."
       ],
       "quote": "",
-      "imageCredit": "LancasterOnline"
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
+      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
+      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/17/new-york-targets-illicit-cannabis-with-new-supply-chain-law/",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Fpy8M6aY_41M0KePAwyggA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
+      "id": "as-north-carolina-considers-legalizing-marijuana-hemp-businesses-c753ce",
+      "title": "As North Carolina considers legalizing marijuana, hemp businesses look for clarity after federal ban",
+      "dek": "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/north-carolina-considers-legalizing-marijuana-110007830.html",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.pLOxQcCvzbQShRsZ89XMPQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ..."
+      ],
+      "quote": "",
+      "imageCredit": "Los Angeles Magazine"
     },
     {
       "id": "sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-la-84ae1e",
@@ -85,6 +129,24 @@
       ],
       "quote": "",
       "imageCredit": "The Post and Courier"
+    },
+    {
+      "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
+      "title": "What does the nationwide hemp ban mean? A cannabis lawyer weighs in [Q&A]",
+      "dek": "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ...",
+      "author": "LancasterOnline",
+      "source": "LancasterOnline",
+      "sourceUrl": "https://lancasteronline.com/news/politics/what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs-in-q-a/article_3b9f4f40-2ad1-4d90-837d-2b85fcda3fac.html",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DaMq7VsPN9oew9H5srvv6Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ..."
+      ],
+      "quote": "",
+      "imageCredit": "LancasterOnline"
     },
     {
       "id": "hemp-farmer-relies-on-state-law-after-national-hemp-ban-9072b8",
@@ -460,6 +522,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "cannabis-is-already-here-kansas-governor-elect-cindy-holscher-sh-98c01a",
+      "title": "Cannabis is already here: Kansas governor-elect Cindy Holscher shares marijuana legalization plans ahead of swearing in",
+      "dek": "Governor-elect Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027.",
+      "author": "KSN-TV",
+      "source": "KSN-TV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-is-already-here-kansas-governor-elect-cindy-holscher-shares-marijuana-legalization-plans-ahead-of-swearing-in/ar-AA2jHBSj",
+      "publishedAt": "2026-12-16T10:55:49.000Z",
+      "category": "States",
+      "states": [
+        "KS"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DqNj4XQDOMi72in3qMYPlA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Governor-elect Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "KSN-TV"
+    },
+    {
       "id": "local-medical-marijuana-dispensary-to-change-locations-70d0f8",
       "title": "Local medical marijuana dispensary to change locations",
       "dek": "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ...",
@@ -498,26 +580,6 @@
       "imageCredit": "Inc.com"
     },
     {
-      "id": "cannabis-is-already-here-kansas-governor-elect-cindy-holscher-sh-98c01a",
-      "title": "‘Cannabis is already here’: Kansas Governor-elect Cindy Holscher shares marijuana legalization plans ahead of swearing in",
-      "dek": "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027.",
-      "author": "KSNT",
-      "source": "KSNT",
-      "sourceUrl": "https://www.ksnt.com/capitol-bureau/cannabis-is-already-here-kansas-governor-elect-cindy-holscher-shares-marijuana-legalization-plans-ahead-of-swearing-in/",
-      "publishedAt": "2026-12-16T08:57:00.000Z",
-      "category": "States",
-      "states": [
-        "KS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.dW_UCcbyRTfw6h79OEXSGA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "KSNT"
-    },
-    {
       "id": "cannabis-regulators-advance-new-testing-advertising-rules-1d6ab0",
       "title": "Cannabis regulators advance new testing, advertising rules",
       "dek": "State cannabis overseers granted initial approval to a package of draft regulations dealing with several policies including testing protocols, advertising and medical marijuana.",
@@ -541,17 +603,37 @@
       "dek": "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ...",
       "author": "News 5 Cleveland WEWS Cleveland, OH",
       "source": "News 5 Cleveland WEWS Cleveland, OH",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-new-federal-rules/vi-AA2jH0b3",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-new-federal-rules/vi-AA2jH0b3",
       "publishedAt": "2026-12-16T06:26:28.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IvuOT7CyJo77HW5hbp6oig&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT._bignqEglS7Z6LrcASSjvA&pid=News&w=900&h=520&c=7",
       "body": [
         "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ..."
       ],
       "quote": "",
       "imageCredit": "News 5 Cleveland WEWS Cleveland, OH"
+    },
+    {
+      "id": "york-county-approves-regulations-for-marijuana-businesses-ahead--8735ce",
+      "title": "York County approves regulations for marijuana businesses ahead of legal sales in Virginia",
+      "dek": "Retail marijuana sales are expected to become legal in Virginia on July 1, 2027, and local governments are preparing for the changes.",
+      "author": "WTKR",
+      "source": "WTKR",
+      "sourceUrl": "https://www.wtkr.com/news/in-the-community/historic-triangle/york-county-approves-regulations-for-marijuana-businesses-ahead-of-legal-sales-in-virginia",
+      "publishedAt": "2026-12-16T06:05:00.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.yGlvIlpa1jzYyqWgpzasKg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Retail marijuana sales are expected to become legal in Virginia on July 1, 2027, and local governments are preparing for the changes."
+      ],
+      "quote": "",
+      "imageCredit": "WTKR"
     },
     {
       "id": "draft-medical-cannabis-law-published-for-feedback-9d765a",
@@ -1625,93 +1707,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "a-psychiatrist-s-prescription-for-pennsylvania-legalize-cannabis-abdfc8",
-      "title": "A psychiatrist’s prescription for Pennsylvania: Legalize cannabis in 2027",
-      "dek": "Right now, Pennsylvania’s policy of prohibition is a public health failure that defies both logic and the clear will of the people. Polls this year have found that between 56% and 69% of Pennsylvania ...",
-      "author": "The Philadelphia Inquirer",
-      "source": "The Philadelphia Inquirer",
-      "sourceUrl": "https://www.inquirer.com/opinion/commentary/cannabis-legalization-taxes-revenue-prohibition-20261214.html",
-      "publishedAt": "2026-12-14T14:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Vk5wo74SZJUs8wonliIiDA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Right now, Pennsylvania’s policy of prohibition is a public health failure that defies both logic and the clear will of the people. Polls this year have found that between 56% and 69% of Pennsylvania ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Philadelphia Inquirer"
-    },
-    {
-      "id": "personal-intervention-from-trump-can-help-save-full-spectrum-cbd-a027a8",
-      "title": "‘Personal Intervention’ From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte’s Web CEO Says",
-      "dek": "The head of a CBD company is asking President Donald Trump for his “personal intervention” to protect access to full-spectrum hemp products that were swept up in a federal ban on hemp THC products that took effect last week after…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/personal-intervention-from-trump-can-help-save-full-spectrum-cbd-from-hemp-ban-charlottes-web-ceo-says/",
-      "publishedAt": "2026-12-14T13:38:46.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/02/cbd-infos-tCZVzr9TvxQ-unsplash-1-e1739542301633.webp",
-      "body": [
-        "The head of a CBD company is asking President Donald Trump for his “personal intervention” to protect access to full-spectrum hemp products that were swept up in a federal ban on hemp THC products that took effect last week after Congress failed to act —noting that the president himself had called on lawmakers to preserve them.",
-        "Charlotte’s Web CEO Bill Morachnick made the plea in a letter to Trump dated Saturday that the Colorado-based company made public in a press release on Monday.",
-        "The company stopped selling affected full-spectrum products in the U.S. on Friday, when the ban took effect.",
-        "“I urgently and respectfully ask for your personal intervention to protect therapeutic full-spectrum CBD products affected by the December 11 federal hemp restrictions,” Morachnick wrote to the president. “Without immediate action, we risk a devastating public health crisis, with vulnerable families and veterans bearing the consequences.”",
-        "“The December 11 restrictions entangled full-spectrum CBD in a political battle over THC products,” he said. “You recognized this distinction and called on Congress to preserve access with appropriate safeguards. Yet those protections were left behind.”",
-        "The letter recounts the company’s origins with Charlotte Figi, who Morachnick described as “a little girl whose life was transformed by our hemp genetics and whose battle with devastating seizures changed hemp history in America.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year--e724ce",
-      "title": "States Earned $3.6 Billion In Marijuana Taxes Over The Last Year, New Federal Data Shows",
-      "dek": "States generated more than $3.6 billion in tax revenue from legal marijuana sales over the last year, according to newly updated federal data. The figures from the U.S. Census Bureau also show that since the agency began tracking…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/",
-      "publishedAt": "2026-12-14T13:10:14.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
-      "body": [
-        "States generated more than $3.6 billion in tax revenue from legal marijuana sales over the last year, according to newly updated federal data.",
-        "The figures from the U.S. Census Bureau also show that since the agency began tracking the issue in the third quarter of 2021, states have brought in a total of more than $16.7 billion in cannabis revenue.",
-        "The Census Bureau’s latest quarterly update, released last week, includes totals from the third quarter of 2026, during which states and D.C. reported taking in a total of $884.6 million in marijuana tax revenue.",
-        "That’s down about 10.4 percent from the $987.5 million states and D.C. collected in the second quarter of the year, but up about 6.9 percent from the $827.7 million they took in during the third quarter of 2025.",
-        "Most of the quarter-to-quarter drop came from Washington State, whose cannabis tax collections have peaked in the second quarter of every year since 2022. The state’s haul fell from $153.1 million in Q2 to $70.5 million in Q3.",
-        "The bureau’s previous update in September showed that states had earned more than $15.8 billion in marijuana tax revenue in the last five years ."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "federal-hemp-ban-sparks-state-by-state-divide-on-thc-product-enf-60b5b4",
-      "title": "Federal Hemp Ban Sparks State-by-State Divide on THC Product Enforcement",
-      "dek": "States are taking different approaches to new federal restrictions on hemp-derived THC products, with Kentucky attempting to preserve in-state sales, Colorado pledging to maintain its existing ...",
-      "author": "The Daily Pour",
-      "source": "The Daily Pour",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-hemp-ban-sparks-state-by-state-divide-on-thc-product-enforcement/ar-AA2jy5Sw",
-      "publishedAt": "2026-12-14T13:07:08.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "CO",
-        "KY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.NcUhS8nr3uyfts53zmk3tw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "States are taking different approaches to new federal restrictions on hemp-derived THC products, with Kentucky attempting to preserve in-state sales, Colorado pledging to maintain its existing ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Daily Pour"
     },
     {
       "id": "fincen-banking-guidance",
