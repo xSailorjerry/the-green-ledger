@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-17T11:05:20.893Z",
+  "code": "tgl",
+  "provider": "goatcounter",
+  "days": [
+    {
+      "date": "2026-11-17",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-18",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-19",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-20",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-21",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-22",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-23",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-24",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-25",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-26",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-27",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-28",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-29",
+      "visits": 0
+    },
+    {
+      "date": "2026-11-30",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-01",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-02",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-03",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-04",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-05",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-06",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-07",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-08",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-09",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-10",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-11",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-12",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-13",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-14",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-15",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-16",
+      "visits": 0
+    },
+    {
+      "date": "2026-12-17",
+      "visits": 0
+    }
+  ],
+  "windows": [
+    {
+      "key": "7d",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "visits": 0,
+      "pages": [],
+      "referrers": [],
+      "browsers": [],
+      "systems": [],
+      "locations": []
+    },
+    {
+      "key": "30d",
+      "start": "2026-11-17",
+      "end": "2026-12-17",
+      "visits": 0,
+      "pages": [],
+      "referrers": [],
+      "browsers": [],
+      "systems": [],
+      "locations": []
+    }
+  ]
+}
