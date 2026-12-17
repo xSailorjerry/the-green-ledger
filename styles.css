@@ -6000,3 +6000,133 @@ html.is-keyboard .nav-links a:focus-visible {
     min-width: 0;
   }
 }
+
+
+/* ====================================================== the traffic page */
+
+.traffic-panel[hidden] {
+  display: none;
+}
+
+.traffic-days {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 96px;
+  margin-top: 0.8rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--surface-1);
+}
+
+.traffic-day {
+  flex: 1 1 0;
+  min-width: 2px;
+  max-width: 14px;
+  border-radius: 1px;
+  background: linear-gradient(180deg, var(--leaf), var(--leaf-deep));
+  opacity: 0.85;
+}
+
+.traffic-day:hover {
+  opacity: 1;
+}
+
+.traffic-bars {
+  display: grid;
+  gap: 1rem;
+  margin-top: 0.8rem;
+}
+
+.traffic-row-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.traffic-name {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.traffic-count,
+.traffic-simple-count {
+  flex: none;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--leaf);
+}
+
+.traffic-track {
+  display: block;
+  height: 4px;
+  margin-top: 0.35rem;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.traffic-track span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--leaf-deep), var(--leaf));
+}
+
+.traffic-meta {
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  color: var(--dim);
+  word-break: break-all;
+}
+
+.traffic-grid {
+  display: grid;
+  gap: clamp(1.4rem, 3vw, 2.2rem);
+  margin-top: 2.2rem;
+}
+
+@media (min-width: 720px) {
+  .traffic-grid {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  }
+}
+
+.traffic-simple {
+  display: grid;
+  gap: 0.15rem;
+  margin-top: 0.5rem;
+}
+
+.traffic-simple-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.traffic-simple-row .traffic-name {
+  font-family: var(--sans);
+  font-size: 0.86rem;
+}
+
+.traffic-simple-track {
+  grid-column: 1 / -1;
+  display: block;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.traffic-simple-track span {
+  display: block;
+  height: 100%;
+  background: var(--leaf);
+}

@@ -26,6 +26,9 @@ export function html() {
     <h2>Acceptable use</h2>
     <p>Read, quote with attribution and link freely. Do not scrape the site at a rate that degrades it for others, republish full stories, or present the publication as your own.</p>
 
+    <h2>Visit counts</h2>
+    <p>Visits on the published site are counted by GoatCounter without cookies or personal data. Do Not Track is honoured. The totals are aggregate, approximate, and described in the <a href="#/privacy">privacy policy</a>.</p>
+
     <h2>Availability and changes</h2>
     <p>The site is provided as it is, with no warranty of uninterrupted access. Feeds fail, hosts restart and statuses change. These terms may be updated; material changes are recorded in the changelog on the sources page.</p>
 

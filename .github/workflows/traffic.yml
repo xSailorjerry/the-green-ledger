@@ -1,0 +1,48 @@
+name: Fetch the traffic
+
+on:
+  schedule:
+    - cron: "10 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch-traffic.mjs"
+      - ".github/workflows/traffic.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traffic
+  cancel-in-progress: true
+
+jobs:
+  traffic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Sync to the latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+      - name: Fetch the traffic
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: node scripts/fetch-traffic.mjs
+      - name: Check the data
+        run: node scripts/check-data.mjs
+      - name: Commit the traffic
+        run: |
+          if [ -z "$(git status --porcelain data/traffic.json)" ]; then
+            echo "No new traffic."
+            exit 0
+          fi
+          git config user.name "green-ledger-traffic"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/traffic.json
+          git commit -m "Refresh the traffic"
+          git push

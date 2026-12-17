@@ -2,6 +2,7 @@ import { esc, reveal, stagger, formatDate } from '../ui.js';
 import { loadWireMeta, wireState } from '../live.js';
 import { liveGeneratedAt } from '../data.js';
 import { SITE, monetizationLive, newsletterLive, supportOpen } from '../config.js';
+import { analyticsCode } from '../analytics.js';
 
 let cleanups = [];
 
@@ -34,6 +35,10 @@ const FEEDS = [
 ];
 
 const CORRECTIONS = [
+  {
+    date: '2026-12-12',
+    note: 'Visits are now counted with GoatCounter, without cookies and honouring Do Not Track. #/traffic shows the last thirty days, filled once a day by the site’s own Action; the live dashboard is the account’s.'
+  },
   {
     date: '2026-12-12',
     note: 'The members’ edition and every policy letter now have a page of their own at #/members, and the founding readers list is published on #/support as soon as a name is added to data/supporters.json.'
@@ -129,7 +134,7 @@ export function html() {
       <article class="board-card"><h3>Memberships</h3><p>${supportOpen() ? 'Open, through the payment links.' : 'Being set up. Every story stays free either way.'}</p></article>
       <article class="board-card"><h3>Advertising</h3><p>${SITE.ads.enabled ? 'Labelled slots, loaded only after consent.' : 'Off. No ad script is loaded and no empty slot is reserved.'}</p></article>
       <article class="board-card"><h3>The daily email</h3><p>${newsletterLive() ? 'Sending through the email platform.' : 'Launching soon; the subscribe card says so.'}</p></article>
-      <article class="board-card"><h3>Analytics</h3><p>${SITE.analytics.enabled ? 'Consent-gated, loaded only after you allow it.' : 'Off. Nothing counts you.'}</p></article>
+      <article class="board-card"><h3>Analytics</h3><p>${SITE.analytics.enabled ? `${analyticsCode() ? 'Counting visits with GoatCounter: no cookies, no personal data, Do Not Track honoured.' : 'Counting is being set up; nothing is loaded until a code exists.'} <a href="#/traffic">See the traffic</a>.` : 'Off. Nothing counts you.'}</p></article>
     </div>
   </section>
 
@@ -137,6 +142,7 @@ export function html() {
     <div class="source-card">
       <p><b>Corrections.</b> If a headline, date or status is wrong, the source link on the story is the fastest check. This reader republishes excerpts; it does not rewrite them.</p>
       <a class="btn btn--ghost" href="#/wire">Back to the wire</a>
+      <a class="btn btn--ghost" href="#/traffic">Traffic</a>
     </div>
   </section>`;
 }

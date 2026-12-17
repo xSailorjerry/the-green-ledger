@@ -43,7 +43,8 @@ function setupAgeGate() {
 function setupConsentBar() {
   const bar = document.getElementById('consent-bar');
   if (!bar) return;
-  if (!SITE.ads.enabled && !SITE.analytics.enabled) return;
+  // The bar is for ad networks only: page counts are cookie-free and ask nothing.
+  if (!SITE.ads.enabled) return;
   if (read(CONSENT_KEY)) return;
 
   bar.hidden = false;

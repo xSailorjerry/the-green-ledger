@@ -17,7 +17,8 @@ const SECTIONS = new Set([
   'terms',
   'search',
   'since',
-  'changes'
+  'changes',
+  'traffic'
 ]);
 
 // A route with one id after it opens the page for that thing.

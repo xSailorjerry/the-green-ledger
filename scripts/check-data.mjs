@@ -110,6 +110,41 @@ try {
   problems.push(`data/wire-meta.json is not valid JSON: ${error.message}`);
 }
 
+// The traffic file only exists once GoatCounter is set up, so it is checked when
+// it is there and never demanded.
+const trafficRaw = await readFile('data/traffic.json', 'utf8').catch(() => '');
+if (trafficRaw) {
+  try {
+    const traffic = JSON.parse(trafficRaw);
+    if (!traffic.generatedAt || Number.isNaN(new Date(traffic.generatedAt).getTime())) {
+      problems.push('data/traffic.json has no readable generatedAt');
+    }
+    const windows = traffic.windows || [];
+    if (!windows.length) problems.push('data/traffic.json has no windows');
+    const windowKeys = windows.map((entry) => String(entry.key));
+    if (new Set(windowKeys).size !== windowKeys.length) {
+      problems.push('data/traffic.json repeats a window');
+    }
+    for (const entry of windows) {
+      if (typeof entry.visits !== 'number') {
+        problems.push(`data/traffic.json window ${entry.key} has no visit count`);
+      }
+      for (const page of entry.pages || []) {
+        if (!page.path || typeof page.visits !== 'number') {
+          problems.push(`data/traffic.json window ${entry.key} has an unreadable page`);
+        }
+      }
+    }
+    for (const entry of traffic.days || []) {
+      if (!entry.date || typeof entry.visits !== 'number') {
+        problems.push('data/traffic.json has an unreadable day');
+      }
+    }
+  } catch (error) {
+    problems.push(`data/traffic.json is not valid JSON: ${error.message}`);
+  }
+}
+
 if (problems.length) {
   console.error('Data check failed:');
   problems.forEach((problem) => console.error(` - ${problem}`));

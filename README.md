@@ -15,6 +15,7 @@ js/live.js                    fetches the live JSON, falls back to the snapshot,
 js/config.js                  the repo, money links, ad switch and site origin
 js/ui.js                      escaping, cards, artwork, relative time, reading time
 js/meta.js                     the head for the view on screen: og, canonical, JSON-LD
+js/analytics.js                 the cookie-free visit counter, after the first paint
 js/share.js                    the share button, with the browser's sheet or a copy
 js/textsize.js                 the reader's text size, stored locally
 js/visits.js                   the last visit, stored locally
@@ -46,11 +47,15 @@ js/views/publisher.js         every story from one outlet
 js/views/search.js            the full search results page
 js/views/since.js             what changed since the last visit
 js/views/changes.js           the tracker change log
+js/views/traffic.js            the traffic page: daily visits, pages, referrers
 scripts/fetch-wire.mjs        the feed fetcher the Action runs
+scripts/fetch-traffic.mjs      reads the GoatCounter API once a day
 scripts/build-static.mjs       writes feed.xml, sitemap.xml and robots.txt
 feed.xml                      written by the Action: the thirty newest stories
 robots.txt                    written by the Action: allow all, plus the sitemap once a domain exists
 .github/workflows/wire.yml    the 30-minute refresh
+.github/workflows/traffic.yml the daily traffic fetch
+data/traffic.json             written by the traffic Action: thirty days of visits
 data/news.json                the stories, with attribution
 data/images.json              curated publisher images for stories whose feed has none
 data/states.json              status and a note for 50 states + DC
@@ -110,7 +115,7 @@ If the workflow cannot run — for example while GitHub has the account locked f
 - `#/laws`, `#/bills` (`?state=TX`), `#/states`, `#/calendar`, `#/science`
 - `#/compare` (`?a=PA&b=OH`), `#/glossary`, `#/sources`
 - `#/support`, `#/members`, `#/advertise`, `#/about`, `#/privacy`, `#/terms`
-- `#/search` (`?q=hemp`), `#/since`, `#/changes`
+- `#/search` (`?q=hemp`), `#/since`, `#/changes`, `#/traffic`
 - `#/article/<id>` any story, `#/bills/<id>` any bill, `#/states/<code>` any jurisdiction
 - `#/topic/<slug>` any topic, `#/source/<slug>` any publisher
 
@@ -159,6 +164,16 @@ It is free, collects nothing and has no ads or tracking. Memberships open in the
 **To publish:** use Publish in Project Details, then check that `SITE.origin` in `js/config.js` is the address it published to. The canonical links, `og:url`, `sitemap.xml` and the app's data all read that address. Point the custom domain at it later and change `SITE.origin` once.
 
 **App Store:** 17+ for frequent references to drugs, category News, the privacy policy at `#/privacy`, "no data collected" in App Privacy, availability restricted to the territories where cannabis is legal, and review notes that say it is a news reader with no sales and no user content. Apple's 5.1.1(ix) prefers apps in highly regulated fields to come from a legal entity, so an individual account may be refused; the fallback is enrolling as an organization.
+
+## Traffic
+
+Visits are counted by GoatCounter: a visit is the first time someone opens a page, and reloading it or coming back does not count again. Nothing is kept in the browser — no cookie, no `localStorage` — and the daily totals keep the page, referrer, browser, system, country, language and screen width apart with no way to link one to another. No IP address, full user agent or tracker ID is stored, nothing is shared with a third party, and when the browser sends Do Not Track or Global Privacy Control nothing is counted and no script is loaded. Only the published host counts, so previews and your own browsing leave the numbers alone.
+
+`js/analytics.js` adds `count.js` after the first paint and sends one count per route with the route's path and never its query, so `?filter=` or `?q=` cannot invent a page. `js/views/traffic.js` at `#/traffic` reads `data/traffic.json`: today, seven days and thirty days of visits, the pages opened, referrers, browsers, systems and countries. While `SITE.analytics.code` is empty nothing is loaded and the page says counting is being set up.
+
+**To switch it on:** sign up at goatcounter.com, put the code in `SITE.analytics.code` in `js/config.js`, create a read-only API key and add it as the repository secret `GOATCOUNTER_TOKEN`, then run the traffic workflow once from the Actions tab. `.github/workflows/traffic.yml` runs daily at 06:10 UTC, leaves the file alone when nothing changed, and drops a section the API refused rather than inventing it. The live dashboard is at `<code>.goatcounter.com`.
+
+The consent bar is only for an ad network; counting visits asks nothing, and the privacy page and the terms say so. The native iOS app fetches the JSON itself and is not counted.
 
 ## Reference data
 

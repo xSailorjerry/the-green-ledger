@@ -13,6 +13,7 @@ const LETTERS_URL = new URL('../data/letters.json', import.meta.url);
 const WIRE_META_URL = new URL('../data/wire-meta.json', import.meta.url);
 const TOPICS_URL = new URL('../data/topics.json', import.meta.url);
 const CHANGES_URL = new URL('../data/changes.json', import.meta.url);
+const TRAFFIC_URL = new URL('../data/traffic.json', import.meta.url);
 
 export const CATEGORY_ORDER = ['Federal', 'States', 'Hemp & THC', 'Science', 'Business'];
 export const STATUS_ORDER = ['adult-use', 'medical', 'cbd', 'prohibited'];
@@ -37,6 +38,7 @@ const store = {
   letters: [],
   topics: [],
   changes: [],
+  traffic: null,
   feedCount: 0,
   freshIds: new Set(),
   liveIds: new Set(),
@@ -134,8 +136,9 @@ export function loadData() {
     fetchJson(LETTERS_URL).catch(() => ({ letters: [] })),
     fetchJson(WIRE_META_URL).catch(() => ({ feeds: [] })),
     fetchJson(TOPICS_URL).catch(() => ({ topics: [] })),
-    fetchJson(CHANGES_URL).catch(() => ({ changes: [] }))
-  ]).then(([news, states, bills, calendar, glossary, details, images, supporters, letters, wireMeta, topics, changes]) => {
+    fetchJson(CHANGES_URL).catch(() => ({ changes: [] })),
+    fetchJson(TRAFFIC_URL).catch(() => null)
+  ]).then(([news, states, bills, calendar, glossary, details, images, supporters, letters, wireMeta, topics, changes, traffic]) => {
     store.articles = (news.articles || []).map(normalizeArticle).sort(byDate);
     applyImageMap(store.articles, images.images || []);
     store.supporters = supporters && Array.isArray(supporters.names) ? supporters : { names: [] };
@@ -158,6 +161,7 @@ export function loadData() {
       article: change.article || ''
     })).filter((change) => change.id && change.date);
     store.feedCount = Array.isArray(wireMeta.feeds) ? wireMeta.feeds.length : 0;
+    store.traffic = traffic && Array.isArray(traffic.windows) ? traffic : null;
     store.states = (states.states || []).slice().sort((a, b) => a.name.localeCompare(b.name));
     store.bills = bills.bills || [];
     store.events = calendar.events || [];
@@ -567,4 +571,75 @@ export function searchAll(query) {
     topics,
     total: articles.length + states.length + bills.length + terms.length + topics.length
   };
+}
+
+
+/* ------------------------------------------------------------------ traffic */
+
+export function getTraffic() {
+  return store.traffic;
+}
+
+// A counted path, named: the story, bill, state or page it points at.
+export function pathLabel(path) {
+  const value = String(path || '/');
+  if (value === '/' || value === '') return 'Front page';
+
+  const article = value.match(/^\/article\/(.+)$/);
+  if (article) {
+    const id = decodeURIComponent(article[1]);
+    const story = store.byId.get(id);
+    return story ? story.title : id;
+  }
+
+  const bill = value.match(/^\/bills\/(.+)$/);
+  if (bill) {
+    const id = decodeURIComponent(bill[1]);
+    const found = store.bills.find((entry) => entry.id === id);
+    return found ? found.title : id;
+  }
+
+  const state = value.match(/^\/states\/(.+)$/);
+  if (state) {
+    const code = decodeURIComponent(state[1]);
+    const found = stateByCode(code);
+    return found ? found.name : code;
+  }
+
+  const topic = value.match(/^\/topic\/(.+)$/);
+  if (topic) {
+    const slug = decodeURIComponent(topic[1]);
+    const found = topicBySlug(slug);
+    return found ? found.name : slug;
+  }
+
+  const source = value.match(/^\/source\/(.+)$/);
+  if (source) {
+    const slug = decodeURIComponent(source[1]);
+    const found = publisherBySlug(slug);
+    return found ? found.name : slug;
+  }
+
+  const pages = {
+    '/wire': 'The Wire',
+    '/laws': 'Laws & Regulation',
+    '/bills': 'Bill tracker',
+    '/states': 'States',
+    '/calendar': 'Deadlines',
+    '/science': 'Science',
+    '/compare': 'Compare states',
+    '/glossary': 'Glossary',
+    '/sources': 'Sources & corrections',
+    '/support': 'Support',
+    '/members': 'Members',
+    '/advertise': 'Advertise',
+    '/about': 'About',
+    '/privacy': 'Privacy',
+    '/terms': 'Terms',
+    '/search': 'Search',
+    '/since': 'Since your last visit',
+    '/changes': 'Tracker changes',
+    '/traffic': 'Traffic'
+  };
+  return pages[value] || value;
 }

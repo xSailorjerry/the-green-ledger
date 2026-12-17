@@ -11,6 +11,7 @@ import { setupTextSize } from './textsize.js';
 import { startVisits } from './visits.js';
 import { setMeta } from './meta.js';
 import { setupIcs } from './ics.js';
+import { setupAnalytics, countPage } from './analytics.js';
 import * as home from './views/home.js';
 import * as wireView from './views/wire.js';
 import * as laws from './views/laws.js';
@@ -35,6 +36,7 @@ import * as publisher from './views/publisher.js';
 import * as searchView from './views/search.js';
 import * as since from './views/since.js';
 import * as changes from './views/changes.js';
+import * as traffic from './views/traffic.js';
 import {
   esc,
   articleHref,
@@ -70,6 +72,7 @@ const views = {
   search: searchView,
   since,
   changes,
+  traffic,
   bill,
   state,
   topic,
@@ -97,6 +100,7 @@ const TITLES = {
   search: 'Search \u2014 The Green Ledger',
   since: 'Since your last visit \u2014 The Green Ledger',
   changes: 'Tracker changes \u2014 The Green Ledger',
+  traffic: 'Traffic \u2014 The Green Ledger',
   bill: 'Bill \u2014 The Green Ledger',
   state: 'State \u2014 The Green Ledger',
   topic: 'Topic \u2014 The Green Ledger',
@@ -518,6 +522,7 @@ function setupChrome() {
   setupShare();
   setupTextSize();
   setupIcs();
+  setupAnalytics();
 
   const nav = document.getElementById('nav');
   const onNavScroll = () => {
@@ -649,7 +654,10 @@ async function render(route, options = {}) {
     updateDateline(data);
     updateSavedCount();
     updateLiveChrome();
-    if (!options.fromLive) scrollToTop();
+    if (!options.fromLive) {
+      scrollToTop();
+      countPage(route);
+    }
     reveal(main);
     updateProgress();
     revealFallback();
