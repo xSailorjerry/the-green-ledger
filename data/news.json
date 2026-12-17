@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:02:09.063Z",
+  "generatedAt": "2026-12-17T11:05:14.614Z",
   "sources": [
-    "The Post and Courier",
     "LancasterOnline",
+    "The Post and Courier",
     "KWCH",
     "Marijuana Moment",
     "Community Impact",
@@ -23,7 +23,6 @@
     "KCUR",
     "El Paso Times",
     "USA TODAY",
-    "WRAL News",
     "WYDaily",
     "Upper Michigan's Source",
     "WBNG",
@@ -36,6 +35,7 @@
     "Forbes",
     "WIBC 93.1 FM",
     "Axios",
+    "WRAL",
     "Yahoo Finance",
     "News Tribune",
     "Newsweek",
@@ -43,31 +43,13 @@
     "The Motley Fool",
     "WFAA",
     "WOWT",
+    "Madison.com",
     "WGMB/WVLA Baton Rouge",
     "Cleveland 19 News",
     "The Philadelphia Inquirer",
-    "The Daily Pour",
-    "NorthcentralPA.com"
+    "The Daily Pour"
   ],
   "articles": [
-    {
-      "id": "sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-la-84ae1e",
-      "title": "SLED chief says he won't turn a blind eye to hemp ban. Some SC lawmakers aren’t satisfied.",
-      "dek": "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ...",
-      "author": "The Post and Courier",
-      "source": "The Post and Courier",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-lawmakers-aren-t-satisfied/ar-AA2jLpwc",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.P3cOGHv2PUCEwm4y0VtD_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Post and Courier"
-    },
     {
       "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
       "title": "What does the nationwide hemp ban mean? A cannabis lawyer weighs in [Q&A]",
@@ -85,6 +67,24 @@
       ],
       "quote": "",
       "imageCredit": "LancasterOnline"
+    },
+    {
+      "id": "sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-la-84ae1e",
+      "title": "SLED chief says he won't turn a blind eye to hemp ban. Some SC lawmakers aren’t satisfied.",
+      "dek": "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ...",
+      "author": "The Post and Courier",
+      "source": "The Post and Courier",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-lawmakers-aren-t-satisfied/ar-AA2jLpwc",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.P3cOGHv2PUCEwm4y0VtD_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Post and Courier"
     },
     {
       "id": "hemp-farmer-relies-on-state-law-after-national-hemp-ban-9072b8",
@@ -723,26 +723,6 @@
       "imageCredit": "USA TODAY"
     },
     {
-      "id": "state-controlled-cannabis-sales-nc-task-force-proposes-regulatio-28b149",
-      "title": "State-controlled cannabis sales? NC task force proposes regulations for hemp, marijuana",
-      "dek": "The North Carolina Advisory Council on Cannabis, a group appointed by Gov. Josh Stein, recommends selling hemp and marijuana products only in government-run stores, similar to how liquor can only be ...",
-      "author": "WRAL News",
-      "source": "WRAL News",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/whats-next-for-hemp-marijuana-in-nc-steins-cannabis-task-force-to-approve-final-report/ar-AA2jAhC5",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2ggkDIQ0kk5xdVHMDsh5gA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The North Carolina Advisory Council on Cannabis, a group appointed by Gov. Josh Stein, recommends selling hemp and marijuana products only in government-run stores, similar to how liquor can only be ..."
-      ],
-      "quote": "",
-      "imageCredit": "WRAL News"
-    },
-    {
       "id": "york-supervisors-approve-marijuana-restrictions-after-questions--40ef52",
       "title": "York supervisors approve marijuana restrictions after questions over state law",
       "dek": "YORK COUNTY — A new Virginia law requires every locality to allow marijuana businesses, but the extent of that obligation appeared to surprise some York County supervisors during a discussion Tuesday ...",
@@ -1213,6 +1193,24 @@
       "imageCredit": "Axios"
     },
     {
+      "id": "state-controlled-cannabis-sales-nc-task-force-proposes-regulatio-28b149",
+      "title": "State-controlled cannabis sales? NC task force proposes regulations for hemp, marijuana",
+      "dek": "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ...",
+      "author": "WRAL",
+      "source": "WRAL",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/state-controlled-marijuana-sales-nc-task-force-offers-road-map-for-legal-hemp-cannabis/ar-AA2jAhC5",
+      "publishedAt": "2026-12-15T02:48:11.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ctrWvCxwEkC0s-xx3S3hsQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ..."
+      ],
+      "quote": "",
+      "imageCredit": "WRAL"
+    },
+    {
       "id": "painful-decisions-are-ahead-for-some-ky-hemp-businesses-navigati-68d378",
       "title": "‘Painful decisions’ are ahead for some KY hemp businesses navigating federal THC products ban",
       "dek": "Jim Hidgon, the co-founder of Louisville-based hemp products company Cornbread Hemp, said he likely has “painful decisions” to make this week because of a federal ban on intoxicating hemp-derived ...",
@@ -1501,6 +1499,26 @@
       "imageCredit": "WOWT"
     },
     {
+      "id": "wisconsin-democrats-look-to-protect-hemp-businesses-in-marijuana-b58de2",
+      "title": "Wisconsin Democrats look to protect hemp businesses in marijuana legalization bill",
+      "dek": "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in.",
+      "author": "Madison.com",
+      "source": "Madison.com",
+      "sourceUrl": "https://madison.com/news/state-regional/government-politics/article_b8a8d1b8-b9c7-4f6c-bc39-7544b73f759a.html",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DM-8oKncgV2wQQLYPS0dLQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in."
+      ],
+      "quote": "",
+      "imageCredit": "Madison.com"
+    },
+    {
       "id": "hemp-stores-close-in-metro-atlanta-after-federal-ban-on-most-hem-ae4e95",
       "title": "Hemp stores close in metro Atlanta after federal ban on most hemp-derived THC products",
       "dek": "Hemp retailers across Georgia are closing up. A federal ban, enacted last week, makes most of the products they sell illegal.",
@@ -1694,26 +1712,6 @@
       ],
       "quote": "",
       "imageCredit": "The Daily Pour"
-    },
-    {
-      "id": "state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-ffdfea",
-      "title": "State Sen. Laughlin announces proposal to legalize, regulate adult-use cannabis in Pa.",
-      "dek": "With the rationale that Pa. is surrounded by states with legalized cannabis and the Commonwealth is missing out on job opportunities and tax revenue, Sen. Dan Laughlin is pushing for legalization and ...",
-      "author": "NorthcentralPA.com",
-      "source": "NorthcentralPA.com",
-      "sourceUrl": "https://www.northcentralpa.com/news/state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-use-cannabis-in-pa/article_4c524d97-aa9d-429b-a2ec-0af416775502.html",
-      "publishedAt": "2026-12-14T13:00:00.000Z",
-      "category": "Business",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.fs_6oxggy3E5vRed0NGlJA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "With the rationale that Pa. is surrounded by states with legalized cannabis and the Commonwealth is missing out on job opportunities and tax revenue, Sen. Dan Laughlin is pushing for legalization and ..."
-      ],
-      "quote": "",
-      "imageCredit": "NorthcentralPA.com"
     },
     {
       "id": "fincen-banking-guidance",
