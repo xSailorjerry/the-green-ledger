@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:24:19.129Z",
+  "generatedAt": "2026-12-17T04:30:15.700Z",
   "sources": [
     "Marijuana Moment",
     "Community Impact",
@@ -19,7 +19,7 @@
     "KCUR",
     "El Paso Times",
     "USA TODAY",
-    "WRAL",
+    "WRAL News",
     "WYDaily",
     "Upper Michigan's Source",
     "WBNG",
@@ -41,6 +41,7 @@
     "WGMB/WVLA Baton Rouge",
     "Cleveland 19 News",
     "The Philadelphia Inquirer",
+    "The Daily Pour",
     "NorthcentralPA.com",
     "CBS News",
     "WBIW"
@@ -645,20 +646,22 @@
     {
       "id": "state-controlled-cannabis-sales-nc-task-force-proposes-regulatio-28b149",
       "title": "State-controlled cannabis sales? NC task force proposes regulations for hemp, marijuana",
-      "dek": "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ...",
-      "author": "WRAL",
-      "source": "WRAL",
-      "sourceUrl": "https://www.wral.com/news/nccapitol/north-carolina-hemp-marijuana-cannabis-task-force-december-14/",
+      "dek": "The North Carolina Advisory Council on Cannabis, a group appointed by Gov. Josh Stein, recommends selling hemp and marijuana products only in government-run stores, similar to how liquor can only be ...",
+      "author": "WRAL News",
+      "source": "WRAL News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/whats-next-for-hemp-marijuana-in-nc-steins-cannabis-task-force-to-approve-final-report/ar-AA2jAhC5",
       "publishedAt": "2026-12-15T16:00:00.000Z",
       "category": "Hemp & THC",
-      "states": [],
+      "states": [
+        "NC"
+      ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.iWY9jDPlHg2GpodrXWzkYg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.2ggkDIQ0kk5xdVHMDsh5gA&pid=News&w=900&h=520&c=7",
       "body": [
-        "Big wins by Democrats in the November elections could make marijuana legalization more likely to happen than ever before. But as a federal hemp ban also goes into place, the future of cannabis rules ..."
+        "The North Carolina Advisory Council on Cannabis, a group appointed by Gov. Josh Stein, recommends selling hemp and marijuana products only in government-run stores, similar to how liquor can only be ..."
       ],
       "quote": "",
-      "imageCredit": "WRAL"
+      "imageCredit": "WRAL News"
     },
     {
       "id": "york-supervisors-approve-marijuana-restrictions-after-questions--40ef52",
@@ -1578,22 +1581,22 @@
       "id": "federal-hemp-ban-sparks-state-by-state-divide-on-thc-product-enf-60b5b4",
       "title": "Federal Hemp Ban Sparks State-by-State Divide on THC Product Enforcement",
       "dek": "States are taking different approaches to new federal restrictions on hemp-derived THC products, with Kentucky attempting to preserve in-state sales, Colorado pledging to maintain its existing ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/federal-hemp-ban-sparks-state-210708651.html",
-      "publishedAt": "2026-12-14T13:07:00.000Z",
+      "author": "The Daily Pour",
+      "source": "The Daily Pour",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-hemp-ban-sparks-state-by-state-divide-on-thc-product-enforcement/ar-AA2jy5Sw",
+      "publishedAt": "2026-12-14T13:07:08.000Z",
       "category": "Hemp & THC",
       "states": [
         "CO",
         "KY"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3_N2wZEETw4FcWxFuUJ-Mg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.NcUhS8nr3uyfts53zmk3tw&pid=News&w=900&h=520&c=7",
       "body": [
         "States are taking different approaches to new federal restrictions on hemp-derived THC products, with Kentucky attempting to preserve in-state sales, Colorado pledging to maintain its existing ..."
       ],
       "quote": "",
-      "imageCredit": "Yahoo"
+      "imageCredit": "The Daily Pour"
     },
     {
       "id": "state-sen-laughlin-announces-proposal-to-legalize-regulate-adult-ffdfea",
@@ -1616,24 +1619,6 @@
       "imageCredit": "NorthcentralPA.com"
     },
     {
-      "id": "a-government-hemp-ban-takes-effect-today-here-s-what-it-means-fo-7311dc",
-      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
-      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
-      "publishedAt": "2026-12-14T11:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.XRUOqb2CDxlqstt4LW1kgw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
       "id": "what-the-new-hemp-ban-means-for-thc-infused-products-728592",
       "title": "What the new hemp ban means for THC-infused products",
       "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
@@ -1645,6 +1630,24 @@
       "states": [],
       "tags": [],
       "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
+      ],
+      "quote": "",
+      "imageCredit": "CBS News"
+    },
+    {
+      "id": "a-government-hemp-ban-takes-effect-today-here-s-what-it-means-fo-7311dc",
+      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
+      "dek": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+      "author": "CBS News",
+      "source": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.XRUOqb2CDxlqstt4LW1kgw&pid=News&w=900&h=520&c=7",
       "body": [
         "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products."
       ],
