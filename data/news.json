@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:55:47.205Z",
+  "generatedAt": "2026-12-18T20:57:14.461Z",
   "sources": [
     "Marijuana Moment",
     "News-Press NOW",
@@ -493,24 +493,6 @@
       "imageCredit": "CNN"
     },
     {
-      "id": "hemp-businesses-to-pay-the-price-for-federal-ban-67593b",
-      "title": "Hemp businesses to pay the price for federal ban",
-      "dek": "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ...",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/hemp-businesses-pay-price-federal-004614119.html",
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.sWXuJIGEX4LM3qJml6qW4w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
       "id": "full-appeals-court-denies-relief-as-state-marijuana-operators-wa-5572a8",
       "title": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency",
       "dek": "\"The marijuana industry spent years building businesses outside the federal regulatory framework while MMJ was required to comply with it. Today, the consequences of that regulatory imbalance are ...",
@@ -524,6 +506,24 @@
       "image": "https://www.bing.com/th?id=ONUT.IxoJ8_BcCb1D_10unjsorA&pid=News&w=900&h=520&c=7",
       "body": [
         "\"The marijuana industry spent years building businesses outside the federal regulatory framework while MMJ was required to comply with it. Today, the consequences of that regulatory imbalance are ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "hemp-businesses-to-pay-the-price-for-federal-ban-67593b",
+      "title": "Hemp businesses to pay the price for federal ban",
+      "dek": "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/hemp-businesses-pay-price-federal-004614119.html",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.sWXuJIGEX4LM3qJml6qW4w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ..."
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
