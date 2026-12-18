@@ -48,4 +48,6 @@ jobs:
             git add sitemap.xml
           fi
           git commit -m "Refresh the wire"
+          # The traffic fetch can push between the checkout and here, so sit on top of it.
+          git pull --rebase origin main
           git push
