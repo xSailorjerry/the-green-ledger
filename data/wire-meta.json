@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-18T06:11:02.122Z",
-  "generatedAt": "2026-12-18T06:11:02.122Z",
+  "lastRun": "2026-12-18T13:10:31.375Z",
+  "generatedAt": "2026-12-18T13:10:31.375Z",
   "total": 90,
-  "fetched": 246,
-  "images": 89,
-  "borrowed": 16,
+  "fetched": 242,
+  "images": 88,
+  "borrowed": 20,
   "resolved": 1,
   "feeds": [
     {
@@ -71,13 +71,13 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 70
+      "count": 68
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 51
+      "count": 49
     }
   ]
 }

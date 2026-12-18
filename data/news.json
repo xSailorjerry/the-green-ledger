@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-18T06:11:02.122Z",
+  "generatedAt": "2026-12-18T13:10:31.375Z",
   "sources": [
     "Marijuana Moment",
+    "The Gazette",
+    "Milwaukee Journal Sentinel",
+    "San Antonio Express News",
+    "The Kansas City Star",
+    "Boise State Public Radio",
     "Yahoo Finance",
     "FOX 13 Tampa Bay",
+    "The Motley Fool",
+    "PsyPost",
     "The Daily News",
     "Yahoo",
     "Valley News Live",
@@ -35,19 +42,141 @@
     "News 5 Cleveland WEWS Cleveland, OH",
     "WTKR",
     "The Hill",
+    "WSOC Charlotte",
     "KCUR",
     "El Paso Times",
     "USA TODAY",
     "FingerLakes1.com",
-    "WYDaily",
-    "Upper Michigan's Source",
-    "WBNG",
-    "WECT TV6",
-    "WDBJ",
-    "The Daily Reflector",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "one-year-after-trump-s-marijuana-rescheduling-order-medical-cann-eb5420",
+      "title": "One Year After Trump’s Marijuana Rescheduling Order, Medical Cannabis Is In Schedule III But DEA’s Rollout Is Mired In Lawsuits And Controversy",
+      "dek": "Friday marks one year since President Donald Trump signed an executive order directing federal officials to expedite marijuana rescheduling. In that time, medical cannabis has moved to Schedule III—but the Drug Enforcement…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/one-year-after-trumps-marijuana-rescheduling-order-medical-cannabis-is-in-schedule-iii-but-deas-rollout-is-mired-in-lawsuits-and-controversy/",
+      "publishedAt": "2026-12-18T13:03:17.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Friday marks one year since President Donald Trump signed an executive order directing federal officials to expedite marijuana rescheduling.",
+        "In that time, medical cannabis has moved to Schedule III—but the Drug Enforcement Administration’s (DEA) rollout has been marked by controversy and litigation over supply chain restrictions, a ban on serving out-of-state patients and orders rejecting registration for businesses in entire states. Broader reform, meanwhile, remains stuck in an administrative hearing, and promised tax guidance still hasn’t arrived.",
+        "The president’s order, issued on December 18, 2025, directed officials to move cannabis from Schedule I to Schedule III of the Controlled Substances Act (CSA), telling the attorney general to “take all necessary steps to complete the rulemaking process related to rescheduling marijuana to Schedule III of the CSA in the most expeditious manner in accordance with Federal law.”",
+        "“We have people begging for me to do this, people that are in great pain for decades,” Trump said at the signing ceremony, while emphasizing that the order “doesn’t legalize marijuana in any way, shape or form, and in no way sanctions its use as a recreational drug.”",
+        "Rescheduling doesn’t federally legalize cannabis. But moving marijuana to Schedule III is meant to let state-licensed businesses take federal tax deductions they’ve been deprived under an Internal Revenue Service (IRS) code known as 280E, and to remove certain research barriers applied to Schedule I drugs.",
+        "In the year since the president issued the directive , his administration has carried out part of it, while other pieces remain unfinished or have run into legal challenges."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-r-03af6b",
+      "title": "Hemp Businesses Ask Judge To Reconsider Federal THC Ban Ruling, Releasing Emails Showing Agencies Giving Industry A ‘Bureaucratic Runaround’",
+      "dek": "Hemp businesses suing to block the newly enacted federal THC product ban are asking a judge to reconsider his rejection of their emergency request—arguing that federal agencies gave the industry a “bureaucratic runaround” for…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
+      "publishedAt": "2026-12-18T12:38:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IP5-z6QlApyrEV7IAcuenw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Hemp businesses suing to block the newly enacted federal THC product ban are asking a judge to reconsider his rejection of their emergency request—arguing that federal agencies gave the industry a “bureaucratic runaround” for months before the prohibition took effect and that companies are now being forced to close and lay off workers.",
+        "The plaintiffs, led by Lubbock, Texas retailer Smoke Scene Express, made the case in a motion to reconsider filed on Thursday in the U.S. District Court for the Northern District of Texas, Lubbock Division. The filing pushes back on the government’s argument that they waited too long to sue, presenting new evidence about unanswered questions that an advocacy group put to the Food and Drug Administration (FDA), Drug Enforcement Administration (DEA) and other agencies ahead of the ban.",
+        "“The industry did not sit on its hands,” the brief says. “The Government sat on the answers.”",
+        "The lawsuit seeks to block enforcement of Section 781—the part of a large-scale spending bill that Congress included the ban in—which redefined hemp so that only products with 0.4 milligrams of total THC per container remain federally legal. U.S. District Judge James Wesley Hendrix rejected the hemp industry’s last-minute bid to block the federal THC product ban last week, faulting the businesses for waiting until less than two days before the effective date to file suit.",
+        "The judge did signal that the plaintiffs could prevail on one claim: that FDA violated the Administrative Procedure Act by failing to publish lists of cannabinoids that the law required to be finalized back in February and still haven’t been released. He also wrote that “the federal government cannot enforce this part of Section 781 until the FDA performs its duty, and the plaintiffs provide no evidence that the government would prosecute them before this congressionally-mandated process occurs.”",
+        "In its opposition to the emergency request, the government argued that “[n]one of Plaintiffs’ claims is based on facts arising after” February 10—when FDA’s deadline to publish the lists passed—and that the claims “could have been asserted at any point since Section 781 was enacted.”"
+      ],
+      "quote": "",
+      "imageCredit": "Erie News Now"
+    },
+    {
+      "id": "farm-bill-s-hemp-drafting-error-undermines-crop-protections-news-d983b0",
+      "title": "Farm Bill’s hemp drafting error undermines crop protections (Newsletter: December 18, 2026)",
+      "dek": "Fed court DEA marijuana lawsuit ruling; FL hemp lawsuit; Congress’s cannabis & psychedelics directives for VA; IN GOP officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/farm-bills-hemp-dratfing-error-undermines-crop-protections-newsletter-december-18-2026/",
+      "publishedAt": "2026-12-18T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2021/02/Screen-Shot-2021-02-25-at-1.30.02-PM-e1614288656800.webp",
+      "body": [
+        "Fed court DEA marijuana lawsuit ruling; FL hemp lawsuit; Congress’s cannabis & psychedelics directives for VA; IN GOP officials clash on hemp",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
+        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
+        "The full U.S. Court of Appeals for the District of Columbia Circuit rejected medical marijuana companies’ emergency request to block Drug Enforcement Administration supply chain restrictions on businesses seeking federal registration under rescheduling—leaving the rules in place as the industry warns of shortages, layoffs and insolvency."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "hemp-based-thc-drink-producers-go-into-hibernation-as-federal-ba-b8ced0",
+      "title": "Hemp-based THC drink producers go into ‘hibernation’ as federal ban takes effect",
+      "dek": "The hemp drink ban’s effective method of execution, an amendment slipped by Sen. Mitch McConnell into the funding bill that ended the 2025 government shutdown, is a sore spot for some producers.",
+      "author": "The Gazette",
+      "source": "The Gazette",
+      "sourceUrl": "https://www.thegazette.com/news/state/hemp-based-thc-drink-producers-go-into-hibernation-as-federal-ban-takes-effect/article_99a6b2e3-3745-458b-b4c8-db52ed55e8b6.html",
+      "publishedAt": "2026-12-18T03:31:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.MAhTXwzjeOUcdzT3kDwtCQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The hemp drink ban’s effective method of execution, an amendment slipped by Sen. Mitch McConnell into the funding bill that ended the 2025 government shutdown, is a sore spot for some producers."
+      ],
+      "quote": "",
+      "imageCredit": "The Gazette"
+    },
+    {
+      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
+      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
+      "dek": "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ...",
+      "author": "Milwaukee Journal Sentinel",
+      "source": "Milwaukee Journal Sentinel",
+      "sourceUrl": "https://www.jsonline.com/story/news/factcheck/2026/12/18/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrests/93269447007/",
+      "publishedAt": "2026-12-18T03:02:00.000Z",
+      "category": "Federal",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.G0RCUbHiYqseAPJ5QD40JA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Milwaukee Journal Sentinel"
+    },
+    {
+      "id": "texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb",
+      "title": "Texas THC retailers are turning to cash-only models to get around federal hemp ban",
+      "dek": "Experts said the move makes it harder for authorities to track the multibillion-dollar industry, which was already loosely regulated.",
+      "author": "San Antonio Express News",
+      "source": "San Antonio Express News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/texas-thc-retailers-are-turning-to-cash-only-models-to-get-around-federal-hemp-ban/ar-AA2jQsls",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "Experts said the move makes it harder for authorities to track the multibillion-dollar industry, which was already loosely regulated."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
     {
       "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
       "title": "Farm Bill Headed Toward Trump’s Desk Contains Apparent Hemp Drafting Error That Writes Key Farmer Protection Backwards",
@@ -93,6 +222,42 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "new-ks-governor-wants-to-legalize-marijuana-her-gop-opponent-wil-e0ef09",
+      "title": "New KS governor wants to legalize marijuana. Her GOP opponent will be a roadblock",
+      "dek": "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization.",
+      "author": "The Kansas City Star",
+      "source": "The Kansas City Star",
+      "sourceUrl": "https://www.kansascity.com/news/politics-government/article318612940.html",
+      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "category": "States",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ms0L8TqavAxzSFbyX5WcNQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization."
+      ],
+      "quote": "",
+      "imageCredit": "The Kansas City Star"
+    },
+    {
+      "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "dek": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
+      "author": "Boise State Public Radio",
+      "source": "Boise State Public Radio",
+      "sourceUrl": "https://www.boisestatepublicradio.org/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no."
+      ],
+      "quote": "",
+      "imageCredit": "Boise State Public Radio"
     },
     {
       "id": "one-plant-one-bill-how-hemp-and-marijuana-reform-can-get-to-60-v-0f1a6c",
@@ -211,7 +376,7 @@
       "dek": "Less than a week after popular THC drinks disappeared from store shelves, Florida hemp businesses are fighting for their return in court.",
       "author": "FOX 13 Tampa Bay",
       "source": "FOX 13 Tampa Bay",
-      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
       "publishedAt": "2026-12-17T15:49:44.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -224,6 +389,24 @@
       ],
       "quote": "",
       "imageCredit": "FOX 13 Tampa Bay"
+    },
+    {
+      "id": "should-you-buy-cannabis-stocks-before-2027-here-s-my-honest-take-fbdb41",
+      "title": "Should You Buy Cannabis Stocks Before 2027? Here's My Honest Take.",
+      "dek": "The marijuana sector is still evolving, and the rescheduling of the drug in the U.S. market isn't a big enough positive.",
+      "author": "The Motley Fool",
+      "source": "The Motley Fool",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/17/should-you-buy-cannabis-stocks-before-2027-heres-my-honest-take/",
+      "publishedAt": "2026-12-17T15:30:00.000Z",
+      "category": "Business",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.V0rPIjkvyEJI8l4L2FfY5g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The marijuana sector is still evolving, and the rescheduling of the drug in the U.S. market isn't a big enough positive."
+      ],
+      "quote": "",
+      "imageCredit": "The Motley Fool"
     },
     {
       "id": "michigan-lawmakers-pass-bill-to-create-marijuana-testing-referen-f5afab",
@@ -272,6 +455,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "chronic-cannabis-use-linked-to-weaker-brain-connections-in-middl-d05247",
+      "title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
+      "dek": "A small study of middle-aged adults has found that chronic cannabis use is linked to weaker communication between the cerebellum and regions of the brain responsible for cognitive control and emotion.",
+      "author": "PsyPost",
+      "source": "PsyPost",
+      "sourceUrl": "https://www.msn.com/en-us/health/mindandbody/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/ar-AA2jOm0i",
+      "publishedAt": "2026-12-17T15:00:40.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.59PxneP-JNZwn4ciF_GQoA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A small study of middle-aged adults has found that chronic cannabis use is linked to weaker communication between the cerebellum and regions of the brain responsible for cognitive control and emotion."
+      ],
+      "quote": "",
+      "imageCredit": "PsyPost"
     },
     {
       "id": "thc-shops-breathe-a-sigh-of-relief-after-texas-stalls-federal-ba-9de455",
@@ -1314,6 +1515,26 @@
       "imageCredit": "The Hill"
     },
     {
+      "id": "nc-cannabis-council-to-vote-on-hemp-marijuana-regulation-recomme-18e8f6",
+      "title": "NC cannabis council to vote on hemp, marijuana regulation recommendations",
+      "dek": "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session.",
+      "author": "WSOC Charlotte",
+      "source": "WSOC Charlotte",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-cannabis-council-to-vote-on-hemp-marijuana-regulation-recommendations/ar-AA2jCs5c",
+      "publishedAt": "2026-12-16T02:26:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.zwCkLoyXr0LyQjEUPVeIwA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
+    {
       "id": "nc-cannabis-council-recommends-state-controlled-marijuana-sales-27e759",
       "title": "NC cannabis council recommends state-controlled marijuana sales",
       "dek": "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session.",
@@ -1467,254 +1688,22 @@
       "imageCredit": "USA TODAY"
     },
     {
-      "id": "york-supervisors-approve-marijuana-restrictions-after-questions--40ef52",
-      "title": "York supervisors approve marijuana restrictions after questions over state law",
-      "dek": "YORK COUNTY — A new Virginia law requires every locality to allow marijuana businesses, but the extent of that obligation appeared to surprise some York County supervisors during a discussion Tuesday ...",
-      "author": "WYDaily",
-      "source": "WYDaily",
-      "sourceUrl": "https://wydaily.com/latest/2026/12/16/york-supervisors-approve-marijuana-restrictions-after-questions-over-state-law/",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.VL6podoxsCzfsUjms8nw2w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "YORK COUNTY — A new Virginia law requires every locality to allow marijuana businesses, but the extent of that obligation appeared to surprise some York County supervisors during a discussion Tuesday ..."
-      ],
-      "quote": "",
-      "imageCredit": "WYDaily"
-    },
-    {
-      "id": "can-you-still-buy-hemp-thc-it-depends-on-your-state-10f5eb",
-      "title": "Can you still buy hemp THC? It depends on your state",
-      "dek": "New federal hemp THC limits are in effect, but some states are pushing back. Here’s where gummies and drinks may still be sold ...",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.msn.com/en-us/news/money/can-you-still-buy-hemp-thc-it-depends-on-your-state/ar-AA2jCOT8",
-      "publishedAt": "2026-12-15T15:55:58.000Z",
+      "id": "loophole-or-law-was-intoxicating-hemp-ever-legal-23b61a",
+      "title": "Loophole Or Law—Was Intoxicating Hemp Ever Legal?",
+      "dek": "Was the federal hemp ban closing a real loophole? Industry experts examine whether intoxicating hemp-derived THC was ever legal.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/15/loophole-or-letter-of-the-law-inside-the-federal-hemp-ban/",
+      "publishedAt": "2026-12-15T18:53:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.qXNYfZI7bLTCoc8sZh00wg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.3PMktEy44L-pzgGMixQICg&pid=News&w=900&h=520&c=7",
       "body": [
-        "New federal hemp THC limits are in effect, but some states are pushing back. Here’s where gummies and drinks may still be sold ..."
+        "Was the federal hemp ban closing a real loophole? Industry experts examine whether intoxicating hemp-derived THC was ever legal."
       ],
       "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "feds-urge-court-to-reject-medical-marijuana-companies-request-to-791814",
-      "title": "Feds Urge Court To Reject Medical Marijuana Companies’ Request To Fast-Track Lawsuit On DEA Supply Chain Rules",
-      "dek": "The Justice Department is urging a federal appeals court to reject a request from medical marijuana companies to fast-track their lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
-      "publishedAt": "2026-12-15T15:49:14.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Justice Department is urging a federal appeals court to reject a request from medical marijuana companies to fast-track their lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under rescheduling—arguing that the businesses represent just “a handful” of cannabis operators seeking federal registration and that a speedier schedule wouldn’t prevent their alleged harms.",
-        "In a filing with the U.S. Court of Appeals for the District of Columbia Circuit on Tuesday, Justice Department attorneys representing DEA said the case “does not present any circumstances that would warrant its prioritization over this Court’s consideration of other civil and criminal matters.”",
-        "“Petitioners raise Administrative Procedure Act challenges to an agency letter to regulated entities,” the brief says. “Those kinds of challenges are regularly considered by this Court in the ordinary course without expedition.”",
-        "In October, DEA announced it had granted federal registration and protections to hundreds of medical marijuana businesses in line with rescheduling while also issuing new guidance warning that cannabis companies had until November 29 to begin sourcing product only from and to other operators that have also been granted or applied for registration in a timely fashion.",
-        "Several companies filed a number of now-consolidated lawsuits arguing that the policy will harm state programs, licensed operators and patients by upending existing markets, and the D.C. Circuit panel initially paused DEA medical marijuana rules that companies and states say will upend markets and patient access with an administrative stay last month. That has now been lifted, however.",
-        "The government’s filing responds to a motion that four of the businesses—Standard Wellness Utah, Verde Americano in Arizona, NW Confections OK in Oklahoma and PennAlt Organics in Pennsylvania—filed last week alongside an emergency petition urging the full D.C. Circuit to halt DEA supply chain restrictions . They proposed that their opening brief be due January 8, DEA’s response January 29 and their reply February 8."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "nirvana-cannabis-reacts-to-federal-hemp-ban-42410e",
-      "title": "Nirvana Cannabis reacts to federal hemp ban",
-      "dek": "Under new federal law, hemp-derived cannabis products cannot contain more than 0.4 milligrams of total THC per container. The 2018 Farm Bill had previously restricted delta-9 THC to 0.3% by dry weight ...",
-      "author": "Upper Michigan's Source",
-      "source": "Upper Michigan's Source",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/nirvana-cannabis-reacts-to-federal-hemp-ban/ar-AA2jDvlx",
-      "publishedAt": "2026-12-15T15:23:16.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KmLX-_-i38kQwI0pws_ETQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Under new federal law, hemp-derived cannabis products cannot contain more than 0.4 milligrams of total THC per container. The 2018 Farm Bill had previously restricted delta-9 THC to 0.3% by dry weight ..."
-      ],
-      "quote": "",
-      "imageCredit": "Upper Michigan's Source"
-    },
-    {
-      "id": "new-law-signed-to-target-illicit-cannabis-in-new-york-s-legal-su-476ca4",
-      "title": "New law signed to target illicit cannabis in New York’s legal supply chain",
-      "dek": "The law gives regulators additional enforcement tools as the state works to protect licensed businesses and consumers.",
-      "author": "WBNG",
-      "source": "WBNG",
-      "sourceUrl": "https://www.wbng.com/2026/12/15/new-law-signed-target-illicit-cannabis-new-yorks-legal-supply-chain/",
-      "publishedAt": "2026-12-15T14:36:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.a7tej14Fvu-jQF4FyrKQ9A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The law gives regulators additional enforcement tools as the state works to protect licensed businesses and consumers."
-      ],
-      "quote": "",
-      "imageCredit": "WBNG"
-    },
-    {
-      "id": "nc-cannabis-council-recommends-adult-sales-through-state-control-ed9d7b",
-      "title": "NC cannabis council recommends adult sales through state-controlled stores",
-      "dek": "RALEIGH, N.C. (WECT) - A North Carolina council has approved a plan that could change how cannabis is sold in the state, recommending legal sales for adults 21 and older through state-controlled ...",
-      "author": "WECT TV6",
-      "source": "WECT TV6",
-      "sourceUrl": "https://www.wect.com/2026/12/15/nc-cannabis-council-recommends-adult-sales-through-state-controlled-stores/",
-      "publishedAt": "2026-12-15T14:33:00.000Z",
-      "category": "Business",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DUudwhc9ENqxs4biefIs7g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "RALEIGH, N.C. (WECT) - A North Carolina council has approved a plan that could change how cannabis is sold in the state, recommending legal sales for adults 21 and older through state-controlled ..."
-      ],
-      "quote": "",
-      "imageCredit": "WECT TV6"
-    },
-    {
-      "id": "south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-l-47d392",
-      "title": "South Carolina Lawmakers File Bills To Decriminalize Marijuana, Legalize Medical Cannabis And Regulate Hemp For 2027 Session",
-      "dek": "South Carolina lawmakers have prefiled a series of bills to decriminalize marijuana, legalize medical cannabis, protect military veterans who use the drug therapeutically and regulate hemp products ahead of a 2027 legislative…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/south-carolina-lawmakers-file-bills-to-decriminalize-marijuana-legalize-medical-cannabis-and-regulate-hemp-for-2027-session/",
-      "publishedAt": "2026-12-15T13:58:29.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "SC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "South Carolina lawmakers have prefiled a series of bills to decriminalize marijuana, legalize medical cannabis, protect military veterans who use the drug therapeutically and regulate hemp products ahead of a 2027 legislative session.",
-        "One measure from Rep. Kambrell Garvin (D), the House minority leader, would decriminalize possession of up to one ounce of marijuana or 10 grams of hashish, making it a civil violation punishable by a citation and a fine of $100 to $200 for a first offense and $200 to $1,000 for subsequent offenses.",
-        "“A person issued a citation must not be taken into custody or arrested for such a violation,” the bill says.",
-        "The legislation’s findings section says that “in South Carolina alone, an average of sixty-five people are arrested every day on possession charges” and that the state “must reform its criminal penalties for marijuana possession to free up the necessary time and money to prosecute and incarcerate violent criminals who cause true havoc and loss of life in our communities.”",
-        "“South Carolina is ranked fifth in the nation for violent crimes and these marijuana possession arrests are made at the expense of preventing and solving violent crimes.”",
-        "The measure would also lower penalties for first-time possession of less than a gram of methamphetamine or cocaine base, require courts to order people convicted of that offense to complete a drug treatment program and require judges to place first-time drug possession defendants on probation without entering a judgment of guilt."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "nc-cannabis-council-approves-recreational-marijuana-plan-9f226d",
-      "title": "NC cannabis council approves recreational marijuana plan",
-      "dek": "Police and sheriffs differed over a proposal that could reshape North Carolina’s multibillion-dollar cannabis industry.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/local/2026/12/15/nc-cannabis-council-backs-abc-model-for-marijuana-sales/93243099007/",
-      "publishedAt": "2026-12-15T13:48:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zwCkLoyXr0LyQjEUPVeIwA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Police and sheriffs differed over a proposal that could reshape North Carolina’s multibillion-dollar cannabis industry."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "pittsylvania-county-works-to-update-zoning-rules-for-legal-marij-697686",
-      "title": "Pittsylvania County works to update zoning rules for legal marijuana market",
-      "dek": "Pittsylvania County is working to update its zoning rules ahead of the opening of Virginia’s legal marijuana retail market next summer.",
-      "author": "WDBJ",
-      "source": "WDBJ",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/pittsylvania-county-works-to-update-zoning-rules-for-legal-marijuana-market/ar-AA2jCurv",
-      "publishedAt": "2026-12-15T13:41:06.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.13299e2ea77dbd982347a8928a6a0b91&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Pittsylvania County is working to update its zoning rules ahead of the opening of Virginia’s legal marijuana retail market next summer."
-      ],
-      "quote": "",
-      "imageCredit": "WDBJ"
-    },
-    {
-      "id": "new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-21b74a",
-      "title": "New York Governor Signs Bill Cracking Down On ‘Cannabis Inversion’ Of Illicit Products Into Legal Market",
-      "dek": "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions. Gov. Kathy…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/",
-      "publishedAt": "2026-12-15T12:59:50.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2019/05/IMG_5773-scaled.webp",
-      "body": [
-        "New York’s governor has signed a bill to crack down on “cannabis inversion”—the introduction of illicit marijuana into the state’s regulated supply chain—with the threat of new civil penalties and license suspensions.",
-        "Gov. Kathy Hochul (D) gave final approval to the Cannabis Supply Chain Integrity and Anti-Inversion Act, sponsored by Sen. Jeremy Cooney (D) and Assemblymember Landon Dais (D), on Monday.",
-        "“New York is setting a standard for what a regulated adult-use cannabis industry should look like: one that prioritizes safety, allows small businesses to thrive and puts revenue back into communities that need it the most,” Hochul said in a press release.",
-        "“Today I’m signing a bill that builds on the progress we’ve made toward that goal under my leadership,” the governor said. “We’ll continue to cut out bad actors and ensure licensed, regulated New York farmers and small businesses alone make up the state’s supply chain.”",
-        "A justification memo attached to the legislation says that “the success of New York’s regulated cannabis market depends on transparency, traceability, and lawful sourcing.”",
-        "“While New York has established a comprehensive regulatory framework for cannabis, gaps remain that allow bad actors to exploit weaknesses in testing, tracking, and accountability,” it says."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "with-federal-hemp-ban-in-effect-it-s-time-for-cannabis-reformers-36f1a4",
-      "title": "With Federal Hemp Ban In Effect, It’s Time For Cannabis Reformers To Unite Behind A One-Plant Solution (Op-Ed)",
-      "dek": "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.” By Mason Tvert, Strategies 64 For much of the past year, cannabis industry leaders and advocates have been…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/with-federal-hemp-ban-in-effect-its-time-for-cannabis-reformers-to-unite-behind-a-one-plant-solution-op-ed/",
-      "publishedAt": "2026-12-15T12:49:44.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.84Cmzgk4cxD9VdSnsoCKPw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "“Hemp and marijuana are legal distinctions, not botanical ones. Federal policy should recognize cannabis as one plant.”",
-        "For much of the past year, cannabis industry leaders and advocates have been engaged in an increasingly contentious debate over the federal ban on most hemp-derived consumable products that took effect last week. It has pitted businesses against businesses, trade associations against trade associations and even longtime allies in the fight to end cannabis prohibition against one another.",
-        "That last dynamic was on display here in Marijuana Moment in October, when two of my former colleagues at the Marijuana Policy Project (MPP) offered markedly different perspectives on the issue. One made the case for closing the federal hemp loophole and highlighted the importance of protecting the integrity of regulated cannabis markets. The other argued against the ban, emphasizing the need to expand legal access to cannabis rather than restrict it.",
-        "Having worked closely with both to advance cannabis policy reform for well over a decade, I know how much they have in common when it comes to their views on cannabis and how our society should treat it. And while their respective op-eds highlighted their differences, they also revealed a fundamental point of agreement: It makes little sense to have two entirely different sets of laws governing the same plant and, in many cases, virtually identical products.",
-        "As of December 11, the change in the federal definition of hemp has taken effect. Regardless of whether you supported or opposed it, we are now operating in a new federal cannabis policy landscape. The most productive discussion we can have at this point is not about whether we should have shut the door on hemp, but about how we can open the door to a sensible, comprehensive federal cannabis policy.",
-        "My colleagues and I have spent considerable time exploring what such a policy could look like. Following extensive research and interviews with stakeholders from across the marijuana and hemp sectors, as well as government officials and policy experts, we released a white paper titled The One-plant Solution . It outlines a pragmatic path toward a unified national cannabis policy and federal regulatory framework."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "marijuana-s-federal-reckoning-this-is-where-the-rubber-hits-the--5c8d5d",
-      "title": "Marijuana's Federal Reckoning: This Is Where The Rubber Hits The Road",
-      "dek": "\"Congress has acted. DEA has spoken. FDA has reaffirmed its authority. Tomorrow, MMJ returns to federal court. The government cannot demand pharmaceutical-grade compliance from MMJ while creating a ta ...",
-      "author": "The Daily Reflector",
-      "source": "The Daily Reflector",
-      "sourceUrl": "https://www.reflector.com/news/national/marijuanas-federal-reckoning-this-is-where-the-rubber-hits-the-road/article_91bde6f7-76f4-5563-8936-ee818d85bf42.html",
-      "publishedAt": "2026-12-15T11:56:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.QAs26DAZsMgkrj0rqZmf8A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "\"Congress has acted. DEA has spoken. FDA has reaffirmed its authority. Tomorrow, MMJ returns to federal court. The government cannot demand pharmaceutical-grade compliance from MMJ while creating a ta ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Daily Reflector"
+      "imageCredit": "Forbes"
     },
     {
       "id": "fincen-banking-guidance",
