@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-18T13:10:31.375Z",
-  "generatedAt": "2026-12-18T13:10:31.375Z",
+  "lastRun": "2026-12-18T18:16:02.216Z",
+  "generatedAt": "2026-12-18T18:16:02.216Z",
   "total": 90,
-  "fetched": 242,
-  "images": 88,
-  "borrowed": 20,
+  "fetched": 234,
+  "images": 89,
+  "borrowed": 22,
   "resolved": 1,
   "feeds": [
     {
@@ -47,7 +47,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=cannabis%20regulation&format=RSS&count=30",
       "ok": true,
-      "count": 7
+      "count": 5
     },
     {
       "name": "Bing News",
@@ -71,13 +71,13 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 68
+      "count": 65
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 49
+      "count": 46
     }
   ]
 }
