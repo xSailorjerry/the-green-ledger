@@ -1,24 +1,28 @@
 {
-  "generatedAt": "2026-12-18T21:02:17.009Z",
+  "generatedAt": "2026-12-18T22:16:37.317Z",
   "sources": [
+    "NORML",
     "Marijuana Moment",
+    "Common Dreams",
+    "MarketWatch",
+    "Stocktwits",
     "Monitordaily",
-    "News-Press NOW",
+    "Yahoo Finance",
     "The Herald Bulletin",
     "Yahoo",
     "NJBIZ",
-    "Yahoo Finance",
     "Seeking Alpha",
     "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
     "Asheville Citizen Times",
     "CNN",
+    "Fort Worth Star-Telegram",
     "The Kansas City Star",
     "Loudoun Now",
     "The Gazette",
-    "Milwaukee Journal Sentinel",
     "San Antonio Express News",
+    "Wisconsin Watch",
     "NPR",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
@@ -44,12 +48,28 @@
     "The Boston Globe",
     "Port City Daily",
     "Carolina Journal",
-    "Hoodline",
-    "MJBizDaily",
-    "WBTV",
-    "NORML"
+    "Hoodline"
   ],
   "articles": [
+    {
+      "id": "dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-can-976eee",
+      "title": "DEA Judge Rejects HHS Recommendation To Reclassify Botanical Cannabis to Schedule III",
+      "dek": "\"Judge Julius' opinion was reached on a record from which the consumers of marijuana were excluded. A proceeding that hears only one side of a question will rarely answer it in any other way.\" The post DEA Judge Rejects HHS…",
+      "author": "NORML",
+      "source": "NORML",
+      "sourceUrl": "https://norml.org/blog/2026/12/18/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-cannabis-to-schedule-iii/",
+      "publishedAt": "2026-12-18T21:26:20.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2024/08/marijuana-rescheduling.png?fit=730%2C411&ssl=1",
+      "body": [
+        "\"Judge Julius' opinion was reached on a record from which the consumers of marijuana were excluded. A proceeding that hears only one side of a question will rarely answer it in any other way.\"",
+        "The post DEA Judge Rejects HHS Recommendation To Reclassify Botanical Cannabis to Schedule III appeared first on NORML ."
+      ],
+      "quote": "",
+      "imageCredit": "NORML"
+    },
     {
       "id": "trump-administration-expands-medicare-hemp-program-to-include-st-56652d",
       "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
@@ -193,6 +213,24 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "dea-judge-s-opposition-to-rescheduling-marijuana-fuels-call-for--8c022e",
+      "title": "DEA Judge's Opposition to Rescheduling Marijuana Fuels Call for Congress to Decriminalize",
+      "dek": "Drug Policy Alliance urges Congress to end federal marijuana criminalization after a DEA judge rejects rescheduling cannabis from Schedule I to III.",
+      "author": "Common Dreams",
+      "source": "Common Dreams",
+      "sourceUrl": "https://www.commondreams.org/news/dea-marijuana-rescheduling-decision",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Drug Policy Alliance urges Congress to end federal marijuana criminalization after a DEA judge rejects rescheduling cannabis from Schedule I to III."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-d-5c7593",
       "title": "Indiana GOP Governor Pledges To Sign Medical Marijuana Bill As Democratic Senator Pitches Plan Not ‘Managed Through The Pharmaceutical Industry’",
       "dek": "Indiana’s Republican governor says 2027 is the year that legalizing medical marijuana is likely to be “considered…more than it’s ever been before,” predicting that the reform will happen “sooner or later” now that all four…",
@@ -218,6 +256,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "marijuana-stocks-plunge-after-judge-recommends-against-reschedul-fdd21a",
+      "title": "Marijuana stocks plunge after judge recommends against rescheduling for recreational weed",
+      "dek": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+      "author": "MarketWatch",
+      "source": "MarketWatch",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed/ar-AA2jT1ay",
+      "publishedAt": "2026-12-18T13:37:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.TIlwR86adXOUDdFqbzL_wQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation."
+      ],
+      "quote": "",
+      "imageCredit": "MarketWatch"
+    },
+    {
       "id": "one-year-after-trump-s-marijuana-rescheduling-order-medical-cann-eb5420",
       "title": "One Year After Trump’s Marijuana Rescheduling Order, Medical Cannabis Is In Schedule III But DEA’s Rollout Is Mired In Lawsuits And Controversy",
       "dek": "Friday marks one year since President Donald Trump signed an executive order directing federal officials to expedite marijuana rescheduling. In that time, medical cannabis has moved to Schedule III—but the Drug Enforcement…",
@@ -239,6 +295,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "msos-curlf-trlv-tlry-in-focus-cannabis-stocks-fall-after-dea-jud-c5052f",
+      "title": "MSOS, CURLF, TRLV, TLRY in focus: Cannabis stocks fall after DEA judge recommends keeping recreational marijuana in Schedule I",
+      "dek": "The judge noted that an April 2026 final rule had already moved FDA-approved marijuana products and marijuana covered by state medical licenses into Schedule III. ・DEA Administrator Terrance C. Cole ...",
+      "author": "Stocktwits",
+      "source": "Stocktwits",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/msos-curlf-trlv-tlry-in-focus-cannabis-stocks-fall-after-dea-judge-recommends-keeping-recreational-marijuana-in-schedule-i/ar-AA2jTiBC",
+      "publishedAt": "2026-12-18T12:43:31.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YxLWnTqFF5tlVPSm1TV8EA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The judge noted that an April 2026 final rule had already moved FDA-approved marijuana products and marijuana covered by state medical licenses into Schedule III. ・DEA Administrator Terrance C. Cole ..."
+      ],
+      "quote": "",
+      "imageCredit": "Stocktwits"
     },
     {
       "id": "hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-r-03af6b",
@@ -284,20 +358,20 @@
     {
       "id": "marijuana-rescheduling-rocked-dea-judge-ruled-government-failed--36e7ae",
       "title": "Marijuana Rescheduling Rocked: DEA Judge Ruled Government Failed To Prove Its Case",
-      "dek": "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for p ...",
-      "author": "News-Press NOW",
-      "source": "News-Press NOW",
-      "sourceUrl": "https://www.newspressnow.com/life/health/marijuana-rescheduling-rocked-dea-judge-ruled-government-failed-to-prove-its-case/article_c1305330-4af5-5e86-a46e-73babe85f6c7.html",
-      "publishedAt": "2026-12-18T12:11:00.000Z",
+      "dek": "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/marijuana-rescheduling-rocked-dea-judge-200700300.html",
+      "publishedAt": "2026-12-18T12:07:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yhhfIwgweFMD_MO4JCzfJA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.8c6zYdsz7Gn2Z0cgOp7Okw&pid=News&w=900&h=520&c=7",
       "body": [
-        "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for p ..."
+        "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for ..."
       ],
       "quote": "",
-      "imageCredit": "News-Press NOW"
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-9cea67",
@@ -511,6 +585,26 @@
       "imageCredit": "CNN"
     },
     {
+      "id": "texas-proposal-would-let-doctors-decide-who-qualifies-for-medica-4205d2",
+      "title": "Texas proposal would let doctors decide who qualifies for medical marijuana",
+      "dek": "Texas’ medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ...",
+      "author": "Fort Worth Star-Telegram",
+      "source": "Fort Worth Star-Telegram",
+      "sourceUrl": "https://www.star-telegram.com/news/politics-government/state-politics/article318628172.html",
+      "publishedAt": "2026-12-18T07:14:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.-TvRfwssekKGseILSlkzxA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas’ medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ..."
+      ],
+      "quote": "",
+      "imageCredit": "Fort Worth Star-Telegram"
+    },
+    {
       "id": "full-appeals-court-denies-relief-as-state-marijuana-operators-wa-5572a8",
       "title": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency",
       "dek": "\"The marijuana industry spent years building businesses outside the federal regulatory framework while MMJ was required to comply with it. Today, the consequences of that regulatory imbalance are ...",
@@ -601,26 +695,6 @@
       "imageCredit": "The Gazette"
     },
     {
-      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
-      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
-      "dek": "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ...",
-      "author": "Milwaukee Journal Sentinel",
-      "source": "Milwaukee Journal Sentinel",
-      "sourceUrl": "https://www.jsonline.com/story/news/factcheck/2026/12/18/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrests/93269447007/",
-      "publishedAt": "2026-12-18T03:02:00.000Z",
-      "category": "Federal",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.G0RCUbHiYqseAPJ5QD40JA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ..."
-      ],
-      "quote": "",
-      "imageCredit": "Milwaukee Journal Sentinel"
-    },
-    {
       "id": "texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb",
       "title": "Texas THC retailers are turning to cash-only models to get around federal hemp ban",
       "dek": "Experts said the move makes it harder for authorities to track the multibillion-dollar industry, which was already loosely regulated.",
@@ -639,6 +713,26 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
+      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
+      "dek": "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ...",
+      "author": "Wisconsin Watch",
+      "source": "Wisconsin Watch",
+      "sourceUrl": "https://wisconsinwatch.org/2026/12/wisconsin-marijuana-possession-arrests-us-leaders-medical-recreational-use/",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._TOMDxRP68ate--Bw75cQw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ..."
+      ],
+      "quote": "",
+      "imageCredit": "Wisconsin Watch"
     },
     {
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
@@ -1601,117 +1695,6 @@
       ],
       "quote": "",
       "imageCredit": "Hoodline"
-    },
-    {
-      "id": "anti-cannabis-congressman-says-adults-who-want-thc-should-buy-hi-3fab59",
-      "title": "Anti-Cannabis Congressman Says Adults Who Want THC Should Buy ‘Highly Regulated’ Marijuana Instead Of Hemp",
-      "dek": "A longtime anti-marijuana congressman is pointing to state-legal cannabis markets as a “highly regulated” source of THC where consumers can know “exactly what you’re getting”—seemingly praising a system of rules that exists only…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp/",
-      "publishedAt": "2026-12-16T13:29:27.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A longtime anti-marijuana congressman is pointing to state-legal cannabis markets as a “highly regulated” source of THC where consumers can know “exactly what you’re getting”—seemingly praising a system of rules that exists only because of the kind of legalization policies he has spent years fighting against.",
-        "Rep. Andy Harris (R-MD), who helped secure provisions in a spending bill for the newly enacted law federally recriminalizing hemp THC products and who has led the fight to block cannabis reform in Washington, D.C., made the comments in an interview with The National Press that was posted last Friday, the day the hemp ban took effect.",
-        "“If you want to take something for THC, then again, marijuana is available. It’s highly regulated,” Harris said. “And it’s regulated in such a way that you will know exactly what you’re taking. With hemp, you can’t leave it completely unregulated.”",
-        "Asked whether he was suggesting that people should consume marijuana instead of hemp because it’s safer, the congressman replied, “If you’re going to take it for THC, then we should provide it in a regulated environment, and the hemp environment is completely unregulated.”",
-        "“It’s a wild, wild west out there. You have no idea what you’re getting when you’re buying something that is called hemp. You have no idea. If you’re going to take it, And again, look, I think we should highly regulate the marijuana industry. Then it should be taken from a regulated source where you know exactly what you’re getting.”",
-        "Harris, a physician, compared the situation to the way consumers buy over-the-counter pain relievers."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "north-carolina-governor-says-state-can-t-keep-putting-our-heads--123eb8",
-      "title": "North Carolina Governor Says State Can’t Keep ‘Putting Our Heads In The Sand’ On Marijuana As Council Finalizes Legalization Plan",
-      "dek": "North Carolina’s governor says the state “cannot keep putting our heads in the sand when it comes to the sale of cannabis,” urging lawmakers to build on final marijuana legalization recommendations issued this week by an advisory…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/north-carolina-governor-says-state-cant-keep-putting-our-heads-in-the-sand-on-marijuana-as-council-finalizes-legalization-plan/",
-      "publishedAt": "2026-12-16T12:41:04.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.nIxiOIoWHLzFC9aQKCbL-w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina’s governor says the state “cannot keep putting our heads in the sand when it comes to the sale of cannabis,” urging lawmakers to build on final marijuana legalization recommendations issued this week by an advisory council he appointed as legislators prepare for a new session in which Democrats will control the House.",
-        "Gov. Josh Stein (D) released a statement on Tuesday after members of the North Carolina Advisory Council on Cannabis, which he formed last year, voted to approve final recommendations in favor of a well-regulated adult-use market—including putting retail sales in state-controlled stores.",
-        "“I am extremely grateful to the members and staff of the NC Advisory Council on Cannabis for dedicating the past year and a half to examining this issue and developing a thoughtful path forward,” the governor said. “Their work brings together perspectives and expertise from law enforcement, public health, agriculture, business, and the legislature to help address the gaps in our current system and put the safety of North Carolinians first.”",
-        "“With the council’s final recommendations, the General Assembly now has an important resource to draw on as it takes up this issue next year,” Stein said. “This report lays out a framework for bringing order to a market that raises serious public health and safety risks, especially for young people.”",
-        "“We have an opportunity to do better for North Carolina, and I hope legislators will build on this work to establish a system that protects young people, puts strong safeguards in place for adults, eliminates the black market, and raises revenue.”",
-        "The governor also said in a social media post that he looks forward “to working with the new General Assembly to establish a well-regulated adult use market for cannabis that protects kids.”"
-      ],
-      "quote": "",
-      "imageCredit": "Times Observer"
-    },
-    {
-      "id": "dea-medical-marijuana-registration-creates-standoff-in-virginia--363bba",
-      "title": "DEA medical marijuana registration creates standoff in Virginia: Register, or lose access to adult-use market",
-      "dek": "The marijuana MSOs with Virginia permits risk losing their state licenses if they want to keep their new DEA registrations.",
-      "author": "MJBizDaily",
-      "source": "MJBizDaily",
-      "sourceUrl": "https://mjbizdaily.com/news/dea-medical-marijuana-registration-creates-standoff-in-virginia-register-or-lose-access-to-adult-use-market/619670/",
-      "publishedAt": "2026-12-16T12:28:00.000Z",
-      "category": "Federal",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The marijuana MSOs with Virginia permits risk losing their state licenses if they want to keep their new DEA registrations."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "north-carolina-cannabis-council-recommends-legal-adult-use-marke-6db814",
-      "title": "North Carolina cannabis council recommends legal adult-use market with state-run stores",
-      "dek": "Nothing about North Carolina’s marijuana laws has changed.",
-      "author": "WBTV",
-      "source": "WBTV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-cannabis-council-recommends-legal-adult-use-market-with-state-run-stores/ar-AA2jInFD",
-      "publishedAt": "2026-12-16T12:05:54.000Z",
-      "category": "Business",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3-n7MLZJOTaTbu1-zZXg4g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Nothing about North Carolina’s marijuana laws has changed."
-      ],
-      "quote": "",
-      "imageCredit": "WBTV"
-    },
-    {
-      "id": "trump-talks-drug-legalization-newsletter-december-16-2026-f0ba75",
-      "title": "Trump talks drug legalization (Newsletter: December 16, 2026)",
-      "dek": "DEA on hemp enforcement; NC gov’s cannabis council report; DOJ opposes speeding marijuana biz lawsuit; NY gov signs inversion bill; SC bills Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/trump-talks-drug-legalization-newsletter-december-16-2026/",
-      "publishedAt": "2026-12-16T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-26-at-9.34.39-AM-e1611682554361.webp",
-      "body": [
-        "DEA on hemp enforcement; NC gov’s cannabis council report; DOJ opposes speeding marijuana biz lawsuit; NY gov signs inversion bill; SC bills",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
-        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
-        "President Donald Trump said his position on legalizing drugs is “very in the middle,” comparing the issue to the debate over selling advanced computer chips to China —and saying that despite efforts to keep drugs out, “they get into the country.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
