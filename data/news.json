@@ -1,21 +1,28 @@
 {
-  "generatedAt": "2026-12-18T18:16:02.216Z",
+  "generatedAt": "2026-12-18T20:55:47.205Z",
   "sources": [
     "Marijuana Moment",
+    "News-Press NOW",
+    "The Herald Bulletin",
+    "Yahoo",
+    "NJBIZ",
+    "Yahoo Finance",
+    "Seeking Alpha",
+    "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
     "Asheville Citizen Times",
-    "Yahoo Finance",
+    "CNN",
+    "The Kansas City Star",
+    "Loudoun Now",
     "The Gazette",
-    "Wisconsin Watch",
+    "Milwaukee Journal Sentinel",
     "San Antonio Express News",
     "NPR",
-    "The Kansas City Star",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
     "PsyPost",
     "The Daily News",
-    "Yahoo",
     "Valley News Live",
     "The Baltimore Sun",
     "Miami Herald",
@@ -23,32 +30,95 @@
     "Tampa Bay Times",
     "The Daily Advance",
     "mlive",
-    "MJBizDaily",
     "The New York Times",
     "WBUR",
     "Inc.com",
-    "Forbes",
     "LancasterOnline",
     "The Post and Courier",
     "The Royal Gazette",
     "KWCH",
+    "Forbes",
     "JD Supra",
     "Community Impact",
     "The Boston Globe",
     "Port City Daily",
     "Carolina Journal",
     "Hoodline",
+    "MJBizDaily",
     "WBTV",
     "WLRN",
-    "WJAC-TV",
-    "State House News",
-    "News 5 Cleveland WEWS Cleveland, OH",
-    "WTKR",
-    "The Hill",
-    "WSOC Charlotte",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "trump-administration-expands-medicare-hemp-program-to-include-st-56652d",
+      "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
+      "dek": "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a narrower…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/",
+      "publishedAt": "2026-12-18T20:12:26.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a narrower federal definition that took effect last week.",
+        "The developments come as the cannabis-focused initiative faces an ongoing legal challenge from opponents.",
+        "The Centers for Medicare & Medicaid Services (CMS) said in a Friday update to a webpage for its new Long-term Enhanced ACO Design (LEAD) Model—a program for Accountable Care Organizations (ACOs) that launches on January 1—that its Substance Access Beneficiary Engagement Incentive (BEI) will be broadened to include some marijuana products starting in June.",
+        "“Beginning on June 1, 2027, the BEI will be broadened to include eligible cannabis products, inclusive of state licensed medical marijuana products compliant with the Controlled Substances Act,” following federal rescheduling of medical cannabis to Schedule III, the agency said.",
+        "Under the existing BEI, which CMS launched in April, “model participants have the option of consulting with their patients about the possible use of eligible hemp products,” the webpage says. Participating providers can furnish up to $500 worth of hemp-derived products each year for eligible Medicare patients , but Medicare itself doesn’t pay for them.",
+        "That remains the case under the marijuana expansion."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medi-d4e858",
+      "title": "IRS Issues Marijuana Tax Guidance Under Rescheduling, Giving Medical Businesses Relief For All Of 2026 But Not Past Years",
+      "dek": "Federal tax officials have issued long-awaited guidance letting medical marijuana businesses take ordinary deductions for their full 2026 tax year under the Trump administration’s partial rescheduling of cannabis—but companies…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/",
+      "publishedAt": "2026-12-18T19:44:25.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Federal tax officials have issued long-awaited guidance letting medical marijuana businesses take ordinary deductions for their full 2026 tax year under the Trump administration’s partial rescheduling of cannabis—but companies that also sell recreational marijuana won’t get relief unless they quickly split off their medical operations.",
+        "The U.S. Department of the Treasury and the Internal Revenue Service (IRS) laid out the transitional rules in Notice 2027-6, which took effect on Friday—the one-year anniversary of President Donald Trump’s executive order directing officials to reschedule cannabis, and months after the agencies first said guidance was on the way.",
+        "Under the notice, a business that sells medical marijuana products now in Schedule III “may treat the rescheduling of schedule III marijuana products under the Final Order as having occurred as of the beginning of the taxpayer’s Transition Year,” meaning the tax year that includes April 28, 2026, when the rescheduling took effect.",
+        "At issue is a provision of the federal tax code known as Section 280E, which bars businesses that traffic in Schedule I or II drugs under the Controlled Substances Act from taking ordinary deductions and credits for expenses such as rent and payroll. Moving marijuana to Schedule III will let state-licensed businesses take federal tax deductions they’ve been deprived under 280E.",
+        "Attorney General Todd Blanche, who was serving in an acting capacity at the time, issued an order in April that immediately reclassified state-licensed medical cannabis , as well as marijuana products approved by the Food and Drug Administration (FDA), from Schedule I to Schedule III. Blanche’s order left all other cannabis, including state-legal recreational products, where it was.",
+        "The new tax notice describes the rescheduled category as covering marijuana that is included in an FDA-approved product or subject to a state medical cannabis license “held by an entity that has completed the federal Drug Enforcement Administration (DEA) registration process.”"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "dea-judge-rejects-trump-administration-proposal-to-reschedule-no-76a841",
+      "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I",
+      "dek": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which the agency…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+      "publishedAt": "2026-12-18T18:28:04.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which the agency itself was charged with defending.",
+        "The recommendation from DEA Chief Administrative Law Judge Derek Julius comes following a multi-day hearing he oversaw on the cannabis rescheduling issue . His suggestion now goes to DEA Administrator Terrance Cole, who has the power to accept or reject it.",
+        "“The tribunal recommends finding that the Government failed to meet its burden of proof…and recommends that marijuana not already in Schedule III remain in Schedule I,” Julius wrote in the decision issued on Friday.",
+        "“For fundamental legal reasons, the tribunal may not review the Final Rule that already moved medical marijuana to Schedule III,” the judge wrote.",
+        "The recommendation came on the one-year anniversary of President Donald Trump’s executive order directing federal officials to expedite marijuana rescheduling. In the year since, medical cannabis has moved to Schedule III, but DEA’s rollout has been mired in lawsuits and controversy .",
+        "Julius said a key factor in his recommendation is that the 2023 federal health review that led to the rescheduling proposal looked only at marijuana from state medical cannabis programs for part of its analysis of whether the plant has an accepted medical use—and that marijuana has since been moved to Schedule III of the Controlled Substances Act (CSA)."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
     {
       "id": "texas-bill-would-expand-medical-marijuana-program-by-legalizing--03e195",
       "title": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
@@ -161,11 +231,11 @@
       "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Friday marks one year since President Donald Trump signed an executive order directing federal officials to expedite marijuana rescheduling.",
-        "In that time, medical cannabis has moved to Schedule III—but the Drug Enforcement Administration’s (DEA) rollout has been marked by controversy and litigation over supply chain restrictions, a ban on serving out-of-state patients and orders rejecting registration for businesses in entire states. Broader reform, meanwhile, remains stuck in an administrative hearing, and promised tax guidance still hasn’t arrived.",
+        "In that time, medical cannabis has moved to Schedule III—but the Drug Enforcement Administration’s (DEA) rollout has been marked by controversy and litigation over supply chain restrictions, a ban on serving out-of-state patients and orders rejecting registration for businesses in entire states.",
+        "And broader reform suffered a setback on Friday’s anniversary itself, when a DEA judge recommended that non-medical marijuana remain in Schedule I —rejecting the administration’s proposal to move it to Schedule III.",
+        "Also on Friday, federal officials finally issued long-awaited tax guidance letting medical marijuana businesses take ordinary deductions for their full 2026 tax year—but not for past years.",
         "The president’s order, issued on December 18, 2025, directed officials to move cannabis from Schedule I to Schedule III of the Controlled Substances Act (CSA), telling the attorney general to “take all necessary steps to complete the rulemaking process related to rescheduling marijuana to Schedule III of the CSA in the most expeditious manner in accordance with Federal law.”",
-        "“We have people begging for me to do this, people that are in great pain for decades,” Trump said at the signing ceremony, while emphasizing that the order “doesn’t legalize marijuana in any way, shape or form, and in no way sanctions its use as a recreational drug.”",
-        "Rescheduling doesn’t federally legalize cannabis. But moving marijuana to Schedule III is meant to let state-licensed businesses take federal tax deductions they’ve been deprived under an Internal Revenue Service (IRS) code known as 280E, and to remove certain research barriers applied to Schedule I drugs.",
-        "In the year since the president issued the directive , his administration has carried out part of it, while other pieces remain unfinished or have run into legal challenges."
+        "“We have people begging for me to do this, people that are in great pain for decades,” Trump said at the signing ceremony, while emphasizing that the order “doesn’t legalize marijuana in any way, shape or form, and in no way sanctions its use as a recreational drug.”"
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
@@ -194,6 +264,100 @@
       "imageCredit": "Erie News Now"
     },
     {
+      "id": "marijuana-rescheduling-rocked-dea-judge-ruled-government-failed--36e7ae",
+      "title": "Marijuana Rescheduling Rocked: DEA Judge Ruled Government Failed To Prove Its Case",
+      "dek": "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for p ...",
+      "author": "News-Press NOW",
+      "source": "News-Press NOW",
+      "sourceUrl": "https://www.newspressnow.com/life/health/marijuana-rescheduling-rocked-dea-judge-ruled-government-failed-to-prove-its-case/article_c1305330-4af5-5e86-a46e-73babe85f6c7.html",
+      "publishedAt": "2026-12-18T12:11:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.yhhfIwgweFMD_MO4JCzfJA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for p ..."
+      ],
+      "quote": "",
+      "imageCredit": "News-Press NOW"
+    },
+    {
+      "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-9cea67",
+      "title": "Indiana hemp-cannabis businesses fight to survive following federal ban",
+      "dek": "Shadi Khoury spent years growing his business that manufactures and sells sodas, vapes, gummies and other products infused with hemp-derived cannabinoids.",
+      "author": "The Herald Bulletin",
+      "source": "The Herald Bulletin",
+      "sourceUrl": "https://www.heraldbulletin.com/news/indiana-hemp-cannabis-businesses-fight-to-survive-following-federal-ban/article_69d5f9c4-47fe-488f-95b8-95f197b58c6a.html",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "IN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.SFM52frOf6eNqRhlxSfo9w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Shadi Khoury spent years growing his business that manufactures and sells sodas, vapes, gummies and other products infused with hemp-derived cannabinoids."
+      ],
+      "quote": "",
+      "imageCredit": "The Herald Bulletin"
+    },
+    {
+      "id": "gardiner-officials-grant-licenses-to-cannabis-operations-that-br-28ea61",
+      "title": "Gardiner officials grant licenses to cannabis operations that broke rules by starting to grow before approval",
+      "dek": "The state issued violations to the applicants for operating without local approval, the city’s code enforcement officer said. The City Council may discuss limiting grow operations in January.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/gardiner-officials-grant-licenses-cannabis-195938543.html",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.590U6inMCRzqyFy0PmAA4Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The state issued violations to the applicants for operating without local approval, the city’s code enforcement officer said. The City Council may discuss limiting grow operations in January."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "new-state-laws-cover-nj-cannabis-state-police-and-overtime-91c41c",
+      "title": "New state laws cover NJ cannabis, state police and overtime",
+      "dek": "Gov. Mikie Sherrill signed three bills Dec. 17 changing New Jersey cannabis industry rules, State Police superintendent rank and public employee overtime.",
+      "author": "NJBIZ",
+      "source": "NJBIZ",
+      "sourceUrl": "https://njbiz.com/new-nj-laws-cannabis-state-police-overtime/",
+      "publishedAt": "2026-12-18T11:20:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NJ"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.FDYFnBjiUhnmJjzBiLdIAw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Gov. Mikie Sherrill signed three bills Dec. 17 changing New Jersey cannabis industry rules, State Police superintendent rank and public employee overtime."
+      ],
+      "quote": "",
+      "imageCredit": "NJBIZ"
+    },
+    {
+      "id": "bloodbath-for-cannabis-stocks-as-federal-reform-hits-another-wal-85c574",
+      "title": "Bloodbath for Cannabis Stocks as Federal Reform Hits Another Wall",
+      "dek": "A DEA judge’s decision dealt another setback to recreational cannabis rescheduling, sending U.S. cannabis stocks sharply lower and leaving the industry waiting for its next shot at federal reform.",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/bloodbath-cannabis-stocks-federal-reform-191828297.html",
+      "publishedAt": "2026-12-18T11:18:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.o65oXqS6UkFw-GwZIB05fg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A DEA judge’s decision dealt another setback to recreational cannabis rescheduling, sending U.S. cannabis stocks sharply lower and leaving the industry waiting for its next shot at federal reform."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
+    },
+    {
       "id": "farm-bill-s-hemp-drafting-error-undermines-crop-protections-news-d983b0",
       "title": "Farm Bill’s hemp drafting error undermines crop protections (Newsletter: December 18, 2026)",
       "dek": "Fed court DEA marijuana lawsuit ruling; FL hemp lawsuit; Congress’s cannabis & psychedelics directives for VA; IN GOP officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
@@ -215,6 +379,42 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "cannabis-stocks-fall-as-dea-judge-rejects-proposed-rescheduling--1b80c2",
+      "title": "Cannabis stocks fall as DEA judge rejects proposed rescheduling of non-medical marijuana",
+      "dek": "Cannabis firms traded lower on Friday after a Drug Enforcement Administration (DEA) judge rejected a Trump administration’s proposal to move non-medical marijuana products from Schedule I to Schedule ...",
+      "author": "Seeking Alpha",
+      "source": "Seeking Alpha",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-fall-as-dea-judge-rejects-proposed-rescheduling-of-non-medical-marijuana/ar-AA2jTeXF",
+      "publishedAt": "2026-12-18T10:53:59.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.0A20RXOlUuhowAJmR-ufqA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Cannabis firms traded lower on Friday after a Drug Enforcement Administration (DEA) judge rejected a Trump administration’s proposal to move non-medical marijuana products from Schedule I to Schedule ..."
+      ],
+      "quote": "",
+      "imageCredit": "Seeking Alpha"
+    },
+    {
+      "id": "norfolk-sets-marijuana-business-restrictions-ahead-of-retail-mar-1216cb",
+      "title": "Norfolk sets marijuana business restrictions ahead of retail market",
+      "dek": "Norfolk City Council voted Tuesday to adopt zoning restrictions for retail cannabis businesses that will be allowed to operate when statewide retail sales start in July. Additionally, every new ...",
+      "author": "Virginian Pilot",
+      "source": "Virginian Pilot",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/norfolk-sets-marijuana-business-restrictions-ahead-of-retail-market/ar-AA2jSwfB",
+      "publishedAt": "2026-12-18T10:13:00.000Z",
+      "category": "Business",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Norfolk City Council voted Tuesday to adopt zoning restrictions for retail cannabis businesses that will be allowed to operate when statewide retail sales start in July. Additionally, every new ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "here-for-now-fed-ban-makes-hemp-products-hard-to-get-and-sell-in-4c0076",
@@ -275,6 +475,24 @@
       "imageCredit": "Asheville Citizen Times"
     },
     {
+      "id": "congress-passes-first-farm-bill-in-8-years-with-major-impacts-to-8937ab",
+      "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+      "dek": "Congress has passed a new five-year farm bill, marking the first time since 2018 that lawmakers have approved a sweeping agriculture and nutrition bill.",
+      "author": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+      "publishedAt": "2026-12-18T07:51:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Z5wb2SBjVYInF_rPRGsjKg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Congress has passed a new five-year farm bill, marking the first time since 2018 that lawmakers have approved a sweeping agriculture and nutrition bill."
+      ],
+      "quote": "",
+      "imageCredit": "CNN"
+    },
+    {
       "id": "hemp-businesses-to-pay-the-price-for-federal-ban-67593b",
       "title": "Hemp businesses to pay the price for federal ban",
       "dek": "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ...",
@@ -311,6 +529,42 @@
       "imageCredit": "Yahoo Finance"
     },
     {
+      "id": "new-ks-governor-wants-to-legalize-marijuana-her-gop-opponent-wil-e0ef09",
+      "title": "New KS governor wants to legalize marijuana. Her GOP opponent will be a roadblock",
+      "dek": "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization.",
+      "author": "The Kansas City Star",
+      "source": "The Kansas City Star",
+      "sourceUrl": "https://www.kansascity.com/news/politics-government/article318612940.html",
+      "publishedAt": "2026-12-18T04:43:00.000Z",
+      "category": "States",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ms0L8TqavAxzSFbyX5WcNQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization."
+      ],
+      "quote": "",
+      "imageCredit": "The Kansas City Star"
+    },
+    {
+      "id": "leesburg-commission-adopts-recommendations-on-retail-cannabis-ru-a01188",
+      "title": "Leesburg Commission Adopts Recommendations on Retail Cannabis Rules",
+      "dek": "Proposed regulations to govern commercial cannabis businesses in Leesburg are advancing to the Town Council following a Planning Commission public hearing Thursday night.",
+      "author": "Loudoun Now",
+      "source": "Loudoun Now",
+      "sourceUrl": "https://www.loudounnow.com/news/leesburg/leesburg-commission-adopts-recommendations-on-retail-cannabis-rules/article_c64fc667-6f36-4125-b366-860f0e2da244.html",
+      "publishedAt": "2026-12-18T04:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.eHJWKwakN7FJ1WBsJbsoAg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Proposed regulations to govern commercial cannabis businesses in Leesburg are advancing to the Town Council following a Planning Commission public hearing Thursday night."
+      ],
+      "quote": "",
+      "imageCredit": "Loudoun Now"
+    },
+    {
       "id": "hemp-based-thc-drink-producers-go-into-hibernation-as-federal-ba-b8ced0",
       "title": "Hemp-based THC drink producers go into ‘hibernation’ as federal ban takes effect",
       "dek": "The hemp drink ban’s effective method of execution, an amendment slipped by Sen. Mitch McConnell into the funding bill that ended the 2025 government shutdown, is a sore spot for some producers.",
@@ -331,22 +585,22 @@
     {
       "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
       "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
-      "dek": "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ...",
-      "author": "Wisconsin Watch",
-      "source": "Wisconsin Watch",
-      "sourceUrl": "https://wisconsinwatch.org/2026/12/wisconsin-marijuana-possession-arrests-us-leaders-medical-recreational-use/",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "dek": "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ...",
+      "author": "Milwaukee Journal Sentinel",
+      "source": "Milwaukee Journal Sentinel",
+      "sourceUrl": "https://www.jsonline.com/story/news/factcheck/2026/12/18/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrests/93269447007/",
+      "publishedAt": "2026-12-18T03:02:00.000Z",
       "category": "Federal",
       "states": [
         "WI"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._TOMDxRP68ate--Bw75cQw&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.G0RCUbHiYqseAPJ5QD40JA&pid=News&w=900&h=520&c=7",
       "body": [
-        "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ..."
+        "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ..."
       ],
       "quote": "",
-      "imageCredit": "Wisconsin Watch"
+      "imageCredit": "Milwaukee Journal Sentinel"
     },
     {
       "id": "texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb",
@@ -385,24 +639,6 @@
       ],
       "quote": "",
       "imageCredit": "NPR"
-    },
-    {
-      "id": "new-ks-governor-wants-to-legalize-marijuana-her-gop-opponent-wil-e0ef09",
-      "title": "New KS governor wants to legalize marijuana. Her GOP opponent will be a roadblock",
-      "dek": "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization.",
-      "author": "The Kansas City Star",
-      "source": "The Kansas City Star",
-      "sourceUrl": "https://www.kansascity.com/news/politics-government/article318612940.html",
-      "publishedAt": "2026-12-18T01:14:00.000Z",
-      "category": "States",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ms0L8TqavAxzSFbyX5WcNQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Democrat Cindy Holscher’s election as governor ushered in hope for marijuana supporters. Republican Ty Masterson still opposes legalization."
-      ],
-      "quote": "",
-      "imageCredit": "The Kansas City Star"
     },
     {
       "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
@@ -901,26 +1137,6 @@
       "imageCredit": "mlive"
     },
     {
-      "id": "massachusetts-advances-sweeping-changes-to-cannabis-regulations-039852",
-      "title": "Massachusetts advances sweeping changes to cannabis regulations",
-      "dek": "If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become patients.",
-      "author": "MJBizDaily",
-      "source": "MJBizDaily",
-      "sourceUrl": "https://mjbizdaily.com/news/massachusetts-advances-sweeping-changes-to-cannabis-regulations/619695/",
-      "publishedAt": "2026-12-17T08:21:00.000Z",
-      "category": "Federal",
-      "states": [
-        "MA"
-      ],
-      "tags": [],
-      "image": "",
-      "body": [
-        "If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become patients."
-      ],
-      "quote": "",
-      "imageCredit": ""
-    },
-    {
       "id": "what-s-in-the-epstein-bill-trump-vetoed-8c38c4",
       "title": "What’s in the Epstein Bill Trump Vetoed?",
       "dek": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
@@ -995,26 +1211,6 @@
       ],
       "quote": "",
       "imageCredit": "Los Angeles Magazine"
-    },
-    {
-      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
-      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
-      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/17/new-york-targets-illicit-cannabis-with-new-supply-chain-law/",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Fpy8M6aY_41M0KePAwyggA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "editorial-hemp-loophole-finally-closed-don-t-cry-for-marijuana-i-0884c1",
@@ -1107,6 +1303,26 @@
       ],
       "quote": "",
       "imageCredit": "KWCH"
+    },
+    {
+      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
+      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
+      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/17/new-york-targets-illicit-cannabis-with-new-supply-chain-law/",
+      "publishedAt": "2026-12-16T20:59:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Fpy8M6aY_41M0KePAwyggA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "hemp-and-marijuana-industries-should-unite-to-ask-congress-to-re-c6946e",
@@ -1498,216 +1714,6 @@
       ],
       "quote": "",
       "imageCredit": "WLRN"
-    },
-    {
-      "id": "local-medical-marijuana-dispensary-to-change-locations-70d0f8",
-      "title": "Local medical marijuana dispensary to change locations",
-      "dek": "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ...",
-      "author": "WJAC-TV",
-      "source": "WJAC-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/local-medical-marijuana-dispensary-to-change-locations/ar-AA2jHUXX",
-      "publishedAt": "2026-12-16T09:47:42.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZycvwMJW-TskR_uDWLVT_w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A medical marijuana dispensary that serves hundreds of patients daily in Downtown Johnstown is looking to move out of the city.On Tuesday, the Richland Township Zoning Hearing Board approved an ..."
-      ],
-      "quote": "",
-      "imageCredit": "WJAC-TV"
-    },
-    {
-      "id": "indiana-officials-are-at-odds-over-the-federal-hemp-ban-leaving--9aebbb",
-      "title": "Indiana Officials Are at Odds Over the Federal Hemp Ban, Leaving Retailers in Limbo",
-      "dek": "The Indiana ATC and Indiana State Police plan to stick to only enforcing state laws and ignoring the new federal ban, but that does not mean retailers selling hemp are in the clear. The ATC encouraged ...",
-      "author": "Inc.com",
-      "source": "Inc.com",
-      "sourceUrl": "https://www.inc.com/joseph-s-pete/indiana-officials-are-at-odds-over-the-federal-hemp-ban-leaving-retailers-in-limbo/91452228",
-      "publishedAt": "2026-12-16T09:07:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.UO6RcJowHS2Y7NjAOYfSdQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Indiana ATC and Indiana State Police plan to stick to only enforcing state laws and ignoring the new federal ban, but that does not mean retailers selling hemp are in the clear. The ATC encouraged ..."
-      ],
-      "quote": "",
-      "imageCredit": "Inc.com"
-    },
-    {
-      "id": "cannabis-is-already-here-kansas-governor-elect-cindy-holscher-sh-98c01a",
-      "title": "‘Cannabis is already here’: Kansas Governor-elect Cindy Holscher shares marijuana legalization plans ahead of swearing in",
-      "dek": "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/cannabis-already-kansas-governor-elect-165758378.html",
-      "publishedAt": "2026-12-16T08:57:00.000Z",
-      "category": "States",
-      "states": [
-        "KS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DqNj4XQDOMi72in3qMYPlA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Incoming Kansas Governor Cindy Holscher is sharing her plans on marijuana legalization, data centers and more ahead of her swearing-in ceremony in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "KSN-TV"
-    },
-    {
-      "id": "trump-announces-veto-of-epstein-files-bill-minutes-before-it-was-57d5cc",
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "dek": "President Trump vetoed a bill that would compel the Justice Department to release more files from the investigation of the sex offender Jeffrey Epstein, capitulating to pressure from Congress to ...",
-      "author": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-      "publishedAt": "2026-12-16T08:45:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.mK4m0KAq7yQBdWcXdW5Gsg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Trump vetoed a bill that would compel the Justice Department to release more files from the investigation of the sex offender Jeffrey Epstein, capitulating to pressure from Congress to ..."
-      ],
-      "quote": "",
-      "imageCredit": "The New York Times"
-    },
-    {
-      "id": "cannabis-regulators-advance-new-testing-advertising-rules-1d6ab0",
-      "title": "Cannabis regulators advance new testing, advertising rules",
-      "dek": "State cannabis overseers granted initial approval to a package of draft regulations dealing with several policies including testing protocols, advertising and medical marijuana.",
-      "author": "State House News",
-      "source": "State House News",
-      "sourceUrl": "https://www.statehousenews.com/news/regulatedindustries/cannabis/cannabis-regulators-advance-new-testing-advertising-rules/article_6cb50fe8-9518-48cb-bc28-582d062b19a6.html",
-      "publishedAt": "2026-12-16T07:28:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LWU-gk03iuVkCzyYSnZ6mw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "State cannabis overseers granted initial approval to a package of draft regulations dealing with several policies including testing protocols, advertising and medical marijuana."
-      ],
-      "quote": "",
-      "imageCredit": "State House News"
-    },
-    {
-      "id": "great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-n-46d591",
-      "title": "Great Lakes Brewing forced to destroy $100K in THC drinks under new federal rules",
-      "dek": "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ...",
-      "author": "News 5 Cleveland WEWS Cleveland, OH",
-      "source": "News 5 Cleveland WEWS Cleveland, OH",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/great-lakes-brewing-forced-to-destroy-100k-in-thc-drinks-under-new-federal-rules/vi-AA2jH0b3",
-      "publishedAt": "2026-12-16T06:26:28.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._bignqEglS7Z6LrcASSjvA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Great Lakes Brewing Company says it must destroy more than $100,000 worth of its Float Shoppe hemp-infused beverages following new federal THC restrictions. The drinks contain more THC than the new ..."
-      ],
-      "quote": "",
-      "imageCredit": "News 5 Cleveland WEWS Cleveland, OH"
-    },
-    {
-      "id": "york-county-approves-regulations-for-marijuana-businesses-ahead--8735ce",
-      "title": "York County approves regulations for marijuana businesses ahead of legal sales in Virginia",
-      "dek": "Retail marijuana sales are expected to become legal in Virginia on July 1, 2027, and local governments are preparing for the changes.",
-      "author": "WTKR",
-      "source": "WTKR",
-      "sourceUrl": "https://www.wtkr.com/news/in-the-community/historic-triangle/york-county-approves-regulations-for-marijuana-businesses-ahead-of-legal-sales-in-virginia",
-      "publishedAt": "2026-12-16T06:05:00.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yGlvIlpa1jzYyqWgpzasKg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Retail marijuana sales are expected to become legal in Virginia on July 1, 2027, and local governments are preparing for the changes."
-      ],
-      "quote": "",
-      "imageCredit": "WTKR"
-    },
-    {
-      "id": "nc-governor-s-cannabis-council-votes-to-recommend-legalization-6e5bf0",
-      "title": "NC governor’s cannabis council votes to recommend legalization",
-      "dek": "After months of research and debate, the North Carolina Advisory Council on Cannabis Tuesday approved a comprehensive list of recommendations to regulate cannabis sales in the state if the ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/nc-governor-cannabis-council-votes-110039076.html",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "category": "Science",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.dW_UCcbyRTfw6h79OEXSGA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After months of research and debate, the North Carolina Advisory Council on Cannabis Tuesday approved a comprehensive list of recommendations to regulate cannabis sales in the state if the ..."
-      ],
-      "quote": "",
-      "imageCredit": "KSNT"
-    },
-    {
-      "id": "congress-let-a-hemp-ban-take-effect-now-businesses-are-paying-th-17afc2",
-      "title": "Congress let a hemp ban take effect. Now businesses are paying the price",
-      "dek": "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after",
-      "author": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/business/6282318-hemp-industry-faces-billions-loss/",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.7TSGQgE4xfWTBkvVXxaMNg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on the majority of hemp products took effect on Friday, threatening an established industry worth billions. The industry has had more than a year to prepare for the ban, after"
-      ],
-      "quote": "",
-      "imageCredit": "The Hill"
-    },
-    {
-      "id": "nc-cannabis-council-to-vote-on-hemp-marijuana-regulation-recomme-18e8f6",
-      "title": "NC cannabis council to vote on hemp, marijuana regulation recommendations",
-      "dek": "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session.",
-      "author": "WSOC Charlotte",
-      "source": "WSOC Charlotte",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-cannabis-council-to-vote-on-hemp-marijuana-regulation-recommendations/ar-AA2jCs5c",
-      "publishedAt": "2026-12-16T02:26:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zwCkLoyXr0LyQjEUPVeIwA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "nc-cannabis-council-recommends-state-controlled-marijuana-sales-27e759",
-      "title": "NC cannabis council recommends state-controlled marijuana sales",
-      "dek": "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/nc-cannabis-council-vote-hemp-163342288.html",
-      "publishedAt": "2026-12-16T02:26:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3-n7MLZJOTaTbu1-zZXg4g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The North Carolina Cannabis Advisory Council is expected to vote on recommendations to regulate cannabis and hemp products ahead of the 2027 legislative session."
-      ],
-      "quote": "",
-      "imageCredit": "WBTV"
     },
     {
       "id": "fincen-banking-guidance",
