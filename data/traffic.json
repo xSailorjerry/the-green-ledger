@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:57:11.957Z",
+  "generatedAt": "2026-12-18T21:02:22.586Z",
   "code": "tgl",
   "provider": "goatcounter",
   "days": [
@@ -129,6 +129,49 @@
     }
   ],
   "windows": [
+    {
+      "key": "today",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "visits": 4,
+      "pages": [
+        {
+          "path": "/laws",
+          "visits": 1
+        },
+        {
+          "path": "/wire",
+          "visits": 1
+        },
+        {
+          "path": "/traffic",
+          "visits": 1
+        },
+        {
+          "path": "/",
+          "visits": 1
+        }
+      ],
+      "referrers": [],
+      "browsers": [
+        {
+          "name": "Safari",
+          "visits": 4
+        }
+      ],
+      "systems": [
+        {
+          "name": "iOS",
+          "visits": 4
+        }
+      ],
+      "locations": [
+        {
+          "name": "United States",
+          "visits": 4
+        }
+      ]
+    },
     {
       "key": "7d",
       "start": "2026-12-11",
