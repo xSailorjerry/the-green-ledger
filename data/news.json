@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-18T20:57:14.461Z",
+  "generatedAt": "2026-12-18T21:02:17.009Z",
   "sources": [
     "Marijuana Moment",
+    "Monitordaily",
     "News-Press NOW",
     "The Herald Bulletin",
     "Yahoo",
@@ -46,7 +47,6 @@
     "Hoodline",
     "MJBizDaily",
     "WBTV",
-    "WLRN",
     "NORML"
   ],
   "articles": [
@@ -264,6 +264,24 @@
       "imageCredit": "Erie News Now"
     },
     {
+      "id": "gone-to-pot-when-congree-turns-over-a-new-leaf-on-equipment-fina-8393f6",
+      "title": "Gone to Pot: When Congree Turns Over a New Leaf on Equipment Finance in the Cannabis Industry",
+      "dek": "The Greene Room What happens when the government changes the rules of the game after you've financed the equipment necessary ...",
+      "author": "Monitordaily",
+      "source": "Monitordaily",
+      "sourceUrl": "https://www.monitordaily.com/opinion/gone-to-pot-when-congree-turns-over-a-new-leaf-on-equipment-finance-in-the-cannabis-industry/",
+      "publishedAt": "2026-12-18T12:14:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.qRPNAiO4GWGOrv5n74IMWA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Greene Room What happens when the government changes the rules of the game after you've financed the equipment necessary ..."
+      ],
+      "quote": "",
+      "imageCredit": "Monitordaily"
+    },
+    {
       "id": "marijuana-rescheduling-rocked-dea-judge-ruled-government-failed--36e7ae",
       "title": "Marijuana Rescheduling Rocked: DEA Judge Ruled Government Failed To Prove Its Case",
       "dek": "\"After more than 20,000 pages of evidence, the government's case for broader marijuana rescheduling has failed to persuade its own administrative judge. Commercial acceptance is not a substitute for p ...",
@@ -294,7 +312,7 @@
         "IN"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.SFM52frOf6eNqRhlxSfo9w&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.Ja6IrzUNJT1wp46Qcf2BVQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Shadi Khoury spent years growing his business that manufactures and sells sodas, vapes, gummies and other products infused with hemp-derived cannabinoids."
       ],
@@ -1694,26 +1712,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "a-growing-number-of-states-are-keeping-their-hemp-laws-in-place--7f435c",
-      "title": "A growing number of states are keeping their hemp laws in place, but Florida isn’t one of them",
-      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month.",
-      "author": "WLRN",
-      "source": "WLRN",
-      "sourceUrl": "https://www.wlrn.org/government-politics/2026-12-16/a-growing-number-of-states-are-keeping-their-hemp-laws-in-place-but-florida-isnt-one-of-them",
-      "publishedAt": "2026-12-16T10:27:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3ov68tyc4vcLiO2UJHtA7A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Ron DeSantis bailed out the Florida hemp industry three years ago, but it’s not exactly clear if he’ll so again before he leaves office next month."
-      ],
-      "quote": "",
-      "imageCredit": "WLRN"
     },
     {
       "id": "fincen-banking-guidance",
