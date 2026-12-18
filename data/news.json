@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-18T00:54:22.547Z",
+  "generatedAt": "2026-12-18T06:11:02.122Z",
   "sources": [
     "Marijuana Moment",
+    "Yahoo Finance",
     "FOX 13 Tampa Bay",
     "The Daily News",
     "Yahoo",
@@ -12,6 +13,7 @@
     "Tampa Bay Times",
     "The Daily Advance",
     "mlive",
+    "MJBizDaily",
     "The New York Times",
     "WBUR",
     "Inc.com",
@@ -26,7 +28,6 @@
     "Port City Daily",
     "Carolina Journal",
     "Hoodline",
-    "MJBizDaily",
     "WBTV",
     "WLRN",
     "WJAC-TV",
@@ -44,11 +45,32 @@
     "WECT TV6",
     "WDBJ",
     "The Daily Reflector",
-    "Creative Loafing Tampa Bay",
-    "Medical News Today",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
+      "title": "Farm Bill Headed Toward Trump’s Desk Contains Apparent Hemp Drafting Error That Writes Key Farmer Protection Backwards",
+      "dek": "Major agricultural legislation that’s on the verge of heading to President Donald Trump’s desk contains an apparent drafting error that would write a key protection for hemp farmers backwards—listing crops at or below a 1 percent…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/farm-bill-headed-toward-trumps-desk-contains-apparent-hemp-drafting-error-that-writes-key-farmer-protection-backwards/",
+      "publishedAt": "2026-12-18T00:57:20.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2019/02/cannabis-2773112_1280-e1550522099138.webp",
+      "body": [
+        "Major agricultural legislation that’s on the verge of heading to President Donald Trump’s desk contains an apparent drafting error that would write a key protection for hemp farmers backwards—listing crops at or below a 1 percent total THC threshold as violations instead of shielding them.",
+        "The House of Representatives passed the Farm Bill with provisions to change rules for hemp crop testing last week, and the Senate cleared a procedural vote on the legislation on Thursday, teeing up final passage that is expected on Friday.",
+        "Under current federal law, hemp plans from states, tribal governments and the U.S. Department of Agriculture (USDA) treat a farmer as having committed a negligent violation for “producing Cannabis sativa L. with a delta-9 tetrahydrocannabinol concentration of more than 0.3 percent” on a dry weight basis. Such violations require a corrective action plan, and three within five years trigger a five-year ban on growing hemp—but they can’t lead to criminal charges.",
+        "The Farm Bill that’s advancing in Congress would strike the delta-9 THC language from that provision and replace it with “total tetrahydrocannabinol concentration (including tetrahydrocannabinolic acid) of not more than 1 percent in the plant.”",
+        "Read literally, that would make producing hemp at or below 1 percent total THC—a range that includes every crop meeting the legal 0.3 percent limit—a negligent violation, while crops testing above 1 percent, which remain illegal, would no longer be listed as negligent violations at all.",
+        "But that’s the opposite of the provision’s apparent purpose. The National Hemp Association said earlier this month that the Farm Bill negotiated by House and Senate Agriculture Committee leaders “writes into statute the 1% total THC negligence threshold that USDA now sets by regulation.” Under USDA’s rule , farmers who make reasonable efforts to grow hemp “do not commit a negligent violation” if their crop “does not have a total delta-9 tetrahydrocannabinol concentration of more than 1.0 percent.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "full-federal-appeals-court-rejects-medical-marijuana-companies-e-9a4de7",
       "title": "Full Federal Appeals Court Rejects Medical Marijuana Companies’ Emergency Bid To Halt DEA Supply Chain Restrictions",
@@ -96,6 +118,42 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "full-appeals-court-denies-relief-as-state-marijuana-operators-wa-5572a8",
+      "title": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency",
+      "dek": "\"The marijuana industry spent years building businesses outside the federal regulatory framework while MMJ was required to comply with it. Today, the consequences of that regulatory imbalance are ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/full-appeals-court-denies-relief-015000111.html",
+      "publishedAt": "2026-12-17T16:59:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IxoJ8_BcCb1D_10unjsorA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "\"The marijuana industry spent years building businesses outside the federal regulatory framework while MMJ was required to comply with it. Today, the consequences of that regulatory imbalance are ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "hemp-businesses-to-pay-the-price-for-federal-ban-67593b",
+      "title": "Hemp businesses to pay the price for federal ban",
+      "dek": "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/hemp-businesses-pay-price-federal-004614119.html",
+      "publishedAt": "2026-12-17T16:59:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.sWXuJIGEX4LM3qJml6qW4w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "florida-hemp-businesses-sue-state-agriculture-officials-over-pla-0c79d9",
@@ -487,6 +545,26 @@
       "imageCredit": "mlive"
     },
     {
+      "id": "massachusetts-advances-sweeping-changes-to-cannabis-regulations-039852",
+      "title": "Massachusetts advances sweeping changes to cannabis regulations",
+      "dek": "If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become patients.",
+      "author": "MJBizDaily",
+      "source": "MJBizDaily",
+      "sourceUrl": "https://mjbizdaily.com/news/massachusetts-advances-sweeping-changes-to-cannabis-regulations/619695/",
+      "publishedAt": "2026-12-17T08:21:00.000Z",
+      "category": "Federal",
+      "states": [
+        "MA"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become patients."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
+    {
       "id": "what-s-in-the-epstein-bill-trump-vetoed-8c38c4",
       "title": "What’s in the Epstein Bill Trump Vetoed?",
       "dek": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
@@ -543,26 +621,6 @@
       "imageCredit": "Inc.com"
     },
     {
-      "id": "as-north-carolina-considers-legalizing-marijuana-hemp-businesses-c753ce",
-      "title": "As North Carolina considers legalizing marijuana, hemp businesses look for clarity after federal ban",
-      "dek": "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/north-carolina-considers-legalizing-marijuana-110007830.html",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.pLOxQcCvzbQShRsZ89XMPQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ..."
-      ],
-      "quote": "",
-      "imageCredit": "Los Angeles Magazine"
-    },
-    {
       "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
       "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
       "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
@@ -581,6 +639,26 @@
       ],
       "quote": "",
       "imageCredit": "Forbes"
+    },
+    {
+      "id": "as-north-carolina-considers-legalizing-marijuana-hemp-businesses-c753ce",
+      "title": "As North Carolina considers legalizing marijuana, hemp businesses look for clarity after federal ban",
+      "dek": "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/north-carolina-considers-legalizing-marijuana-110007830.html",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.pLOxQcCvzbQShRsZ89XMPQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Loren Kent is looking for a Christmas miracle. The co-owner of Franny’s Farmacy, a seed-to-shelf hemp retailer in Cary, says her business has been upended since the federal hemp ban went into effect ..."
+      ],
+      "quote": "",
+      "imageCredit": "Los Angeles Magazine"
     },
     {
       "id": "editorial-hemp-loophole-finally-closed-don-t-cry-for-marijuana-i-0884c1",
@@ -1637,87 +1715,6 @@
       ],
       "quote": "",
       "imageCredit": "The Daily Reflector"
-    },
-    {
-      "id": "states-are-ignoring-federal-restrictions-and-keeping-hemp-laws-i-60cb4f",
-      "title": "States are ignoring federal restrictions and keeping hemp laws in place, Florida isn’t one of them",
-      "dek": "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again.",
-      "author": "Creative Loafing Tampa Bay",
-      "source": "Creative Loafing Tampa Bay",
-      "sourceUrl": "https://www.cltampa.com/news/states-are-ignoring-federal-restrictions-and-keeping-hemp-laws-in-place-florida-isnt-one-of-them/",
-      "publishedAt": "2026-12-15T11:35:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.CWPYs6WF20AyQb-Tf0mfRQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Ron DeSantis bailed out the Florida hemp industry three years ago, but he’s shown no indication he’d like to challenge federal law to do it again."
-      ],
-      "quote": "",
-      "imageCredit": "Creative Loafing Tampa Bay"
-    },
-    {
-      "id": "from-ashes-of-federal-hemp-ban-gop-senator-proposes-compromise-f-96d8cb",
-      "title": "From ashes of federal hemp ban, GOP senator proposes compromise for states",
-      "dek": "Kentucky Sen. Rand Paul says he will propose legislation next Congress to lift the federal hemp ban for states that regulate the product.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/from-ashes-of-federal-hemp-ban-gop-senator-proposes-compromise-for-states/ar-AA2jCI11",
-      "publishedAt": "2026-12-15T11:30:01.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "KY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.7O8aBqywJ44gP743O0X8pA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Kentucky Sen. Rand Paul says he will propose legislation next Congress to lift the federal hemp ban for states that regulate the product."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-dr-932f2a",
-      "title": "How the new US hemp ban will affect access to THC gummies and drinks",
-      "dek": "On December 11, 2026, the United States government enacted a federal hemp ban that amends the definition of 'hemp' and closes a 'loophole' in the 2018 Farm Bill that resulted in the sale of hemp-based ...",
-      "author": "Medical News Today",
-      "source": "Medical News Today",
-      "sourceUrl": "https://www.medicalnewstoday.com/articles/how-the-new-us-hemp-ban-will-affect-access-to-thc-gummies-and-drinks",
-      "publishedAt": "2026-12-15T11:20:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.nE3OeIp4asgFTpW6Mr3fOA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "On December 11, 2026, the United States government enacted a federal hemp ban that amends the definition of 'hemp' and closes a 'loophole' in the 2018 Farm Bill that resulted in the sale of hemp-based ..."
-      ],
-      "quote": "",
-      "imageCredit": "Medical News Today"
-    },
-    {
-      "id": "lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-new-91fc57",
-      "title": "Lawmakers talk next steps for hemp & blame Big Alcohol for ban (Newsletter: December 15, 2026)",
-      "dek": "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/lawmakers-talk-next-steps-for-hemp-blame-big-alcohol-for-ban-newsletter-december-15-2026/",
-      "publishedAt": "2026-12-15T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-30-scaled.webp",
-      "body": [
-        "DOJ brief in marijuana biz lawsuit; Expungements bill in Congress; Census cannabis tax report; Hemp industry lawsuit; IN officials clash on hemp",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
-        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
-        "Congressional hemp supporters are looking to other legislative vehicles to reverse the federal hemp THC product ban after bipartisan amendments to must-pass funding legislation weren’t considered —and Sen. Tim Sheehy (R-MT) and Rep. Thomas Massie (R-KY) are blaming the alcohol industry for the prohibition."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
