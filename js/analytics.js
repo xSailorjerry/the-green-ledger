@@ -22,16 +22,27 @@ function doNotTrack() {
   );
 }
 
-function isPublishedHost() {
+// FreeMilk serves a project's preview at <name>-<id>--preview.freemilk.app, so
+// the published host and its preview links both count; any other host does not.
+function isSiteHost() {
   if (!SITE.origin) return true;
+  let published;
   try {
-    return location.host === new URL(SITE.origin).host;
+    published = new URL(SITE.origin).hostname;
   } catch {
     return true;
   }
+  const host = location.hostname;
+  if (host === published) return true;
+  const suffix = '.freemilk.app';
+  if (published.endsWith(suffix) && host.endsWith(suffix)) {
+    const name = published.slice(0, -suffix.length);
+    return host.startsWith(`${name}-`) && host.endsWith('--preview.freemilk.app');
+  }
+  return false;
 }
 
-// Whether a count would be sent right now, without the host check: the traffic
+// Whether a count would be sent right now, apart from the host check: the traffic
 // page reports this so the reader knows if their own visit is being counted.
 export function analyticsOn() {
   if (!SITE.analytics?.enabled) return false;
@@ -41,17 +52,17 @@ export function analyticsOn() {
 }
 
 function counting() {
-  return analyticsOn() && isPublishedHost();
+  return analyticsOn() && isSiteHost();
 }
 
-// Whether this host counts right now: the preview host does not, so the traffic
-// page can say so instead of claiming a visit is being counted.
+// Whether this host counts right now: a host that is neither the published site
+// nor one of its preview links does not, and the traffic page says so.
 export function countingHere() {
   return counting();
 }
 
 export function publishedHost() {
-  return isPublishedHost();
+  return isSiteHost();
 }
 
 // The path GoatCounter sees: the hash router's route, without its query, so

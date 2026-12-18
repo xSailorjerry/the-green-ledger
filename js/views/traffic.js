@@ -17,7 +17,7 @@ function statusLine() {
     return 'Counting is switched off in this browser: the counter honours Do Not Track and Global Privacy Control.';
   }
   if (!publishedHost()) {
-    return `Counting runs on the published site${SITE.origin ? ` (${SITE.origin.replace(/^https?:\/\//, '')})` : ''}, so visits to this preview are not counted.`;
+    return `Counting runs on the site${SITE.origin ? ` (${SITE.origin.replace(/^https?:\/\//, '')})` : ''} and its preview links, so visits to this host are not counted.`;
   }
   return 'Counting is on. Visits are counted without cookies, and Do Not Track is honoured.';
 }
@@ -27,7 +27,7 @@ function emptyState() {
     <h3>No traffic yet</h3>
     <p>${
       analyticsCode()
-        ? 'The first visit appears after someone opens the published site, and this page is filled by the daily refresh.'
+        ? 'The first visit appears after someone opens the site or its preview link, and this page is filled by the daily refresh.'
         : 'A GoatCounter code has to be set in js/config.js before visits are counted. Nothing is loaded on the site until then.'
     }</p>
   </div>`;

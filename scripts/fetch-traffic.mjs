@@ -2,6 +2,8 @@
 // visits, and for seven and thirty days the top pages, referrers, browsers,
 // systems and countries. No dependencies. Without a code or a key it writes
 // nothing and says why. Run once a day by .github/workflows/traffic.yml.
+// The account's read-only statistics key is SITE.analytics.key in js/config.js,
+// or the repository secret GOATCOUNTER_TOKEN, which wins if both are set.
 import { readFile, writeFile } from 'node:fs/promises';
 
 const read = async (path, fallback = '') => readFile(path, 'utf8').catch(() => fallback);
