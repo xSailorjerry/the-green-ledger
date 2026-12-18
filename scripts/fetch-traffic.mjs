@@ -106,6 +106,11 @@ async function optional(promise) {
 
 const start30 = hoursAgo(30 * 24);
 const start7 = hoursAgo(7 * 24);
+const startToday = (() => {
+  const date = hourNow();
+  date.setUTCHours(0);
+  return date;
+})();
 const now = hourNow();
 
 const total30 = await get('/stats/total', { start: iso(start30), end: iso(now) });
@@ -163,7 +168,11 @@ async function windowFor(key, start) {
   return entry;
 }
 
-const windows = [await windowFor('7d', start7), await windowFor('30d', start30)];
+const windows = [
+  await windowFor('today', startToday),
+  await windowFor('7d', start7),
+  await windowFor('30d', start30)
+];
 
 const traffic = {
   generatedAt: new Date().toISOString(),

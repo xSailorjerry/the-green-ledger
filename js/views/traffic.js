@@ -92,14 +92,13 @@ function dayStrip(days) {
 function periodPanel(period, traffic) {
   const windowEntry = (traffic.windows || []).find((entry) => entry.key === period);
   const days = traffic.days || [];
-  const today = days[days.length - 1] || { date: '', visits: 0 };
+  const since = windowEntry ? windowEntry.start : '';
+  const inWindow = since ? days.filter((day) => day.date >= since) : [];
 
-  const visits = period === 'today'
-    ? Number(today.visits) || 0
-    : Number(windowEntry?.visits) || 0;
+  const visits = Number(windowEntry?.visits) || 0;
   const pages = windowEntry?.pages || [];
-  const counted = days.filter((day) => (Number(day.visits) || 0) > 0).length;
-  const best = days.reduce((top, day) => Math.max(top, Number(day.visits) || 0), 0);
+  const counted = inWindow.filter((day) => (Number(day.visits) || 0) > 0).length;
+  const best = inWindow.reduce((top, day) => Math.max(top, Number(day.visits) || 0), 0);
 
   return `<section class="section traffic-panel" data-period-panel="${esc(period)}"${period === '7d' ? '' : ' hidden'}>
     <div class="stat-band stat-band--inline">
@@ -109,33 +108,32 @@ function periodPanel(period, traffic) {
       <div class="stat"><span class="stat-value">${esc(String(best))}</span><span class="stat-label">Best day</span></div>
     </div>
 
-    ${
+    <p class="lede">${
       period === 'today'
-        ? `<p class="lede">Today so far, from the daily count. The page is filled once a day, so this figure can sit a few hours behind the live dashboard.</p>`
-        : `<p class="lede">${
-            windowEntry
-              ? `From ${esc(formatDate(windowEntry.start))} to ${esc(formatDate(windowEntry.end))}.`
-              : 'Nothing recorded for this period yet.'
-          }</p>
-        <div class="section-head" style="margin-top:1.6rem"><div><p class="eyebrow">Most read</p><h2 class="section-title">Pages</h2></div></div>
-        ${barList(pages, visits)}
+        ? 'Today so far. The page is filled once a day, so this can sit a few hours behind the live dashboard.'
+        : windowEntry
+          ? `From ${esc(formatDate(windowEntry.start))} to ${esc(formatDate(windowEntry.end))}.`
+          : 'Nothing recorded for this period yet.'
+    }</p>
 
-        <div class="traffic-grid">
-          <div>
-            <div class="section-head"><div><p class="eyebrow">Where from</p><h2 class="section-title">Referrers</h2></div></div>
-            ${simpleList(windowEntry?.referrers)}
-          </div>
-          <div>
-            <div class="section-head"><div><p class="eyebrow">On</p><h2 class="section-title">Devices</h2></div></div>
-            ${simpleList(windowEntry?.browsers)}
-            ${simpleList(windowEntry?.systems)}
-          </div>
-          <div>
-            <div class="section-head"><div><p class="eyebrow">From</p><h2 class="section-title">Countries</h2></div></div>
-            ${simpleList(windowEntry?.locations)}
-          </div>
-        </div>`
-    }
+    <div class="section-head" style="margin-top:1.6rem"><div><p class="eyebrow">Most read</p><h2 class="section-title">Pages</h2></div></div>
+    ${barList(pages, visits)}
+
+    <div class="traffic-grid">
+      <div>
+        <div class="section-head"><div><p class="eyebrow">Where from</p><h2 class="section-title">Referrers</h2></div></div>
+        ${simpleList(windowEntry?.referrers)}
+      </div>
+      <div>
+        <div class="section-head"><div><p class="eyebrow">On</p><h2 class="section-title">Devices</h2></div></div>
+        ${simpleList(windowEntry?.browsers)}
+        ${simpleList(windowEntry?.systems)}
+      </div>
+      <div>
+        <div class="section-head"><div><p class="eyebrow">From</p><h2 class="section-title">Countries</h2></div></div>
+        ${simpleList(windowEntry?.locations)}
+      </div>
+    </div>
   </section>`;
 }
 
@@ -181,7 +179,7 @@ export function html() {
               <p class="muted">Choose a period</p>
               <div class="filters" role="group" aria-label="Period">
                 ${PERIODS.map(
-                  ([key, label]) => `<button class="chip${key === '7d' ? ' is-active' : ''}" type="button" data-period="${key}">${esc(label)}</button>`
+                  ([key, label]) => `<button class="chip${key === '7d' ? ' is-active' : ''}" type="button" data-period="${key}" aria-pressed="${key === '7d'}">${esc(label)}</button>`
                 ).join('')}
               </div>
             </div>
@@ -211,7 +209,11 @@ export function mount() {
     const chip = event.target.closest('[data-period]');
     if (!chip) return;
     const wanted = chip.dataset.period;
-    chips.forEach((el) => el.classList.toggle('is-active', el.dataset.period === wanted));
+    chips.forEach((el) => {
+      const active = el.dataset.period === wanted;
+      el.classList.toggle('is-active', active);
+      el.setAttribute('aria-pressed', String(active));
+    });
     panels.forEach((panel) => {
       const show = panel.dataset.periodPanel === wanted;
       panel.hidden = !show;
