@@ -156,6 +156,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
@@ -227,11 +232,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/gardiner-officials-grant-licenses-to-cannabis-operations-that-br-28ea61</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -906,6 +906,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/reuters</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/bloomberg-tax-news</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -947,11 +952,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/the-herald-bulletin</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-news-observer</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>

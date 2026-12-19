@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:51:20.908Z",
+  "generatedAt": "2026-12-19T12:55:21.771Z",
   "sources": [
     "Marijuana Moment",
     "NORML",
@@ -9,6 +9,7 @@
     "Forbes",
     "Yahoo Finance",
     "The Hill",
+    "Reuters",
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
@@ -18,7 +19,6 @@
     "Cannabis Business Times",
     "Monitordaily",
     "The Herald Bulletin",
-    "The News & Observer",
     "NJBIZ",
     "Seeking Alpha",
     "Virginian Pilot",
@@ -370,6 +370,24 @@
       "imageCredit": "The Hill"
     },
     {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
+      "author": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
+      "publishedAt": "2026-12-18T15:29:07.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.QBDkG_30cCsu9HHpecI9SA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
+      ],
+      "quote": "",
+      "imageCredit": "The News & Observer"
+    },
+    {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
       "title": "Medical Marijuana Businesses Get IRS Guide on Tax Break Timing",
       "dek": "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ...",
@@ -661,24 +679,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
-    },
-    {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "dek": "Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, rejecting the Trump ...",
-      "author": "The News & Observer",
-      "source": "The News & Observer",
-      "sourceUrl": "https://www.newsobserver.com/news/nation-world/national/article318631958.html",
-      "publishedAt": "2026-12-18T11:39:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.QBDkG_30cCsu9HHpecI9SA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, rejecting the Trump ..."
-      ],
-      "quote": "",
-      "imageCredit": "The News & Observer"
     },
     {
       "id": "new-state-laws-cover-nj-cannabis-state-police-and-overtime-91c41c",
