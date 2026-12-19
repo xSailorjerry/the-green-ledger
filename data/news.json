@@ -1,19 +1,24 @@
 {
-  "generatedAt": "2026-12-19T01:29:11.759Z",
+  "generatedAt": "2026-12-19T06:51:20.908Z",
   "sources": [
     "Marijuana Moment",
     "NORML",
+    "News 9",
+    "Creators Syndicate",
     "WLOX",
+    "Forbes",
     "Yahoo Finance",
-    "Reuters",
+    "The Hill",
     "Bloomberg Tax News",
+    "The Wall Street Journal",
     "The Business Journals",
     "Common Dreams",
     "MarketWatch",
+    "Yahoo",
     "Cannabis Business Times",
     "Monitordaily",
     "The Herald Bulletin",
-    "Yahoo",
+    "The News & Observer",
     "NJBIZ",
     "Seeking Alpha",
     "Virginian Pilot",
@@ -21,7 +26,6 @@
     "The Daily Reflector",
     "Asheville Citizen Times",
     "CNN",
-    "Fort Worth Star-Telegram",
     "WTKR",
     "The Kansas City Star",
     "Loudoun Now",
@@ -29,9 +33,8 @@
     "Milwaukee Journal Sentinel",
     "San Antonio Express News",
     "NPR",
-    "The Wall Street Journal",
-    "Bureau of Land Management",
     "Hoodline",
+    "Bureau of Land Management",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
     "PsyPost",
@@ -39,20 +42,37 @@
     "Valley News Live",
     "The Baltimore Sun",
     "Miami Herald",
-    "The Center Square",
     "Tampa Bay Times",
     "The Daily Advance",
     "mlive",
     "The New York Times",
     "WBUR",
-    "Inc.com",
-    "LancasterOnline",
-    "The Post and Courier",
-    "The Royal Gazette",
-    "KWCH",
-    "Forbes"
+    "Inc.com"
   ],
   "articles": [
+    {
+      "id": "trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd",
+      "title": "Trump’s Position On Cannabis Is ‘Abundantly Clear,’ White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
+      "dek": "The White House says President Donald Trump has made his position on hemp and marijuana “abundantly clear”—but it isn’t directly addressing a Drug Enforcement Administration (DEA) judge’s recommendation that non-medical cannabis…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+      "publishedAt": "2026-12-19T02:53:24.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.mFZ3AZG4DmhUOaTxe19ExA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The White House says President Donald Trump has made his position on hemp and marijuana “abundantly clear”—but it isn’t directly addressing a Drug Enforcement Administration (DEA) judge’s recommendation that non-medical cannabis remain in Schedule I, which rejected the administration’s own proposal to move it to Schedule III.",
+        "Asked by Marijuana Moment on Friday for comment on the judge’s decision, Allison Schuster, a White House spokesperson, pointed to the president’s marijuana rescheduling executive order from last December, an April social media post he made about hemp, his signing of the 2018 Farm Bill and his endorsement of a Florida cannabis legalization ballot measure in 2024.",
+        "“President Trump has made his position on hemp and cannabis abundantly clear, most recently in last December’s executive order and this past April TRUTH Social post,” Schuster told Marijuana Moment. “This position builds on the President’s 2018 Farm Bill, which authorized the production of hemp, and his support for Florida Amendment 3 in 2024.”",
+        "DEA Chief Administrative Law Judge Derek Julius on Friday recommended that non-medical marijuana remain in Schedule I, rejecting the Trump administration’s rescheduling proposal following a multi-day hearing. Medical cannabis was already moved to Schedule III in April, and the judge said he couldn’t review that action.",
+        "“The only interest guiding the Trump administration’s decision-making is the best interest of the American people, and the Administration continues to explore a Gold Science Standard-based framework on hemp to expand treatment options for American veterans and patients,” Schuster said.",
+        "The statement doesn’t mention the judge’s recommendation or rescheduling. It’s also nearly word for word the same as one that another White House spokesperson, Kush Desai, gave in August as the administration defended its push to delay the federal hemp THC ban against criticism from GOP senators."
+      ],
+      "quote": "",
+      "imageCredit": "Cannabis Business Times"
+    },
     {
       "id": "federal-appeals-court-agrees-to-fast-track-medical-marijuana-com-0f0f4c",
       "title": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies’ Lawsuit Over DEA Supply Chain Restrictions",
@@ -96,6 +116,44 @@
       "imageCredit": "NORML"
     },
     {
+      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
+      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
+      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
+      "author": "News 9",
+      "source": "News 9",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahoma-s-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
+      "publishedAt": "2026-12-18T21:08:16.000Z",
+      "category": "Federal",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
+      ],
+      "quote": "",
+      "imageCredit": "News 9"
+    },
+    {
+      "id": "after-the-hemp-ban-what-other-fun-can-we-kill-5c1b5f",
+      "title": "After the hemp ban, what other fun can we kill?",
+      "dek": "Now that the federal ban on \"intoxicating hemp\" has gone into effect, kneecapping the $38 billion American hemp industry, likely sacrificing 350,000 jobs and removing hemp-derived THC drinks and ...",
+      "author": "Creators Syndicate",
+      "source": "Creators Syndicate",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/after-the-hemp-ban-what-other-fun-can-we-kill/ar-AA2jUe7u",
+      "publishedAt": "2026-12-18T21:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.TR9nTezH0RH9P2q2X4nH5A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Now that the federal ban on \"intoxicating hemp\" has gone into effect, kneecapping the $38 billion American hemp industry, likely sacrificing 350,000 jobs and removing hemp-derived THC drinks and ..."
+      ],
+      "quote": "",
+      "imageCredit": "Creators Syndicate"
+    },
+    {
       "id": "trump-administration-expands-medicare-hemp-program-to-include-st-56652d",
       "title": "Trump Administration Expands Medicare Hemp Program To Include State-Licensed Medical Marijuana Products",
       "dek": "UPDATE: Since this story was published, CMS removed language from its webpage saying that the program would be expanded on to include state licensed medical marijuana products. It now describes the initiative as covering only…",
@@ -108,7 +166,7 @@
       "tags": [],
       "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "UPDATE: Since this story was published, CMS removed language from its webpage saying that the program would be expanded on to include state licensed medical marijuana products. It now describes the initiative as covering only eligible hemp products. Marijuana Moment asked CMS whether the medical marijuana expansion has been rescinded or delayed, but a representative did not immediately respond.",
+        "UPDATE: Since this story was published, CMS removed language from its webpage saying that the program would be expanded on to include state licensed medical marijuana products. It now describes the initiative as covering only eligible hemp products. Marijuana Moment asked CMS whether the medical marijuana expansion has been rescinded or delayed, but a representative did not immediately respond. A source with knowledge of the program said an administrative issue is to blame for the language being removed and that it will be restored,…",
         "Federal health officials are expanding a Trump administration program that covers certain hemp products under Medicare to also include state-licensed medical marijuana next year—while requiring that hemp products meet a narrower federal definition that took effect last week.",
         "The developments come as the cannabis-focused initiative faces an ongoing legal challenge from opponents.",
         "The Centers for Medicare & Medicaid Services (CMS) said in a Friday update to a webpage for its new Long-term Enhanced ACO Design (LEAD) Model—a program for Accountable Care Organizations (ACOs) that launches on January 1—that its Substance Access Beneficiary Engagement Incentive (BEI) will be broadened to include some marijuana products starting in June.",
@@ -238,37 +296,19 @@
       "id": "dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana-784453",
       "title": "DEA Judge Rejects Proposal To More Broadly Reschedule Marijuana",
       "dek": "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/dea-judge-rejects-proposal-more-002008469.html",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/18/dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana/",
+      "publishedAt": "2026-12-18T16:28:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.9cDIefMTKDkWRIcnpxe5wg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.wtsyYHgYAOZBVoh_VsK_7g&pid=News&w=900&h=520&c=7",
       "body": [
         "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts."
       ],
       "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
-      "author": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jToMV",
-      "publishedAt": "2026-12-18T15:59:10.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.uvy4Z0ocXoovdMh2mBOk5A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
-      ],
-      "quote": "",
-      "imageCredit": "Reuters"
+      "imageCredit": "Forbes"
     },
     {
       "id": "senate-sends-farm-bill-changing-hemp-crop-rules-to-trump-s-desk--76ac21",
@@ -312,6 +352,24 @@
       "imageCredit": "Yahoo Finance"
     },
     {
+      "id": "dea-judge-rejects-recommendation-to-reclassify-marijuana-to-sche-e7214c",
+      "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
+      "dek": "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that ...",
+      "author": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://www.msn.com/en-us/news/politics/dea-judge-rejects-recommendation-to-reclassify-marijuana-to-schedule-iii/ar-AA2jTMVP",
+      "publishedAt": "2026-12-18T15:42:51.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.yIJifegIuhfdAhXA2s99fA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Hill"
+    },
+    {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
       "title": "Medical Marijuana Businesses Get IRS Guide on Tax Break Timing",
       "dek": "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ...",
@@ -328,6 +386,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "dea-judge-rejects-white-house-push-to-ease-marijuana-restriction-64c222",
+      "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop",
+      "dek": "The judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law.",
+      "author": "The Wall Street Journal",
+      "source": "The Wall Street Journal",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/dea-judge-rejects-white-house-push-to-ease-marijuana-restrictions-shares-drop/ar-AA2jTjed",
+      "publishedAt": "2026-12-18T14:29:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.OZybr6r50MLRChkKpbFOdw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law."
+      ],
+      "quote": "",
+      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "surly-brewing-furloughs-30-employees-as-federal-hemp-ban-upends--fa4f30",
@@ -409,6 +485,26 @@
       ],
       "quote": "",
       "imageCredit": "MarketWatch"
+    },
+    {
+      "id": "texas-proposal-would-let-doctors-decide-who-qualifies-for-medica-4205d2",
+      "title": "Texas proposal would let doctors decide who qualifies for medical marijuana",
+      "dek": "Texas' medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/texas-proposal-let-doctors-decide-211457614.html",
+      "publishedAt": "2026-12-18T13:14:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.swsoh3-xINB3snlYqjEy2A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas' medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
     },
     {
       "id": "dea-judge-recommends-keeping-cannabis-in-schedule-i-defying-trum-3a1d76",
@@ -531,7 +627,7 @@
     {
       "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-9cea67",
       "title": "Indiana hemp-cannabis businesses fight to survive following federal ban",
-      "dek": "Shadi Khoury spent years growing his business that manufactures and sells sodas, vapes, gummies and other products infused with hemp-derived cannabinoids.",
+      "dek": "Owners say lawmakers should regulate the products instead of prohibiting them.",
       "author": "The Herald Bulletin",
       "source": "The Herald Bulletin",
       "sourceUrl": "https://www.heraldbulletin.com/news/indiana-hemp-cannabis-businesses-fight-to-survive-following-federal-ban/article_69d5f9c4-47fe-488f-95b8-95f197b58c6a.html",
@@ -541,12 +637,12 @@
         "IN"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Ja6IrzUNJT1wp46Qcf2BVQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.X8rBrSpwaTiJ7hDSPCP_4A&pid=News&w=900&h=520&c=7",
       "body": [
         "Shadi Khoury spent years growing his business that manufactures and sells sodas, vapes, gummies and other products infused with hemp-derived cannabinoids."
       ],
       "quote": "",
-      "imageCredit": "The Herald Bulletin"
+      "imageCredit": "WNDU"
     },
     {
       "id": "gardiner-officials-grant-licenses-to-cannabis-operations-that-br-28ea61",
@@ -565,6 +661,24 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
+    },
+    {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "dek": "Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, rejecting the Trump ...",
+      "author": "The News & Observer",
+      "source": "The News & Observer",
+      "sourceUrl": "https://www.newsobserver.com/news/nation-world/national/article318631958.html",
+      "publishedAt": "2026-12-18T11:39:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.QBDkG_30cCsu9HHpecI9SA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, rejecting the Trump ..."
+      ],
+      "quote": "",
+      "imageCredit": "The News & Observer"
     },
     {
       "id": "new-state-laws-cover-nj-cannabis-state-police-and-overtime-91c41c",
@@ -738,26 +852,6 @@
       ],
       "quote": "",
       "imageCredit": "CNN"
-    },
-    {
-      "id": "texas-proposal-would-let-doctors-decide-who-qualifies-for-medica-4205d2",
-      "title": "Texas proposal would let doctors decide who qualifies for medical marijuana",
-      "dek": "Texas’ medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ...",
-      "author": "Fort Worth Star-Telegram",
-      "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.star-telegram.com/news/politics-government/state-politics/article318628172.html",
-      "publishedAt": "2026-12-18T07:14:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-TvRfwssekKGseILSlkzxA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas’ medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ..."
-      ],
-      "quote": "",
-      "imageCredit": "Fort Worth Star-Telegram"
     },
     {
       "id": "full-appeals-court-denies-relief-as-state-marijuana-operators-wa-5572a8",
@@ -1067,26 +1161,6 @@
       "imageCredit": "The Wall Street Journal"
     },
     {
-      "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
-      "title": "BLM-Assisted Operation Disrupts Large-Scale Illegal Cannabis Grow Operation in Southern California",
-      "dek": "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ...",
-      "author": "Bureau of Land Management",
-      "source": "Bureau of Land Management",
-      "sourceUrl": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Business",
-      "states": [
-        "CA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.FuszpjeLSvMGtrUOen-x3g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ..."
-      ],
-      "quote": "",
-      "imageCredit": "Bureau of Land Management"
-    },
-    {
       "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
       "title": "Minnesota Liquor Stores Keep Pouring THC Drinks Despite New Federal Restrictions",
       "dek": "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves.",
@@ -1105,6 +1179,26 @@
       ],
       "quote": "",
       "imageCredit": "Hoodline"
+    },
+    {
+      "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
+      "title": "BLM-Assisted Operation Disrupts Large-Scale Illegal Cannabis Grow Operation in Southern California",
+      "dek": "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ...",
+      "author": "Bureau of Land Management",
+      "source": "Bureau of Land Management",
+      "sourceUrl": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "Business",
+      "states": [
+        "CA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.FuszpjeLSvMGtrUOen-x3g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ..."
+      ],
+      "quote": "",
+      "imageCredit": "Bureau of Land Management"
     },
     {
       "id": "florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks-251d8a",
@@ -1402,22 +1496,22 @@
     {
       "id": "marijuana-legalization-splits-fetterman-mccormick-26ecb3",
       "title": "Marijuana legalization splits Fetterman, McCormick",
-      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ...",
-      "author": "The Center Square",
-      "source": "The Center Square",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/marijuana-legalization-splits-fetterman-mccormick/ar-AA2jN6vE",
-      "publishedAt": "2026-12-17T10:38:00.000Z",
+      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/marijuana-legalization-splits-fetterman-mccormick-183800925.html",
+      "publishedAt": "2026-12-17T10:39:00.000Z",
       "category": "Federal",
       "states": [
         "PA"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.lF5SvBUDKcumk-60J5d9Fg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.LKL0KWV8a69UYOhD8lk9RA&pid=News&w=900&h=520&c=7",
       "body": [
-        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ..."
+        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis ..."
       ],
       "quote": "",
-      "imageCredit": "The Center Square"
+      "imageCredit": "Yahoo"
     },
     {
       "id": "florida-hemp-businesses-sue-the-state-over-enforcement-of-federa-e5196a",
@@ -1574,100 +1668,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs--436293",
-      "title": "What does the nationwide hemp ban mean? A cannabis lawyer weighs in [Q&A]",
-      "dek": "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ...",
-      "author": "LancasterOnline",
-      "source": "LancasterOnline",
-      "sourceUrl": "https://lancasteronline.com/news/politics/what-does-the-nationwide-hemp-ban-mean-a-cannabis-lawyer-weighs-in-q-a/article_3b9f4f40-2ad1-4d90-837d-2b85fcda3fac.html",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DaMq7VsPN9oew9H5srvv6Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "In a world where medical marijuana is widely available and recreational marijuana use is legal in some states, why exactly are some businesses complaining about a new federal ban on ..."
-      ],
-      "quote": "",
-      "imageCredit": "LancasterOnline"
-    },
-    {
-      "id": "sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-la-84ae1e",
-      "title": "SLED chief says he won't turn a blind eye to hemp ban. Some SC lawmakers aren’t satisfied.",
-      "dek": "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ...",
-      "author": "The Post and Courier",
-      "source": "The Post and Courier",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/sled-chief-says-he-won-t-turn-a-blind-eye-to-hemp-ban-some-sc-lawmakers-aren-t-satisfied/ar-AA2jLpwc",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.P3cOGHv2PUCEwm4y0VtD_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "COLUMBIA — State Law Enforcement Division Chief Mark Keel said in a letter to state lawmakers that he would not “turn a blind eye” to the federal ban on hemp-derived THC products. His Dec. 15 message ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Post and Courier"
-    },
-    {
-      "id": "draft-medical-cannabis-law-published-for-feedback-9d765a",
-      "title": "Draft medical cannabis law published for feedback",
-      "dek": "A draft legislative framework for medical cannabis was presented to senators yesterday by the Minister of National Security as he opened public consultation for the proposed Act. Ryan Robinson ...",
-      "author": "The Royal Gazette",
-      "source": "The Royal Gazette",
-      "sourceUrl": "https://www.royalgazette.com/health/news/article/20261217/medical-cannabis-law-published-for-feedback/",
-      "publishedAt": "2026-12-16T23:45:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.SmToLBw1MZ71bfExWvagSg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A draft legislative framework for medical cannabis was presented to senators yesterday by the Minister of National Security as he opened public consultation for the proposed Act. Ryan Robinson ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Royal Gazette"
-    },
-    {
-      "id": "hemp-farmer-relies-on-state-law-after-national-hemp-ban-9072b8",
-      "title": "Hemp farmer relies on state law after national hemp ban",
-      "dek": "According to state statute, Kansas-grown hemp can be sold in the state.",
-      "author": "KWCH",
-      "source": "KWCH",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-farmer-relies-on-state-law-after-national-hemp-ban/ar-AA2jJn3G",
-      "publishedAt": "2026-12-16T21:53:14.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "KS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.2084cfc8e5e9ce820c2fb3372ac30cd4&pid=News&w=900&h=520&c=7",
-      "body": [
-        "According to state statute, Kansas-grown hemp can be sold in the state."
-      ],
-      "quote": "",
-      "imageCredit": "KWCH"
-    },
-    {
-      "id": "new-york-targets-illicit-cannabis-with-new-supply-chain-law-e4edca",
-      "title": "New York Targets Illicit Cannabis With New Supply Chain Law",
-      "dek": "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/17/new-york-targets-illicit-cannabis-with-new-supply-chain-law/",
-      "publishedAt": "2026-12-16T20:59:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Fpy8M6aY_41M0KePAwyggA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New York State introduces new legislation to prevent illicit cannabis from entering the state's legal supply chain."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "fincen-banking-guidance",

@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-19T01:29:11.759Z",
-  "generatedAt": "2026-12-19T01:29:11.759Z",
+  "lastRun": "2026-12-19T06:51:20.908Z",
+  "generatedAt": "2026-12-19T06:51:20.908Z",
   "total": 90,
-  "fetched": 244,
+  "fetched": 233,
   "images": 90,
-  "borrowed": 15,
-  "resolved": 1,
+  "borrowed": 8,
+  "resolved": 0,
   "feeds": [
     {
       "name": "Marijuana Moment",
@@ -35,7 +35,7 @@
       "name": "Bing News",
       "url": "https://www.bing.com/news/search?q=marijuana%20legalization%20bill&format=RSS&count=30",
       "ok": true,
-      "count": 14
+      "count": 0
     },
     {
       "name": "Bing News",
@@ -71,13 +71,13 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 61
+      "count": 63
     },
     {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=hemp%20THC%20regulation%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 51
+      "count": 52
     }
   ]
 }
