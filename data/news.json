@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-19T20:26:25.096Z",
+  "generatedAt": "2026-12-19T23:17:22.837Z",
   "sources": [
     "Marijuana Moment",
     "Hoodline",
     "News On 6",
-    "News 9",
     "Seymour Tribune",
     "NORML",
+    "News 9",
     "Creators Syndicate",
     "WLOX",
+    "Forbes",
     "Yahoo Finance",
     "The Hill",
     "Reuters",
@@ -32,8 +33,8 @@
     "The Kansas City Star",
     "Loudoun Now",
     "The Gazette",
-    "Milwaukee Journal Sentinel",
     "San Antonio Express News",
+    "Wisconsin Watch",
     "NPR",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
@@ -45,7 +46,7 @@
     "The Baltimore Sun",
     "Miami Herald",
     "Tampa Bay Times",
-    "The Daily Advance"
+    "WFMY-TV Greensboro"
   ],
   "articles": [
     {
@@ -135,26 +136,6 @@
       "imageCredit": "News On 6"
     },
     {
-      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
-      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
-      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
-      "author": "News 9",
-      "source": "News 9",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
-      "publishedAt": "2026-12-19T08:50:16.000Z",
-      "category": "Federal",
-      "states": [
-        "OK"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
-      ],
-      "quote": "",
-      "imageCredit": "News 9"
-    },
-    {
       "id": "trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd",
       "title": "Trump’s Position On Cannabis Is ‘Abundantly Clear,’ White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
       "dek": "The White House says President Donald Trump has made his position on hemp and marijuana “abundantly clear”—but it isn’t directly addressing a Drug Enforcement Administration (DEA) judge’s recommendation that non-medical cannabis…",
@@ -236,6 +217,26 @@
       ],
       "quote": "",
       "imageCredit": "NORML"
+    },
+    {
+      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
+      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
+      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
+      "author": "News 9",
+      "source": "News 9",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
+      "publishedAt": "2026-12-18T21:08:16.000Z",
+      "category": "Federal",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
+      ],
+      "quote": "",
+      "imageCredit": "News 9"
     },
     {
       "id": "after-the-hemp-ban-what-other-fun-can-we-kill-5c1b5f",
@@ -398,19 +399,19 @@
       "id": "dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana-784453",
       "title": "DEA Judge Rejects Proposal To More Broadly Reschedule Marijuana",
       "dek": "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/dea-judge-rejects-proposal-more-002008469.html",
-      "publishedAt": "2026-12-18T16:20:00.000Z",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/18/dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana/",
+      "publishedAt": "2026-12-18T16:28:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.9cDIefMTKDkWRIcnpxe5wg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.wtsyYHgYAOZBVoh_VsK_7g&pid=News&w=900&h=520&c=7",
       "body": [
         "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts."
       ],
       "quote": "",
-      "imageCredit": "Yahoo Finance"
+      "imageCredit": "Forbes"
     },
     {
       "id": "senate-sends-farm-bill-changing-hemp-crop-rules-to-trump-s-desk--76ac21",
@@ -1066,26 +1067,6 @@
       "imageCredit": "The Gazette"
     },
     {
-      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
-      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
-      "dek": "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ...",
-      "author": "Milwaukee Journal Sentinel",
-      "source": "Milwaukee Journal Sentinel",
-      "sourceUrl": "https://www.jsonline.com/story/news/factcheck/2026/12/18/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrests/93269447007/",
-      "publishedAt": "2026-12-18T03:02:00.000Z",
-      "category": "Federal",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.G0RCUbHiYqseAPJ5QD40JA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ..."
-      ],
-      "quote": "",
-      "imageCredit": "Milwaukee Journal Sentinel"
-    },
-    {
       "id": "texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb",
       "title": "Texas THC retailers are turning to cash-only models to get around federal hemp ban",
       "dek": "Experts said the move makes it harder for authorities to track the multibillion-dollar industry, which was already loosely regulated.",
@@ -1104,6 +1085,26 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
+      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
+      "dek": "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ...",
+      "author": "Wisconsin Watch",
+      "source": "Wisconsin Watch",
+      "sourceUrl": "https://wisconsinwatch.org/2026/12/wisconsin-marijuana-possession-arrests-us-leaders-medical-recreational-use/",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._TOMDxRP68ate--Bw75cQw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ..."
+      ],
+      "quote": "",
+      "imageCredit": "Wisconsin Watch"
     },
     {
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
@@ -1263,26 +1264,6 @@
       "imageCredit": "The Wall Street Journal"
     },
     {
-      "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
-      "title": "Minnesota Liquor Stores Keep Pouring THC Drinks Despite New Federal Restrictions",
-      "dek": "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves.",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-federal-restrictions/",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.fyq1ijFmNvibJFAPz_QDQQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
-    },
-    {
       "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
       "title": "BLM-Assisted Operation Disrupts Large-Scale Illegal Cannabis Grow Operation in Southern California",
       "dek": "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ...",
@@ -1301,6 +1282,26 @@
       ],
       "quote": "",
       "imageCredit": "Bureau of Land Management"
+    },
+    {
+      "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
+      "title": "Minnesota Liquor Stores Keep Pouring THC Drinks Despite New Federal Restrictions",
+      "dek": "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-federal-restrictions/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.fyq1ijFmNvibJFAPz_QDQQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
     },
     {
       "id": "florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks-251d8a",
@@ -1656,26 +1657,24 @@
       "imageCredit": "Tampa Bay Times"
     },
     {
-      "id": "mmj-big-marijuana-s-legalization-victory-could-become-a-rico-and-5fdf29",
-      "title": "MMJ: Big Marijuana's Legalization Victory Could Become A Rico and Product Liability Nightmare",
-      "dek": "\"Federal RICO lawsuits in Illinois and Connecticut, coupled with Florida's Attorney General enforcement action, threaten to expose the commercial marijuana industry's regulatory vulnerabilities as MMJ ...",
-      "author": "The Daily Advance",
-      "source": "The Daily Advance",
-      "sourceUrl": "https://www.dailyadvance.com/news/national/mmj-big-marijuanas-legalization-victory-could-become-a-rico-and-product-liability-nightmare/article_062afdad-85a0-5263-84f4-6807cb4e6b5f.html",
-      "publishedAt": "2026-12-17T09:16:00.000Z",
-      "category": "Federal",
+      "id": "nc-could-consider-abc-style-marijuana-sales-but-local-business-o-cf24fe",
+      "title": "NC could consider ABC-style marijuana sales — but local business owner isn't buying it",
+      "dek": "North Carolina's proposed marijuana regulations include THC limits, product testing, age restrictions and state-run ABC-style retail sales for adults 21 and older.",
+      "author": "WFMY-TV Greensboro",
+      "source": "WFMY-TV Greensboro",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-could-consider-abc-style-marijuana-sales-but-local-business-owner-isnt-buying-it/ar-AA2jNvlz",
+      "publishedAt": "2026-12-17T09:16:14.000Z",
+      "category": "Business",
       "states": [
-        "CT",
-        "IL",
-        "FL"
+        "NC"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.tFrkf1DGgLSCFrkOZX5xrw&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.09IQAaxXWn7j130pDJM1XQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "\"Federal RICO lawsuits in Illinois and Connecticut, coupled with Florida's Attorney General enforcement action, threaten to expose the commercial marijuana industry's regulatory vulnerabilities as MMJ ..."
+        "North Carolina's proposed marijuana regulations include THC limits, product testing, age restrictions and state-run ABC-style retail sales for adults 21 and older."
       ],
       "quote": "",
-      "imageCredit": "The Daily Advance"
+      "imageCredit": "WFMY-TV Greensboro"
     },
     {
       "id": "fincen-banking-guidance",

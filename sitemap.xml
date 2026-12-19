@@ -101,11 +101,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
@@ -122,6 +117,11 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-can-976eee</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -336,12 +336,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -381,12 +381,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
@@ -476,7 +476,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/mmj-big-marijuana-s-legalization-victory-could-become-a-rico-and-5fdf29</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/article/nc-could-consider-abc-style-marijuana-sales-but-local-business-o-cf24fe</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
@@ -881,11 +881,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/news-9</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/seymour-tribune</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -896,12 +891,22 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/news-9</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/creators-syndicate</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/wlox</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/forbes</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1021,12 +1026,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/milwaukee-journal-sentinel</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/san-antonio-express-news</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/san-antonio-express-news</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wisconsin-watch</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1086,7 +1091,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-daily-advance</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wfmy-tv-greensboro</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
