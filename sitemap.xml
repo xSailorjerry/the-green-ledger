@@ -81,12 +81,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/indiana-gop-senator-s-bill-would-move-marijuana-to-schedule-iii--52bdef</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/congressman-tells-dea-head-to-reschedule-marijuana-and-reject-ju-ce342b</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/louisville-s-cornbread-hemp-cuts-38-jobs-as-new-federal-thc-rule-253f5b</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/oklahoma-marijuana-dui-laws-what-thc-reclassification-means-for--3ea16e</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
@@ -107,11 +122,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/dea-judge-rejects-hhs-recommendation-to-reclassify-botanical-can-976eee</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -167,6 +177,11 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/dea-judge-rejects-recommendation-to-reclassify-marijuana-to-sche-e7214c</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -262,11 +277,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-stocks-fall-as-dea-judge-rejects-proposed-rescheduling--1b80c2</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
@@ -467,16 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/mmj-big-marijuana-s-legalization-victory-could-become-a-rico-and-5fdf29</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/legal-hurdle-blocking-michigan-s-4-million-marijuana-testing-lab-33fc69</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/what-s-in-the-epstein-bill-trump-vetoed-8c38c4</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
@@ -871,7 +871,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/hoodline</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/news-on-6</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/news-9</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -882,11 +892,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/norml</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/news-9</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -907,6 +912,11 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/the-hill</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/reuters</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -962,11 +972,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/seeking-alpha</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/u-s-news-world-report</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1031,11 +1036,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/hoodline</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/bureau-of-land-management</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -1087,16 +1087,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/the-daily-advance</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/mlive</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-new-york-times</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>

@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-12-19T17:27:21.291Z",
+  "generatedAt": "2026-12-19T20:26:25.096Z",
   "sources": [
     "Marijuana Moment",
+    "Hoodline",
     "News On 6",
+    "News 9",
     "Seymour Tribune",
     "NORML",
-    "News 9",
     "Creators Syndicate",
     "WLOX",
     "Yahoo Finance",
     "The Hill",
+    "Reuters",
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
@@ -21,7 +23,6 @@
     "The Herald Bulletin",
     "NJBIZ",
     "Seeking Alpha",
-    "U.S. News & World Report",
     "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
@@ -34,7 +35,6 @@
     "Milwaukee Journal Sentinel",
     "San Antonio Express News",
     "NPR",
-    "Hoodline",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
@@ -45,11 +45,34 @@
     "The Baltimore Sun",
     "Miami Herald",
     "Tampa Bay Times",
-    "The Daily Advance",
-    "mlive",
-    "The New York Times"
+    "The Daily Advance"
   ],
   "articles": [
+    {
+      "id": "indiana-gop-senator-s-bill-would-move-marijuana-to-schedule-iii--52bdef",
+      "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
+      "dek": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because it would…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
+      "publishedAt": "2026-12-19T19:44:53.000Z",
+      "category": "Federal",
+      "states": [
+        "IN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.AZSELCw-RPRhZ43HsWNY7g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because it would also eliminate an existing legal defense for drivers who have cannabis in their system but aren’t intoxicated.",
+        "The legislation from Sen. Mike Bohacek, prefiled for the 2027 session, would strike marijuana from Indiana’s list of Schedule I drugs and add it to Schedule III—alongside synthetic dronabinol in a Food and Drug Administration-approved product.",
+        "But it leaves tetrahydrocannabinols, or THC, in Schedule I.",
+        "That has implications for people who might be prosecuted under the state’s impaired driving law. Under current statute, driving with a Schedule I or II controlled substance or its metabolite in one’s blood counts as an operating while intoxicated (OWI) offense, “even if the person is not intoxicated,” according to a fiscal note on the bill from the state’s Legislative Services Agency.",
+        "There is currently a defense when the substance is marijuana, the driver wasn’t intoxicated and didn’t cause a crash, and the substance was identified through a chemical test.",
+        "Bohacek’s bill would repeal that defense, however."
+      ],
+      "quote": "",
+      "imageCredit": "KHOU"
+    },
     {
       "id": "congressman-tells-dea-head-to-reschedule-marijuana-and-reject-ju-ce342b",
       "title": "Congressman Tells DEA Head To Reschedule Marijuana And Reject Judge’s Recommendation, As Advocates And Industry Also Weigh In",
@@ -74,24 +97,62 @@
       "imageCredit": "Yahoo Finance"
     },
     {
+      "id": "louisville-s-cornbread-hemp-cuts-38-jobs-as-new-federal-thc-rule-253f5b",
+      "title": "Louisville's Cornbread Hemp Cuts 38 Jobs as New Federal THC Rules Hit Sales",
+      "dek": "The layoffs were first reported by The Business Journals, which said the cuts came as the federal hemp ban took effect; a resource fair is being planned to help displaced workers find their next steps ...",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/louisville-s-cornbread-hemp-cuts-38-jobs-as-new-federal-thc-rules-hit-sales/",
+      "publishedAt": "2026-12-19T09:29:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.HI01RywdKVSJbKm4cpcK1w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The layoffs were first reported by The Business Journals, which said the cuts came as the federal hemp ban took effect; a resource fair is being planned to help displaced workers find their next steps ..."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
+    },
+    {
       "id": "oklahoma-marijuana-dui-laws-what-thc-reclassification-means-for--3ea16e",
       "title": "Oklahoma marijuana DUI laws: What THC reclassification means for medical marijuana patients",
       "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
       "author": "News On 6",
       "source": "News On 6",
-      "sourceUrl": "https://www.newson6.com/tulsa-oklahoma-news/oklahoma-marijuana-dui-laws-what-thc-reclassification-means-for-medical-marijuana-patients",
-      "publishedAt": "2026-12-19T02:56:00.000Z",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/oklahoma-marijuana-dui-laws-what-thc-reclassification-means-for-medical-marijuana-patients/ar-AA2jVZYU",
+      "publishedAt": "2026-12-19T08:55:55.000Z",
       "category": "Federal",
       "states": [
         "OK"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KblECKkzSiA_N07M07jfVw&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
       "body": [
         "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
       ],
       "quote": "",
       "imageCredit": "News On 6"
+    },
+    {
+      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
+      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
+      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
+      "author": "News 9",
+      "source": "News 9",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
+      "publishedAt": "2026-12-19T08:50:16.000Z",
+      "category": "Federal",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
+      ],
+      "quote": "",
+      "imageCredit": "News 9"
     },
     {
       "id": "trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd",
@@ -175,26 +236,6 @@
       ],
       "quote": "",
       "imageCredit": "NORML"
-    },
-    {
-      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
-      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
-      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
-      "author": "News 9",
-      "source": "News 9",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
-      "publishedAt": "2026-12-18T21:08:16.000Z",
-      "category": "Federal",
-      "states": [
-        "OK"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
-      ],
-      "quote": "",
-      "imageCredit": "News 9"
     },
     {
       "id": "after-the-hemp-ban-what-other-fun-can-we-kill-5c1b5f",
@@ -429,6 +470,24 @@
       ],
       "quote": "",
       "imageCredit": "The Hill"
+    },
+    {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
+      "author": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
+      "publishedAt": "2026-12-18T15:29:07.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
@@ -801,24 +860,6 @@
       ],
       "quote": "",
       "imageCredit": "Seeking Alpha"
-    },
-    {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis Stocks Drop as DEA Judge Urges Recreational Marijuana to Remain in Same Classification",
-      "dek": "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively.",
-      "author": "U.S. News & World Report",
-      "source": "U.S. News & World Report",
-      "sourceUrl": "https://www.usnews.com/news/us/articles/2026-12-18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "publishedAt": "2026-12-18T10:27:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "norfolk-sets-marijuana-business-restrictions-ahead-of-retail-mar-1216cb",
@@ -1267,7 +1308,7 @@
       "dek": "Less than a week after popular THC drinks disappeared from store shelves, Florida hemp businesses are fighting for their return in court.",
       "author": "FOX 13 Tampa Bay",
       "source": "FOX 13 Tampa Bay",
-      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
       "publishedAt": "2026-12-17T15:49:44.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1635,44 +1676,6 @@
       ],
       "quote": "",
       "imageCredit": "The Daily Advance"
-    },
-    {
-      "id": "legal-hurdle-blocking-michigan-s-4-million-marijuana-testing-lab-33fc69",
-      "title": "Legal hurdle blocking Michigan’s $4 million marijuana testing lab nearly cleared",
-      "dek": "The House passed Senate Bill 704 by a 92-8 vote, giving the Cannabis Regulatory Agency authority to possess and transport marijuana for testing, pending Gov. Whitmer's signature.",
-      "author": "mlive",
-      "source": "mlive",
-      "sourceUrl": "https://www.mlive.com/cannabis/2026/12/legal-hurdle-blocking-michigans-4-million-marijuana-testing-lab-nearly-cleared.html",
-      "publishedAt": "2026-12-17T08:32:00.000Z",
-      "category": "Federal",
-      "states": [
-        "MI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.6K7qi-GVd6CVc-sKYwis2g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The House passed Senate Bill 704 by a 92-8 vote, giving the Cannabis Regulatory Agency authority to possess and transport marijuana for testing, pending Gov. Whitmer's signature."
-      ],
-      "quote": "",
-      "imageCredit": "mlive"
-    },
-    {
-      "id": "what-s-in-the-epstein-bill-trump-vetoed-8c38c4",
-      "title": "What’s in the Epstein Bill Trump Vetoed?",
-      "dek": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
-      "author": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
-      "publishedAt": "2026-12-17T06:15:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.lyv5gkrPLoV0eOJ0S41EFg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance."
-      ],
-      "quote": "",
-      "imageCredit": "The New York Times"
     },
     {
       "id": "fincen-banking-guidance",
