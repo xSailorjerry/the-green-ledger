@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:27:07.682Z",
+  "generatedAt": "2026-12-20T22:40:11.896Z",
   "sources": [
     "Marijuana Moment",
     "New York Post",
@@ -15,7 +15,9 @@
     "NORML",
     "Creators Syndicate",
     "WLOX",
+    "Forbes",
     "The Hill",
+    "Reuters",
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
@@ -26,7 +28,6 @@
     "The Herald Bulletin",
     "NJBIZ",
     "Seeking Alpha",
-    "U.S. News & World Report",
     "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
@@ -37,7 +38,7 @@
     "Loudoun Now",
     "The Gazette",
     "San Antonio Express News",
-    "KGOU",
+    "KALW",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
@@ -71,6 +72,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
+      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
+      "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-the-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
+      "publishedAt": "2026-12-20T10:53:29.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZhVFoOhnDVEjK0W5fI9cOQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ..."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
+    },
+    {
       "id": "scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount--b43b0a",
       "title": "Scores of NYC bodegas peddle drinks with 250 times legal amount of hemp-based THC",
       "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
@@ -84,24 +103,6 @@
       "image": "https://www.bing.com/th?id=ONUT.ZhVFoOhnDVEjK0W5fI9cOQ&pid=News&w=900&h=520&c=7",
       "body": [
         "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ..."
-      ],
-      "quote": "",
-      "imageCredit": "New York Post"
-    },
-    {
-      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
-      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
-      "dek": "Some of the illegal drinks contain up to 10 to 20 doses of the mind-altering cannabinoid compound in a single can.",
-      "author": "New York Post",
-      "source": "New York Post",
-      "sourceUrl": "https://nypost.com/2026/12/20/us-news/nyc-bodegas-ignore-federal-ban-of-hemp-based-thc-drinks/",
-      "publishedAt": "2026-12-20T10:53:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZWV96Vh0Rze2BM4ydZXqFQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Some of the illegal drinks contain up to 10 to 20 doses of the mind-altering cannabinoid compound in a single can."
       ],
       "quote": "",
       "imageCredit": "New York Post"
@@ -586,19 +587,19 @@
       "id": "dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana-784453",
       "title": "DEA Judge Rejects Proposal To More Broadly Reschedule Marijuana",
       "dek": "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/dea-judge-rejects-proposal-more-002008469.html",
-      "publishedAt": "2026-12-18T16:20:00.000Z",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/18/dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana/",
+      "publishedAt": "2026-12-18T16:28:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.9cDIefMTKDkWRIcnpxe5wg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.wtsyYHgYAOZBVoh_VsK_7g&pid=News&w=900&h=520&c=7",
       "body": [
         "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts."
       ],
       "quote": "",
-      "imageCredit": "Yahoo Finance"
+      "imageCredit": "Forbes"
     },
     {
       "id": "senate-sends-farm-bill-changing-hemp-crop-rules-to-trump-s-desk--76ac21",
@@ -660,6 +661,24 @@
       "imageCredit": "The Hill"
     },
     {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
+      "author": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
+      "publishedAt": "2026-12-18T15:29:07.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
       "title": "Medical Marijuana Businesses Get IRS Guide on Tax Break Timing",
       "dek": "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ...",
@@ -676,6 +695,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
+      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
+      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
+      "author": "The Wall Street Journal",
+      "source": "The Wall Street Journal",
+      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-marijuana-restrictions-FG1m5mUvfHV0wTnRmJ9V",
+      "publishedAt": "2026-12-18T14:31:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "dea-judge-rejects-white-house-push-to-ease-marijuana-restriction-64c222",
@@ -1032,24 +1069,6 @@
       "imageCredit": "Seeking Alpha"
     },
     {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis Stocks Drop as DEA Judge Urges Recreational Marijuana to Remain in Same Classification",
-      "dek": "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively.",
-      "author": "U.S. News & World Report",
-      "source": "U.S. News & World Report",
-      "sourceUrl": "https://www.usnews.com/news/us/articles/2026-12-18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
-      "publishedAt": "2026-12-18T10:27:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
       "id": "norfolk-sets-marijuana-business-restrictions-ahead-of-retail-mar-1216cb",
       "title": "Norfolk sets marijuana business restrictions ahead of retail market",
       "dek": "Norfolk City Council voted Tuesday to adopt zoning restrictions for retail cannabis businesses that will be allowed to operate when statewide retail sales start in July. Additionally, every new ...",
@@ -1297,19 +1316,19 @@
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
       "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
       "dek": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-      "author": "KGOU",
-      "source": "KGOU",
-      "sourceUrl": "https://www.kgou.org/politics-and-government/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
+      "author": "KALW",
+      "source": "KALW",
+      "sourceUrl": "https://www.kalw.org/npr-news/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
       "publishedAt": "2026-12-18T02:00:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.whHH0LxDgl3SYMbnECNbkw&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
       "body": [
         "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no."
       ],
       "quote": "",
-      "imageCredit": "KGOU"
+      "imageCredit": "KALW"
     },
     {
       "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
@@ -1471,24 +1490,6 @@
       ],
       "quote": "",
       "imageCredit": "Hoodline"
-    },
-    {
-      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
-      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
-      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/FG1m5mUvfHV0wTnRmJ9V",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks-251d8a",
