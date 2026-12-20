@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-19T23:17:22.837Z",
+  "generatedAt": "2026-12-20T02:06:10.566Z",
   "sources": [
     "Marijuana Moment",
     "Hoodline",
     "News On 6",
+    "Bring Me The News",
     "Seymour Tribune",
     "NORML",
     "News 9",
@@ -45,8 +46,7 @@
     "cnsmaryland.org",
     "The Baltimore Sun",
     "Miami Herald",
-    "Tampa Bay Times",
-    "WFMY-TV Greensboro"
+    "Tampa Bay Times"
   ],
   "articles": [
     {
@@ -134,6 +134,24 @@
       ],
       "quote": "",
       "imageCredit": "News On 6"
+    },
+    {
+      "id": "surly-brewing-furloughs-employees-in-fallout-from-federal-hemp-b-d7c20f",
+      "title": "Surly Brewing furloughs employees in fallout from federal hemp ban",
+      "dek": "Surly Brewing in Minneapolis has furloughed 30 employees in the fallout from the federal hemp ban that has all but eliminated a multi-billion-dollar industry.",
+      "author": "Bring Me The News",
+      "source": "Bring Me The News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/surly-brewing-furloughs-employees-in-fallout-from-federal-hemp-ban/ar-AA2jVP5x",
+      "publishedAt": "2026-12-19T07:49:07.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "",
+      "body": [
+        "Surly Brewing in Minneapolis has furloughed 30 employees in the fallout from the federal hemp ban that has all but eliminated a multi-billion-dollar industry."
+      ],
+      "quote": "",
+      "imageCredit": ""
     },
     {
       "id": "trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd",
@@ -507,6 +525,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
+      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
+      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
+      "author": "The Wall Street Journal",
+      "source": "The Wall Street Journal",
+      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-marijuana-restrictions-FG1m5mUvfHV0wTnRmJ9V",
+      "publishedAt": "2026-12-18T14:31:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "dea-judge-rejects-white-house-push-to-ease-marijuana-restriction-64c222",
@@ -1246,22 +1282,24 @@
       "imageCredit": "Times Observer"
     },
     {
-      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
-      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
-      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-marijuana-restrictions-FG1m5mUvfHV0wTnRmJ9V",
+      "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
+      "title": "Minnesota Liquor Stores Keep Pouring THC Drinks Despite New Federal Restrictions",
+      "dek": "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-federal-restrictions/",
       "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Federal",
-      "states": [],
+      "category": "Hemp & THC",
+      "states": [
+        "MN"
+      ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.fyq1ijFmNvibJFAPz_QDQQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
+        "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves."
       ],
       "quote": "",
-      "imageCredit": "The Wall Street Journal"
+      "imageCredit": "Hoodline"
     },
     {
       "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
@@ -1284,32 +1322,12 @@
       "imageCredit": "Bureau of Land Management"
     },
     {
-      "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
-      "title": "Minnesota Liquor Stores Keep Pouring THC Drinks Despite New Federal Restrictions",
-      "dek": "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves.",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-federal-restrictions/",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.fyq1ijFmNvibJFAPz_QDQQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal hemp ban started Dec. 11, but plenty of Minnesota liquor stores never took the THC drinks off their shelves."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
-    },
-    {
       "id": "florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks-251d8a",
       "title": "Florida hemp lawsuit: Businesses fight to bring back THC drinks",
       "dek": "Less than a week after popular THC drinks disappeared from store shelves, Florida hemp businesses are fighting for their return in court.",
       "author": "FOX 13 Tampa Bay",
       "source": "FOX 13 Tampa Bay",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
+      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks/ar-AA2jObXV",
       "publishedAt": "2026-12-17T15:49:44.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1655,26 +1673,6 @@
       ],
       "quote": "",
       "imageCredit": "Tampa Bay Times"
-    },
-    {
-      "id": "nc-could-consider-abc-style-marijuana-sales-but-local-business-o-cf24fe",
-      "title": "NC could consider ABC-style marijuana sales — but local business owner isn't buying it",
-      "dek": "North Carolina's proposed marijuana regulations include THC limits, product testing, age restrictions and state-run ABC-style retail sales for adults 21 and older.",
-      "author": "WFMY-TV Greensboro",
-      "source": "WFMY-TV Greensboro",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-could-consider-abc-style-marijuana-sales-but-local-business-owner-isnt-buying-it/ar-AA2jNvlz",
-      "publishedAt": "2026-12-17T09:16:14.000Z",
-      "category": "Business",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.09IQAaxXWn7j130pDJM1XQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina's proposed marijuana regulations include THC limits, product testing, age restrictions and state-run ABC-style retail sales for adults 21 and older."
-      ],
-      "quote": "",
-      "imageCredit": "WFMY-TV Greensboro"
     },
     {
       "id": "fincen-banking-guidance",
