@@ -1,10 +1,13 @@
 {
-  "generatedAt": "2026-12-20T15:01:32.341Z",
+  "generatedAt": "2026-12-20T19:27:07.682Z",
   "sources": [
+    "Marijuana Moment",
+    "New York Post",
+    "APG of Wisconsin",
+    "Yahoo",
+    "Hoodline",
     "Milwaukee Journal Sentinel",
     "Yahoo Finance",
-    "Marijuana Moment",
-    "Hoodline",
     "News On 6",
     "News 9",
     "Bring Me The News",
@@ -12,20 +15,18 @@
     "NORML",
     "Creators Syndicate",
     "WLOX",
-    "Forbes",
     "The Hill",
-    "Reuters",
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
     "Common Dreams",
     "MarketWatch",
-    "Yahoo",
     "Cannabis Business Times",
     "Monitordaily",
     "The Herald Bulletin",
     "NJBIZ",
     "Seeking Alpha",
+    "U.S. News & World Report",
     "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
@@ -36,18 +37,151 @@
     "Loudoun Now",
     "The Gazette",
     "San Antonio Express News",
-    "KALW",
+    "KGOU",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
     "PsyPost",
-    "The Daily News",
-    "Valley News Live",
-    "cnsmaryland.org",
-    "The Baltimore Sun",
-    "Miami Herald"
+    "The Daily News"
   ],
   "articles": [
+    {
+      "id": "local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distri-e646ce",
+      "title": "Local Marijuana Tax Revenue Keeps Growing In New York, But Distribution Process Causes ‘Discrepancies And Confusion,’ Comptroller Says",
+      "dek": "New York’s state comptroller says the way counties divide up local marijuana tax revenue among the cities, towns and villages that host dispensaries is creating “discrepancies and confusion”—and that a legislative fix may be…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distribution-process-causes-discrepancies-and-confusion-comptroller-says/",
+      "publishedAt": "2026-12-20T15:31:18.000Z",
+      "category": "States",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York’s state comptroller says the way counties divide up local marijuana tax revenue among the cities, towns and villages that host dispensaries is creating “discrepancies and confusion”—and that a legislative fix may be needed as the cannabis tax haul continues to grow.",
+        "State Comptroller Thomas DiNapoli (D) released a report on Thursday highlighting concerns from county officials about the challenges they face in calculating and distributing the money, as well as questions from some local officials about whether their revenue shares accurately reflect retail activity.",
+        "“New York’s adult-use cannabis industry has generated a growing stream of tax revenue for local governments, but the process used to distribute those funds has raised legitimate concerns among local officials,” DiNapoli said in a press release. “Persistent challenges with how counties must calculate what is passed along to municipalities is creating discrepancies and confusion.”",
+        "Under the state’s legalization law, a 4 percent local tax is imposed on retail marijuana sales. Counties outside New York City keep 25 percent of the revenue they receive and are required to distribute the remaining 75 percent within 30 days to municipalities with dispensaries, based on each one’s share of countywide sales recorded in the seed-to-sale tracking system managed by the Office of Cannabis Management (OCM). New York City keeps all of its share.",
+        "But the sales figures from OCM don’t always match the tax dollars counties actually receive from the state, which can be affected by late filings, refunds and other adjustments, the report says. For example, if a dispensary records sales but fails to pay its taxes, its municipality is still credited with those sales—shrinking the shares sent to towns whose shops are paying—and “there is no mechanism in the current process to reconcile the two data sources.”",
+        "DiNapoli said that “local officials deserve a distribution system that is transparent, understandable and trusted by all participants.”"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount--b43b0a",
+      "title": "Scores of NYC bodegas peddle drinks with 250 times legal amount of hemp-based THC",
+      "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
+      "publishedAt": "2026-12-20T10:53:29.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZhVFoOhnDVEjK0W5fI9cOQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ..."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
+    },
+    {
+      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
+      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
+      "dek": "Some of the illegal drinks contain up to 10 to 20 doses of the mind-altering cannabinoid compound in a single can.",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://nypost.com/2026/12/20/us-news/nyc-bodegas-ignore-federal-ban-of-hemp-based-thc-drinks/",
+      "publishedAt": "2026-12-20T10:53:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZWV96Vh0Rze2BM4ydZXqFQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Some of the illegal drinks contain up to 10 to 20 doses of the mind-altering cannabinoid compound in a single can."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
+    },
+    {
+      "id": "wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-wha-c18a8d",
+      "title": "Wisconsin Democrats are poised to legalize marijuana in 2027. What could that look like?",
+      "dek": "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form.",
+      "author": "APG of Wisconsin",
+      "source": "APG of Wisconsin",
+      "sourceUrl": "https://www.apg-wi.com/rice_lake_chronotype/news/wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-what-could-that-look-like/article_fb47b911-338f-47d9-853c-f4ce43171df0.html",
+      "publishedAt": "2026-12-20T09:40:00.000Z",
+      "category": "States",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.1noQ_e-mlBKO9zbQMi-0FQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form."
+      ],
+      "quote": "",
+      "imageCredit": "APG of Wisconsin"
+    },
+    {
+      "id": "minnesota-brewery-discusses-impact-of-thc-beverage-ban-38681a",
+      "title": "Minnesota brewery discusses impact of THC beverage ban",
+      "dek": "Wade Carlson of Elm Creek Brewing Company stops by KARE 11 Sunday to discuss the impact of federal THC restrictions.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/us/articles/minnesota-brewery-discusses-impact-thc-162306060.html",
+      "publishedAt": "2026-12-20T08:23:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://s.yimg.com/lo/mysterio/api/5e7d2520526746ead5d1bcc87c2e3e0cca2464faeda24662dc9f207bd17fa7a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkare_tegna_articles_776%2F2534fb03c99d5eec2cb4f720fee2cea8.jpg",
+      "body": [
+        "Wade Carlson of Elm Creek Brewing Company stops by KARE 11 Sunday to discuss the impact of federal THC restrictions."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "chicago-cannabis-stocks-slide-as-dea-judge-says-weed-should-stay-e4fc6d",
+      "title": "Chicago Cannabis Stocks Slide as DEA Judge Says Weed Should Stay Schedule I",
+      "dek": "A DEA judge just told the agency recreational weed should stay in the most restrictive drug category — and Chicago cannabis stocks felt it.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/chicago-cannabis-stocks-slide-as-dea-judge-says-weed-should-stay-schedule-i/",
+      "publishedAt": "2026-12-20T07:38:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.gg9Vyxom7qHEElj1Hk15tA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A DEA judge just told the agency recreational weed should stay in the most restrictive drug category — and Chicago cannabis stocks felt it."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
+    },
+    {
+      "id": "our-chicago-assessing-the-thc-drink-ban-1b28d6",
+      "title": "Our Chicago: Assessing the THC drink ban",
+      "dek": "They were served at Lollapalooza and the United Center. But new state and federal laws are now impacting the availability of THC-infused drinks.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/chicago-assessing-thc-drink-ban-151648065.html",
+      "publishedAt": "2026-12-20T07:16:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.MaIFnONCCLnq3zRruqPIww&pid=News&w=900&h=520&c=7",
+      "body": [
+        "They were served at Lollapalooza and the United Center. But new state and federal laws are now impacting the availability of THC-infused drinks."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
     {
       "id": "bill-is-not-a-hemp-ban-it-closes-unregulated-thc-loophole-letter-300800",
       "title": "Bill is not a hemp ban. It closes unregulated THC loophole. | Letter",
@@ -452,19 +586,19 @@
       "id": "dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana-784453",
       "title": "DEA Judge Rejects Proposal To More Broadly Reschedule Marijuana",
       "dek": "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/18/dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana/",
-      "publishedAt": "2026-12-18T16:28:00.000Z",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/dea-judge-rejects-proposal-more-002008469.html",
+      "publishedAt": "2026-12-18T16:20:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.wtsyYHgYAOZBVoh_VsK_7g&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.9cDIefMTKDkWRIcnpxe5wg&pid=News&w=900&h=520&c=7",
       "body": [
         "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts."
       ],
       "quote": "",
-      "imageCredit": "Forbes"
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "senate-sends-farm-bill-changing-hemp-crop-rules-to-trump-s-desk--76ac21",
@@ -524,24 +658,6 @@
       ],
       "quote": "",
       "imageCredit": "The Hill"
-    },
-    {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
-      "author": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
-      "publishedAt": "2026-12-18T15:29:07.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
@@ -916,6 +1032,24 @@
       "imageCredit": "Seeking Alpha"
     },
     {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis Stocks Drop as DEA Judge Urges Recreational Marijuana to Remain in Same Classification",
+      "dek": "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively.",
+      "author": "U.S. News & World Report",
+      "source": "U.S. News & World Report",
+      "sourceUrl": "https://www.usnews.com/news/us/articles/2026-12-18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "publishedAt": "2026-12-18T10:27:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "norfolk-sets-marijuana-business-restrictions-ahead-of-retail-mar-1216cb",
       "title": "Norfolk sets marijuana business restrictions ahead of retail market",
       "dek": "Norfolk City Council voted Tuesday to adopt zoning restrictions for retail cannabis businesses that will be allowed to operate when statewide retail sales start in July. Additionally, every new ...",
@@ -1163,19 +1297,19 @@
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
       "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
       "dek": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-      "author": "KALW",
-      "source": "KALW",
-      "sourceUrl": "https://www.kalw.org/npr-news/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
+      "author": "KGOU",
+      "source": "KGOU",
+      "sourceUrl": "https://www.kgou.org/politics-and-government/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
       "publishedAt": "2026-12-18T02:00:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.whHH0LxDgl3SYMbnECNbkw&pid=News&w=900&h=520&c=7",
       "body": [
         "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no."
       ],
       "quote": "",
-      "imageCredit": "KALW"
+      "imageCredit": "KGOU"
     },
     {
       "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
@@ -1524,150 +1658,6 @@
       ],
       "quote": "",
       "imageCredit": "CBS News"
-    },
-    {
-      "id": "moorhead-dispensary-navigates-federal-hemp-ban-works-to-restock--add5c4",
-      "title": "Moorhead dispensary navigates federal hemp ban, works to restock shelves",
-      "dek": "Unwind Dispensary is adjusting to a new federal hemp ban after being forced to pull about half its products, while reassuring customers they still have plenty of hemp and cannabis items still in stock ...",
-      "author": "Valley News Live",
-      "source": "Valley News Live",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/moorhead-dispensary-navigates-federal-hemp-ban-works-to-restock-shelves/ar-AA2jOb4r",
-      "publishedAt": "2026-12-17T13:33:17.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.NZHIXzW0PJYY3wISzbLZZQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Unwind Dispensary is adjusting to a new federal hemp ban after being forced to pull about half its products, while reassuring customers they still have plenty of hemp and cannabis items still in stock ..."
-      ],
-      "quote": "",
-      "imageCredit": "Valley News Live"
-    },
-    {
-      "id": "medical-marijuana-sales-take-a-hit-as-recreational-sales-rise-7e27a2",
-      "title": "Medical marijuana sales take a hit as recreational sales rise",
-      "dek": "In the years since recreational marijuana was legalized in Maryland, the medical industry has seen a near 62% decline in sales, according to state data. Statewide Dispensary SalesOctober 2026 ...",
-      "author": "cnsmaryland.org",
-      "source": "cnsmaryland.org",
-      "sourceUrl": "https://cnsmaryland.org/2026/12/17/medical-marijuana-sales-take-a-hit-as-recreational-sales-rise/",
-      "publishedAt": "2026-12-17T13:14:00.000Z",
-      "category": "Business",
-      "states": [
-        "MD"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IrGJLehSiJyXwnidBUroHg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "In the years since recreational marijuana was legalized in Maryland, the medical industry has seen a near 62% decline in sales, according to state data. Statewide Dispensary SalesOctober 2026 ..."
-      ],
-      "quote": "",
-      "imageCredit": "cnsmaryland.org"
-    },
-    {
-      "id": "congress-pushes-va-to-study-medical-marijuana-as-opioid-alternat-caa674",
-      "title": "Congress Pushes VA To Study Medical Marijuana As Opioid Alternative For Veterans And Prioritize Psychedelic Research",
-      "dek": "Congress is encouraging the Department of Veterans Affairs (VA) to study whether state medical marijuana programs are tied to reduced opioid use among military veterans and to consider prioritizing research on psychedelics. The…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/congress-pushes-va-to-study-medical-marijuana-as-opioid-alternative-for-veterans-and-prioritize-psychedelic-research/",
-      "publishedAt": "2026-12-17T12:45:45.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Congress is encouraging the Department of Veterans Affairs (VA) to study whether state medical marijuana programs are tied to reduced opioid use among military veterans and to consider prioritizing research on psychedelics. The directives are included in a report attached to a newly enacted funding law that also pushes the department to track how many veterans are going abroad to receive treatments like ibogaine.",
-        "The language is contained in a joint explanatory statement for the Fiscal Year 2027 Military Construction, Veterans Affairs, and Related Agencies appropriations bill that House and Senate Appropriations Committee leaders released last week. Both chambers approved the legislation last week, and President Donald Trump signed it into law on Saturday.",
-        "The report encourages VA to consider clinical research on medical marijuana and recommends that the department study the relationship between state-approved medical cannabis programs, veterans’ access to them and “a reduction in opioid use and abuse among veterans.”",
-        "“Medical Marijuana Research.—The agreement encourages the Department to consider clinical research on medical marijuana. The Committee also recommends the Department of Veterans Affairs conduct a study on the relationship between treatment programs involving medical marijuana that are approved by States, the access of veterans to such programs, and a reduction in opioid use and abuse among veterans.”",
-        "Another section notes VA’s support for psychedelic-assisted care research and directs the veterans affairs secretary to brief lawmakers on plans to expand that research and prepare for “clinical readiness and implementation” once federal regulators approve any psychedelic therapies.",
-        "It also encourages the department to consider prioritizing research on ibogaine and other psychedelics for treatment-resistant post-traumatic stress disorder while also reminding VA of a requirement in a previous Senate Appropriations Committee report to collect data for a five-year longitudinal study of veterans receiving the therapies."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "north-carolina-retailers-oppose-proposal-to-create-state-run-can-211112",
-      "title": "North Carolina retailers oppose proposal to create state-run cannabis market",
-      "dek": "North Carolina Gov. Josh Stein supports the state-controlled retail model as a way to regulate access while limiting the promotion of intoxicating hemp products. However, the proposal would still need ...",
-      "author": "The Baltimore Sun",
-      "source": "The Baltimore Sun",
-      "sourceUrl": "https://www.baltimoresun.com/2026/12/17/north-carolina-retailers-oppose-proposal-to-create-state-run-cannabis-market/",
-      "publishedAt": "2026-12-17T12:25:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.QAo-P5gHxojrBlWlMnu0ig&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina Gov. Josh Stein supports the state-controlled retail model as a way to regulate access while limiting the promotion of intoxicating hemp products. However, the proposal would still need ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Baltimore Sun"
-    },
-    {
-      "id": "cannabis-proposal-could-bring-state-revenue-costs-remain-unknown-e95f9e",
-      "title": "Cannabis proposal could bring state revenue; costs remain unknown",
-      "dek": "North Carolina taxpayers could eventually see revenue from a regulated cannabis market, but the state has not estimated how much the system would cost or generate. The state ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/cannabis-proposal-could-bring-state-193300824.html",
-      "publishedAt": "2026-12-17T11:33:00.000Z",
-      "category": "Business",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/f0c98de1be3a013e3d202568024ba60df40a92dfcf2739ba48888732f7cf80bb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_center_square_articles_912%2F5fa70a6fb5d49b568d239a6711a665ce.png_up.jpg",
-      "body": [
-        "North Carolina taxpayers could eventually see revenue from a regulated cannabis market, but the state has not estimated how much the system would cost or generate. The state ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "anti-cannabis-congressman-talks-benefits-of-legal-regulation-new-4c6eb7",
-      "title": "Anti-cannabis congressman talks benefits of legal regulation (Newsletter: December 17, 2026)",
-      "dek": "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/anti-cannabis-congressman-talks-benefits-of-legal-regulation-newsletter-december-17-2026/",
-      "publishedAt": "2026-12-17T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2026/11/marijuana-cananbis-leaf-hand-scaled.jpg",
-      "body": [
-        "DEA medical marijuana lawsuit brief; Medicare hemp litigation filing; NC gov talks legalization; IA GOP leaders on gov-elect’s cannabis push",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Before you dig into today’s cannabis news, I wanted you to know you can keep this resource free and published daily by subscribing to Marijuana Moment on Patreon. We’re a small independent publication diving deep into the cannabis world and rely on readers like you to keep going.",
-        "Join us at https://www.patreon.com/marijuanamoment",
-        "Anti-marijuana Rep. Andy Harris (R-MD) touted state-legal cannabis markets as a better option for adults who want to use THC than hemp products , saying that “marijuana is available” and “highly regulated”—despite his longtime work to block Washington, D.C. from legalizing sales and his opposition to federal rescheduling."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "hemp-businesses-sue-florida-in-broward-county-over-enforcement-o-4927b5",
-      "title": "Hemp businesses sue Florida in Broward County over enforcement of federal ban",
-      "dek": "The lawsuit says that the Florida Department of Agriculture and Consumer Services is enforcing a federal standard that the state Legislature never adopted.",
-      "author": "Miami Herald",
-      "source": "Miami Herald",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-businesses-sue-florida-in-broward-county-over-enforcement-of-federal-ban/ar-AA2jOSsO",
-      "publishedAt": "2026-12-17T10:42:12.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.hf1xE-xWUd1HYrIKvRM2oA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The lawsuit says that the Florida Department of Agriculture and Consumer Services is enforcing a federal standard that the state Legislature never adopted."
-      ],
-      "quote": "",
-      "imageCredit": "Miami Herald"
     },
     {
       "id": "fincen-banking-guidance",
