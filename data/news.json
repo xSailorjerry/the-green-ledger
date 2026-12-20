@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-20T08:33:55.121Z",
+  "generatedAt": "2026-12-20T15:01:32.341Z",
   "sources": [
-    "FOX 9 Minneapolis-St. Paul",
+    "Milwaukee Journal Sentinel",
+    "Yahoo Finance",
     "Marijuana Moment",
     "Hoodline",
     "News On 6",
@@ -12,7 +13,6 @@
     "Creators Syndicate",
     "WLOX",
     "Forbes",
-    "Yahoo Finance",
     "The Hill",
     "Reuters",
     "Bloomberg Tax News",
@@ -35,9 +35,8 @@
     "The Kansas City Star",
     "Loudoun Now",
     "The Gazette",
-    "Milwaukee Journal Sentinel",
     "San Antonio Express News",
-    "NPR",
+    "KALW",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
     "The Motley Fool",
@@ -50,22 +49,40 @@
   ],
   "articles": [
     {
-      "id": "surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban-fa2b5e",
-      "title": "Surly Brewing Co. furloughs 30 workers amid federal hemp THC ban",
-      "dek": "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy.",
-      "author": "FOX 9 Minneapolis-St. Paul",
-      "source": "FOX 9 Minneapolis-St. Paul",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban/ar-AA2jXMrw",
-      "publishedAt": "2026-12-19T20:20:23.000Z",
+      "id": "bill-is-not-a-hemp-ban-it-closes-unregulated-thc-loophole-letter-300800",
+      "title": "Bill is not a hemp ban. It closes unregulated THC loophole. | Letter",
+      "dek": "Letter: Stores knew they were operating in a legal gray area with THC products, prioritizing rapid profits over public safety and accountability.",
+      "author": "Milwaukee Journal Sentinel",
+      "source": "Milwaukee Journal Sentinel",
+      "sourceUrl": "https://www.jsonline.com/story/opinion/readers/2026/12/20/federal-hemp-ban-wisconsin-gummies/93236970007/",
+      "publishedAt": "2026-12-20T03:02:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.9NIEr-woE2UPF0g3UrfLOQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.9l-H42Kdvn2u0aWtzK--DA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Letter: Stores knew they were operating in a legal gray area with THC products, prioritizing rapid profits over public safety and accountability."
+      ],
+      "quote": "",
+      "imageCredit": "Milwaukee Journal Sentinel"
+    },
+    {
+      "id": "surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban-fa2b5e",
+      "title": "Surly Brewing Co. furloughs 30 workers amid federal hemp THC ban",
+      "dek": "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy.",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/small-business/articles/surly-brewing-co-furloughs-30-042023342.html",
+      "publishedAt": "2026-12-19T20:20:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.u6_w-PCPBdANHccHykDyLQ&pid=News&w=900&h=520&c=7",
       "body": [
         "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy."
       ],
       "quote": "",
-      "imageCredit": "FOX 9 Minneapolis-St. Paul"
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "indiana-gop-senator-s-bill-would-move-marijuana-to-schedule-iii--52bdef",
@@ -1146,19 +1163,19 @@
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
       "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
       "dek": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-      "author": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+      "author": "KALW",
+      "source": "KALW",
+      "sourceUrl": "https://www.kalw.org/npr-news/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
       "publishedAt": "2026-12-18T02:00:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.hrwJXvqUkkgh9G_19TualQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
       "body": [
         "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no."
       ],
       "quote": "",
-      "imageCredit": "NPR"
+      "imageCredit": "KALW"
     },
     {
       "id": "farm-bill-headed-toward-trump-s-desk-contains-apparent-hemp-draf-3bc479",
@@ -1282,22 +1299,24 @@
       "imageCredit": "Times Observer"
     },
     {
-      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
-      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
-      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/FG1m5mUvfHV0wTnRmJ9V",
+      "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
+      "title": "BLM-Assisted Operation Disrupts Large-Scale Illegal Cannabis Grow Operation in Southern California",
+      "dek": "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ...",
+      "author": "Bureau of Land Management",
+      "source": "Bureau of Land Management",
+      "sourceUrl": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
       "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Federal",
-      "states": [],
+      "category": "Business",
+      "states": [
+        "CA"
+      ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.FuszpjeLSvMGtrUOen-x3g&pid=News&w=900&h=520&c=7",
       "body": [
-        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
+        "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ..."
       ],
       "quote": "",
-      "imageCredit": "The Wall Street Journal"
+      "imageCredit": "Bureau of Land Management"
     },
     {
       "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
@@ -1320,24 +1339,22 @@
       "imageCredit": "Hoodline"
     },
     {
-      "id": "blm-assisted-operation-disrupts-large-scale-illegal-cannabis-gro-f73a31",
-      "title": "BLM-Assisted Operation Disrupts Large-Scale Illegal Cannabis Grow Operation in Southern California",
-      "dek": "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ...",
-      "author": "Bureau of Land Management",
-      "source": "Bureau of Land Management",
-      "sourceUrl": "https://www.blm.gov/press-release/blm-assisted-op-disrupts-large-scale-illegal-cannabis-grow-operation-southern-california",
+      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
+      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
+      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
+      "author": "The Wall Street Journal",
+      "source": "The Wall Street Journal",
+      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/FG1m5mUvfHV0wTnRmJ9V",
       "publishedAt": "2026-12-17T16:00:00.000Z",
-      "category": "Business",
-      "states": [
-        "CA"
-      ],
+      "category": "Federal",
+      "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.FuszpjeLSvMGtrUOen-x3g&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "BLM law enforcement officials assisted in a multiagency operation near Thermal, California, that eradicated more than 385,000 illegal cannabis plants, seized approx. $1 million and detained nearly 180 ..."
+        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
       ],
       "quote": "",
-      "imageCredit": "Bureau of Land Management"
+      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "florida-hemp-lawsuit-businesses-fight-to-bring-back-thc-drinks-251d8a",
@@ -1651,26 +1668,6 @@
       ],
       "quote": "",
       "imageCredit": "Miami Herald"
-    },
-    {
-      "id": "marijuana-legalization-splits-fetterman-mccormick-26ecb3",
-      "title": "Marijuana legalization splits Fetterman, McCormick",
-      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/marijuana-legalization-splits-fetterman-mccormick-183800925.html",
-      "publishedAt": "2026-12-17T10:39:00.000Z",
-      "category": "Federal",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LKL0KWV8a69UYOhD8lk9RA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
     },
     {
       "id": "fincen-banking-guidance",
