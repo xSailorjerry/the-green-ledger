@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-20T02:06:10.566Z",
+  "generatedAt": "2026-12-20T08:33:55.121Z",
   "sources": [
+    "FOX 9 Minneapolis-St. Paul",
     "Marijuana Moment",
     "Hoodline",
     "News On 6",
+    "News 9",
     "Bring Me The News",
     "Seymour Tribune",
     "NORML",
-    "News 9",
     "Creators Syndicate",
     "WLOX",
     "Forbes",
@@ -34,8 +35,8 @@
     "The Kansas City Star",
     "Loudoun Now",
     "The Gazette",
+    "Milwaukee Journal Sentinel",
     "San Antonio Express News",
-    "Wisconsin Watch",
     "NPR",
     "Bureau of Land Management",
     "FOX 13 Tampa Bay",
@@ -45,10 +46,27 @@
     "Valley News Live",
     "cnsmaryland.org",
     "The Baltimore Sun",
-    "Miami Herald",
-    "Tampa Bay Times"
+    "Miami Herald"
   ],
   "articles": [
+    {
+      "id": "surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban-fa2b5e",
+      "title": "Surly Brewing Co. furloughs 30 workers amid federal hemp THC ban",
+      "dek": "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy.",
+      "author": "FOX 9 Minneapolis-St. Paul",
+      "source": "FOX 9 Minneapolis-St. Paul",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban/ar-AA2jXMrw",
+      "publishedAt": "2026-12-19T20:20:23.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.9NIEr-woE2UPF0g3UrfLOQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy."
+      ],
+      "quote": "",
+      "imageCredit": "FOX 9 Minneapolis-St. Paul"
+    },
     {
       "id": "indiana-gop-senator-s-bill-would-move-marijuana-to-schedule-iii--52bdef",
       "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
@@ -136,6 +154,26 @@
       "imageCredit": "News On 6"
     },
     {
+      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
+      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
+      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
+      "author": "News 9",
+      "source": "News 9",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
+      "publishedAt": "2026-12-19T08:50:16.000Z",
+      "category": "Federal",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
+      ],
+      "quote": "",
+      "imageCredit": "News 9"
+    },
+    {
       "id": "surly-brewing-furloughs-employees-in-fallout-from-federal-hemp-b-d7c20f",
       "title": "Surly Brewing furloughs employees in fallout from federal hemp ban",
       "dek": "Surly Brewing in Minneapolis has furloughed 30 employees in the fallout from the federal hemp ban that has all but eliminated a multi-billion-dollar industry.",
@@ -146,12 +184,12 @@
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.9NIEr-woE2UPF0g3UrfLOQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Surly Brewing in Minneapolis has furloughed 30 employees in the fallout from the federal hemp ban that has all but eliminated a multi-billion-dollar industry."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "FOX 9 Minneapolis-St. Paul"
     },
     {
       "id": "trump-s-position-on-cannabis-is-abundantly-clear-white-house-say-606dbd",
@@ -235,26 +273,6 @@
       ],
       "quote": "",
       "imageCredit": "NORML"
-    },
-    {
-      "id": "oklahoma-s-thc-reclassification-raises-questions-about-how-marij-cdba98",
-      "title": "Oklahoma's THC reclassification raises questions about how marijuana impairment is measured",
-      "dek": "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients.",
-      "author": "News 9",
-      "source": "News 9",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahomas-thc-reclassification-raises-questions-about-how-marijuana-impairment-is-measured/ar-AA2jUS1W",
-      "publishedAt": "2026-12-18T21:08:16.000Z",
-      "category": "Federal",
-      "states": [
-        "OK"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YugSDV9oG4N_Ut-XpVM1dA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New legislation classifies THC as a Schedule I controlled substance, raising questions about how officers determine impairment among medical marijuana patients."
-      ],
-      "quote": "",
-      "imageCredit": "News 9"
     },
     {
       "id": "after-the-hemp-ban-what-other-fun-can-we-kill-5c1b5f",
@@ -525,24 +543,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
-      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
-      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-marijuana-restrictions-FG1m5mUvfHV0wTnRmJ9V",
-      "publishedAt": "2026-12-18T14:31:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "dea-judge-rejects-white-house-push-to-ease-marijuana-restriction-64c222",
@@ -1103,6 +1103,26 @@
       "imageCredit": "The Gazette"
     },
     {
+      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
+      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
+      "dek": "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ...",
+      "author": "Milwaukee Journal Sentinel",
+      "source": "Milwaukee Journal Sentinel",
+      "sourceUrl": "https://www.jsonline.com/story/news/factcheck/2026/12/18/is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrests/93269447007/",
+      "publishedAt": "2026-12-18T03:02:00.000Z",
+      "category": "Federal",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.G0RCUbHiYqseAPJ5QD40JA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Wisconsin, which seems poised to legalize marijuana with new Democratic leadership taking control of state government, is among states with the most arrests for marijuana possession. In raw numbers, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Milwaukee Journal Sentinel"
+    },
+    {
       "id": "texas-thc-retailers-are-turning-to-cash-only-models-to-get-aroun-d04ecb",
       "title": "Texas THC retailers are turning to cash-only models to get around federal hemp ban",
       "dek": "Experts said the move makes it harder for authorities to track the multibillion-dollar industry, which was already loosely regulated.",
@@ -1121,26 +1141,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "is-wisconsin-among-the-us-leaders-in-marijuana-possession-arrest-b395d6",
-      "title": "Is Wisconsin among the US leaders in marijuana possession arrests?",
-      "dek": "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ...",
-      "author": "Wisconsin Watch",
-      "source": "Wisconsin Watch",
-      "sourceUrl": "https://wisconsinwatch.org/2026/12/wisconsin-marijuana-possession-arrests-us-leaders-medical-recreational-use/",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._TOMDxRP68ate--Bw75cQw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Wisconsin Watch partners with Gigafact to produce Fact Briefs — bite-sized fact checks of trending claims. Read our methodology to learn how we check claims. Wisconsin, which seems poised to legalize ..."
-      ],
-      "quote": "",
-      "imageCredit": "Wisconsin Watch"
     },
     {
       "id": "large-states-say-they-won-t-enforce-the-federal-hemp-thc-ban-how-ca2d58",
@@ -1280,6 +1280,24 @@
       ],
       "quote": "",
       "imageCredit": "Times Observer"
+    },
+    {
+      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
+      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
+      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
+      "author": "The Wall Street Journal",
+      "source": "The Wall Street Journal",
+      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/FG1m5mUvfHV0wTnRmJ9V",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Wall Street Journal"
     },
     {
       "id": "minnesota-liquor-stores-keep-pouring-thc-drinks-despite-new-fede-79f33d",
@@ -1653,26 +1671,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
-    },
-    {
-      "id": "florida-hemp-businesses-sue-the-state-over-enforcement-of-federa-e5196a",
-      "title": "Florida hemp businesses sue the state over enforcement of federal ban",
-      "dek": "A collection of Florida hemp businesses on Wednesday filed a lawsuit against the state’s enforcement of a strict federal ban that went into effect last week. The lawsuit, spearheaded by the hemp trade ...",
-      "author": "Tampa Bay Times",
-      "source": "Tampa Bay Times",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/florida-hemp-businesses-sue-the-state-over-enforcement-of-federal-ban/ar-AA2jNNCD",
-      "publishedAt": "2026-12-17T10:19:11.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YRyNXcHZewyzSATHuE_aNg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A collection of Florida hemp businesses on Wednesday filed a lawsuit against the state’s enforcement of a strict federal ban that went into effect last week. The lawsuit, spearheaded by the hemp trade ..."
-      ],
-      "quote": "",
-      "imageCredit": "Tampa Bay Times"
     },
     {
       "id": "fincen-banking-guidance",
