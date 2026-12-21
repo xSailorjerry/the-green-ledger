@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-20T22:40:11.896Z",
+  "generatedAt": "2026-12-21T01:47:43.540Z",
   "sources": [
+    "KSTP",
     "Marijuana Moment",
     "New York Post",
     "APG of Wisconsin",
@@ -8,6 +9,7 @@
     "Hoodline",
     "Milwaukee Journal Sentinel",
     "Yahoo Finance",
+    "The Mining Journal",
     "News On 6",
     "News 9",
     "Bring Me The News",
@@ -17,7 +19,6 @@
     "WLOX",
     "Forbes",
     "The Hill",
-    "Reuters",
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
@@ -28,6 +29,7 @@
     "The Herald Bulletin",
     "NJBIZ",
     "Seeking Alpha",
+    "U.S. News & World Report",
     "Virginian Pilot",
     "The Atlanta Journal-Constitution",
     "The Daily Reflector",
@@ -46,6 +48,24 @@
     "The Daily News"
   ],
   "articles": [
+    {
+      "id": "federal-thc-ban-costing-minnesotans-their-jobs-more-cuts-could-b-d6015e",
+      "title": "Federal THC ban costing Minnesotans their jobs, more cuts could be coming",
+      "dek": "A new federal THC ban is already costing Minnesotans their jobs, and business owners warn more cuts could be coming.",
+      "author": "KSTP",
+      "source": "KSTP",
+      "sourceUrl": "https://kstp.com/kstp-news/top-news/federal-thc-ban-costing-minnesotans-their-jobs-more-cuts-could-be-coming/",
+      "publishedAt": "2026-12-20T16:45:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.gP0C1NbF7HCzHH8EAtfJMA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new federal THC ban is already costing Minnesotans their jobs, and business owners warn more cuts could be coming."
+      ],
+      "quote": "",
+      "imageCredit": "KSTP"
+    },
     {
       "id": "local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distri-e646ce",
       "title": "Local Marijuana Tax Revenue Keeps Growing In New York, But Distribution Process Causes ‘Discrepancies And Confusion,’ Comptroller Says",
@@ -72,12 +92,12 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
-      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
-      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
+      "id": "scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount--b43b0a",
+      "title": "Scores of NYC bodegas peddle drinks with 250 times legal amount of hemp-based THC",
       "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-the-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
+      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
       "publishedAt": "2026-12-20T10:53:29.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -90,12 +110,12 @@
       "imageCredit": "New York Post"
     },
     {
-      "id": "scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount--b43b0a",
-      "title": "Scores of NYC bodegas peddle drinks with 250 times legal amount of hemp-based THC",
+      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
+      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
       "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-the-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
       "publishedAt": "2026-12-20T10:53:29.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -243,6 +263,26 @@
       ],
       "quote": "",
       "imageCredit": "KHOU"
+    },
+    {
+      "id": "federal-thc-ban-a-buzzkill-for-personal-liberty-60ef53",
+      "title": "Federal THC ban a buzzkill for personal liberty",
+      "dek": "In a just world, Willie Nelson would get to smoke his joints in peace at his Texas ranch in Spicewood while continuing to rake in millions from THC products. Alas, on Dec. 11, Willie was set to have ...",
+      "author": "The Mining Journal",
+      "source": "The Mining Journal",
+      "sourceUrl": "https://www.miningjournal.net/opinion/editorial/2026/12/federal-thc-ban-a-buzzkill-for-personal-liberty/",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "In a just world, Willie Nelson would get to smoke his joints in peace at his Texas ranch in Spicewood while continuing to rake in millions from THC products. Alas, on Dec. 11, Willie was set to have ..."
+      ],
+      "quote": "",
+      "imageCredit": ""
     },
     {
       "id": "congressman-tells-dea-head-to-reschedule-marijuana-and-reject-ju-ce342b",
@@ -661,24 +701,6 @@
       "imageCredit": "The Hill"
     },
     {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
-      "author": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
-      "publishedAt": "2026-12-18T15:29:07.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
       "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
       "title": "Medical Marijuana Businesses Get IRS Guide on Tax Break Timing",
       "dek": "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ...",
@@ -1067,6 +1089,24 @@
       ],
       "quote": "",
       "imageCredit": "Seeking Alpha"
+    },
+    {
+      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
+      "title": "Cannabis Stocks Drop as DEA Judge Urges Recreational Marijuana to Remain in Same Classification",
+      "dek": "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively.",
+      "author": "U.S. News & World Report",
+      "source": "U.S. News & World Report",
+      "sourceUrl": "https://www.usnews.com/news/us/articles/2026-12-18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification",
+      "publishedAt": "2026-12-18T10:27:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "US-listed shares of cannabis-linked companies such as ​Aurora Cannabis, Trulieve Cannabis and Cronos closed down 3.3%, 19% and 0.6%, respectively."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "norfolk-sets-marijuana-business-restrictions-ahead-of-retail-mar-1216cb",
@@ -1614,51 +1654,6 @@
       ],
       "quote": "",
       "imageCredit": "The Daily News"
-    },
-    {
-      "id": "florida-hemp-companies-file-lawsuit-against-state-for-enforcing--58f090",
-      "title": "Florida hemp companies file lawsuit against state for enforcing federal ban",
-      "dek": "They say state Department of Agriculture lacks authority to apply a standard state lawmakers have not adopted.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/florida-hemp-companies-file-lawsuit-221216883.html",
-      "publishedAt": "2026-12-17T14:12:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.l2GW4-96k9up1JvOx6wm3w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A group of hemp companies based in Florida have filed a lawsuit in Broward County against the Florida Department of Agriculture and Consumer Services (FDACS) over its plan to enforce the recently ..."
-      ],
-      "quote": "",
-      "imageCredit": "WLRN"
-    },
-    {
-      "id": "indiana-attorney-general-says-he-won-t-let-governor-sell-out-our-af5a9d",
-      "title": "Indiana Attorney General Says He Won’t Let Governor ‘Sell Out Our Kids’ Over Hemp Products, Leaving Door Open To Primary Challenge",
-      "dek": "Indiana’s Republican attorney general is escalating his criticism of the state’s GOP governor over the administration’s refusal to enforce the new federal ban on hemp THC products—accusing the governor of siding with “drug…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
-      "publishedAt": "2026-12-17T13:35:28.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Indiana’s Republican attorney general is escalating his criticism of the state’s GOP governor over the administration’s refusal to enforce the new federal ban on hemp THC products—accusing the governor of siding with “drug dealers” who are his “major donors” and declining to rule out challenging him in a primary election.",
-        "Attorney General Todd Rokita (R) said in an interview on WOWO’s Fort Wayne’s Morning News on Wednesday that Gov. Mike Braun (R) is putting kids at risk by backing the decision of the Indiana Alcohol and Tobacco Commission (ATC) and Indiana State Excise Police not to enforce the federal THC prohibition that took effect on Friday.",
-        "Rokita said that Congress “did the right thing and clarified that language to say no, we are not interested in THC hemp, and it’s illegal to sell.”",
-        "“And then as soon as it came out, the Braun excise police, the Braun ATC said, ‘Oh, we’re not going to enforce it,'” he said. “They have every reason to enforce it, but they’re not.”",
-        "Rokita was referring to guidance ATC published on Friday saying that neither it nor the Indiana State Excise Police will enforce the new federal definition of hemp. Marijuana Moment reported on Monday that Indiana’s GOP governor and attorney general are split over enforcing the new federal hemp THC ban , with the governor’s administration backing state regulators’ decision not to enforce it while the attorney general said his office is working on its own to pull the products from store shelves.",
-        "“And so I looked into it, and the reason is, is because Braun’s major donors are these drug dealers, are these THC businesses,” he claimed. “It’s really sad because you’re throwing our kids away for some campaign contributions.”"
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
     },
     {
       "id": "fincen-banking-guidance",
