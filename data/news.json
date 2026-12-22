@@ -1,19 +1,26 @@
 {
-  "generatedAt": "2026-12-22T07:18:38.442Z",
+  "generatedAt": "2026-12-22T15:12:49.341Z",
   "sources": [
     "Marijuana Moment",
+    "NORML",
+    "Yahoo Finance",
+    "WFAA-TV Dallas/Ft. Worth",
+    "The Baltimore Sun",
+    "Tampa Bay Times",
+    "Yahoo",
+    "The Daily News",
+    "Fulton Sun",
+    "Fort Worth Star-Telegram",
     "KVUE-TV Austin",
     "Fairmont Sentinel",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
     "NewsOne",
-    "Yahoo",
     "KCBD NewsChannel 11",
     "The Washington Post",
     "Cannabis Business Times",
     "Forbes",
     "Ganjapreneur",
-    "The Epoch Times",
     "USA TODAY",
     "KOTA Territory TV",
     "The Durango Herald",
@@ -21,38 +28,274 @@
     "WBUR",
     "Maryland Daily Record",
     "New Hampshire Public Radio",
+    "Stars and Stripes",
     "The Tennessean",
     "Star Tribune",
     "CBS News",
     "Arkansas Democrat-Gazette",
     "KSTP",
-    "KIWA Radio",
     "Madison.com",
+    "KIWA Radio",
     "Jamaica Observer",
     "Times Union",
     "New York Post",
+    "APG of Wisconsin",
     "WTKR",
     "Hoodline",
     "ABC 7 Chicago",
     "Milwaukee Journal Sentinel",
-    "Yahoo Finance",
     "The Mining Journal",
     "Minneapolis Bulletin",
     "News 9",
     "Bring Me The News",
     "News On 6",
     "Seymour Tribune",
-    "NORML",
-    "Creators Syndicate",
-    "WLOX",
-    "The Hill",
-    "Reuters",
-    "Bloomberg Tax News",
-    "The Wall Street Journal",
-    "The Business Journals",
-    "Common Dreams"
+    "Creators Syndicate"
   ],
   "articles": [
+    {
+      "id": "medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-c88d57",
+      "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
+      "dek": "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-home-and-possess-up-to-eight-ounces-under-new-bill/",
+      "publishedAt": "2026-12-22T14:35:09.000Z",
+      "category": "Federal",
+      "states": [
+        "NH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats won control of both legislative chambers in the November elections.",
+        "Rep. Wendy Thomas (D) is sponsoring the legislation, HB 127, which is scheduled to be formally introduced on January 6 and referred to the House Health, Human Services and Elderly Affairs Committee.",
+        "Registered patients and caregivers who follow the proposal’s cultivation rules “shall not be subject to arrest by state or local law enforcement, prosecution, or penalty under state or municipal law, or denied any right or privilege for the therapeutic use of cannabis,” the bill says.",
+        "They could grow up to three mature marijuana plants, three immature plants and 12 seedlings. At the grow site, they could also have up to eight ounces of usable cannabis and “any amount of unusable cannabis.”",
+        "Current law, by comparison, bars patients from obtaining more than two ounces of marijuana in any 10-day period from the state’s dispensaries, which are known as alternative treatment centers (ATCs).",
+        "Homegrown plants “shall not be subject to public view, including from another private property, without the use of optical aids,” the measure says."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "firefighters-and-rescue-workers-who-live-out-of-state-can-now-re-ca728e",
+      "title": "Firefighters And Rescue Workers Who Live Out Of State Can Now Register For Medical Marijuana Protections In Maryland, Officials Announce",
+      "dek": "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first responders from…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/firefighters-and-rescue-workers-who-live-out-of-state-can-now-register-for-medical-marijuana-protections-in-maryland-officials-announce/",
+      "publishedAt": "2026-12-22T13:21:08.000Z",
+      "category": "Federal",
+      "states": [
+        "MD"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first responders from being punished for using medical cannabis off duty .",
+        "The Maryland Cannabis Administration (MCA) announced on Monday that it has launched a registration form for out-of-state workers, about two months after officials said they were creating a process for firefighters and rescue workers who live outside the state to qualify for the medical marijuana protections .",
+        "The agency sent the notice to workers who had previously signed up to be alerted once the registration process was ready.",
+        "The new policy, which was sponsored by Sen. Carl Jackson (D), generally says that first responders will not face employment discrimination or retaliation for testing positive for cannabis metabolites if they’re a registered patient and are not impaired on the job.",
+        "Gov. Wes Moore (D) gave final approval to the measure in April after it cleared the Senate and House of Delegates, and it officially became operative on October 1.",
+        "The new bulletin lays out which first responders can sign up:"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "norml-op-ed-dire-warnings-regarding-cannabis-and-cancer-risk-are-402c46",
+      "title": "NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive",
+      "dek": "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms and ways…",
+      "author": "Paul Armentano, NORML Deputy Director",
+      "source": "NORML",
+      "sourceUrl": "https://norml.org/blog/2026/12/22/norml-op-ed-dire-warnings-regarding-cannabis-and-cancer-risk-are-neither-new-nor-definitive/",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2025/06/woman-legal-cannabis-joint.png?fit=730%2C411&ssl=1",
+      "body": [
+        "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms and ways that do not involve combustion.",
+        "The post NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive appeared first on NORML ."
+      ],
+      "quote": "",
+      "imageCredit": "NORML"
+    },
+    {
+      "id": "cannabis-group-asks-doj-to-investigate-if-beer-giants-made-priva-ecc2de",
+      "title": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
+      "dek": "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust complaint sent to…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
+      "publishedAt": "2026-12-22T12:26:23.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/beer-alcohol-marijuana.webp",
+      "body": [
+        "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust complaint sent to the U.S. Department of Justice (DOJ) less than two weeks after a ban on most hemp THC products took effect.",
+        "Save Our Relief submitted the complaint on Monday. The filing is not a lawsuit, and the group says on its website that it “requests an investigation” but “does not announce a DOJ investigation or establish wrongdoing.”",
+        "The organization’s founders, Brian and Trevor Baum, also co-founded Cannovia, a hemp business affected by the ban.",
+        "“The public record shows joint advocacy,” the complaint says. “The question for DOJ is whether rivals also made private commitments about how they would compete.”",
+        "The dispute stems from a federal law that took effect for most hemp products on December 11, making it so only those with 0.4 milligrams of total THC per container remain legal. The complaint points to a November 2025 letter in which the Beer Institute and four other alcohol industry groups pushed Congress to remove hemp THC products from the market “until a robust federal regulatory framework is established.” President Donald Trump signed the ban into law eight days later.",
+        "The CEOs of Anheuser-Busch and Molson Coors have served as successive chairs of the Beer Institute, according to the filing, which says investigators should look into whether rival producers “agreed to restrict dealings with independent hemp beverage brands or coordinate their own entry into the U.S. market while sales were lawful.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-bdac34",
+      "title": "Cannabis rescheduling now up to “just say no” DEA chief (Newsletter: December 22, 2026)",
+      "dek": "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-december-22-2026/",
+      "publishedAt": "2026-12-22T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-13-scaled.webp",
+      "body": [
+        "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "BREAKING: Journalism is often consumed for free, but costs money to produce! While this newsletter is proudly sent without cost to you, our ability to send it each day depends on the financial support of readers who can afford to give it. So if you’ve got a few dollars to spare each month and believe in the work we do, please consider joining us on Patreon today.",
+        "The fate of broader marijuana rescheduling is now in the hands of Drug Enforcement Administration head Terrance Cole, who has linked cannabis use to suicide and schizophrenia and selected only opponents of the reform to take part in the hearing on the proposal —though he also pledged to make the rescheduling process a top priority and has overseen his agency’s defense of the Trump administration’s proposal.",
+        "“Everybody knows my stance on marijuana after 30 plus years in law enforcement, so don’t even ask!… #justsayno” Iowa Gov.-elect Rob Sand (D) sent a fundraising email asking supporters to chip in to help his push to legalize marijuana —saying he’s no longer the only statewide elected official there who backs the reform and that “it’s high time we get with the times and legalize weed in Iowa.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "cannabis-operator-vrno-plummets-53-in-a-week-how-to-play-the-sto-a9a3a6",
+      "title": "Cannabis Operator VRNO Plummets 53% in a Week: How to Play the Stock?",
+      "dek": "Verano's 53% weekly plunge follows a setback to marijuana rescheduling; see how growth and tax risks shape the stock's outlook.",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cannabis-operator-vrno-plummets-53-132700204.html",
+      "publishedAt": "2026-12-22T05:27:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Y1BpN86nhQpM3J0waUXs2A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Verano's 53% weekly plunge follows a setback to marijuana rescheduling; see how growth and tax risks shape the stock's outlook."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
+    },
+    {
+      "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
+      "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
+      "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
+      "author": "WFAA-TV Dallas/Ft. Worth",
+      "source": "WFAA-TV Dallas/Ft. Worth",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k7zR4",
+      "publishedAt": "2026-12-22T05:04:27.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.MKtKmY9EB_X8OExLIlm4aw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions."
+      ],
+      "quote": "",
+      "imageCredit": "WFAA-TV Dallas/Ft. Worth"
+    },
+    {
+      "id": "dea-judge-recommends-keeping-recreational-marijuana-as-a-schedul-9a07dd",
+      "title": "DEA judge recommends keeping recreational marijuana as a Schedule I drug",
+      "dek": "The recommendation by the DEA’s chief administrative law judge to keep recreational marijuana ‌classified as a Schedule I ⁠controlled substance is nonbinding. DEA Administrator Terrance Cole will make ...",
+      "author": "The Baltimore Sun",
+      "source": "The Baltimore Sun",
+      "sourceUrl": "https://www.baltimoresun.com/2026/12/22/dea-judge-recommends-keeping-recreational-marijuana-as-a-schedule-i-drug/",
+      "publishedAt": "2026-12-22T04:58:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.OmmZvwTVAI-Lxs8UgsUvWQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The recommendation by the DEA’s chief administrative law judge to keep recreational marijuana ‌classified as a Schedule I ⁠controlled substance is nonbinding. DEA Administrator Terrance Cole will make ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Baltimore Sun"
+    },
+    {
+      "id": "the-federal-hemp-ban-is-a-masterclass-in-cronyism-column-069fb4",
+      "title": "The federal hemp ban is a masterclass in cronyism | Column",
+      "dek": "After years of rapid development, the U.S. hemp industry faced a massive regulatory block. On Dec. 11, new federal law rewrote statutory definitions for hemp-based products, essentially wiping ...",
+      "author": "Tampa Bay Times",
+      "source": "Tampa Bay Times",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/the-federal-hemp-ban-is-a-masterclass-in-cronyism-column/ar-AA2k7s5I",
+      "publishedAt": "2026-12-22T04:15:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.UL1EXVbsBEhV9sVNrrTWHg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "After years of rapid development, the U.S. hemp industry faced a massive regulatory block. On Dec. 11, new federal law rewrote statutory definitions for hemp-based products, essentially wiping ..."
+      ],
+      "quote": "",
+      "imageCredit": "Tampa Bay Times"
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/confusion-reigns-states-try-protect-113012170.html",
+      "publishedAt": "2026-12-22T03:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
+      ],
+      "quote": "",
+      "imageCredit": "Boise State Public Radio"
+    },
+    {
+      "id": "federal-hemp-ban-impacting-area-cannabis-businesses-29b0b0",
+      "title": "Federal hemp ban impacting area cannabis businesses",
+      "dek": "For two weeks, Mrs. Green’s CANNAry founder and owner Shelly Wolanske noticed customers making high-cost purchases in her dispensary.",
+      "author": "The Daily News",
+      "source": "The Daily News",
+      "sourceUrl": "https://www.thedailynewsonline.com/news/federal-hemp-ban-impacting-area-cannabis-businesses/article_7afc3456-5042-406f-ac86-290a4d6ae54c.html",
+      "publishedAt": "2026-12-22T01:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.FxFWT0uzIqZ64kze1y94JA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "For two weeks, Mrs. Green’s CANNAry founder and owner Shelly Wolanske noticed customers making high-cost purchases in her dispensary."
+      ],
+      "quote": "",
+      "imageCredit": "The Daily News"
+    },
+    {
+      "id": "dea-judge-recommends-keeping-recreational-marijuana-in-schedule--4cca48",
+      "title": "DEA judge recommends keeping recreational marijuana in Schedule I",
+      "dek": "A Drug Enforcement Administration administrative law judge has recommended keeping marijuana not covered by federal medical marijuana exemptions classified as a Schedule I controlled substance, ...",
+      "author": "Fulton Sun",
+      "source": "Fulton Sun",
+      "sourceUrl": "https://www.fultonsun.com/news/2026/dec/22/dea-judge-recommends-keeping-recreational/",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.CrtwJTIABJ5-oLMH5TiHEw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration administrative law judge has recommended keeping marijuana not covered by federal medical marijuana exemptions classified as a Schedule I controlled substance, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Fulton Sun"
+    },
     {
       "id": "north-carolina-voters-should-be-able-to-decide-on-marijuana-lega-7820ee",
       "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
@@ -77,6 +320,26 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "year-from-hell-tx-cannabis-businesses-face-another-round-of-thc--dee2b5",
+      "title": "‘Year from hell’: TX cannabis businesses face another round of THC restrictions",
+      "dek": "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses.",
+      "author": "Fort Worth Star-Telegram",
+      "source": "Fort Worth Star-Telegram",
+      "sourceUrl": "https://www.star-telegram.com/news/politics-government/article318668841.html",
+      "publishedAt": "2026-12-21T20:55:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.lqD6huYlB5IdPJIz0yXDWA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses."
+      ],
+      "quote": "",
+      "imageCredit": "Fort Worth Star-Telegram"
     },
     {
       "id": "anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-dec-8c1496",
@@ -528,24 +791,6 @@
       "imageCredit": "Ganjapreneur"
     },
     {
-      "id": "dea-judge-recommends-keeping-recreational-marijuana-in-schedule--4cca48",
-      "title": "DEA Judge Recommends Keeping Recreational Marijuana in Schedule I",
-      "dek": "The judge found that the government failed to meet its burden of proof in seeking to move the remaining Schedule I marijuana to Schedule III.",
-      "author": "The Epoch Times",
-      "source": "The Epoch Times",
-      "sourceUrl": "https://www.theepochtimes.com/us/dea-judge-recommends-keeping-recreational-marijuana-in-schedule-i-6139471",
-      "publishedAt": "2026-12-21T07:41:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Lwiz5GnapvwRjUbWOc1f2w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The judge found that the government failed to meet its burden of proof in seeking to move the remaining Schedule I marijuana to Schedule III."
-      ],
-      "quote": "",
-      "imageCredit": "The Epoch Times"
-    },
-    {
       "id": "virginia-to-legalize-marijuana-in-2027-when-can-you-buy-legal-we-dd99ee",
       "title": "Virginia to legalize marijuana in 2027; when can you buy legal weed?",
       "dek": "After legalizing marijuana possession and home growing in 2021. Virginia will begin allowing recreational marijuana sales next year.",
@@ -708,6 +953,24 @@
       "imageCredit": "New Hampshire Public Radio"
     },
     {
+      "id": "ask-the-attorney-can-a-service-member-avoid-military-discipline--adcbfe",
+      "title": "Ask the attorney: Can a service member avoid military discipline after unknowingly ingesting marijuana derivatives?",
+      "dek": "In theory, if you can prove unknowing ingestion, you may avoid discipline. However, proving it can be very challenging.",
+      "author": "Stars and Stripes",
+      "source": "Stars and Stripes",
+      "sourceUrl": "https://www.stripes.com/living/2026-12-21/ask-the-attorney-cannabis-23811728.html",
+      "publishedAt": "2026-12-21T02:14:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.8ECu-dWU3ULW0lAouC2Rng&pid=News&w=900&h=520&c=7",
+      "body": [
+        "In theory, if you can prove unknowing ingestion, you may avoid discipline. However, proving it can be very challenging."
+      ],
+      "quote": "",
+      "imageCredit": "Stars and Stripes"
+    },
+    {
       "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
       "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
       "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
@@ -845,26 +1108,6 @@
       "imageCredit": "KSTP"
     },
     {
-      "id": "sioux-center-senator-doubts-sand-s-marijuana-legalization-plan-c-1c57b0",
-      "title": "Sioux Center Senator Doubts Sand’s Marijuana Legalization Plan Can Pass",
-      "dek": "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ...",
-      "author": "KIWA Radio",
-      "source": "KIWA Radio",
-      "sourceUrl": "https://kiwaradio.com/news/sioux-center-senator-doubts-sands-marijuana-legalization-plan-can-pass/",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "category": "States",
-      "states": [
-        "IA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.0v7jplt1ZtTKCQqqKXioYQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ..."
-      ],
-      "quote": "",
-      "imageCredit": "KIWA Radio"
-    },
-    {
       "id": "wisconsin-democrats-look-to-protect-hemp-businesses-in-marijuana-b58de2",
       "title": "Wisconsin Democrats look to protect hemp businesses in marijuana legalization bill",
       "dek": "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in.",
@@ -883,6 +1126,26 @@
       ],
       "quote": "",
       "imageCredit": "Madison.com"
+    },
+    {
+      "id": "sioux-center-senator-doubts-sand-s-marijuana-legalization-plan-c-1c57b0",
+      "title": "Sioux Center Senator Doubts Sand’s Marijuana Legalization Plan Can Pass",
+      "dek": "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ...",
+      "author": "KIWA Radio",
+      "source": "KIWA Radio",
+      "sourceUrl": "https://kiwaradio.com/news/sioux-center-senator-doubts-sands-marijuana-legalization-plan-can-pass/",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "category": "States",
+      "states": [
+        "IA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.0v7jplt1ZtTKCQqqKXioYQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ..."
+      ],
+      "quote": "",
+      "imageCredit": "KIWA Radio"
     },
     {
       "id": "local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distri-e646ce",
@@ -980,6 +1243,26 @@
       ],
       "quote": "",
       "imageCredit": "New York Post"
+    },
+    {
+      "id": "wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-wha-c18a8d",
+      "title": "Wisconsin Democrats are poised to legalize marijuana in 2027. What could that look like?",
+      "dek": "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form.",
+      "author": "APG of Wisconsin",
+      "source": "APG of Wisconsin",
+      "sourceUrl": "https://www.apg-wi.com/rice_lake_chronotype/news/wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-what-could-that-look-like/article_fb47b911-338f-47d9-853c-f4ce43171df0.html",
+      "publishedAt": "2026-12-20T09:40:00.000Z",
+      "category": "States",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.1noQ_e-mlBKO9zbQMi-0FQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form."
+      ],
+      "quote": "",
+      "imageCredit": "APG of Wisconsin"
     },
     {
       "id": "state-regulators-to-hold-vb-meeting-on-marijuana-retail-sales-436f9a",
@@ -1400,286 +1683,6 @@
         "At issue is a provision of the federal tax code known as Section 280E, which bars businesses that traffic in Schedule I or II drugs under the Controlled Substances Act from taking ordinary deductions and credits for expenses such as rent and payroll. Moving marijuana to Schedule III will let state-licensed businesses take federal tax deductions they’ve been deprived under 280E.",
         "Attorney General Todd Blanche, who was serving in an acting capacity at the time, issued an order in April that immediately reclassified state-licensed medical cannabis , as well as marijuana products approved by the Food and Drug Administration (FDA), from Schedule I to Schedule III. Blanche’s order left all other cannabis, including state-legal recreational products, where it was.",
         "The new tax notice describes the rescheduled category as covering marijuana that is included in an FDA-approved product or subject to a state medical cannabis license “held by an entity that has completed the federal Drug Enforcement Administration (DEA) registration process.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "dea-judge-rejects-trump-administration-proposal-to-reschedule-no-76a841",
-      "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I",
-      "dek": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which the agency…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
-      "publishedAt": "2026-12-18T18:28:04.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which the agency itself was charged with defending.",
-        "The recommendation from DEA Chief Administrative Law Judge Derek Julius comes following a multi-day hearing he oversaw on the cannabis rescheduling issue . His suggestion now goes to DEA Administrator Terrance Cole, who has the power to accept or reject it.",
-        "“The tribunal recommends finding that the Government failed to meet its burden of proof…and recommends that marijuana not already in Schedule III remain in Schedule I,” Julius wrote in the decision issued on Friday.",
-        "“For fundamental legal reasons, the tribunal may not review the Final Rule that already moved medical marijuana to Schedule III,” the judge wrote.",
-        "The recommendation came on the one-year anniversary of President Donald Trump’s executive order directing federal officials to expedite marijuana rescheduling. In the year since, medical cannabis has moved to Schedule III, but DEA’s rollout has been mired in lawsuits and controversy .",
-        "Julius said a key factor in his recommendation is that the 2023 federal health review that led to the rescheduling proposal looked only at marijuana from state medical cannabis programs for part of its analysis of whether the plant has an accepted medical use—and that marijuana has since been moved to Schedule III of the Controlled Substances Act (CSA)."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "texas-bill-would-expand-medical-marijuana-program-by-legalizing--03e195",
-      "title": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
-      "dek": "A Texas Democratic lawmaker has filed a bill to dramatically expand the state’s limited medical marijuana program—letting doctors recommend cannabis for any condition, legalizing smokable flower and protecting patients’ jobs,…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/texas-bill-would-expand-medical-marijuana-program-by-legalizing-smokable-flower-and-letting-patients-get-it-for-any-condition/",
-      "publishedAt": "2026-12-18T17:48:35.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Texas Democratic lawmaker has filed a bill to dramatically expand the state’s limited medical marijuana program—letting doctors recommend cannabis for any condition, legalizing smokable flower and protecting patients’ jobs, parental rights and gun rights. The legislation comes as advocates see new opportunities for reform following last month’s elections that put Democrats in control of statewide offices and the House of Representatives.",
-        "Rep. Joe Moody (D) filed the legislation, HB 1542, on Friday for the 2027 session that starts in January.",
-        "Under the bill, a physician could authorize legal marijuana access for a patient who “has a medical condition for which, in the physician’s professional medical judgment, the medical use of THC cannabis may provide a therapeutic or palliative benefit.”",
-        "That would replace the current list of qualifying conditions in the Texas Compassionate Use Program (TCUP), which includes epilepsy, cancer, post-traumatic stress disorder, chronic pain and a handful of other ailments.",
-        "The legislation would also remove the program’s limit of 10 milligrams of THC per dose and strike “low-” from “low-THC cannabis” throughout state law. It would repeal the current prohibition on smoking and create a new category of “medical-grade flower,” for which doctors could authorize specified total weights and methods of use.",
-        "Regulators would be barred from adopting any rule that “prohibits, or has the effect of prohibiting, the dispensing of medical-grade flower that complies with this section.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "south-carolina-health-officials-dispute-senator-s-claim-that-sta-1a80bc",
-      "title": "South Carolina Health Officials Dispute Senator’s Claim That State Law Requires Medical Marijuana Action Following Federal Rescheduling",
-      "dek": "South Carolina health officials are telling a GOP senator that they have “a different interpretation” of their legal responsibilities when it comes to whether state law requires them to provide medical marijuana access in line…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/south-carolina-health-officials-dispute-senators-claim-that-state-law-requires-medical-marijuana-action-following-federal-rescheduling/",
-      "publishedAt": "2026-12-18T17:17:11.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "SC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "South Carolina health officials are telling a GOP senator that they have “a different interpretation” of their legal responsibilities when it comes to whether state law requires them to provide medical marijuana access in line with federal rescheduling—and they’re deferring to an upcoming legal opinion from the attorney general, who is also the state’s incoming governor.",
-        "Brannon Traxler, acting director of the South Carolina Department of Public Health (DPH), wrote in a December 1 letter to Sen. Tom Davis (R) that the department does not share his view that it is out of compliance with two state laws following the Trump administration’s move to reschedule cannabis.",
-        "A DPH spokesperson shared the letter with Marijuana Moment on Thursday in response to an inquiry.",
-        "Davis’s letter last month claimed that DPH is out of compliance with a South Carolina statute that says “if a substance is added, deleted, or rescheduled as a controlled substance pursuant to federal law or regulation,” officials then have 30 days to reschedule the drug in the “appropriate schedule” in the state.",
-        "He also cited a separate law, the South Carolina Controlled Substances Therapeutic Research Act, passed in 1980, that sets up a program through which certain patients could obtain medical cannabis “through whatever means” the state health commissioner “deems most appropriate consistent with federal law.” Under that law, a patient qualification review advisory board is charged with certifying individual patients for legal access to marijuana.",
-        "In that letter, Davis also asked DPH to respond within 30 days to a series of questions, citing the scheduling statute by its section number in the state code, Section 44-53-160(C):"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "mississippi-cannabis-businesses-left-in-limbo-amid-federal-regis-2aa0f0",
-      "title": "Mississippi cannabis businesses left in limbo amid federal registration rollout",
-      "dek": "Medical cannabis business owners, employees and patient advocates gathered in Diamondhead on Friday.",
-      "author": "WLOX",
-      "source": "WLOX",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/mississippi-cannabis-businesses-left-in-limbo-amid-federal-registration-rollout/ar-AA2jUfea",
-      "publishedAt": "2026-12-18T17:07:48.000Z",
-      "category": "Federal",
-      "states": [
-        "MS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zihXil93LyuqekKJdV7ZUw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Medical cannabis business owners, employees and patient advocates gathered in Diamondhead on Friday."
-      ],
-      "quote": "",
-      "imageCredit": "WLOX"
-    },
-    {
-      "id": "dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana-784453",
-      "title": "DEA Judge Rejects Proposal To More Broadly Reschedule Marijuana",
-      "dek": "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/18/dea-judge-rejects-proposal-to-more-broadly-reschedule-marijuana/",
-      "publishedAt": "2026-12-18T16:28:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.wtsyYHgYAOZBVoh_VsK_7g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A DEA judge recommended keeping recreational marijuana in Schedule I, dealing a setback to President Donald Trump’s cannabis rescheduling efforts."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "senate-sends-farm-bill-changing-hemp-crop-rules-to-trump-s-desk--76ac21",
-      "title": "Senate Sends Farm Bill Changing Hemp Crop Rules To Trump’s Desk—But It Has A Drafting Error Undermining Grower Protections",
-      "dek": "The U.S. Senate has passed large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp, a development that comes days after the enactment of a federal ban on…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/",
-      "publishedAt": "2026-12-18T15:52:56.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0109.webp",
-      "body": [
-        "The U.S. Senate has passed large-scale agricultural legislation that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp , a development that comes days after the enactment of a federal ban on THC products derived from the crop .",
-        "The bill also contains an apparent drafting error, however, that writes a key protection for hemp farmers backwards.",
-        "Senators approved the Farm Bill in a 88-9 vote on Friday. The legislation had already passed the House of Representatives in identical form by a 376-43 tally last week and now heads to President Donald Trump’s desk.",
-        "The Farm Bill would not reverse the federal recriminalization of hemp THC products that took effect last Friday, but it would amend existing statute related to the development of hemp production regulatory plans by states and tribes—including surrounding policies for testing, sampling, background checks and record-keeping.",
-        "One of the most significant changes the proposal would make is to create new separate categories of farmers who grow the crop for either “only industrial hemp” or for “any purpose other than industrial hemp.”",
-        "Under current law, hemp crop lots must undergo rigorous sampling and testing requirements prior to harvest. But under the new legislation, farmers who grow hemp only for industrial purposes could use visual inspections, performance-based sampling or certified seed instead."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "advisorshares-calls-dea-judge-s-cannabis-rescheduling-recommenda-63f9c6",
-      "title": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
-      "dek": "AdvisorShares, an investment management firm with longstanding investment expertise in the U.S. cannabis industry, today called the Drug Enforcement Administration (DEA) administrative law judge's ...",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/advisorshares-calls-dea-judges-cannabis-235000334.html",
-      "publishedAt": "2026-12-18T15:50:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/f072f7d6c854d3ac917965a3f713e7994dc9746b25dfc0878c2673ce231611db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F65078b98f291de894d699f04f0080597.jpg",
-      "body": [
-        "AdvisorShares, an investment management firm with longstanding investment expertise in the U.S. cannabis industry, today called the Drug Enforcement Administration (DEA) administrative law judge's ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "dea-judge-rejects-recommendation-to-reclassify-marijuana-to-sche-e7214c",
-      "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
-      "dek": "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that ...",
-      "author": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://www.msn.com/en-us/news/politics/dea-judge-rejects-recommendation-to-reclassify-marijuana-to-schedule-iii/ar-AA2jTMVP",
-      "publishedAt": "2026-12-18T15:42:51.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yIJifegIuhfdAhXA2s99fA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Hill"
-    },
-    {
-      "id": "cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-t-65364d",
-      "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-      "dek": "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ...",
-      "author": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/ar-AA2jTMOC",
-      "publishedAt": "2026-12-18T15:29:07.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LMFb92zUlAhuPxjT4hT9Pg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Dec 18 (Reuters) - Cannabis stocks fell on Friday after a US Drug Enforcement Administration judge recommended that recreational marijuana remain classified as a Schedule I controlled substance, ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "medical-marijuana-businesses-get-irs-guide-on-tax-break-timing-f14825",
-      "title": "Medical Marijuana Businesses Get IRS Guide on Tax Break Timing",
-      "dek": "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ...",
-      "author": "Bloomberg Tax News",
-      "source": "Bloomberg Tax News",
-      "sourceUrl": "https://news.bloombergtax.com/daily-tax-report/medical-marijuana-businesses-get-irs-guide-on-tax-break-timing",
-      "publishedAt": "2026-12-18T14:46:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "In light of loosened federal restrictions on the cannabis industry, companies that sell medical marijuana products got new transitional guidance from the IRS on how to apply a tax code provision that ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-mari-584799",
-      "title": "Cannabis Stocks Tumble After DEA Judge Rejects Push to Ease Marijuana Restrictions",
-      "dek": "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ...",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/cannabis-stocks-tumble-after-dea-judge-rejects-push-to-ease-marijuana-restrictions-FG1m5mUvfHV0wTnRmJ9V",
-      "publishedAt": "2026-12-18T14:31:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Drug Enforcement Administration judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law, sending cannabis company ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Wall Street Journal"
-    },
-    {
-      "id": "dea-judge-rejects-white-house-push-to-ease-marijuana-restriction-64c222",
-      "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop",
-      "dek": "The judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law.",
-      "author": "The Wall Street Journal",
-      "source": "The Wall Street Journal",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/dea-judge-rejects-white-house-push-to-ease-marijuana-restrictions-shares-drop/ar-AA2jTjed",
-      "publishedAt": "2026-12-18T14:29:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.OZybr6r50MLRChkKpbFOdw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The judge recommended against the Trump administration’s proposal to reclassify non-medical marijuana as a less dangerous drug under federal law."
-      ],
-      "quote": "",
-      "imageCredit": "The Wall Street Journal"
-    },
-    {
-      "id": "surly-brewing-furloughs-30-employees-as-federal-hemp-ban-upends--fa4f30",
-      "title": "Surly Brewing furloughs 30 employees as federal hemp ban upends THC drink business",
-      "dek": "Surly Brewing has furloughed 30 employees after the federal hemp ban took effect. Founder Omar Ansari says the THC beverage business that helped the brewery grow \"no longer exists\" beyond Minnesota.",
-      "author": "The Business Journals",
-      "source": "The Business Journals",
-      "sourceUrl": "https://www.bizjournals.com/twincities/news/2026/12/18/surly-brewing-furloughs-30-employees-hemp-ban.html",
-      "publishedAt": "2026-12-18T14:08:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.L_bMshdwWP3KfPbeoQ7x6g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Surly Brewing has furloughed 30 employees after the federal hemp ban took effect. Founder Omar Ansari says the THC beverage business that helped the brewery grow \"no longer exists\" beyond Minnesota."
-      ],
-      "quote": "",
-      "imageCredit": "The Business Journals"
-    },
-    {
-      "id": "dea-judge-s-opposition-to-rescheduling-marijuana-fuels-call-for--8c022e",
-      "title": "DEA Judge's Opposition to Rescheduling Marijuana Fuels Call for Congress to Decriminalize",
-      "dek": "Drug Policy Alliance urges Congress to end federal marijuana criminalization after a DEA judge rejects rescheduling cannabis from Schedule I to III.",
-      "author": "Common Dreams",
-      "source": "Common Dreams",
-      "sourceUrl": "https://www.commondreams.org/news/dea-marijuana-rescheduling-decision",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Drug Policy Alliance urges Congress to end federal marijuana criminalization after a DEA judge rejects rescheduling cannabis from Schedule I to III."
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
