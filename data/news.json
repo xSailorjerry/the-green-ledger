@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:56:06.593Z",
+  "generatedAt": "2026-12-22T07:18:38.442Z",
   "sources": [
     "Marijuana Moment",
+    "KVUE-TV Austin",
+    "Fairmont Sentinel",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
     "NewsOne",
@@ -13,7 +15,7 @@
     "Ganjapreneur",
     "The Epoch Times",
     "USA TODAY",
-    "Rapid City KOTA-TV",
+    "KOTA Territory TV",
     "The Durango Herald",
     "ROI-NJ",
     "WBUR",
@@ -25,6 +27,8 @@
     "Arkansas Democrat-Gazette",
     "KSTP",
     "KIWA Radio",
+    "Madison.com",
+    "Jamaica Observer",
     "Times Union",
     "New York Post",
     "WTKR",
@@ -46,8 +50,7 @@
     "Bloomberg Tax News",
     "The Wall Street Journal",
     "The Business Journals",
-    "Common Dreams",
-    "MarketWatch"
+    "Common Dreams"
   ],
   "articles": [
     {
@@ -151,6 +154,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "as-texas-tightens-thc-restrictions-medical-cannabis-provider-exp-d0a0c9",
+      "title": "As Texas tightens THC restrictions, medical cannabis provider expands access to patients",
+      "dek": "A proposed bill could expand Texas' medical cannabis program, including allowing medical-grade marijuana flower and making more patients eligible for treatment.",
+      "author": "KVUE-TV Austin",
+      "source": "KVUE-TV Austin",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/as-texas-tightens-thc-restrictions-medical-cannabis-provider-expands-access-to-patients/ar-AA2k62j7",
+      "publishedAt": "2026-12-21T19:29:42.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.w91MND5f3f0qfoP9XxdtwA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A proposed bill could expand Texas' medical cannabis program, including allowing medical-grade marijuana flower and making more patients eligible for treatment."
+      ],
+      "quote": "",
+      "imageCredit": "KVUE-TV Austin"
+    },
+    {
       "id": "florida-activists-file-another-marijuana-legalization-ballot-ini-49c735",
       "title": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
       "dek": "Florida activists have filed another proposed marijuana legalization ballot initiative for 2028—their third in recent months—with a higher possession limit and fewer restrictions than earlier versions they submitted this fall.…",
@@ -174,6 +197,24 @@
       ],
       "quote": "",
       "imageCredit": "Times Observer"
+    },
+    {
+      "id": "fairmont-opts-to-keep-thc-drinks-917ded",
+      "title": "Fairmont opts to keep THC drinks",
+      "dek": "While a federal hemp definition change has gone into effect and created some new hurdles, Fairmont has opted to continue selling THC drinks at or under 10mg at the municipal liquor store. The law has ...",
+      "author": "Fairmont Sentinel",
+      "source": "Fairmont Sentinel",
+      "sourceUrl": "https://www.fairmontsentinel.com/news/local-news/2026/12/22/fairmont-opts-to-keep-thc-drinks/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "",
+      "body": [
+        "While a federal hemp definition change has gone into effect and created some new hurdles, Fairmont has opted to continue selling THC drinks at or under 10mg at the municipal liquor store. The law has ..."
+      ],
+      "quote": "",
+      "imageCredit": ""
     },
     {
       "id": "minnesota-s-next-u-s-senator-voted-to-legalize-marijuana-and-spo-c9aba2",
@@ -395,7 +436,7 @@
       "dek": "A cannabis group wants the Justice Department to investigate whether brewers colluded to keep hemp beverages off store shelves.",
       "author": "The Washington Post",
       "source": "The Washington Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/beer-giants-and-cannabis-firms-clash-over-who-owns-the-buzz/ar-AA2k3VyU",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/beer-giants-and-cannabis-firms-clash-over-who-owns-the-buzz/ar-AA2k3VyU",
       "publishedAt": "2026-12-21T11:31:52.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -528,9 +569,9 @@
       "id": "federal-ban-on-hemp-derived-thc-hits-wyoming-businesses-already--ac1c7d",
       "title": "Federal ban on hemp-derived THC hits Wyoming businesses already beleaguered by restrictions",
       "dek": "Wyoming hemp retailers face new federal THC restrictions after earlier state measures limited the products they could sell, according to WyoFile reporting.",
-      "author": "Rapid City KOTA-TV",
-      "source": "Rapid City KOTA-TV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-ban-on-hemp-derived-thc-hits-wyoming-businesses-already-beleaguered-by-restrictions/ar-AA2k3Tmk",
+      "author": "KOTA Territory TV",
+      "source": "KOTA Territory TV",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-ban-on-hemp-derived-thc-hits-wyoming-businesses-already-beleaguered-by-restrictions/ar-AA2k3Tmk",
       "publishedAt": "2026-12-21T06:30:00.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -542,7 +583,7 @@
         "Wyoming hemp retailers face new federal THC restrictions after earlier state measures limited the products they could sell, according to WyoFile reporting."
       ],
       "quote": "",
-      "imageCredit": "Rapid City KOTA-TV"
+      "imageCredit": "KOTA Territory TV"
     },
     {
       "id": "colorado-hemp-businesses-face-existential-crisis-as-federal-ban--cce9f4",
@@ -824,6 +865,26 @@
       "imageCredit": "KIWA Radio"
     },
     {
+      "id": "wisconsin-democrats-look-to-protect-hemp-businesses-in-marijuana-b58de2",
+      "title": "Wisconsin Democrats look to protect hemp businesses in marijuana legalization bill",
+      "dek": "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in.",
+      "author": "Madison.com",
+      "source": "Madison.com",
+      "sourceUrl": "https://madison.com/news/state-regional/government-politics/article_b8a8d1b8-b9c7-4f6c-bc39-7544b73f759a.html",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.DM-8oKncgV2wQQLYPS0dLQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in."
+      ],
+      "quote": "",
+      "imageCredit": "Madison.com"
+    },
+    {
       "id": "local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distri-e646ce",
       "title": "Local Marijuana Tax Revenue Keeps Growing In New York, But Distribution Process Causes ‘Discrepancies And Confusion,’ Comptroller Says",
       "dek": "New York’s state comptroller says the way counties divide up local marijuana tax revenue among the cities, towns and villages that host dispensaries is creating “discrepancies and confusion”—and that a legislative fix may be…",
@@ -847,6 +908,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "st-lucia-targets-commercial-cannabis-industry-within-six-months-7a895d",
+      "title": "St Lucia targets commercial cannabis industry within six months",
+      "dek": "The chief executive officer of the Regulated Substances Authority (RSA), Dylan Norbert-Inglis, says he expects a commercial cannabis industry to become operational in St Lucia within six months ...",
+      "author": "Jamaica Observer",
+      "source": "Jamaica Observer",
+      "sourceUrl": "https://www.jamaicaobserver.com/2026/12/20/st-lucia-targets-commercial-cannabis-industry-within-six-months/",
+      "publishedAt": "2026-12-20T13:20:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.V9FzhteLW-VvcxJsfB6EiQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The chief executive officer of the Regulated Substances Authority (RSA), Dylan Norbert-Inglis, says he expects a commercial cannabis industry to become operational in St Lucia within six months ..."
+      ],
+      "quote": "",
+      "imageCredit": "Jamaica Observer"
     },
     {
       "id": "troy-man-sentenced-to-20-years-in-prison-for-leading-nationwide--2ed979",
@@ -1462,7 +1541,7 @@
     {
       "id": "advisorshares-calls-dea-judge-s-cannabis-rescheduling-recommenda-63f9c6",
       "title": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
-      "dek": "AdvisorShares, an investment management firm with longstanding investment expertise in the U.S. cannabis industry, today called the ...",
+      "dek": "AdvisorShares, an investment management firm with longstanding investment expertise in the U.S. cannabis industry, today called the Drug Enforcement Administration (DEA) administrative law judge's ...",
       "author": "Yahoo Finance",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/advisorshares-calls-dea-judges-cannabis-235000334.html",
@@ -1604,87 +1683,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-d-5c7593",
-      "title": "Indiana GOP Governor Pledges To Sign Medical Marijuana Bill As Democratic Senator Pitches Plan Not ‘Managed Through The Pharmaceutical Industry’",
-      "dek": "Indiana’s Republican governor says 2027 is the year that legalizing medical marijuana is likely to be “considered…more than it’s ever been before,” predicting that the reform will happen “sooner or later” now that all four…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-democratic-senator-pitches-plan-not-managed-through-the-pharmaceutical-industry/",
-      "publishedAt": "2026-12-18T13:39:12.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Indiana’s Republican governor says 2027 is the year that legalizing medical marijuana is likely to be “considered…more than it’s ever been before,” predicting that the reform will happen “sooner or later” now that all four neighboring states have enacted it—and a Democratic senator is discussing his plans to file a bill to provide patient access to cannabis.",
-        "Gov. Mike Braun (R) said in an interview on The Mouthwash Talk Show on Tuesday that he would sign a medical cannabis bill if lawmakers send one to his desk.",
-        "“I would sign that if the legislature puts a medical marijuana bill on the table,” Braun said.",
-        "“Whether that happens or not, I think it will sooner or later, simply because it’s happening everywhere else,” the governor said. “The reasons for it, I think, resonate more than when you look at the recreational side of it.”",
-        "“We’re surrounded by four states. All four of them have medical marijuana,” he said. “Three of them have recreational. If you remember, we were one of the last states to get casinos, and now I think we’re about the third highest revenue per capita. Took us a long time to get to it.”",
-        "“I’ve already said that that’s something that I think can get done,” Braun said of medical marijuana. “Law enforcement, I’ve also said, has got to buy into it, which they’ve been basically kind of neutral.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "marijuana-stocks-plunge-after-judge-recommends-against-reschedul-fdd21a",
-      "title": "Marijuana stocks plunge after judge recommends against rescheduling for recreational weed",
-      "dek": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-      "author": "MarketWatch",
-      "source": "MarketWatch",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed/ar-AA2jT1ay",
-      "publishedAt": "2026-12-18T13:37:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.TIlwR86adXOUDdFqbzL_wQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation."
-      ],
-      "quote": "",
-      "imageCredit": "MarketWatch"
-    },
-    {
-      "id": "texas-proposal-would-let-doctors-decide-who-qualifies-for-medica-4205d2",
-      "title": "Texas proposal would let doctors decide who qualifies for medical marijuana",
-      "dek": "Texas' medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/texas-proposal-let-doctors-decide-211457614.html",
-      "publishedAt": "2026-12-18T13:14:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.swsoh3-xINB3snlYqjEy2A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas' medical marijuana program — the Texas Compassionate Use Program — is limited to specific medical conditions, such as epilepsy, cancer and PTSD. The legislation proposed by Rep. Joe Moody, an El ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "dea-judge-recommends-keeping-cannabis-in-schedule-i-defying-trum-3a1d76",
-      "title": "DEA Judge Recommends Keeping Cannabis in Schedule I, Defying Trump Order",
-      "dek": "Derek C. Julius, who oversaw an 11-day hearing process, told the DEA to reject a proposed rule to reclassify cannabis as a Schedule III drug.",
-      "author": "Cannabis Business Times",
-      "source": "Cannabis Business Times",
-      "sourceUrl": "https://www.cannabisbusinesstimes.com/cannabis-rescheduling/news/16582449/dea-judge-recommends-keeping-cannabis-in-schedule-i-defying-trump-order",
-      "publishedAt": "2026-12-18T13:12:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.mFZ3AZG4DmhUOaTxe19ExA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Derek C. Julius, who oversaw an 11-day hearing process, told the DEA to reject a proposed rule to reclassify cannabis as a Schedule III drug."
-      ],
-      "quote": "",
-      "imageCredit": "Cannabis Business Times"
     },
     {
       "id": "fincen-banking-guidance",
