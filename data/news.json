@@ -1,13 +1,16 @@
 {
-  "generatedAt": "2026-12-23T07:36:18.359Z",
+  "generatedAt": "2026-12-23T15:28:27.942Z",
   "sources": [
     "Marijuana Moment",
+    "NORML",
+    "Bangor Daily News",
+    "HuffPost",
+    "CNBC",
     "mlive",
     "KXAN Austin",
     "The Austin Chronicle",
     "Spectrum News",
     "Yahoo Finance",
-    "NORML",
     "Inc.com",
     "The Business Journals",
     "FOX 8 News",
@@ -19,7 +22,7 @@
     "St. Louis Post-Dispatch",
     "Knoxville News Sentinel",
     "bankingjournal.aba",
-    "Newswest 9",
+    "WFAA-TV Dallas/Ft. Worth",
     "The Baltimore Sun",
     "Tampa Bay Times",
     "NorthJersey.com",
@@ -27,16 +30,16 @@
     "Yahoo",
     "Fulton Sun",
     "KVUE-TV Austin",
-    "Marshall Independent",
     "JD Supra",
-    "Fairmont Sentinel",
+    "Portland Mercury",
+    "Marshall Independent",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
     "NewsOne",
+    "Forbes",
     "KCBD NewsChannel 11",
     "The Washington Post",
     "Cannabis Business Times",
-    "Forbes",
     "Ganjapreneur",
     "USA TODAY",
     "KOTA Territory TV",
@@ -45,15 +48,176 @@
     "WBUR",
     "Maryland Daily Record",
     "New Hampshire Public Radio",
-    "Stars and Stripes",
-    "Star Tribune",
-    "CBS News",
-    "Arkansas Democrat-Gazette",
-    "KSTP",
-    "KIWA Radio",
-    "Madison.com"
+    "Stars and Stripes"
   ],
   "articles": [
+    {
+      "id": "rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedul-6cd294",
+      "title": "RFK Jr. Said There Are ‘Forces’ Trying To Keep Marijuana In Schedule I, Joe Rogan Recalls",
+      "dek": "Joe Rogan says the Trump administration’s top health official has explained to him the “different forces” that are trying to keep marijuana in Schedule I, with the podcaster arguing that resistance to reform has nothing to do…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedule-i-joe-rogan-recalls/",
+      "publishedAt": "2026-12-23T14:36:05.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Joe Rogan says the Trump administration’s top health official has explained to him the “different forces” that are trying to keep marijuana in Schedule I, with the podcaster arguing that resistance to reform has nothing to do with health and “everything to do with money.”",
+        "On an episode of his podcast that was released on Tuesday, Rogan told his guest, comedian Matt McCusker, about a discussion he had with Health and Human Services (HHS) Secretary Robert F. Kennedy Jr.",
+        "“I had a conversation with RFK Jr. about this, about like what’s going on, like why is this happening, and he was explaining to me the different forces that are trying to keep marijuana Schedule I,” Rogan said. “And it has nothing to do with health or welfare. It has everything to do with money. Everything, 100 percent. It’s all worrying about their bottom line.”",
+        "While state-licensed medical cannabis was moved to Schedule III in April, most other marijuana remains in Schedule I. A Drug Enforcement Administration (DEA) judge last week recommended rejecting the Trump administration’s proposal to reschedule non-medical marijuana , but the decision is now in the hands of the agency’s administrator.",
+        "It’s not clear from Rogan’s comments when his conversation with Kennedy took place or whether the secretary named specific industries. But the podcaster himself pointed to two.",
+        "“There’s already a big dip in the alcohol sales in this country, especially with young people, and so the alcohol lobby pushes for that,” he said just before bringing up Kennedy. “And then you get the pharmaceutical drug lobby, they push through that.”"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "hemp-farmers-can-keep-using-labs-that-aren-t-dea-registered-for--ee77f8",
+      "title": "Hemp Farmers Can Keep Using Labs That Aren’t DEA-Registered For Another Year, USDA Says, Citing ‘Setbacks’ For Cannabis Testing Facilities",
+      "dek": "The U.S. Department of Agriculture (USDA) is yet again delaying enforcement of a rule requiring hemp to be tested at laboratories registered with the Drug Enforcement Administration (DEA), giving growers another year to use other…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
+      "publishedAt": "2026-12-23T13:18:32.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0109.webp",
+      "body": [
+        "The U.S. Department of Agriculture (USDA) is yet again delaying enforcement of a rule requiring hemp to be tested at laboratories registered with the Drug Enforcement Administration (DEA), giving growers another year to use other facilities because there isn’t enough capacity at those that have completed the federal registration process.",
+        "USDA’s Agricultural Marketing Service announced on Tuesday that crops can be tested by labs that aren’t registered with DEA until December 31, 2027. The previous extension was set to expire at the end of this month.",
+        "“USDA is delaying enforcement of this requirement based on input received from state and tribal governments and third-party cannabis testing facilities that have experienced delays in completing the DEA laboratory registration process,” the department said.",
+        "The policy applies to hemp grown under the USDA Domestic Hemp Production Program, which must be tested for THC content. Industry stakeholders have consistently criticized the DEA registration requirement, arguing that limited capacity creates bottlenecks and that other labs can conduct the testing just as effectively.",
+        "“Because of these setbacks in the completion of the DEA process, USDA is concerned there will be inadequate approved hemp laboratory testing capacity for the 2027 growing season,” the notice says. “Laboratories testing hemp must comply with all other regulatory requirements.”",
+        "While the notice describes this as “the second time USDA has delayed enforcement of the requirement,” it’s actually the fifth year in a row that the department has put off the rule. It delayed enforcement of the DEA hemp testing requirement in December 2022 and has done so every year since. A November 2024 extension of the hemp lab policy already marked the third straight year."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "2027-could-be-a-landmark-year-for-cannabis-legalization-876f3c",
+      "title": "2027 Could Be a Landmark Year for Cannabis Legalization",
+      "dek": "NORML anticipates major progress and victories in 2027, and so should you. The post 2027 Could Be a Landmark Year for Cannabis Legalization appeared first on NORML .",
+      "author": "Paul Armentano, NORML Deputy Director",
+      "source": "NORML",
+      "sourceUrl": "https://norml.org/blog/2026/12/23/2027-could-be-a-landmark-year-for-cannabis-legalization/",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/12/2027-marijuana.png?fit=730%2C411&ssl=1",
+      "body": [
+        "NORML anticipates major progress and victories in 2027, and so should you.",
+        "The post 2027 Could Be a Landmark Year for Cannabis Legalization appeared first on NORML ."
+      ],
+      "quote": "",
+      "imageCredit": "NORML"
+    },
+    {
+      "id": "as-dea-judge-rejects-rescheduling-recreational-marijuana-trump-s-b2d980",
+      "title": "As DEA Judge Rejects Rescheduling Recreational Marijuana, Trump’s Comments Raise Questions About Whether He Just Wants Medical Reform",
+      "dek": "As a Drug Enforcement Administration (DEA) judge recommends keeping non-medical marijuana in Schedule I, President Donald Trump’s long history of comments on cannabis raises questions about how far he really wants reform to go…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/as-dea-judge-rejects-rescheduling-recreational-marijuana-trumps-comments-raise-questions-about-whether-he-just-wants-medical-reform/",
+      "publishedAt": "2026-12-23T12:48:15.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "As a Drug Enforcement Administration (DEA) judge recommends keeping non-medical marijuana in Schedule I, President Donald Trump’s long history of comments on cannabis raises questions about how far he really wants reform to go beyond medical use.",
+        "The president has called medical marijuana “the best of all the alternatives” for people suffering from illnesses and said it can be a “substitute for addictive and potentially lethal opioid painkillers.” But he has also complained that cities run by Democrats smell like cannabis, suggested that “genetically engineered” marijuana may be causing mass shootings and claimed that it “does cause an IQ problem.”",
+        "At the same time, however, he endorsed a 2024 ballot measure to legalize recreational marijuana in Florida, saying it was “going to be very good” for the state.",
+        "Trump laid out his conflicted thinking on cannabis at a White House press conference last year. “I’ve heard great things having to do with medical [cannabis], and I’ve heard bad things having to do with just about everything else,” he said. “But medical, for pain and various things, I’ve heard some pretty good things—but for other things, I’ve heard some pretty bad things.”",
+        "An executive order Trump signed last December directed the attorney general to quickly complete the process of moving marijuana from Schedule I to Schedule III, without limiting that to medical use. But the president also stressed at the signing that it “ doesn’t legalize marijuana in any way, shape or form , and in no way sanctions its use as a recreational drug.”",
+        "That split between medical and other cannabis is now at the center of the federal rescheduling process. Last week, DEA Chief Administrative Law Judge Derek Julius recommended that non-medical marijuana remain in Schedule I, rejecting the Trump administration’s rescheduling proposal following a multi-day hearing. Medical cannabis was already moved to Schedule III of the Controlled Substances Act (CSA) in April, and the judge said he couldn’t review that action."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "feds-announce-medicare-cannabis-coverage-plan-newsletter-decembe-729a61",
+      "title": "Feds announce Medicare cannabis coverage plan (Newsletter: December 23, 2026)",
+      "dek": "DOJ complaint over big alcohol & THC drinks; KS medical cannabis; UT interstate commerce bill; NH homegrow; Top DE marijuana regulator op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/feds-announce-medicare-cannabis-coverage-plan-newsletter-december-23-2026/",
+      "publishedAt": "2026-12-23T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/05/leaf-3065616_1920.webp",
+      "body": [
+        "DOJ complaint over big alcohol & THC drinks; KS medical cannabis; UT interstate commerce bill; NH homegrow; Top DE marijuana regulator op-ed",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Your good deed for the day: donate to an independent publisher like Marijuana Moment and ensure that as many voters as possible have access to the most in-depth cannabis reporting out there.",
+        "Support our work at https://www.patreon.com/marijuanamoment",
+        "The Centers for Medicare & Medicaid Services restored an announcement that a Trump administration program allowing doctors to provide hemp products to Medicare patients will expand to include state-licensed medical marijuana —days after the language was deleted from its website—and released new details on which products and patients will be eligible."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "maine-warns-patients-about-medical-marijuana-strain-over-yeast-a-f06d87",
+      "title": "Maine warns patients about medical marijuana strain over yeast and mold contamination",
+      "dek": "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco.",
+      "author": "Bangor Daily News",
+      "source": "Bangor Daily News",
+      "sourceUrl": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/",
+      "publishedAt": "2026-12-23T06:41:00.000Z",
+      "category": "Federal",
+      "states": [
+        "ME"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.t6jEAe0jfqSPLiy_hpYfgQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco."
+      ],
+      "quote": "",
+      "imageCredit": "Bangor Daily News"
+    },
+    {
+      "id": "joe-rogan-slams-republicans-over-1-law-that-doesn-t-make-any-f-k-c93d91",
+      "title": "Joe Rogan Slams Republicans Over 1 Law That ‘Doesn’t Make Any F**king Sense’",
+      "dek": "The “Joe Rogan Experience” podcast host was discussing prescription drug abuse with guest and comedian Matt McCusker when he noted that benzodiazepines such as Klonopin, a controlled substance with a ...",
+      "author": "HuffPost",
+      "source": "HuffPost",
+      "sourceUrl": "https://www.huffpost.com/entry/joe-rogan-slams-republicans-marijuana-schedule-i-any-fking-sense_n_6b2ba8fee4b001816a7e96a9",
+      "publishedAt": "2026-12-23T05:27:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.wGeaMYaGU5eN16ADRPZl6g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The “Joe Rogan Experience” podcast host was discussing prescription drug abuse with guest and comedian Matt McCusker when he noted that benzodiazepines such as Klonopin, a controlled substance with a ..."
+      ],
+      "quote": "",
+      "imageCredit": "HuffPost"
+    },
+    {
+      "id": "former-wh-drug-policy-advisor-kevin-sabet-on-the-government-figh-aa1f01",
+      "title": "Former WH drug policy advisor Kevin Sabet on the government fight over marijuana",
+      "dek": "Kevin Sabet, Smart Approaches to Marijuana president and CEO, ‘Smokescreen’ author and former White House drug policy advisor, joins 'Squawk Box' to discuss his evolution on marijuana policy, the ...",
+      "author": "CNBC",
+      "source": "CNBC",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/former-wh-drug-policy-advisor-kevin-sabet-on-the-government-fight-over-marijuana/vi-AA2kbLvb",
+      "publishedAt": "2026-12-23T04:53:30.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.o3s-oKzX9v4cMAnVGa_LNg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Kevin Sabet, Smart Approaches to Marijuana president and CEO, ‘Smokescreen’ author and former White House drug policy advisor, joins 'Squawk Box' to discuss his evolution on marijuana policy, the ..."
+      ],
+      "quote": "",
+      "imageCredit": "CNBC"
+    },
     {
       "id": "dea-won-t-approve-any-california-medical-marijuana-businesses-fo-31cfcc",
       "title": "DEA Won’t Approve Any California Medical Marijuana Businesses For Rescheduling Protections Unless State Addresses Its Concerns, Officials Say",
@@ -508,7 +672,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -681,9 +845,9 @@
       "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
       "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
       "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
-      "author": "Newswest 9",
-      "source": "Newswest 9",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k99he",
+      "author": "WFAA-TV Dallas/Ft. Worth",
+      "source": "WFAA-TV Dallas/Ft. Worth",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k7zR4",
       "publishedAt": "2026-12-22T05:04:27.000Z",
       "category": "Federal",
       "states": [
@@ -695,7 +859,7 @@
         "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions."
       ],
       "quote": "",
-      "imageCredit": "Newswest 9"
+      "imageCredit": "WFAA-TV Dallas/Ft. Worth"
     },
     {
       "id": "dea-judge-recommends-keeping-recreational-marijuana-as-a-schedul-9a07dd",
@@ -975,24 +1139,6 @@
       "imageCredit": "Times Observer"
     },
     {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
-      "author": "Marshall Independent",
-      "source": "Marshall Independent",
-      "sourceUrl": "https://www.marshallindependent.com/news/minnesota-news-apwire/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KacT31I6RuQhuwRsHY6nFg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
-      ],
-      "quote": "",
-      "imageCredit": "Marshall Independent"
-    },
-    {
       "id": "fincen-issues-bsa-guidance-for-financial-institutions-serving-ma-6d4722",
       "title": "FinCEN Issues BSA Guidance for Financial Institutions Serving Marijuana-Associated Businesses",
       "dek": "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ...",
@@ -1011,22 +1157,42 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
-      "id": "fairmont-opts-to-keep-thc-drinks-917ded",
-      "title": "Fairmont opts to keep THC drinks",
-      "dek": "While a federal hemp definition change has gone into effect and created some new hurdles, Fairmont has opted to continue selling THC drinks at or under 10mg at the municipal liquor store. The law has ...",
-      "author": "Fairmont Sentinel",
-      "source": "Fairmont Sentinel",
-      "sourceUrl": "https://www.fairmontsentinel.com/news/local-news/2026/12/22/fairmont-opts-to-keep-thc-drinks/",
+      "id": "as-cannabis-revenue-plummets-oregon-s-long-term-recovery-service-b31759",
+      "title": "As Cannabis Revenue Plummets, Oregon’s Long-Term Recovery Services Hang in the Balance",
+      "dek": "A steep cut in Measure 110 grant funding has left behavioral health and addiction recovery organizations across the state reeling as the year draws to a close. On November 30, the Oregon Health ...",
+      "author": "Portland Mercury",
+      "source": "Portland Mercury",
+      "sourceUrl": "https://www.portlandmercury.com/news/as-cannabis-revenue-plummets-oregons-long-term-recovery-services-hang-in-the-balance/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "Business",
+      "states": [
+        "OR"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.E41qb3J_NAq5keHMBUSDhQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A steep cut in Measure 110 grant funding has left behavioral health and addiction recovery organizations across the state reeling as the year draws to a close. On November 30, the Oregon Health ..."
+      ],
+      "quote": "",
+      "imageCredit": "Portland Mercury"
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
+      "author": "Marshall Independent",
+      "source": "Marshall Independent",
+      "sourceUrl": "https://www.marshallindependent.com/news/minnesota-news-apwire/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.KacT31I6RuQhuwRsHY6nFg&pid=News&w=900&h=520&c=7",
       "body": [
-        "While a federal hemp definition change has gone into effect and created some new hurdles, Fairmont has opted to continue selling THC drinks at or under 10mg at the municipal liquor store. The law has ..."
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "Marshall Independent"
     },
     {
       "id": "minnesota-s-next-u-s-senator-voted-to-legalize-marijuana-and-spo-c9aba2",
@@ -1135,10 +1301,10 @@
     {
       "id": "florida-group-files-new-marijuana-legalization-ballot-measure-fo-7d5c78",
       "title": "Florida Group Files New Marijuana Legalization Ballot Measure For 2028",
-      "dek": "Florida now has four recreational marijuana legalization proposals pending for the 2028 election, although none has qualified for the ballot.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/florida-group-files-marijuana-legalization-214833481.html",
+      "dek": "This voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Florida activists filed a new ballot initiative to legalize recreational marijuana, making ...",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/21/florida-group-files-new-marijuana-legalization-ballot-measure-for-2028/",
       "publishedAt": "2026-12-21T13:48:00.000Z",
       "category": "States",
       "states": [
@@ -1147,7 +1313,7 @@
       "tags": [],
       "image": "https://www.bing.com/th?id=ONUT.P52zyWxbr0c928kpa20AwA&pid=News&w=900&h=520&c=7",
       "body": [
-        "Florida now has four recreational marijuana legalization proposals pending for the 2028 election, although none has qualified for the ballot."
+        "This voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Florida activists filed a new ballot initiative to legalize recreational marijuana, making ..."
       ],
       "quote": "",
       "imageCredit": "Yahoo"
@@ -1536,169 +1702,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
-    },
-    {
-      "id": "furloughs-layoffs-in-minnesota-result-from-federal-thc-drink-ban-491edc",
-      "title": "Furloughs, layoffs in Minnesota result from federal THC drink ban",
-      "dek": "Duluth-based Bent Paddle Brewing has closed its online shop. Minnesota customers can buy THC drinks from the taproom while supplies last, according to the brewery’s website. Target and Total Wine have ...",
-      "author": "Star Tribune",
-      "source": "Star Tribune",
-      "sourceUrl": "https://www.startribune.com/thc-ban-surly-brewing-utepils-brewing-hemp-derived-drinks/601950623",
-      "publishedAt": "2026-12-21T01:18:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.4bAIm8B4p9RIBIk3SmgCMw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Duluth-based Bent Paddle Brewing has closed its online shop. Minnesota customers can buy THC drinks from the taproom while supplies last, according to the brewery’s website. Target and Total Wine have ..."
-      ],
-      "quote": "",
-      "imageCredit": "Star Tribune"
-    },
-    {
-      "id": "minnesota-brewery-lets-go-half-its-production-team-after-thc-ban-876288",
-      "title": "Minnesota brewery lets go half its production team after THC ban",
-      "dek": "Three people lost their jobs after Congress failed to change the federal ban on hemp-derived THC products. The brewery's president says the workers did \"absolutely nothing wrong\" and that the brewery ...",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/minnesota-brewery-lets-go-half-its-production-team-after-thc-ban/ar-AA2k0E0o",
-      "publishedAt": "2026-12-20T19:23:53.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ovzKMVnDccAon0jc3I4a3w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Three people lost their jobs after Congress failed to change the federal ban on hemp-derived THC products. The brewery's president says the workers did \"absolutely nothing wrong\" and that the brewery ..."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "federal-hemp-ban-forces-minnesota-breweries-to-cut-staff-utepils-dde394",
-      "title": "Federal hemp ban forces Minnesota breweries to cut staff: Utepils lays off 3, Surly furloughs 30",
-      "dek": "Utepils Brewing president Dan Justesen says he let go half his production team after the federal ban on hemp-derived THC drinks took effect Dec. 11. Surly Brewing's Omar Ansari wrote that Congress ...",
-      "author": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-hemp-ban-forces-minnesota-breweries-to-cut-staff-utepils-lays-off-3-surly-furloughs-30/vi-AA2k1q4a",
-      "publishedAt": "2026-12-20T18:39:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zO5jMnBYXKCxkD9XX4RviQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Utepils Brewing president Dan Justesen says he let go half his production team after the federal ban on hemp-derived THC drinks took effect Dec. 11. Surly Brewing's Omar Ansari wrote that Congress ..."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "changes-for-arkansas-medical-marijuana-businesses-risk-locking-o-498fc2",
-      "title": "Changes for Arkansas’ medical marijuana businesses risk locking out visitors from other states",
-      "dek": "Arkansas medical marijuana businesses have made the move to become federally regulated, but doing so has brought some complications to the industry in the state.",
-      "author": "Arkansas Democrat-Gazette",
-      "source": "Arkansas Democrat-Gazette",
-      "sourceUrl": "https://www.arkansasonline.com/news/2026/dec/20/dea-changes-arkansas-medical-marijuana-businesses/",
-      "publishedAt": "2026-12-20T18:15:00.000Z",
-      "category": "Federal",
-      "states": [
-        "AR"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.yNyynf9JohqQYrqgEkkIrw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Arkansas medical marijuana businesses have made the move to become federally regulated, but doing so has brought some complications to the industry in the state."
-      ],
-      "quote": "",
-      "imageCredit": "Arkansas Democrat-Gazette"
-    },
-    {
-      "id": "federal-thc-ban-costing-minnesotans-their-jobs-more-cuts-could-b-d6015e",
-      "title": "Federal THC ban costing Minnesotans their jobs, more cuts could be coming",
-      "dek": "A new federal THC ban is already costing Minnesotans their jobs, and business owners warn more cuts could be coming.",
-      "author": "KSTP",
-      "source": "KSTP",
-      "sourceUrl": "https://kstp.com/kstp-news/top-news/federal-thc-ban-costing-minnesotans-their-jobs-more-cuts-could-be-coming/",
-      "publishedAt": "2026-12-20T16:45:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.gP0C1NbF7HCzHH8EAtfJMA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new federal THC ban is already costing Minnesotans their jobs, and business owners warn more cuts could be coming."
-      ],
-      "quote": "",
-      "imageCredit": "KSTP"
-    },
-    {
-      "id": "sioux-center-senator-doubts-sand-s-marijuana-legalization-plan-c-1c57b0",
-      "title": "Sioux Center Senator Doubts Sand’s Marijuana Legalization Plan Can Pass",
-      "dek": "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ...",
-      "author": "KIWA Radio",
-      "source": "KIWA Radio",
-      "sourceUrl": "https://kiwaradio.com/news/sioux-center-senator-doubts-sands-marijuana-legalization-plan-can-pass/",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "category": "States",
-      "states": [
-        "IA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.0v7jplt1ZtTKCQqqKXioYQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Sioux Center, Iowa ( Sioux County Radio) — Republican State Senator Jeff Taylor of Sioux Center says Governor-elect Rob Sand’s proposal to legalize recreational marijuana is unlikely to gain enough ..."
-      ],
-      "quote": "",
-      "imageCredit": "KIWA Radio"
-    },
-    {
-      "id": "wisconsin-democrats-look-to-protect-hemp-businesses-in-marijuana-b58de2",
-      "title": "Wisconsin Democrats look to protect hemp businesses in marijuana legalization bill",
-      "dek": "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in.",
-      "author": "Madison.com",
-      "source": "Madison.com",
-      "sourceUrl": "https://madison.com/news/state-regional/government-politics/article_b8a8d1b8-b9c7-4f6c-bc39-7544b73f759a.html",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.DM-8oKncgV2wQQLYPS0dLQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Any legislation aimed at protecting the state’s existing hemp businesses will likely be paired with Democrats’ long-sought goal of legalizing recreational and medicinal marijuana in."
-      ],
-      "quote": "",
-      "imageCredit": "Madison.com"
-    },
-    {
-      "id": "local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distri-e646ce",
-      "title": "Local Marijuana Tax Revenue Keeps Growing In New York, But Distribution Process Causes ‘Discrepancies And Confusion,’ Comptroller Says",
-      "dek": "New York’s state comptroller says the way counties divide up local marijuana tax revenue among the cities, towns and villages that host dispensaries is creating “discrepancies and confusion”—and that a legislative fix may be…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distribution-process-causes-discrepancies-and-confusion-comptroller-says/",
-      "publishedAt": "2026-12-20T15:31:18.000Z",
-      "category": "States",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New York’s state comptroller says the way counties divide up local marijuana tax revenue among the cities, towns and villages that host dispensaries is creating “discrepancies and confusion”—and that a legislative fix may be needed as the cannabis tax haul continues to grow.",
-        "State Comptroller Thomas DiNapoli (D) released a report on Thursday highlighting concerns from county officials about the challenges they face in calculating and distributing the money, as well as questions from some local officials about whether their revenue shares accurately reflect retail activity.",
-        "“New York’s adult-use cannabis industry has generated a growing stream of tax revenue for local governments, but the process used to distribute those funds has raised legitimate concerns among local officials,” DiNapoli said in a press release. “Persistent challenges with how counties must calculate what is passed along to municipalities is creating discrepancies and confusion.”",
-        "Under the state’s legalization law, a 4 percent local tax is imposed on retail marijuana sales. Counties outside New York City keep 25 percent of the revenue they receive and are required to distribute the remaining 75 percent within 30 days to municipalities with dispensaries, based on each one’s share of countywide sales recorded in the seed-to-sale tracking system managed by the Office of Cannabis Management (OCM). New York City keeps all of its share.",
-        "But the sales figures from OCM don’t always match the tax dollars counties actually receive from the state, which can be affected by late filings, refunds and other adjustments, the report says. For example, if a dispensary records sales but fails to pay its taxes, its municipality is still credited with those sales—shrinking the shares sent to towns whose shops are paying—and “there is no mechanism in the current process to reconcile the two data sources.”",
-        "DiNapoli said that “local officials deserve a distribution system that is transparent, understandable and trusted by all participants.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "fincen-banking-guidance",
