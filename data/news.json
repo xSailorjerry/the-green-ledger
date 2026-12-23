@@ -1,32 +1,34 @@
 {
-  "generatedAt": "2026-12-23T01:05:03.272Z",
+  "generatedAt": "2026-12-23T07:36:18.359Z",
   "sources": [
     "Marijuana Moment",
+    "mlive",
     "KXAN Austin",
+    "The Austin Chronicle",
     "Spectrum News",
     "Yahoo Finance",
     "NORML",
     "Inc.com",
     "The Business Journals",
     "FOX 8 News",
+    "The News & Observer",
     "Bloomberg Tax News",
+    "Fort Worth Star-Telegram",
     "City Journal",
     "Shanken News Daily",
+    "St. Louis Post-Dispatch",
     "Knoxville News Sentinel",
     "bankingjournal.aba",
-    "The News & Observer",
     "Newswest 9",
     "The Baltimore Sun",
     "Tampa Bay Times",
-    "Fort Worth Star-Telegram",
     "NorthJersey.com",
     "The Daily News",
     "Yahoo",
     "Fulton Sun",
-    "Forbes",
     "KVUE-TV Austin",
-    "JD Supra",
     "Marshall Independent",
+    "JD Supra",
     "Fairmont Sentinel",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
@@ -34,6 +36,7 @@
     "KCBD NewsChannel 11",
     "The Washington Post",
     "Cannabis Business Times",
+    "Forbes",
     "Ganjapreneur",
     "USA TODAY",
     "KOTA Territory TV",
@@ -48,10 +51,7 @@
     "Arkansas Democrat-Gazette",
     "KSTP",
     "KIWA Radio",
-    "Madison.com",
-    "Jamaica Observer",
-    "Times Union",
-    "New York Post"
+    "Madison.com"
   ],
   "articles": [
     {
@@ -92,7 +92,7 @@
         "KS"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
       "body": [
         "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get cannabis reform through the legislature when lawmakers return next month.",
         "Senate President Ty Masterson (R) made the remarks in a statement to The Kansas City Star. According to the paper, it’s the first time he has weighed in publicly on the issue since Gov.-elect Cindy Holscher (D), a vocal supporter of legalizing cannabis, defeated him in the governor’s race.",
@@ -102,7 +102,7 @@
         "“Gov.-elect Holscher believes there is a path forward in the Legislature to move Kansas forward with responsible cannabis policy and she is committed to working with leaders in both chambers to get it done,” Holscher spokesperson Hans Torgerson said."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "maine-gop-lawmaker-files-bill-to-keep-hemp-thc-products-legal-in-f0ca93",
@@ -179,6 +179,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "whitmer-to-sign-bills-to-expand-foia-safeguard-cannabis-move-pri-50e5e6",
+      "title": "Whitmer to sign bills to expand FOIA, safeguard cannabis, move primaries to May",
+      "dek": "Michigan Gov. Gretchen Whitmer announced plans Tuesday to sign 73 bipartisan bills, including expanding FOIA access to the governor's office and legislature, and eliminating fees for domestic violence ...",
+      "author": "mlive",
+      "source": "mlive",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/whitmer-to-sign-bills-to-expand-foia-safeguard-cannabis-move-primaries-to-may/ar-AA2ka9hp",
+      "publishedAt": "2026-12-22T16:17:39.000Z",
+      "category": "States",
+      "states": [
+        "MI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ORMS.24b074b28fcea255a1d6919115df419b&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Michigan Gov. Gretchen Whitmer announced plans Tuesday to sign 73 bipartisan bills, including expanding FOIA access to the governor's office and legislature, and eliminating fees for domestic violence ..."
+      ],
+      "quote": "",
+      "imageCredit": "mlive"
+    },
+    {
       "id": "conflicting-hemp-laws-create-enforcement-challenges-for-austin-p-0104f5",
       "title": "Conflicting hemp laws create enforcement challenges for Austin police, confusion for Texas businesses",
       "dek": "New federal restrictions on hemp products are raising questions about what's legal in Texas and how those laws will be enforced, particularly in Austin, where a voter-approved ordinance prevents the ...",
@@ -197,6 +217,26 @@
       ],
       "quote": "",
       "imageCredit": "KXAN Austin"
+    },
+    {
+      "id": "the-federal-hemp-ban-took-effect-this-month-how-does-it-impact-t-92c00c",
+      "title": "The Federal Hemp Ban Took Effect This Month. How Does It Impact the Texas Market?",
+      "dek": "The Texas Department of State Health Services and the Texas Alcoholic Beverage Commission say they will continue to enforce state law ...",
+      "author": "The Austin Chronicle",
+      "source": "The Austin Chronicle",
+      "sourceUrl": "https://www.austinchronicle.com/news/the-federal-hemp-ban-took-effect-this-month-how-does-it-impact-the-texas-market/",
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.CD1kqhVTAies7683UElAmw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Texas Department of State Health Services and the Texas Alcoholic Beverage Commission say they will continue to enforce state law ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Austin Chronicle"
     },
     {
       "id": "all-delaware-s-top-cannabis-regulator-wants-for-christmas-is-coo-6135f7",
@@ -265,6 +305,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b",
+      "title": "The Hemp Ban Could Trigger A Major Tax Problem: Section 280E",
+      "dek": "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026.",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/small-business/articles/hemp-ban-could-trigger-major-223028266.html",
+      "publishedAt": "2026-12-22T14:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ghMN5TqiyoGw901YvPd4tQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "statement-from-marimed-ceo-and-president-jon-levine-regarding-th-68a35b",
@@ -409,6 +467,24 @@
       "imageCredit": ""
     },
     {
+      "id": "will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-f1ebda",
+      "title": "Will NC change its marijuana and hemp laws? What incoming leaders have said",
+      "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
+      "author": "The News & Observer",
+      "source": "The News & Observer",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-have-said/ar-AA2k9tdM",
+      "publishedAt": "2026-12-22T11:53:56.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.KCZd4Me_z3RwZhC1L8C1mQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban."
+      ],
+      "quote": "",
+      "imageCredit": "The News & Observer"
+    },
+    {
       "id": "irs-issues-transitional-guidance-on-i-r-c-280e-following-medical-9cbaef",
       "title": "IRS Issues Transitional Guidance on I.R.C. §280E Following Medical Marijuana Rescheduling",
       "dek": "The IRS issued transitional guidance on the application of I.R.C. § 280E following the rescheduling of certain medical marijuana products to Schedule III. The guidance allows affected taxpayers to ...",
@@ -425,6 +501,26 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-ef-517e85",
+      "title": "North Texas hemp businesses scramble as federal THC ban takes effect",
+      "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
+      "author": "Fort Worth Star-Telegram",
+      "source": "Fort Worth Star-Telegram",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "publishedAt": "2026-12-22T11:14:05.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.OQ1fTgl-BahvlspZ5nLIPg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds."
+      ],
+      "quote": "",
+      "imageCredit": "Fort Worth Star-Telegram"
     },
     {
       "id": "cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-bdac34",
@@ -504,6 +600,27 @@
       "imageCredit": ""
     },
     {
+      "id": "missouri-marijuana-license-winners-were-paid-10-000-to-apply-fil-42f2bd",
+      "title": "Missouri marijuana license winners were paid $10,000 to apply, filings show",
+      "dek": "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle ...",
+      "author": "St. Louis Post-Dispatch",
+      "source": "St. Louis Post-Dispatch",
+      "sourceUrl": "https://www.stltoday.com/news/local/government-politics/article_fefe783f-b4a3-5457-9e7f-27687c097e1f.html",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "category": "Business",
+      "states": [
+        "MI",
+        "MO"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
       "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
       "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
@@ -543,24 +660,6 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
-      "id": "will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-f1ebda",
-      "title": "Will NC change its marijuana and hemp laws? What incoming leaders have said",
-      "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
-      "author": "The News & Observer",
-      "source": "The News & Observer",
-      "sourceUrl": "https://www.newsobserver.com/news/politics-government/state-politics/article318683460.html",
-      "publishedAt": "2026-12-22T06:52:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Luc5nQ9C9jch7PX-SuF4ig&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban."
-      ],
-      "quote": "",
-      "imageCredit": "The News & Observer"
-    },
-    {
       "id": "cannabis-operator-vrno-plummets-53-in-a-week-how-to-play-the-sto-a9a3a6",
       "title": "Cannabis Operator VRNO Plummets 53% in a Week: How to Play the Stock?",
       "dek": "Verano's 53% weekly plunge follows a setback to marijuana rescheduling; see how growth and tax risks shape the stock's outlook.",
@@ -584,7 +683,7 @@
       "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
       "author": "Newswest 9",
       "source": "Newswest 9",
-      "sourceUrl": "https://www.msn.com/en-ca/news/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k99he",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k99he",
       "publishedAt": "2026-12-22T05:04:27.000Z",
       "category": "Federal",
       "states": [
@@ -617,6 +716,26 @@
       "imageCredit": "The Baltimore Sun"
     },
     {
+      "id": "year-from-hell-tx-cannabis-businesses-face-another-round-of-thc--dee2b5",
+      "title": "‘Year from hell’: TX cannabis businesses face another round of THC restrictions",
+      "dek": "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses.",
+      "author": "Fort Worth Star-Telegram",
+      "source": "Fort Worth Star-Telegram",
+      "sourceUrl": "https://www.star-telegram.com/news/politics-government/article318668841.html",
+      "publishedAt": "2026-12-22T04:47:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.lqD6huYlB5IdPJIz0yXDWA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses."
+      ],
+      "quote": "",
+      "imageCredit": "Fort Worth Star-Telegram"
+    },
+    {
       "id": "the-federal-hemp-ban-is-a-masterclass-in-cronyism-column-069fb4",
       "title": "The federal hemp ban is a masterclass in cronyism | Column",
       "dek": "After years of rapid development, the U.S. hemp industry faced a massive regulatory block. On Dec. 11, new federal law rewrote statutory definitions for hemp-based products, essentially wiping ...",
@@ -633,26 +752,6 @@
       ],
       "quote": "",
       "imageCredit": "Tampa Bay Times"
-    },
-    {
-      "id": "year-from-hell-tx-cannabis-businesses-face-another-round-of-thc--dee2b5",
-      "title": "Year from hell: TX cannabis businesses face another round of THC restrictions",
-      "dek": "Some stores have closed. For others, it's business as \"normal-ish.\" How new federal THC hemp rules are affecting North Texas businesses.",
-      "author": "Fort Worth Star-Telegram",
-      "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/year-from-hell-tx-cannabis-businesses-face-another-round-of-thc-restrictions/ar-AA2k86H5",
-      "publishedAt": "2026-12-22T02:55:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.kKrdxIfl6jLHMAxsn5Epuw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Some stores have closed. For others, it's business as \"normal-ish.\" How new federal THC hemp rules are affecting North Texas businesses."
-      ],
-      "quote": "",
-      "imageCredit": "Fort Worth Star-Telegram"
     },
     {
       "id": "is-it-legal-to-smoke-marijuana-in-public-in-new-jersey-30970a",
@@ -754,24 +853,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b",
-      "title": "The Hemp Ban Could Trigger A Major Tax Problem: Section 280E",
-      "dek": "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/22/the-hemp-ban-could-trigger-a-major-tax-problem-section-280e/",
-      "publishedAt": "2026-12-21T21:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ghMN5TqiyoGw901YvPd4tQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-dec-8c1496",
@@ -894,24 +975,6 @@
       "imageCredit": "Times Observer"
     },
     {
-      "id": "fincen-issues-bsa-guidance-for-financial-institutions-serving-ma-6d4722",
-      "title": "FinCEN Issues BSA Guidance for Financial Institutions Serving Marijuana-Associated Businesses",
-      "dek": "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ...",
-      "author": "JD Supra",
-      "source": "JD Supra",
-      "sourceUrl": "https://www.jdsupra.com/legalnews/fincen-issues-bsa-guidance-for-3791159/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "",
-      "body": [
-        "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ..."
-      ],
-      "quote": "",
-      "imageCredit": ""
-    },
-    {
       "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
       "title": "Confusion reigns as some states try to protect hemp following federal ban",
       "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
@@ -928,6 +991,24 @@
       ],
       "quote": "",
       "imageCredit": "Marshall Independent"
+    },
+    {
+      "id": "fincen-issues-bsa-guidance-for-financial-institutions-serving-ma-6d4722",
+      "title": "FinCEN Issues BSA Guidance for Financial Institutions Serving Marijuana-Associated Businesses",
+      "dek": "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ...",
+      "author": "JD Supra",
+      "source": "JD Supra",
+      "sourceUrl": "https://www.jdsupra.com/legalnews/fincen-issues-bsa-guidance-for-3791159/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "fairmont-opts-to-keep-thc-drinks-917ded",
@@ -1618,78 +1699,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "st-lucia-targets-commercial-cannabis-industry-within-six-months-7a895d",
-      "title": "St Lucia targets commercial cannabis industry within six months",
-      "dek": "The chief executive officer of the Regulated Substances Authority (RSA), Dylan Norbert-Inglis, says he expects a commercial cannabis industry to become operational in St Lucia within six months ...",
-      "author": "Jamaica Observer",
-      "source": "Jamaica Observer",
-      "sourceUrl": "https://www.jamaicaobserver.com/2026/12/20/st-lucia-targets-commercial-cannabis-industry-within-six-months/",
-      "publishedAt": "2026-12-20T13:20:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.V9FzhteLW-VvcxJsfB6EiQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The chief executive officer of the Regulated Substances Authority (RSA), Dylan Norbert-Inglis, says he expects a commercial cannabis industry to become operational in St Lucia within six months ..."
-      ],
-      "quote": "",
-      "imageCredit": "Jamaica Observer"
-    },
-    {
-      "id": "troy-man-sentenced-to-20-years-in-prison-for-leading-nationwide--2ed979",
-      "title": "Troy man sentenced to 20 years in prison for leading nationwide marijuana trafficking organization",
-      "dek": "Dwight A. Singletary II was one of 16 local defendants to plead guilty to their roles in distributing over 15,000 pounds of marijuana and THC products.",
-      "author": "Times Union",
-      "source": "Times Union",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/troy-man-sentenced-to-20-years-in-prison-for-leading-nationwide-marijuana-trafficking-organization/ar-AA2jZSuZ",
-      "publishedAt": "2026-12-20T11:02:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.1DlkO5ikHSkOSn_fgYEDfw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Dwight A. Singletary II was one of 16 local defendants to plead guilty to their roles in distributing over 15,000 pounds of marijuana and THC products."
-      ],
-      "quote": "",
-      "imageCredit": "Times Union"
-    },
-    {
-      "id": "scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-2b9500",
-      "title": "Scores of NYC bodegas still peddle illegal drinks with 250 times the legal amount of hemp-based THC",
-      "dek": "Some of the illegal drinks contain up to 10 to 20 doses of the mind-altering cannabinoid compound in a single can.",
-      "author": "New York Post",
-      "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/scores-of-nyc-bodegas-still-peddle-illegal-drinks-with-250-times-the-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
-      "publishedAt": "2026-12-20T10:53:29.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZWV96Vh0Rze2BM4ydZXqFQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ..."
-      ],
-      "quote": "",
-      "imageCredit": "New York Post"
-    },
-    {
-      "id": "scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount--b43b0a",
-      "title": "Scores of NYC bodegas peddle drinks with 250 times legal amount of hemp-based THC",
-      "dek": "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ...",
-      "author": "New York Post",
-      "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/food-and-drink/beverages/scores-of-nyc-bodegas-peddle-drinks-with-250-times-legal-amount-of-hemp-based-thc/ar-AA2jZyue",
-      "publishedAt": "2026-12-20T10:53:29.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZhVFoOhnDVEjK0W5fI9cOQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New Yorkers are still able to get rip-roaring high off hemp-derived THC drinks commonly found next to sodas and juices in bodegas and grocery stores — days after a federal ban went into effect. The ..."
-      ],
-      "quote": "",
-      "imageCredit": "New York Post"
     },
     {
       "id": "fincen-banking-guidance",
