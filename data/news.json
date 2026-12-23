@@ -1,25 +1,32 @@
 {
-  "generatedAt": "2026-12-22T20:56:58.775Z",
+  "generatedAt": "2026-12-23T01:05:03.272Z",
   "sources": [
     "Marijuana Moment",
+    "KXAN Austin",
+    "Spectrum News",
+    "Yahoo Finance",
     "NORML",
     "Inc.com",
     "The Business Journals",
     "FOX 8 News",
     "Bloomberg Tax News",
     "City Journal",
-    "Yahoo Finance",
     "Shanken News Daily",
+    "Knoxville News Sentinel",
     "bankingjournal.aba",
     "The News & Observer",
     "Newswest 9",
     "The Baltimore Sun",
     "Tampa Bay Times",
-    "Yahoo",
     "Fort Worth Star-Telegram",
+    "NorthJersey.com",
     "The Daily News",
+    "Yahoo",
     "Fulton Sun",
+    "Forbes",
     "KVUE-TV Austin",
+    "JD Supra",
+    "Marshall Independent",
     "Fairmont Sentinel",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
@@ -27,7 +34,6 @@
     "KCBD NewsChannel 11",
     "The Washington Post",
     "Cannabis Business Times",
-    "Forbes",
     "Ganjapreneur",
     "USA TODAY",
     "KOTA Territory TV",
@@ -37,7 +43,6 @@
     "Maryland Daily Record",
     "New Hampshire Public Radio",
     "Stars and Stripes",
-    "The Tennessean",
     "Star Tribune",
     "CBS News",
     "Arkansas Democrat-Gazette",
@@ -46,15 +51,59 @@
     "Madison.com",
     "Jamaica Observer",
     "Times Union",
-    "New York Post",
-    "APG of Wisconsin",
-    "WTKR",
-    "Hoodline",
-    "ABC 7 Chicago",
-    "Milwaukee Journal Sentinel",
-    "The Mining Journal"
+    "New York Post"
   ],
   "articles": [
+    {
+      "id": "dea-won-t-approve-any-california-medical-marijuana-businesses-fo-31cfcc",
+      "title": "DEA Won’t Approve Any California Medical Marijuana Businesses For Rescheduling Protections Unless State Addresses Its Concerns, Officials Say",
+      "dek": "California officials say the Drug Enforcement Administration (DEA) told them it won’t grant federal registration and protections to any of the state’s medical marijuana businesses under cannabis rescheduling unless regulators…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/",
+      "publishedAt": "2026-12-22T23:27:36.000Z",
+      "category": "Federal",
+      "states": [
+        "CA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YA-L4lvkbLbhXSznC0wToA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "California officials say the Drug Enforcement Administration (DEA) told them it won’t grant federal registration and protections to any of the state’s medical marijuana businesses under cannabis rescheduling unless regulators address certain concerns—but it hasn’t clarified how far the changes would need to go.",
+        "In an update for licensees on Tuesday, the state Department of Cannabis Control (DCC) said that “recent developments have been less favorable than we hoped, and several questions remain unresolved” for the businesses it regulates.",
+        "“Last week, DEA headquarters told DCC it would not approve any California applicants unless the state addresses the following two issues identified in DEA orders to show cause,” the department said, referring to notices the federal agency has sent to businesses it is refusing to register. The issues are the “separation of medicinal and adult-use operations” and “California’s requirements for written medical recommendations.”",
+        "After Attorney General Todd Blanche issued an order in April that immediately moved marijuana products regulated by a state medical cannabis license from Schedule I of the Controlled Substances Act (CSA) to Schedule III, DEA began accepting registrations from medical cannabis dispensaries with a new form , giving expedited processing to those who applied within a 60-day window.",
+        "But DEA has been refusing to grant federal registration and protections to medical marijuana businesses in several states. In orders to show cause sent to applicants in at least California, Delaware, the District of Columbia, Illinois, Minnesota, North Dakota and Oregon, the agency has cited various provisions of those states’ laws as reasons it cannot register any business within those jurisdictions.",
+        "In May, California regulators proposed emergency marijuana rules to help the state’s businesses benefit from federal rescheduling . The change lets companies that serve both patients and recreational consumers split their operations under two licenses."
+      ],
+      "quote": "",
+      "imageCredit": "City Journal"
+    },
+    {
+      "id": "kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-s-d716ed",
+      "title": "Kansas Senate Has No ‘Appetite’ For Medical Marijuana, GOP Leader Says Despite Incoming Governor’s Legalization Push",
+      "dek": "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get cannabis…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-says-despite-incoming-governors-legalization-push/",
+      "publishedAt": "2026-12-22T21:47:24.000Z",
+      "category": "Science",
+      "states": [
+        "KS"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get cannabis reform through the legislature when lawmakers return next month.",
+        "Senate President Ty Masterson (R) made the remarks in a statement to The Kansas City Star. According to the paper, it’s the first time he has weighed in publicly on the issue since Gov.-elect Cindy Holscher (D), a vocal supporter of legalizing cannabis, defeated him in the governor’s race.",
+        "“I don’t believe the Senate currently has an appetite for an expanded medical marijuana program in Kansas,” Masterson said, adding that patients in the state can already get some cannabis-based medicines with a prescription.",
+        "“Kansas already has [Food and Drug Administration]-approved cannabinoid medications that are legal through prescription,” he said. “We believe this is sufficient as the federal government continues to do research into the medical applications of marijuana.”",
+        "Holscher’s office, however, says she still sees a way forward on the issue.",
+        "“Gov.-elect Holscher believes there is a path forward in the Legislature to move Kansas forward with responsible cannabis policy and she is committed to working with leaders in both chambers to get it done,” Holscher spokesperson Hans Torgerson said."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
     {
       "id": "maine-gop-lawmaker-files-bill-to-keep-hemp-thc-products-legal-in-f0ca93",
       "title": "Maine GOP Lawmaker Files Bill To Keep Hemp THC Products Legal In State Despite Federal Ban",
@@ -130,6 +179,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "conflicting-hemp-laws-create-enforcement-challenges-for-austin-p-0104f5",
+      "title": "Conflicting hemp laws create enforcement challenges for Austin police, confusion for Texas businesses",
+      "dek": "New federal restrictions on hemp products are raising questions about what's legal in Texas and how those laws will be enforced, particularly in Austin, where a voter-approved ordinance prevents the ...",
+      "author": "KXAN Austin",
+      "source": "KXAN Austin",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/conflicting-hemp-laws-create-enforcement-challenges-for-austin-police-confusion-for-texas-businesses/ar-AA2k9ZE0",
+      "publishedAt": "2026-12-22T16:11:10.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.jIingSw1r_4CB-9P4Rl1TQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal restrictions on hemp products are raising questions about what's legal in Texas and how those laws will be enforced, particularly in Austin, where a voter-approved ordinance prevents the ..."
+      ],
+      "quote": "",
+      "imageCredit": "KXAN Austin"
+    },
+    {
       "id": "all-delaware-s-top-cannabis-regulator-wants-for-christmas-is-coo-6135f7",
       "title": "All Delaware’s Top Cannabis Regulator Wants For Christmas Is Cooperation On Hemp And Marijuana Policy (Op-Ed)",
       "dek": "“I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.” By Joshua Sanderlin, Delaware Marijuana Commissioner The debate over the hemp loophole has exposed a larger problem: Federal…",
@@ -155,6 +224,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "cornbread-hemp-lays-off-staff-following-federal-hemp-ban-3181a9",
+      "title": "Cornbread Hemp lays off staff following federal hemp ban",
+      "dek": "LOUISVILLE, Ky. — A ban on nearly all hemp-derived THC products went into effect earlier this month after efforts to pause its implementation failed in Congress. Businesses are already feeling the ...",
+      "author": "Spectrum News",
+      "source": "Spectrum News",
+      "sourceUrl": "https://spectrumnews1.com/ky/louisville/news/2026/12/22/cornbread-hemp-cuts-staff-amid-federal-ban",
+      "publishedAt": "2026-12-22T15:32:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ThN77mhjl1QvWWe-PCA57w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "LOUISVILLE, Ky. — A ban on nearly all hemp-derived THC products went into effect earlier this month after efforts to pause its implementation failed in Congress. Businesses are already feeling the ..."
+      ],
+      "quote": "",
+      "imageCredit": "Spectrum News"
+    },
+    {
       "id": "medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-c88d57",
       "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
       "dek": "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats…",
@@ -178,6 +265,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "statement-from-marimed-ceo-and-president-jon-levine-regarding-th-68a35b",
+      "title": "Statement From MariMed CEO And President Jon Levine Regarding The Administrative Law Judge’s Recommendation On Adult-Use Cannabis Rescheduling",
+      "dek": "The following is a statement from Jon Levine, CEO and President of leading multi-state cannabis operator, (“MariMed”) (CSE: MRMD) (OTCQB: MRMD). We are extremely disappointed by Friday’s ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/statement-marimed-ceo-president-jon-220000892.html",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3XcIx_qx5boyUqNwBs0oWg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The following is a statement from Jon Levine, CEO and President of leading multi-state cannabis operator, (“MariMed”) (CSE: MRMD) (OTCQB: MRMD). We are extremely disappointed by Friday’s ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "firefighters-and-rescue-workers-who-live-out-of-state-can-now-re-ca728e",
@@ -399,6 +504,27 @@
       "imageCredit": ""
     },
     {
+      "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
+      "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
+      "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
+      "author": "Knoxville News Sentinel",
+      "source": "Knoxville News Sentinel",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennessee/ar-AA2k2jZc",
+      "publishedAt": "2026-12-22T07:37:09.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC",
+        "TN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ysYz7ouwnAQ3iqsv3RUDmA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee."
+      ],
+      "quote": "",
+      "imageCredit": "Knoxville News Sentinel"
+    },
+    {
       "id": "dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60",
       "title": "DEA review recommends keeping legal restrictions on non-medical marijuana",
       "dek": "Non-medical marijuana should remain a strictly controlled Schedule I drug with “a high overall potential for abuse,” the Drug Enforcement ...",
@@ -509,24 +635,6 @@
       "imageCredit": "Tampa Bay Times"
     },
     {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/confusion-reigns-states-try-protect-113012170.html",
-      "publishedAt": "2026-12-22T03:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-5Vyxng9q14wMBRQHCU2mQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
-      ],
-      "quote": "",
-      "imageCredit": "Boise State Public Radio"
-    },
-    {
       "id": "year-from-hell-tx-cannabis-businesses-face-another-round-of-thc--dee2b5",
       "title": "Year from hell: TX cannabis businesses face another round of THC restrictions",
       "dek": "Some stores have closed. For others, it's business as \"normal-ish.\" How new federal THC hemp rules are affecting North Texas businesses.",
@@ -547,6 +655,26 @@
       "imageCredit": "Fort Worth Star-Telegram"
     },
     {
+      "id": "is-it-legal-to-smoke-marijuana-in-public-in-new-jersey-30970a",
+      "title": "Is it legal to smoke marijuana in public in New Jersey?",
+      "dek": "Adults can legally buy, possess and consume recreational marijuana in New Jersey, but state law places restrictions on where cannabis can be smoked.",
+      "author": "NorthJersey.com",
+      "source": "NorthJersey.com",
+      "sourceUrl": "https://www.northjersey.com/story/news/new-jersey/2026/12/22/legal-smoke-marijuana-public-nj-weed-laws/93292578007/",
+      "publishedAt": "2026-12-22T02:42:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NJ"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.deKjvy_JwfinVAs15f5pYQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Adults can legally buy, possess and consume recreational marijuana in New Jersey, but state law places restrictions on where cannabis can be smoked."
+      ],
+      "quote": "",
+      "imageCredit": "NorthJersey.com"
+    },
+    {
       "id": "federal-hemp-ban-impacting-area-cannabis-businesses-29b0b0",
       "title": "Federal hemp ban impacting area cannabis businesses",
       "dek": "For two weeks, Mrs. Green’s CANNAry founder and owner Shelly Wolanske noticed customers making high-cost purchases in her dispensary.",
@@ -563,6 +691,26 @@
       ],
       "quote": "",
       "imageCredit": "The Daily News"
+    },
+    {
+      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-22584a",
+      "title": "Nevada's new laws cover everything from cannabis to parking",
+      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here's the breakdown on laws ranging from crosswalk parking citations to cannabis tax ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/nevadas-laws-cover-everything-cannabis-160000355.html",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NV"
+      ],
+      "tags": [],
+      "image": "https://s.yimg.com/lo/mysterio/api/406d176394fa9aaf51a1bb8ed50680d906185f40469c3bd7172d568c1a64b67f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_center_square_articles_912%2F416f5591fef800d537396e1dcda66f5e.jpg_up.jpg",
+      "body": [
+        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here's the breakdown on laws ranging from crosswalk parking citations to cannabis tax ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
     },
     {
       "id": "dea-judge-recommends-keeping-recreational-marijuana-in-schedule--4cca48",
@@ -606,6 +754,24 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b",
+      "title": "The Hemp Ban Could Trigger A Major Tax Problem: Section 280E",
+      "dek": "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/22/the-hemp-ban-could-trigger-a-major-tax-problem-section-280e/",
+      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ghMN5TqiyoGw901YvPd4tQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-dec-8c1496",
@@ -726,6 +892,42 @@
       ],
       "quote": "",
       "imageCredit": "Times Observer"
+    },
+    {
+      "id": "fincen-issues-bsa-guidance-for-financial-institutions-serving-ma-6d4722",
+      "title": "FinCEN Issues BSA Guidance for Financial Institutions Serving Marijuana-Associated Businesses",
+      "dek": "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ...",
+      "author": "JD Supra",
+      "source": "JD Supra",
+      "sourceUrl": "https://www.jdsupra.com/legalnews/fincen-issues-bsa-guidance-for-3791159/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "",
+      "body": [
+        "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ..."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
+      "author": "Marshall Independent",
+      "source": "Marshall Independent",
+      "sourceUrl": "https://www.marshallindependent.com/news/minnesota-news-apwire/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.KacT31I6RuQhuwRsHY6nFg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
+      ],
+      "quote": "",
+      "imageCredit": "Marshall Independent"
     },
     {
       "id": "fairmont-opts-to-keep-thc-drinks-917ded",
@@ -1237,27 +1439,6 @@
       "imageCredit": "Stars and Stripes"
     },
     {
-      "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
-      "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
-      "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
-      "author": "The Tennessean",
-      "source": "The Tennessean",
-      "sourceUrl": "https://www.tennessean.com/story/news/local/tennessee/2026/12/21/north-carolina-eyes-marijuana-regulation-what-it-means-for-tennessee/93294633007/",
-      "publishedAt": "2026-12-21T02:01:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC",
-        "TN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.qZAP2pHAq40o-qkCPie6pQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee."
-      ],
-      "quote": "",
-      "imageCredit": "The Tennessean"
-    },
-    {
       "id": "after-federal-regulation-changes-to-intoxicating-substances-some-353ef6",
       "title": "After federal regulation changes to intoxicating substances, some look to state for clarity",
       "dek": "After several federal changes, lawmakers and public health groups are pushing for the state to provide clarity on the regulation of hemp, medical cannabis and products containing a potent herbal ...",
@@ -1509,183 +1690,6 @@
       ],
       "quote": "",
       "imageCredit": "New York Post"
-    },
-    {
-      "id": "wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-wha-c18a8d",
-      "title": "Wisconsin Democrats are poised to legalize marijuana in 2027. What could that look like?",
-      "dek": "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form.",
-      "author": "APG of Wisconsin",
-      "source": "APG of Wisconsin",
-      "sourceUrl": "https://www.apg-wi.com/rice_lake_chronotype/news/wisconsin-democrats-are-poised-to-legalize-marijuana-in-2027-what-could-that-look-like/article_fb47b911-338f-47d9-853c-f4ce43171df0.html",
-      "publishedAt": "2026-12-20T09:40:00.000Z",
-      "category": "States",
-      "states": [
-        "WI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.1noQ_e-mlBKO9zbQMi-0FQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "There’s no question that Wisconsin Democrats, who will take full control of the state Legislature in early January, want to legalize marijuana in some way, shape or form."
-      ],
-      "quote": "",
-      "imageCredit": "APG of Wisconsin"
-    },
-    {
-      "id": "state-regulators-to-hold-vb-meeting-on-marijuana-retail-sales-436f9a",
-      "title": "State regulators to hold VB meeting on marijuana retail sales",
-      "dek": "With retail marijuana sales set to become legal in Virginia on July 1, 2027, state regulators and local governments are working to establish rules for the new industry.",
-      "author": "WTKR",
-      "source": "WTKR",
-      "sourceUrl": "https://www.wtkr.com/news/state-regulators-to-hold-vb-meeting-on-marijuana-retail-sales",
-      "publishedAt": "2026-12-20T09:28:00.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.VvO7mAAURmQ1X6De905U0Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "With retail marijuana sales set to become legal in Virginia on July 1, 2027, state regulators and local governments are working to establish rules for the new industry."
-      ],
-      "quote": "",
-      "imageCredit": "WTKR"
-    },
-    {
-      "id": "minnesota-brewery-discusses-impact-of-thc-beverage-ban-38681a",
-      "title": "Minnesota brewery discusses impact of THC beverage ban",
-      "dek": "Wade Carlson of Elm Creek Brewing Company stops by KARE 11 Sunday to discuss the impact of federal THC restrictions.",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/us/articles/minnesota-brewery-discusses-impact-thc-162306060.html",
-      "publishedAt": "2026-12-20T08:23:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/5e7d2520526746ead5d1bcc87c2e3e0cca2464faeda24662dc9f207bd17fa7a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkare_tegna_articles_776%2F2534fb03c99d5eec2cb4f720fee2cea8.jpg",
-      "body": [
-        "Wade Carlson of Elm Creek Brewing Company stops by KARE 11 Sunday to discuss the impact of federal THC restrictions."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "chicago-cannabis-stocks-slide-as-dea-judge-says-weed-should-stay-e4fc6d",
-      "title": "Chicago Cannabis Stocks Slide as DEA Judge Says Weed Should Stay Schedule I",
-      "dek": "A DEA judge just told the agency recreational weed should stay in the most restrictive drug category — and Chicago cannabis stocks felt it.",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/chicago-cannabis-stocks-slide-as-dea-judge-says-weed-should-stay-schedule-i/",
-      "publishedAt": "2026-12-20T07:38:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.gg9Vyxom7qHEElj1Hk15tA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A DEA judge just told the agency recreational weed should stay in the most restrictive drug category — and Chicago cannabis stocks felt it."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
-    },
-    {
-      "id": "our-chicago-assessing-the-thc-drink-ban-1b28d6",
-      "title": "Our Chicago: Assessing the THC drink ban",
-      "dek": "They were served at Lollapalooza and the United Center. But new state and federal laws are now impacting the availability of THC-infused drinks.",
-      "author": "ABC 7 Chicago",
-      "source": "ABC 7 Chicago",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/our-chicago-assessing-the-thc-drink-ban/ar-AA2k4w4O",
-      "publishedAt": "2026-12-20T07:16:48.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.TKypMucY4fuBz3M8G-wMNQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "They were served at Lollapalooza and the United Center. But new state and federal laws are now impacting the availability of THC-infused drinks."
-      ],
-      "quote": "",
-      "imageCredit": "ABC 7 Chicago"
-    },
-    {
-      "id": "bill-is-not-a-hemp-ban-it-closes-unregulated-thc-loophole-letter-300800",
-      "title": "Bill is not a hemp ban. It closes unregulated THC loophole. | Letter",
-      "dek": "Letter: Stores knew they were operating in a legal gray area with THC products, prioritizing rapid profits over public safety and accountability.",
-      "author": "Milwaukee Journal Sentinel",
-      "source": "Milwaukee Journal Sentinel",
-      "sourceUrl": "https://www.jsonline.com/story/opinion/readers/2026/12/20/federal-hemp-ban-wisconsin-gummies/93236970007/",
-      "publishedAt": "2026-12-20T03:02:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.9l-H42Kdvn2u0aWtzK--DA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Letter: Stores knew they were operating in a legal gray area with THC products, prioritizing rapid profits over public safety and accountability."
-      ],
-      "quote": "",
-      "imageCredit": "Milwaukee Journal Sentinel"
-    },
-    {
-      "id": "surly-brewing-co-furloughs-30-workers-amid-federal-hemp-thc-ban-fa2b5e",
-      "title": "Surly Brewing Co. furloughs 30 workers amid federal hemp THC ban",
-      "dek": "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/small-business/articles/surly-brewing-co-furloughs-30-042023342.html",
-      "publishedAt": "2026-12-19T20:20:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.u6_w-PCPBdANHccHykDyLQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A ban on THC products is drawing pushback from business leaders who say it will cost jobs and limit what adults can buy."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "indiana-gop-senator-s-bill-would-move-marijuana-to-schedule-iii--52bdef",
-      "title": "Indiana GOP Senator’s Bill Would Move Marijuana To Schedule III Under State Law",
-      "dek": "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because it would…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
-      "publishedAt": "2026-12-19T19:44:53.000Z",
-      "category": "Federal",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.AZSELCw-RPRhZ43HsWNY7g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "An Indiana Republican senator has filed a bill to move marijuana from Schedule I to Schedule III under state law—though a fiscal analysis says the change could end up leading to more impaired driving convictions because it would also eliminate an existing legal defense for drivers who have cannabis in their system but aren’t intoxicated.",
-        "The legislation from Sen. Mike Bohacek, prefiled for the 2027 session, would strike marijuana from Indiana’s list of Schedule I drugs and add it to Schedule III—alongside synthetic dronabinol in a Food and Drug Administration-approved product.",
-        "But it leaves tetrahydrocannabinols, or THC, in Schedule I.",
-        "That has implications for people who might be prosecuted under the state’s impaired driving law. Under current statute, driving with a Schedule I or II controlled substance or its metabolite in one’s blood counts as an operating while intoxicated (OWI) offense, “even if the person is not intoxicated,” according to a fiscal note on the bill from the state’s Legislative Services Agency.",
-        "There is currently a defense when the substance is marijuana, the driver wasn’t intoxicated and didn’t cause a crash, and the substance was identified through a chemical test.",
-        "Bohacek’s bill would repeal that defense, however."
-      ],
-      "quote": "",
-      "imageCredit": "KHOU"
-    },
-    {
-      "id": "federal-thc-ban-a-buzzkill-for-personal-liberty-60ef53",
-      "title": "Federal THC ban a buzzkill for personal liberty",
-      "dek": "In a just world, Willie Nelson would get to smoke his joints in peace at his Texas ranch in Spicewood while continuing to rake in millions from THC products. Alas, on Dec. 11, Willie was set to have ...",
-      "author": "The Mining Journal",
-      "source": "The Mining Journal",
-      "sourceUrl": "https://www.miningjournal.net/opinion/editorial/2026/12/federal-thc-ban-a-buzzkill-for-personal-liberty/",
-      "publishedAt": "2026-12-19T16:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-lCi8jLiYM46LV9-gCyK5g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "In a just world, Willie Nelson would get to smoke his joints in peace at his Texas ranch in Spicewood while continuing to rake in millions from THC products. Alas, on Dec. 11, Willie was set to have ..."
-      ],
-      "quote": "",
-      "imageCredit": "WGHP-TV Greensboro"
     },
     {
       "id": "fincen-banking-guidance",
