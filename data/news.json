@@ -1,10 +1,13 @@
 {
-  "generatedAt": "2026-12-24T07:40:40.314Z",
+  "generatedAt": "2026-12-24T15:22:43.477Z",
   "sources": [
     "Marijuana Moment",
+    "The Portland Press Herald",
+    "The Oklahoman",
+    "The Gazette",
     "Newsweek",
     "WNCN Raleigh",
-    "Yahoo",
+    "WTKR",
     "The White House",
     "Eurasia Review",
     "NORML",
@@ -29,28 +32,135 @@
     "Spectrum News",
     "Inc.com",
     "The Business Journals",
-    "FOX 8 News",
     "The News & Observer",
     "Bloomberg Tax News",
     "Fort Worth Star-Telegram",
     "City Journal",
     "St. Louis Post-Dispatch",
-    "The Knoxville News-Sentinel",
     "bankingjournal.aba",
     "Newswest 9",
     "The Baltimore Sun",
     "Tampa Bay Times",
     "News Tribune",
     "The Daily News",
+    "Yahoo",
     "KVUE-TV Austin",
     "JD Supra",
     "Portland Mercury",
-    "Marshall Independent",
-    "WVEC-TV Norfolk",
-    "WGHP-TV Greensboro",
-    "NewsOne"
+    "Marshall Independent"
   ],
   "articles": [
+    {
+      "id": "new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-h-5ec40b",
+      "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+      "dek": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on most…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+      "publishedAt": "2026-12-24T15:05:11.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-29.webp",
+      "body": [
+        "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on most intoxicating hemp products taking effect this month.",
+        "The legislative intent section of the new proposal from Assemblymember John Zaccaro, Jr. (D) says that “enlisting the help of everyday New Yorkers to report the sale of cannabinoid hemp beverages to the Office of Cannabis Management for further investigation, and providing eligibility to receive a financial reward of up to fifty dollars is a unique, yet impactful way to prevent the continued violation of state law and ensure these unlicensed products are removed from stores and those who sell them are held accountable.”",
+        "To claim the money, a person would need to give the Office of Cannabis Management (OCM) a picture of the beverage, the location where it was sold, the date and time the photo was taken and “any other identifiable information related to the advertisement and/or sale of such beverage.”",
+        "Applicants would also have to provide their name, address, phone number and email. Regulators could use those details only to identify who submitted the complaint and to distribute the award, and the bill says they “shall not distribute the identifiable information of a complainant to any individual or entity, or their agents, accused of violating this chapter.”",
+        "While the initiative would be called the New York State Illegal Cannabis Reward Program, the legislation as drafted would only pay people for reports about cannabinoid hemp beverages, not unlicensed marijuana sales more broadly.",
+        "Submitting a tip wouldn’t guarantee a payout, either. Awards would be subject to appropriation, and OCM would forward a complainant’s information to the state comptroller’s office for payment after finding a violation."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-9aef97",
+      "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
+      "dek": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy with how…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
+      "publishedAt": "2026-12-24T12:39:35.000Z",
+      "category": "Science",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy with how much it costs as the state prepares to launch legal recreational marijuana sales next year.",
+        "The Virginia Cannabis Control Authority (CCA) on Tuesday announced the results of its latest survey of patients in the state’s medical marijuana program , as well as a separate one of health care practitioners who certify them. A total of 348 patients and 90 practitioners responded between September 14 and October 16.",
+        "“Nearly all patients reported health benefits from medical cannabis use, with 94% agreeing that medical cannabis improved their diagnosed condition or symptoms and 91% agreeing that it reduced their need for prescription drugs for pain, up from 82% in 2024,” the agency’s report says.",
+        "“Practitioners also reported strong benefits, though at lower levels than patients,” it says, with 84 percent agreeing that medical cannabis improved their patients’ conditions and 74 percent saying it reduced their need for prescription pain medication.",
+        "More than nine in 10 practitioners said marijuana is helpful in treating insomnia (96 percent), pain (94 percent), anxiety (91 percent) and loss of appetite (91 percent).",
+        "At the same time, 70 percent of practitioners said there are mental health risks associated with using medical cannabis and 59 percent said there are physical health risks. Fifty-three percent of patients reported experiencing at least one side effect, with dry mouth, increased appetite and drowsiness or fatigue being the most common."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newslett-c5fb6e",
+      "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
+      "dek": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newsletter-december-24-2026/",
+      "publishedAt": "2026-12-24T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-28-at-10.58.02-AM-e1611860353683.webp",
+      "body": [
+        "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
+        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
+        "President Donald Trump signed a Farm Bill that changes rules for hemp crop testing and industry participation —and an industry group says it will work with Congress on “a technical fix” to an apparent drafting error that writes a key farmer protection backwards."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "maine-warns-of-moldy-medical-marijuana-flower-pre-rolls-36e418",
+      "title": "Maine warns of moldy medical marijuana flower, pre-rolls",
+      "dek": "Testing revealed unsafe levels of yeast and mold in flower and pre-rolls sold at 7 dispensaries across the state.",
+      "author": "The Portland Press Herald",
+      "source": "The Portland Press Herald",
+      "sourceUrl": "https://www.pressherald.com/2026/12/24/maine-warns-of-moldy-medical-marijuana-flower-pre-rolls/",
+      "publishedAt": "2026-12-24T05:29:00.000Z",
+      "category": "Federal",
+      "states": [
+        "ME"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.6nv5pNTZJ1_IAmbkI0mJgw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Testing revealed unsafe levels of yeast and mold in flower and pre-rolls sold at 7 dispensaries across the state."
+      ],
+      "quote": "",
+      "imageCredit": "The Portland Press Herald"
+    },
+    {
+      "id": "oklahoma-marijuana-tax-revenue-lowest-since-industry-launched-fecb92",
+      "title": "Oklahoma marijuana tax revenue lowest since industry launched",
+      "dek": "Oklahoma medical marijuana tax revenue is set to drop below $100 million this year as market competition and regulations shift.",
+      "author": "The Oklahoman",
+      "source": "The Oklahoman",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahoma-marijuana-tax-revenue-lowest-since-industry-launched/ar-AA2kgkQI",
+      "publishedAt": "2026-12-24T03:01:41.000Z",
+      "category": "Business",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.WIiZ6Grt62LgnhVP-jDu3Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Oklahoma medical marijuana tax revenue is set to drop below $100 million this year as market competition and regulations shift."
+      ],
+      "quote": "",
+      "imageCredit": "The Oklahoman"
+    },
     {
       "id": "trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-b99841",
       "title": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
@@ -73,6 +183,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "editorial-pot-s-perils-reaffirmed-rescheduling-derailed-8a4716",
+      "title": "EDITORIAL: Pot’s perils reaffirmed; rescheduling derailed",
+      "dek": "The Trump administration has hit a roadblock in its reckless attempt to “reschedule” marijuana. An administrative law judge at the U.S. Drug Enforcement Administration (DEA) ruled last Friday the ...",
+      "author": "The Gazette",
+      "source": "The Gazette",
+      "sourceUrl": "https://gazette.com/2026/12/24/editorial-pots-perils-reaffirmed-rescheduling-derailed/",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A5vno3qmzvvy_XBSsZP2yw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Trump administration has hit a roadblock in its reckless attempt to “reschedule” marijuana. An administrative law judge at the U.S. Drug Enforcement Administration (DEA) ruled last Friday the ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Gazette"
     },
     {
       "id": "joe-rogan-calls-out-corrupt-republicans-over-marijuana-reform-331a81",
@@ -138,11 +266,11 @@
     {
       "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
       "title": "Virginia prepares for legal cannabis sales as hopeful business owners learn about licensing",
-      "dek": "Virginia is preparing to launch its legal recreational cannabis market in 2027, and prospective business owners are already working to secure a place in the emerging industry. The Virginia Cannabis ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/videos/virginia-prepares-legal-cannabis-sales-235544648.html",
-      "publishedAt": "2026-12-23T15:55:00.000Z",
+      "dek": "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027.",
+      "author": "WTKR",
+      "source": "WTKR",
+      "sourceUrl": "https://www.wtkr.com/news/in-the-community/virginia-beach/virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-owners-learn-about-licensing",
+      "publishedAt": "2026-12-23T16:01:00.000Z",
       "category": "Business",
       "states": [
         "VA"
@@ -150,7 +278,7 @@
       "tags": [],
       "image": "https://www.bing.com/th?id=ONUT.Jvka8TxP8yVE9HZGFVvn7w&pid=News&w=900&h=520&c=7",
       "body": [
-        "Virginia is preparing to launch its legal recreational cannabis market in 2027, and prospective business owners are already working to secure a place in the emerging industry. The Virginia Cannabis ..."
+        "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027."
       ],
       "quote": "",
       "imageCredit": "WTKR"
@@ -1040,24 +1168,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "see-how-much-ohioans-spent-on-cannabis-in-2026-816b03",
-      "title": "See how much Ohioans spent on cannabis in 2026",
-      "dek": "Recreational marijuana has brought in more than $2.15 billion since sales first began in August 2024. Of the $1.26 billion Ohioans spent on cannabis in 2026, more than $1 billion was on ...",
-      "author": "FOX 8 News",
-      "source": "FOX 8 News",
-      "sourceUrl": "https://fox8.com/news/see-how-much-ohioans-spent-on-cannabis-in-2026/",
-      "publishedAt": "2026-12-22T12:13:00.000Z",
-      "category": "Business",
-      "states": [],
-      "tags": [],
-      "image": "",
-      "body": [
-        "Recreational marijuana has brought in more than $2.15 billion since sales first began in August 2024. Of the $1.26 billion Ohioans spent on cannabis in 2026, more than $1 billion was on ..."
-      ],
-      "quote": "",
-      "imageCredit": ""
-    },
-    {
       "id": "will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-f1ebda",
       "title": "Will NC change its marijuana and hemp laws? What incoming leaders have said",
       "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
@@ -1099,7 +1209,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1192,27 +1302,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
-      "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
-      "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
-      "author": "The Knoxville News-Sentinel",
-      "source": "The Knoxville News-Sentinel",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennessee/ar-AA2k2jZc",
-      "publishedAt": "2026-12-22T07:37:09.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC",
-        "TN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ysYz7ouwnAQ3iqsv3RUDmA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee."
-      ],
-      "quote": "",
-      "imageCredit": "The Knoxville News-Sentinel"
     },
     {
       "id": "dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60",
@@ -1607,85 +1696,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "virginia-caps-initial-retail-marijuana-licenses-at-163-york-coun-40d9f8",
-      "title": "Virginia caps initial retail marijuana licenses at 163; York County approves restrictions on cannabis businesses",
-      "dek": "Virginia prepares for legal marijuana sales in 2027 with 163 initial retail licenses approved and new business restrictions adopted in York County.",
-      "author": "WVEC-TV Norfolk",
-      "source": "WVEC-TV Norfolk",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/virginia-caps-initial-retail-marijuana-licenses-at-163-york-county-approves-restrictions-on-cannabis-businesses/ar-AA2k57w7",
-      "publishedAt": "2026-12-21T14:45:13.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.v5QoUm_ls6dcHZWY5f7big&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Virginia prepares for legal marijuana sales in 2027 with 163 initial retail licenses approved and new business restrictions adopted in York County."
-      ],
-      "quote": "",
-      "imageCredit": "WVEC-TV Norfolk"
-    },
-    {
-      "id": "liberty-farm-struggles-with-federal-hemp-ban-during-holiday-seas-baf9cc",
-      "title": "Liberty farm struggles with federal hemp ban during holiday season",
-      "dek": "LIBERTY, N.C. (WGHP) — Among the local businesses that are dealing with the impacts of the federal government’s ban on hemp are the farms that grow it. Clarenda Stanley, the owner of Green Heffa Farms ...",
-      "author": "WGHP-TV Greensboro",
-      "source": "WGHP-TV Greensboro",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/liberty-farm-struggles-with-federal-hemp-ban-during-holiday-season/ar-AA2k57GG",
-      "publishedAt": "2026-12-21T14:40:10.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-lCi8jLiYM46LV9-gCyK5g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "LIBERTY, N.C. (WGHP) — Among the local businesses that are dealing with the impacts of the federal government’s ban on hemp are the farms that grow it. Clarenda Stanley, the owner of Green Heffa Farms ..."
-      ],
-      "quote": "",
-      "imageCredit": "WGHP-TV Greensboro"
-    },
-    {
-      "id": "marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-sa-3d83f6",
-      "title": "Marijuana Rescheduling Is Now In The Hands Of A DEA Chief Who Said His Stance On Cannabis Is ‘Just Say No’",
-      "dek": "The decision on whether to move non-medical marijuana out of Schedule I now rests with a federal drug enforcement chief who has linked cannabis use to youth suicide and schizophrenia and selected only opponents of the reform to…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-said-his-stance-on-cannabis-is-just-say-no/",
-      "publishedAt": "2026-12-21T14:11:36.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The decision on whether to move non-medical marijuana out of Schedule I now rests with a federal drug enforcement chief who has linked cannabis use to youth suicide and schizophrenia and selected only opponents of the reform to take part in the agency’s hearing on it—though he also pledged to make the rescheduling process a top priority and has overseen his agency’s defense of the Trump administration’s proposal.",
-        "Drug Enforcement Administration (DEA) Administrator Terrance Cole will make the call after the agency’s chief administrative law judge, Derek Julius, recommended on Friday that non-medical marijuana should stay in Schedule I, rejecting the Trump administration’s rescheduling proposal .",
-        "“The tribunal recommends finding that the Government failed to meet its burden of proof…and recommends that marijuana not already in Schedule III remain in Schedule I,” Julius wrote in the decision.",
-        "The DEA hearing that Julius oversaw considered moving all marijuana to Schedule III, after Attorney General Todd Blanche in April issued an order that immediately reclassified state-licensed medical cannabis from Schedule I of the Controlled Substances Act (CSA) to Schedule III.",
-        "Now, the fate of broader marijuana rescheduling rests with an official who, in the years leading up to his DEA appointment, left little doubt about his opposition to cannabis.",
-        "Before Trump picked him to lead DEA in February 2025, Cole—who previously worked at the agency for 21 years—served as Virginia’s secretary of Public Safety and Homeland Security under then-Gov. Glenn Youngkin (R), an opponent of legalization. Part of his responsibility in that role was to oversee the state Cannabis Control Authority (CCA)."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "states-say-they-won-t-enforce-federal-ban-on-thc-products-a0755e",
-      "title": "States Say They Won’t Enforce Federal Ban On THC Products",
-      "dek": "The nearly $40 billion hemp industry is scrambling after the federal government effectively banned the interstate transportation of THC products.",
-      "author": "NewsOne",
-      "source": "NewsOne",
-      "sourceUrl": "https://newsone.com/6878241/states-wont-enforce-federal-thc-products-ban/",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.WcPunAtCmiZ6EWRLhCYs2w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The nearly $40 billion hemp industry is scrambling after the federal government effectively banned the interstate transportation of THC products."
-      ],
-      "quote": "",
-      "imageCredit": "NewsOne"
     },
     {
       "id": "fincen-banking-guidance",
