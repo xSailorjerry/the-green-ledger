@@ -1,25 +1,30 @@
 {
-  "generatedAt": "2026-12-24T01:07:26.888Z",
+  "generatedAt": "2026-12-24T07:40:40.314Z",
   "sources": [
     "Marijuana Moment",
+    "Newsweek",
+    "WNCN Raleigh",
+    "Yahoo",
     "The White House",
     "Eurasia Review",
     "NORML",
     "Yahoo Finance",
     "95.3 MNC",
     "The Hill",
-    "Newsweek",
-    "The Guardian",
+    "CNBC",
+    "InForum",
     "WJW-TV Cleveland",
     "Associated Press News",
     "HuffPost",
-    "CNBC",
     "High Times",
     "Bangor Daily News",
+    "The Guardian",
     "Forbes",
+    "WTOP",
     "NorthJersey.com",
     "mlive",
     "KXAN Austin",
+    "Hoodline",
     "The Austin Chronicle",
     "Spectrum News",
     "Inc.com",
@@ -29,7 +34,6 @@
     "Bloomberg Tax News",
     "Fort Worth Star-Telegram",
     "City Journal",
-    "Shanken News Daily",
     "St. Louis Post-Dispatch",
     "The Knoxville News-Sentinel",
     "bankingjournal.aba",
@@ -38,16 +42,13 @@
     "Tampa Bay Times",
     "News Tribune",
     "The Daily News",
-    "Yahoo",
     "KVUE-TV Austin",
     "JD Supra",
     "Portland Mercury",
     "Marshall Independent",
     "WVEC-TV Norfolk",
     "WGHP-TV Greensboro",
-    "NewsOne",
-    "KCBD NewsChannel 11",
-    "The Washington Post"
+    "NewsOne"
   ],
   "articles": [
     {
@@ -74,6 +75,44 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "joe-rogan-calls-out-corrupt-republicans-over-marijuana-reform-331a81",
+      "title": "Joe Rogan calls out \"corrupt\" Republicans over marijuana reform",
+      "dek": "The podcaster questioned lawmakers' motivations, arguing that financial interests are taking priority over public health.",
+      "author": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/joe-rogan-calls-out-corrupt-republicans-over-marijuana-reform/ar-AA2kf6og",
+      "publishedAt": "2026-12-23T19:36:24.000Z",
+      "category": "States",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IEAsETOcZehp9w7rhL3Ohw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The podcaster questioned lawmakers' motivations, arguing that financial interests are taking priority over public health."
+      ],
+      "quote": "",
+      "imageCredit": "Newsweek"
+    },
+    {
+      "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
+      "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
+      "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
+      "author": "WNCN Raleigh",
+      "source": "WNCN Raleigh",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
+      "publishedAt": "2026-12-23T18:52:55.000Z",
+      "category": "Federal",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "cannabis-can-t-build-a-sustainable-future-by-destroying-its-own--0919e7",
       "title": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
       "dek": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to act were…",
@@ -95,6 +134,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
+      "title": "Virginia prepares for legal cannabis sales as hopeful business owners learn about licensing",
+      "dek": "Virginia is preparing to launch its legal recreational cannabis market in 2027, and prospective business owners are already working to secure a place in the emerging industry. The Virginia Cannabis ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/videos/virginia-prepares-legal-cannabis-sales-235544648.html",
+      "publishedAt": "2026-12-23T15:55:00.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Jvka8TxP8yVE9HZGFVvn7w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Virginia is preparing to launch its legal recreational cannabis market in 2027, and prospective business owners are already working to secure a place in the emerging industry. The Virginia Cannabis ..."
+      ],
+      "quote": "",
+      "imageCredit": "WTKR"
     },
     {
       "id": "rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedul-6cd294",
@@ -339,22 +398,42 @@
       "imageCredit": "Newsweek"
     },
     {
-      "id": "demand-for-medical-cannabis-is-soaring-could-it-soon-be-availabl-2e7765",
-      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-      "dek": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ...",
-      "author": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-      "publishedAt": "2026-12-23T09:11:00.000Z",
-      "category": "Science",
+      "id": "trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-an-510de2",
+      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "dek": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "author": "CNBC",
+      "source": "CNBC",
+      "sourceUrl": "https://www.msn.com/en-us/money/markets/trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-and-delaying-snap-cuts/ar-AA2kcZNV",
+      "publishedAt": "2026-12-23T09:36:45.000Z",
+      "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ORMS.6b443bb0f609f9727af2905ea1c3ec70&pid=News&w=900&h=520&c=7",
       "body": [
-        "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ..."
+        "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
       ],
       "quote": "",
-      "imageCredit": "U.S. News & World Report"
+      "imageCredit": "CNBC"
+    },
+    {
+      "id": "laduke-hating-on-hemp-thc-a-dumb-idea-42073d",
+      "title": "LaDuke: Hating on hemp, THC a dumb idea",
+      "dek": "A column by Winona LaDuke, an Ojibwe writer and economist on Minnesota’s White Earth Reservation. She also is co-curator of the Giiwedinong Museum in Park Rapids, Minnesota.",
+      "author": "InForum",
+      "source": "InForum",
+      "sourceUrl": "https://www.inforum.com/opinion/columns/laduke-hating-on-hemp-thc-a-dumb-idea",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.sUeyUWysPqE1mq1kbIHsdA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A column by Winona LaDuke, an Ojibwe writer and economist on Minnesota’s White Earth Reservation. She also is co-curator of the Giiwedinong Museum in Park Rapids, Minnesota."
+      ],
+      "quote": "",
+      "imageCredit": "InForum"
     },
     {
       "id": "can-you-fly-with-marijuana-what-tsa-rules-say-2d7145",
@@ -519,6 +598,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "demand-for-medical-cannabis-is-soaring-could-it-soon-be-availabl-2e7765",
+      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+      "dek": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ...",
+      "author": "The Guardian",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+      "publishedAt": "2026-12-22T21:09:00.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
       "id": "texas-lawmaker-seeks-major-expansion-of-medical-cannabis-program-eece65",
       "title": "Texas Lawmaker Seeks Major Expansion Of Medical Cannabis Program",
       "dek": "A Texas lawmaker has proposed expanding the state's medical cannabis program, allowing medical-grade flower, widening patient access and easing industry restrictions.",
@@ -537,6 +634,26 @@
       ],
       "quote": "",
       "imageCredit": "KHOU"
+    },
+    {
+      "id": "what-s-the-sweet-spot-for-retail-marijuana-stores-in-northern-vi-d1a767",
+      "title": "What’s the ‘sweet spot’ for retail marijuana stores in Northern Virginia?",
+      "dek": "During a Virginia Cannabis Control Authority meeting last week, the group said it will make 163 retail marijuana licenses available across the Commonwealth.",
+      "author": "WTOP",
+      "source": "WTOP",
+      "sourceUrl": "https://wtop.com/virginia/2026/12/whats-the-sweet-spot-for-retail-marijuana-stores-in-northern-virginia/",
+      "publishedAt": "2026-12-22T20:53:00.000Z",
+      "category": "Federal",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.rNXmHpKt3Th52qdPiLHd6w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "During a Virginia Cannabis Control Authority meeting last week, the group said it will make 163 retail marijuana licenses available across the Commonwealth."
+      ],
+      "quote": "",
+      "imageCredit": "WTOP"
     },
     {
       "id": "maine-gop-lawmaker-files-bill-to-keep-hemp-thc-products-legal-in-f0ca93",
@@ -671,6 +788,26 @@
       ],
       "quote": "",
       "imageCredit": "KXAN Austin"
+    },
+    {
+      "id": "new-york-s-top-court-says-cannabis-conviction-appeals-can-procee-7b450b",
+      "title": "New York's Top Court Says Cannabis Conviction Appeals Can Proceed, Reviving Mayers Case",
+      "dek": "New York's highest court just reopened the door for people challenging substituted cannabis convictions to appeal.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/new-york-s-top-court-says-cannabis-conviction-appeals-can-proceed-reviving-mayers-case/",
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Y5Dpb5_DB__0LEYMAuw1Lg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York's highest court just reopened the door for people challenging substituted cannabis convictions to appeal."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
     },
     {
       "id": "the-federal-hemp-ban-took-effect-this-month-how-does-it-impact-t-92c00c",
@@ -962,7 +1099,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1034,24 +1171,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "the-2026-farm-bill-passes-with-no-backpedaling-on-hemp-ban-9a147c",
-      "title": "The 2026 Farm Bill Passes With No Backpedaling On Hemp Ban",
-      "dek": "On December 18, the United States Senate voted to approve the Farm, Food, and National Security Act of 2026 (the formal name for the Farm Bill), sending the legislation to President Trump’s desk ...",
-      "author": "Shanken News Daily",
-      "source": "Shanken News Daily",
-      "sourceUrl": "https://www.shankennewsdaily.com/2026/12/22/41506/the-2026-farm-bill-passes-with-no-backpedaling-on-hemp-ban/",
-      "publishedAt": "2026-12-22T08:03:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "",
-      "body": [
-        "On December 18, the United States Senate voted to approve the Farm, Food, and National Security Act of 2026 (the formal name for the Farm Bill), sending the legislation to President Trump’s desk ..."
-      ],
-      "quote": "",
-      "imageCredit": ""
     },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-to-apply-fil-42f2bd",
@@ -1567,134 +1686,6 @@
       ],
       "quote": "",
       "imageCredit": "NewsOne"
-    },
-    {
-      "id": "florida-group-files-new-marijuana-legalization-ballot-measure-fo-7d5c78",
-      "title": "Florida Group Files New Marijuana Legalization Ballot Measure For 2028",
-      "dek": "This voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Florida activists filed a new ballot initiative to legalize recreational marijuana, making ...",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/21/florida-group-files-new-marijuana-legalization-ballot-measure-for-2028/",
-      "publishedAt": "2026-12-21T13:48:00.000Z",
-      "category": "States",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.P52zyWxbr0c928kpa20AwA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "This voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Florida activists filed a new ballot initiative to legalize recreational marijuana, making ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
-    },
-    {
-      "id": "tennessee-government-commission-recommends-lawmakers-adopt-pharm-5d502f",
-      "title": "Tennessee Government Commission Recommends Lawmakers Adopt Pharmacist-Led Medical Marijuana Program Without Smokable Products",
-      "dek": "A GOP senator said he will discuss potential medical cannabis legislation when the commission’s recommendations are formally sent to lawmakers. By Adam Friedman, Tennessee Lookout The Tennessee Medical Cannabis Commission will…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
-      "publishedAt": "2026-12-21T13:35:20.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A GOP senator said he will discuss potential medical cannabis legislation when the commission’s recommendations are formally sent to lawmakers.",
-        "The Tennessee Medical Cannabis Commission will recommend that state lawmakers adopt a pharmacy-driven medical marijuana program that doesn’t include any smokable products.",
-        "The commission finalized its recommendations at a meeting this month and will send them to the Tennessee General Assembly at the start of the year, ahead of the 2027 legislative session.",
-        "Prescriptions for medical marijuana filled at pharmacies differ from those in other states that have allowed dispensaries and drew criticism from Clint Palmer, a Tennessee-based lawyer at the Hemp Law Group.",
-        "Palmer told commissioner members that the recommendation to go with the pharmacy versus dispensary model was about trying to tailor a bill for lawmakers instead of what they think is the best situation for patients.",
-        "“It’s not up to you to get them a (bill) that will pass,” Palmer said. “It’s up to you to give them a recommendation based on what you’re educated on.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "it-s-high-time-to-legalize-marijuana-in-iowa-incoming-governor-s-0522e9",
-      "title": "It’s ‘High Time’ To Legalize Marijuana In Iowa, Incoming Governor Says In New Fundraising Email",
-      "dek": "Iowa’s incoming Democratic governor is asking supporters to chip in to help his push to legalize marijuana, saying in a new fundraising email that following last month’s elections he’s no longer the only statewide elected…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/its-high-time-to-legalize-marijuana-in-iowa-incoming-governor-says-in-new-fundraising-email/",
-      "publishedAt": "2026-12-21T12:55:45.000Z",
-      "category": "Federal",
-      "states": [
-        "IA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ms0L8TqavAxzSFbyX5WcNQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Iowa’s incoming Democratic governor is asking supporters to chip in to help his push to legalize marijuana, saying in a new fundraising email that following last month’s elections he’s no longer the only statewide elected official who backs the reform.",
-        "Gov.-elect Rob Sand (D), who is currently the state auditor, sent the message to supporters on Friday with the subject line “I like stuff that makes sense.” He argued that legalizing cannabis would create jobs, help farmers and generate tax revenue for the state.",
-        "“Did you know that up until a few weeks ago, I was the only statewide elected official in Iowa who openly supported legalizing weed?” Sand wrote. “Yup, the same partisan insiders who spent a decade tanking Iowa’s economy oppose a common-sense policy that would generate millions in tax revenue.”",
-        "“I’m happy to say that after November 3rd, I’m alone no more,” the governor-elect wrote. “A growing number of elected officials are ready to legalize weed in Iowa.”",
-        "The email didn’t say which other officials he was referring to.",
-        "“Legalizing weed would grow a brand-new industry that brings much-needed new jobs to the Hawkeye State,” Sand wrote. “It’ll also support our farmers at a time when they could use a little boost.”"
-      ],
-      "quote": "",
-      "imageCredit": "The Kansas City Star"
-    },
-    {
-      "id": "lt-gov-dan-patrick-praises-federal-thc-ban-calls-for-texas-agenc-7e291c",
-      "title": "Lt. Gov. Dan Patrick praises federal THC ban, calls for Texas agencies to align rules",
-      "dek": "Lt. Gov. Dan Patrick on Monday praised what he described as a federal ban on intoxicating THC products and called on two Texas agencies to align their rules with federal law.",
-      "author": "KCBD NewsChannel 11",
-      "source": "KCBD NewsChannel 11",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/lt-gov-dan-patrick-praises-federal-thc-ban-calls-for-texas-agencies-to-align-rules/ar-AA2k4JTX",
-      "publishedAt": "2026-12-21T12:51:25.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.850d3bdb8cefbefbc7fee5e83eade01f&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Lt. Gov. Dan Patrick on Monday praised what he described as a federal ban on intoxicating THC products and called on two Texas agencies to align their rules with federal law."
-      ],
-      "quote": "",
-      "imageCredit": "KCBD NewsChannel 11"
-    },
-    {
-      "id": "pillen-approves-amended-nebraska-medical-cannabis-regulations-in-e55900",
-      "title": "Pillen approves amended Nebraska medical cannabis regulations, including $31K in minimum annual fees",
-      "dek": "Nebraska Gov. Jim Pillen on Monday approved an amended set of regulations from the state Medical Cannabis Commission, which will take effect Saturday and include at least $31,000 in annual ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/pillen-approves-amended-nebraska-medical-200216816.html",
-      "publishedAt": "2026-12-21T12:02:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NE"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Nebraska Gov. Jim Pillen on Monday approved an amended set of regulations from the state Medical Cannabis Commission, which will take effect Saturday and include at least $31,000 in annual ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "beer-giants-and-cannabis-firms-clash-over-who-owns-the-buzz-b3c226",
-      "title": "Beer giants and cannabis firms clash over who owns the buzz",
-      "dek": "A cannabis group wants the Justice Department to investigate whether brewers colluded to keep hemp beverages off store shelves.",
-      "author": "The Washington Post",
-      "source": "The Washington Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/beer-giants-and-cannabis-firms-clash-over-who-owns-the-buzz/ar-AA2k3VyU",
-      "publishedAt": "2026-12-21T11:31:52.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.tNKS9OKmegae3AdnMWBdKQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A cannabis group wants the Justice Department to investigate whether brewers colluded to keep hemp beverages off store shelves."
-      ],
-      "quote": "",
-      "imageCredit": "The Washington Post"
     },
     {
       "id": "fincen-banking-guidance",
