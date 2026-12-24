@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-24T15:22:43.477Z",
+  "generatedAt": "2026-12-24T20:46:31.988Z",
   "sources": [
     "Marijuana Moment",
+    "Forbes",
+    "OK Magazine",
+    "AOL",
+    "WBUR",
+    "WEAR-TV",
     "The Portland Press Herald",
     "The Oklahoman",
     "The Gazette",
@@ -14,15 +19,15 @@
     "Yahoo Finance",
     "95.3 MNC",
     "The Hill",
+    "The New York Times",
     "CNBC",
     "InForum",
+    "The Guardian",
     "WJW-TV Cleveland",
     "Associated Press News",
     "HuffPost",
     "High Times",
     "Bangor Daily News",
-    "The Guardian",
-    "Forbes",
     "WTOP",
     "NorthJersey.com",
     "mlive",
@@ -38,18 +43,39 @@
     "City Journal",
     "St. Louis Post-Dispatch",
     "bankingjournal.aba",
-    "Newswest 9",
     "The Baltimore Sun",
     "Tampa Bay Times",
+    "25 News KXXV",
     "News Tribune",
     "The Daily News",
-    "Yahoo",
-    "KVUE-TV Austin",
-    "JD Supra",
-    "Portland Mercury",
-    "Marshall Independent"
+    "Yahoo"
   ],
   "articles": [
+    {
+      "id": "federal-marijuana-rescheduling-has-been-followed-by-one-turn-aft-63487f",
+      "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
+      "dek": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in December, the…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
+      "publishedAt": "2026-12-24T16:03:45.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MO"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YA-L4lvkbLbhXSznC0wToA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.”",
+        "Missouri issued 42 marijuana microbusiness licenses in December, the first batch from its third lottery for a program designed to give smaller operators a foothold in the industry. The state will eventually have 144 of these small-scale dispensary and wholesale licenses.",
+        "At the same time, state regulators saw no need to raise the broader limits on marijuana licenses after studying the market . They want to see what happens when more of those smaller businesses open.",
+        "Amy Moore, director of Missouri’s Division of Cannabis Regulation, spoke with The Independent about that decision, the rollout of the state’s intoxicating hemp law and what federal rescheduling meant for a year of change in the industry.",
+        "What were some of the big events in cannabis this year?",
+        "Pretty early in the year is when we finally got our revisions to the microbusiness rule finalized. Though edits happen along the way, I think we were successful in accomplishing our main goals for the rule. Of course, we’re in the application period right now, so we’ll see if we were successful in the goals of the rule. So that was a big event."
+      ],
+      "quote": "",
+      "imageCredit": "City Journal"
+    },
     {
       "id": "new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-h-5ec40b",
       "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
@@ -99,6 +125,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
+      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
+      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
+      "publishedAt": "2026-12-24T11:41:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
       "id": "trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newslett-c5fb6e",
       "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
       "dek": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make…",
@@ -120,6 +164,82 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "joe-rogan-says-republicans-have-made-cannabis-users-criminals-as-cdff96",
+      "title": "Joe Rogan says Republicans have made cannabis users criminals, asks why weed is treated differently from Klonopin and alcohol",
+      "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
+      "author": "OK Magazine",
+      "source": "OK Magazine",
+      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
+      "publishedAt": "2026-12-24T11:08:13.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
+      ],
+      "quote": "",
+      "imageCredit": "OK Magazine"
+    },
+    {
+      "id": "south-carolina-house-democrats-aim-to-change-state-marijuana-law-d59cea",
+      "title": "South Carolina House Democrats aim to change state marijuana laws",
+      "dek": "South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for certain drug offenses. Under ...",
+      "author": "AOL",
+      "source": "AOL",
+      "sourceUrl": "https://www.aol.com/articles/south-carolina-house-democrats-aim-190140000.html",
+      "publishedAt": "2026-12-24T11:01:00.000Z",
+      "category": "Federal",
+      "states": [
+        "SC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Jaw8zMZQSJm56IWDNVKAnA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for certain drug offenses. Under ..."
+      ],
+      "quote": "",
+      "imageCredit": "AOL"
+    },
+    {
+      "id": "some-states-say-they-won-t-enforce-the-federal-thc-ban-can-they--9215c6",
+      "title": "Some states say they won't enforce the federal THC ban. Can they do that",
+      "dek": "About a dozen states say they won't enforce a new federal law banning many hemp-derived THC products, including gummies and seltzers. Can states do that, and will it help hemp companies?",
+      "author": "WBUR",
+      "source": "WBUR",
+      "sourceUrl": "https://www.wbur.org/hereandnow/2026/12/24/hemp-derived-thc-products",
+      "publishedAt": "2026-12-24T08:58:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.hrwJXvqUkkgh9G_19TualQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "About a dozen states say they won't enforce a new federal law banning many hemp-derived THC products, including gummies and seltzers. Can states do that, and will it help hemp companies?"
+      ],
+      "quote": "",
+      "imageCredit": "NPR"
+    },
+    {
+      "id": "pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-d-016221",
+      "title": "Pensacola-area Legal Leaf shuts five stores after federal hemp-derived THC ban",
+      "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
+      "author": "WEAR-TV",
+      "source": "WEAR-TV",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
+      "publishedAt": "2026-12-24T08:12:32.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YBGDvzWhmDHGkMsn8D-ZPQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida."
+      ],
+      "quote": "",
+      "imageCredit": "WEAR-TV"
     },
     {
       "id": "maine-warns-of-moldy-medical-marijuana-flower-pre-rolls-36e418",
@@ -495,12 +615,12 @@
       "dek": "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ...",
       "author": "The Hill",
       "source": "The Hill",
-      "sourceUrl": "https://www.msn.com/en-us/news/politics/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
       "publishedAt": "2026-12-23T10:11:36.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2XxK9f0gP4DJNp98Z3OIgg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.jIx1nNIvaglSP1_rQ5I76A&pid=News&w=900&h=520&c=7",
       "body": [
         "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ..."
       ],
@@ -524,6 +644,24 @@
       ],
       "quote": "",
       "imageCredit": "Newsweek"
+    },
+    {
+      "id": "trump-signs-sweeping-bill-that-protects-farmers-and-delays-food--78c1cd",
+      "title": "Trump Signs Sweeping Bill That Protects Farmers and Delays Food Aid Cuts",
+      "dek": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
+      "author": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "publishedAt": "2026-12-23T09:41:00.000Z",
+      "category": "States",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.1HS0l2Hun92YFx3HHwBeqw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud."
+      ],
+      "quote": "",
+      "imageCredit": "The New York Times"
     },
     {
       "id": "trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-an-510de2",
@@ -562,6 +700,24 @@
       ],
       "quote": "",
       "imageCredit": "InForum"
+    },
+    {
+      "id": "demand-for-medical-cannabis-is-soaring-could-it-soon-be-availabl-2e7765",
+      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+      "dek": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ...",
+      "author": "The Guardian",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+      "publishedAt": "2026-12-23T08:48:00.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "can-you-fly-with-marijuana-what-tsa-rules-say-2d7145",
@@ -721,24 +877,6 @@
         "“Kansas already has [Food and Drug Administration]-approved cannabinoid medications that are legal through prescription,” he said. “We believe this is sufficient as the federal government continues to do research into the medical applications of marijuana.”",
         "Holscher’s office, however, says she still sees a way forward on the issue.",
         "“Gov.-elect Holscher believes there is a path forward in the Legislature to move Kansas forward with responsible cannabis policy and she is committed to working with leaders in both chambers to get it done,” Holscher spokesperson Hans Torgerson said."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "demand-for-medical-cannabis-is-soaring-could-it-soon-be-availabl-2e7765",
-      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-      "dek": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ...",
-      "author": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-      "publishedAt": "2026-12-22T21:09:00.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ..."
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
@@ -1204,12 +1342,32 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
+      "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
+      "dek": "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ...",
+      "author": "The Business Journals",
+      "source": "The Business Journals",
+      "sourceUrl": "https://www.bizjournals.com/houston/news/2026/12/22/texas-bill-could-expand-medical-marijuana-program.html",
+      "publishedAt": "2026-12-22T11:47:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bv5L2jZlKlDTXgKq3w29qg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Business Journals"
+    },
+    {
       "id": "north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-ef-517e85",
       "title": "North Texas hemp businesses scramble as federal THC ban takes effect",
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1340,26 +1498,6 @@
       "imageCredit": "Yahoo Finance"
     },
     {
-      "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
-      "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
-      "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
-      "author": "Newswest 9",
-      "source": "Newswest 9",
-      "sourceUrl": "https://www.msn.com/en-ca/news/other/new-texas-bill-would-expand-state-medical-marijuana-program-to-allow-cannabis-flower-full-doctor-discretion-for-first-time/ar-AA2k99he",
-      "publishedAt": "2026-12-22T05:04:27.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.MKtKmY9EB_X8OExLIlm4aw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions."
-      ],
-      "quote": "",
-      "imageCredit": "Newswest 9"
-    },
-    {
       "id": "dea-judge-recommends-keeping-recreational-marijuana-as-a-schedul-9a07dd",
       "title": "DEA judge recommends keeping recreational marijuana as a Schedule I drug",
       "dek": "The recommendation by the DEA’s chief administrative law judge to keep recreational marijuana ‌classified as a Schedule I ⁠controlled substance is nonbinding. DEA Administrator Terrance Cole will make ...",
@@ -1414,6 +1552,26 @@
       ],
       "quote": "",
       "imageCredit": "Tampa Bay Times"
+    },
+    {
+      "id": "texas-bill-would-expand-medical-marijuana-access-allow-flower-an-e4a94f",
+      "title": "Texas bill would expand medical marijuana access, allow flower and remove THC limits",
+      "dek": "A new Texas bill would expand medical marijuana access, allow cannabis flower and remove THC limits for patients.",
+      "author": "25 News KXXV",
+      "source": "25 News KXXV",
+      "sourceUrl": "https://www.kxxv.com/news/local-news/texas-bill-would-expand-medical-marijuana-access-allow-flower-and-remove-thc-limits",
+      "publishedAt": "2026-12-22T03:16:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.2K2UvePBsoGaCXxTghPv2A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new Texas bill would expand medical marijuana access, allow cannabis flower and remove THC limits for patients."
+      ],
+      "quote": "",
+      "imageCredit": "25 News KXXV"
     },
     {
       "id": "dea-judge-recommends-keeping-recreational-marijuana-in-schedule--4cca48",
@@ -1520,182 +1678,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "nebraska-governor-approves-new-medical-marijuana-business-fees-b-5945ad",
-      "title": "Nebraska Governor Approves New Medical Marijuana Business Fees, But Action On Dispensary Licensing Remains Pending",
-      "dek": "Nebraska likely won’t inch toward a fuller supply chain before January 19, when the commission is scheduled to meet. By Zach Wendling, Nebraska Examiner Nebraska Gov. Jim Pillen (R) on Monday approved an amended set of…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/nebraska-governor-approves-new-medical-marijuana-business-fees-but-action-on-dispensary-licensing-remains-pending/",
-      "publishedAt": "2026-12-21T20:23:24.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NE"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Nebraska likely won’t inch toward a fuller supply chain before January 19, when the commission is scheduled to meet.",
-        "Nebraska Gov. Jim Pillen (R) on Monday approved an amended set of regulations from the state Medical Cannabis Commission, which will take effect Saturday and include at least $31,000 in annual fees no matter the license type.",
-        "Nebraska Attorney General Mike Hilgers (R) signed off on the amendments last week for constitutionality . The changes include a new fee structure for licensees as follows:",
-        "$5,000 application fee. Certification fee ($20,000 for a cultivator license, $20,000 for a product manufacturer license and $15,000 for a dispensary license). Annual renewal fee ($23,500 for a cultivator license, $23,500 for a product manufacturer license and $18,000 for a dispensary license). $1,500 relocation fee. $13,000 annual fee for participation in the state’s seed-to-sale inventory tracking system. $250 per-product fee for dispensaries and a $100 annual per-product renewal fee. The latest changes would also merge transporter…",
-        "Despite the approval, Nebraska likely won’t inch toward a fuller supply chain before January 19, when the commission is scheduled to meet. Regulators had been reluctant to move forward with licensing product manufacturers or dispensaries until the amendments were approved.",
-        "The Nebraska Examiner asked the commission Monday if it had comment on Pillen’s approval or if any steps would be announced before January 19. The commission declined to comment."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "new-michigan-house-and-senate-leaders-are-open-to-rolling-back-m-abbd6a",
-      "title": "New Michigan House And Senate Leaders Are Open To Rolling Back Marijuana Tax Increase",
-      "dek": "Michigan’s incoming top legislative leaders say they’re open to changing a recently enacted marijuana tax increase next year, with the next House speaker saying lawmakers can cut the levy before 2028 and the new Senate leader…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-michigan-house-and-senate-leaders-are-open-to-rolling-back-marijuana-tax-increase/",
-      "publishedAt": "2026-12-21T19:46:15.000Z",
-      "category": "Science",
-      "states": [
-        "MI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Michigan’s incoming top legislative leaders say they’re open to changing a recently enacted marijuana tax increase next year, with the next House speaker saying lawmakers can cut the levy before 2028 and the new Senate leader calling the tax hike “harsh”—even as neither will commit to a specific fix.",
-        "House Speaker-elect Ranjeev Puri (D) and Senate Majority Leader-elect Darrin Camilleri (D) discussed the 24 percent wholesale cannabis tax in interviews with The ‘Gander that were published on Monday.",
-        "Puri predicted that lawmakers can reduce the levy before 2028, replying “Yes” when the outlet put that timeline to him.",
-        "Camilleri was more cautious, however. “No hard commitments,” he said. “But I do know that if it’s not working, we need to ensure the revenue coming in is actually meeting the expectations that we need to fulfill the roads deal.”",
-        "The tax was enacted last year by Gov. Gretchen Whitmer (D) and the legislature to raise money for road and bridge repairs, with state officials projecting it would bring in $420 million in annual revenue.",
-        "Industry advocates have argued that the levy—which is added on top of an existing 10 percent excise tax and 6 percent sales tax on marijuana purchases—increases the cost of doing business for legal operators and makes it harder for them to compete with the illicit market."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "as-texas-tightens-thc-restrictions-medical-cannabis-provider-exp-d0a0c9",
-      "title": "As Texas tightens THC restrictions, medical cannabis provider expands access to patients",
-      "dek": "A proposed bill could expand Texas' medical cannabis program, including allowing medical-grade marijuana flower and making more patients eligible for treatment.",
-      "author": "KVUE-TV Austin",
-      "source": "KVUE-TV Austin",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/as-texas-tightens-thc-restrictions-medical-cannabis-provider-expands-access-to-patients/ar-AA2k62j7",
-      "publishedAt": "2026-12-21T19:29:42.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.w91MND5f3f0qfoP9XxdtwA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A proposed bill could expand Texas' medical cannabis program, including allowing medical-grade marijuana flower and making more patients eligible for treatment."
-      ],
-      "quote": "",
-      "imageCredit": "KVUE-TV Austin"
-    },
-    {
-      "id": "florida-activists-file-another-marijuana-legalization-ballot-ini-49c735",
-      "title": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
-      "dek": "Florida activists have filed another proposed marijuana legalization ballot initiative for 2028—their third in recent months—with a higher possession limit and fewer restrictions than earlier versions they submitted this fall.…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/florida-activists-file-another-marijuana-legalization-ballot-initiative-with-a-higher-possession-limit-and-fewer-restrictions-than-earlier-versions/",
-      "publishedAt": "2026-12-21T17:22:20.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.nIxiOIoWHLzFC9aQKCbL-w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Florida activists have filed another proposed marijuana legalization ballot initiative for 2028—their third in recent months—with a higher possession limit and fewer restrictions than earlier versions they submitted this fall.",
-        "The new measure, from a committee called Let Florida Vote III, was sent to the state’s Financial Impact Estimating Conference on Friday, according to the Florida Department of State’s website. Zack Whitson, who is listed as the committee’s chair, is also listed as chair of Floridians for Marijuana and Let Florida Vote IV, the groups behind the two earlier legalization proposals.",
-        "The new filing means there are now four marijuana legalization initiatives pending for Florida’s 2028 ballot—three from the committees Whitson chairs and one from Smart & Safe Florida, the campaign behind the legalization measure that appeared on the 2024 ballot.",
-        "Like those measures, the new one would allow adults 21 and older to possess and purchase cannabis, and would let existing medical marijuana businesses sell to them.",
-        "“The non-medical personal use of marijuana products and marijuana accessories by an adult, as defined below, in compliance with this section is not subject to any criminal or civil liability or sanctions under Florida Law,” it says.",
-        "Adults could possess up to three ounces of marijuana, including no more than five grams of concentrates. The two earlier measures would set the possession limit at two ounces."
-      ],
-      "quote": "",
-      "imageCredit": "Times Observer"
-    },
-    {
-      "id": "fincen-issues-bsa-guidance-for-financial-institutions-serving-ma-6d4722",
-      "title": "FinCEN Issues BSA Guidance for Financial Institutions Serving Marijuana-Associated Businesses",
-      "dek": "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ...",
-      "author": "JD Supra",
-      "source": "JD Supra",
-      "sourceUrl": "https://www.jdsupra.com/legalnews/fincen-issues-bsa-guidance-for-3791159/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Financial Crimes Enforcement Network (FinCEN) on December 10, 2026, issued new guidance (2026 Guidance) clarifying Bank Secrecy Act ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "as-cannabis-revenue-plummets-oregon-s-long-term-recovery-service-b31759",
-      "title": "As Cannabis Revenue Plummets, Oregon’s Long-Term Recovery Services Hang in the Balance",
-      "dek": "A steep cut in Measure 110 grant funding has left behavioral health and addiction recovery organizations across the state reeling as the year draws to a close. On November 30, the Oregon Health ...",
-      "author": "Portland Mercury",
-      "source": "Portland Mercury",
-      "sourceUrl": "https://www.portlandmercury.com/news/as-cannabis-revenue-plummets-oregons-long-term-recovery-services-hang-in-the-balance/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "Business",
-      "states": [
-        "OR"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.E41qb3J_NAq5keHMBUSDhQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A steep cut in Measure 110 grant funding has left behavioral health and addiction recovery organizations across the state reeling as the year draws to a close. On November 30, the Oregon Health ..."
-      ],
-      "quote": "",
-      "imageCredit": "Portland Mercury"
-    },
-    {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-f47f60",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
-      "author": "Marshall Independent",
-      "source": "Marshall Independent",
-      "sourceUrl": "https://www.marshallindependent.com/news/minnesota-news-apwire/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KacT31I6RuQhuwRsHY6nFg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
-      ],
-      "quote": "",
-      "imageCredit": "Marshall Independent"
-    },
-    {
-      "id": "minnesota-s-next-u-s-senator-voted-to-legalize-marijuana-and-spo-c9aba2",
-      "title": "Minnesota’s Next U.S. Senator Voted To Legalize Marijuana And Sponsored A Psychedelics Task Force Bill As A State Lawmaker",
-      "dek": "Minnesota’s incoming governor is appointing a congresswoman who voted to legalize marijuana as a state lawmaker to fill her seat in the U.S. Senate—handing the seat of one of the chamber’s leading hemp supporters to a lawmaker…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/minnesotas-next-u-s-senator-voted-to-legalize-marijuana-and-sponsored-a-psychedelics-task-force-bill-as-a-state-lawmaker/",
-      "publishedAt": "2026-12-21T15:37:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Minnesota’s incoming governor is appointing a congresswoman who voted to legalize marijuana as a state lawmaker to fill her seat in the U.S. Senate—handing the seat of one of the chamber’s leading hemp supporters to a lawmaker who has also pushed to delay the newly enacted federal ban on THC products derived from the crop.",
-        "Gov.-elect Amy Klobuchar (D) said in a video posted to social media on Monday that she will appoint Rep. Kelly Morrison (D-MN), an obstetrician-gynecologist who served in the Minnesota House and Senate before being elected to Congress in 2024, to the seat she is vacating to take office as governor.",
-        "Klobuchar said her top consideration was “choosing someone who knows how to get things done.”",
-        "The congresswoman will take the Senate seat once Klobuchar resigns ahead of her January 4 inauguration as governor, and she will serve until a special election in November 2027 to fill the remainder of the term, which runs through 2031. Morrison, who won a second House term last month, will resign that seat, prompting a special election in her west suburban district.",
-        "As a state legislator, Morrison voted for marijuana legalization in both chambers. In 2021, as a member of the Minnesota House of Representatives, she voted for a bill to legalize cannabis for adults that passed 72-61 but did not advance in the Republican-controlled Senate.",
-        "In 2023, after Democrats took control of both chambers and she moved to the Senate, Morrison joined all of her Democratic colleagues in voting for the legalization bill that passed 34-32. Gov. Tim Walz (D) signed the legislation that made Minnesota the 23rd state to legalize marijuana later that month."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "fincen-banking-guidance",
