@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:02:16.509Z",
+  "generatedAt": "2026-12-25T07:53:07.384Z",
   "sources": [
     "Marijuana Moment",
     "OK Magazine",
@@ -36,20 +36,20 @@
     "Hoodline",
     "The Austin Chronicle",
     "Spectrum News",
-    "Inc.",
+    "Inc.com",
     "The Business Journals",
     "The News & Observer",
     "Bloomberg Tax News",
     "Fort Worth Star-Telegram",
     "City Journal",
     "St. Louis Post-Dispatch",
+    "The Knoxville News-Sentinel",
     "bankingjournal.aba",
     "The Baltimore Sun",
     "Tampa Bay Times",
     "25 News KXXV",
     "News Tribune",
-    "The Daily News",
-    "Yahoo"
+    "The Daily News"
   ],
   "articles": [
     {
@@ -131,12 +131,12 @@
       "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
       "author": "OK Magazine",
       "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
+      "sourceUrl": "https://www.msn.com/en-ca/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khaZP",
       "publishedAt": "2026-12-24T14:34:54.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.IjUMAaLWy377bAQm2UazwA&pid=News&w=900&h=520&c=7",
       "body": [
         "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
       ],
@@ -1289,10 +1289,10 @@
     },
     {
       "id": "big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-b2fc6d",
-      "title": "Big Beer Backed a Push Against THC Drinks. Now a Hemp Group Wants the DOJ to Investigate",
+      "title": "Big beer backed a push against THC drinks. Now a hemp group wants the DOJ to investigate",
       "dek": "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect.",
-      "author": "Inc.",
-      "source": "Inc.",
+      "author": "Inc.com",
+      "source": "Inc.com",
       "sourceUrl": "https://www.msn.com/en-us/news/other/big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-the-doj-to-investigate/ar-AA2ke4YW",
       "publishedAt": "2026-12-22T12:39:22.000Z",
       "category": "Hemp & THC",
@@ -1303,7 +1303,7 @@
         "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect."
       ],
       "quote": "",
-      "imageCredit": "Inc."
+      "imageCredit": "Inc.com"
     },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-each-to-appl-9c1575",
@@ -1411,7 +1411,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1504,6 +1504,27 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
+      "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
+      "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
+      "author": "The Knoxville News-Sentinel",
+      "source": "The Knoxville News-Sentinel",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennessee/ar-AA2k2jZc",
+      "publishedAt": "2026-12-22T07:37:09.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC",
+        "TN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ysYz7ouwnAQ3iqsv3RUDmA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee."
+      ],
+      "quote": "",
+      "imageCredit": "The Knoxville News-Sentinel"
     },
     {
       "id": "dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60",
@@ -1652,26 +1673,6 @@
       ],
       "quote": "",
       "imageCredit": "The Daily News"
-    },
-    {
-      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-22584a",
-      "title": "Nevada's new laws cover everything from cannabis to parking",
-      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here's the breakdown on laws ranging from crosswalk parking citations to cannabis tax ...",
-      "author": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/news/politics/articles/nevadas-laws-cover-everything-cannabis-160000355.html",
-      "publishedAt": "2026-12-22T01:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NV"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.APlCt_QlmJQM2LLYsxtW9w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here's the breakdown on laws ranging from crosswalk parking citations to cannabis tax ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo"
     },
     {
       "id": "fincen-banking-guidance",

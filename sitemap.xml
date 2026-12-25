@@ -436,6 +436,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
@@ -472,11 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/federal-hemp-ban-impacting-area-cannabis-businesses-29b0b0</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/nevada-s-new-laws-cover-everything-from-cannabis-to-parking-22584a</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1041,7 +1041,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/inc</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/inc-com</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1076,6 +1076,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-knoxville-news-sentinel</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/bankingjournal-aba</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
@@ -1102,11 +1107,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/the-daily-news</loc>
-    <lastmod>2026-12-25</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/yahoo</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
