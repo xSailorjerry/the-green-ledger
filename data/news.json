@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-25T07:53:07.384Z",
+  "generatedAt": "2026-12-25T15:26:36.703Z",
   "sources": [
+    "Fox News",
     "Marijuana Moment",
     "OK Magazine",
     "Forbes",
@@ -11,8 +12,7 @@
     "The Oklahoman",
     "The Gazette",
     "Newsweek",
-    "CBS 17",
-    "WTKR",
+    "WNCN Raleigh",
     "Public Broadcasting Service (PBS)",
     "The White House",
     "Eurasia Review",
@@ -25,6 +25,7 @@
     "InForum",
     "The Guardian",
     "WJW-TV Cleveland",
+    "WTKR",
     "Bangor Daily News",
     "Associated Press News",
     "HuffPost",
@@ -48,10 +49,27 @@
     "The Baltimore Sun",
     "Tampa Bay Times",
     "25 News KXXV",
-    "News Tribune",
-    "The Daily News"
+    "News Tribune"
   ],
   "articles": [
+    {
+      "id": "trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-im-c30161",
+      "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+      "dek": "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
+      "author": "Fox News",
+      "source": "Fox News",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-impeachment-lawyer/ar-AA2kjJQL",
+      "publishedAt": "2026-12-25T03:00:16.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.XFseWGkR08Q_Jy-dW6GxVQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says."
+      ],
+      "quote": "",
+      "imageCredit": "Fox News"
+    },
     {
       "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
       "title": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
@@ -253,7 +271,7 @@
       "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
       "author": "WEAR-TV",
       "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
       "publishedAt": "2026-12-24T08:12:32.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -370,8 +388,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "CBS 17",
-      "source": "CBS 17",
+      "author": "WNCN Raleigh",
+      "source": "WNCN Raleigh",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -408,26 +426,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
-      "title": "Virginia prepares for legal cannabis sales as hopeful business owners learn about licensing",
-      "dek": "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027.",
-      "author": "WTKR",
-      "source": "WTKR",
-      "sourceUrl": "https://www.wtkr.com/news/in-the-community/virginia-beach/virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-owners-learn-about-licensing",
-      "publishedAt": "2026-12-23T16:01:00.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Jvka8TxP8yVE9HZGFVvn7w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027."
-      ],
-      "quote": "",
-      "imageCredit": "WTKR"
     },
     {
       "id": "federal-hemp-thc-ban-puts-popular-products-at-risk-64d379",
@@ -782,6 +780,26 @@
       ],
       "quote": "",
       "imageCredit": "WJW-TV Cleveland"
+    },
+    {
+      "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
+      "title": "Virginia prepares for legal cannabis sales as hopeful business owners learn about licensing",
+      "dek": "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027.",
+      "author": "WTKR",
+      "source": "WTKR",
+      "sourceUrl": "https://www.wtkr.com/news/in-the-community/virginia-beach/virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-owners-learn-about-licensing",
+      "publishedAt": "2026-12-23T08:01:00.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Jvka8TxP8yVE9HZGFVvn7w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027."
+      ],
+      "quote": "",
+      "imageCredit": "WTKR"
     },
     {
       "id": "maine-warns-patients-about-medical-marijuana-strain-over-yeast-a-f06d87",
@@ -1355,7 +1373,7 @@
       "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
       "author": "The News & Observer",
       "source": "The News & Observer",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-have-said/ar-AA2k9tdM",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-have-said/ar-AA2k9tdM",
       "publishedAt": "2026-12-22T11:53:56.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -1655,24 +1673,6 @@
       ],
       "quote": "",
       "imageCredit": "News Tribune"
-    },
-    {
-      "id": "federal-hemp-ban-impacting-area-cannabis-businesses-29b0b0",
-      "title": "Federal hemp ban impacting area cannabis businesses",
-      "dek": "For two weeks, Mrs. Green’s CANNAry founder and owner Shelly Wolanske noticed customers making high-cost purchases in her dispensary.",
-      "author": "The Daily News",
-      "source": "The Daily News",
-      "sourceUrl": "https://www.thedailynewsonline.com/news/federal-hemp-ban-impacting-area-cannabis-businesses/article_7afc3456-5042-406f-ac86-290a4d6ae54c.html",
-      "publishedAt": "2026-12-22T01:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.FxFWT0uzIqZ64kze1y94JA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "For two weeks, Mrs. Green’s CANNAry founder and owner Shelly Wolanske noticed customers making high-cost purchases in her dispensary."
-      ],
-      "quote": "",
-      "imageCredit": "The Daily News"
     },
     {
       "id": "fincen-banking-guidance",
