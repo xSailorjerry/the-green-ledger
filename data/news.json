@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T15:26:36.703Z",
+  "generatedAt": "2026-12-25T20:45:28.817Z",
   "sources": [
-    "Fox News",
     "Marijuana Moment",
+    "Fox News",
     "OK Magazine",
     "Forbes",
     "AOL",
@@ -27,9 +27,9 @@
     "WJW-TV Cleveland",
     "WTKR",
     "Bangor Daily News",
-    "Associated Press News",
     "HuffPost",
     "High Times",
+    "U.S. News & World Report",
     "WTOP",
     "NorthJersey.com",
     "mlive",
@@ -48,18 +48,40 @@
     "bankingjournal.aba",
     "The Baltimore Sun",
     "Tampa Bay Times",
-    "25 News KXXV",
-    "News Tribune"
+    "25 News KXXV"
   ],
   "articles": [
+    {
+      "id": "researchers-are-on-track-to-publish-a-record-number-of-marijuana-d4b86b",
+      "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
+      "dek": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the advocacy group…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+      "publishedAt": "2026-12-25T15:27:43.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-8.webp",
+      "body": [
+        "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the advocacy group NORML.",
+        "So far this year, “over 4,300 cannabis-specific scientific papers have been published internationally,” the group said.",
+        "“By year’s end, it is expected that scientists will have published more total papers about cannabis in 2026 than in any previous single year,” NORML said.",
+        "That would top the previous one-year record from 2022, when more than 4,300 papers on cannabis were published .",
+        "“Despite the perception that marijuana has yet to be subject to adequate scientific scrutiny, scientists’ interest in studying cannabis has increased exponentially in recent years, as has our understanding of the plant, its active constituents, their mechanisms of action, and their effects on both the user and upon society,” NORML Deputy Director Paul Armentano said.",
+        "“It is time for politicians and others to stop assessing cannabis through the lens of ‘what we don’t know’ and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative of all that we do know,” he said."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-im-c30161",
       "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
       "dek": "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
       "author": "Fox News",
       "source": "Fox News",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-impeachment-lawyer/ar-AA2kjJQL",
-      "publishedAt": "2026-12-25T03:00:16.000Z",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-impeachment-lawyer/ar-AA2kjJQL",
+      "publishedAt": "2026-12-25T03:01:00.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
@@ -271,7 +293,7 @@
       "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
       "author": "WEAR-TV",
       "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
       "publishedAt": "2026-12-24T08:12:32.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -822,24 +844,6 @@
       "imageCredit": "Bangor Daily News"
     },
     {
-      "id": "a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap--5e35cd",
-      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "dek": "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers has become law.",
-      "author": "Associated Press News",
-      "source": "Associated Press News",
-      "sourceUrl": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
-      "publishedAt": "2026-12-23T06:28:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2_m-yk4vZuW--rwrvJ4_EA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers has become law."
-      ],
-      "quote": "",
-      "imageCredit": "Associated Press News"
-    },
-    {
       "id": "joe-rogan-slams-republicans-over-1-law-that-doesn-t-make-any-f-k-c93d91",
       "title": "Joe Rogan Slams Republicans Over 1 Law That ‘Doesn’t Make Any F**king Sense’",
       "dek": "The “Joe Rogan Experience” podcast host was discussing prescription drug abuse with guest and comedian Matt McCusker when he noted that benzodiazepines such as Klonopin, a controlled substance with a ...",
@@ -892,6 +896,24 @@
       ],
       "quote": "",
       "imageCredit": "High Times"
+    },
+    {
+      "id": "a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap--5e35cd",
+      "title": "A 5-Year Farm Bill to Expand Ethanol in Gasoline and Delay SNAP Changes Becomes Law",
+      "dek": "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers is about to become law ...",
+      "author": "U.S. News & World Report",
+      "source": "U.S. News & World Report",
+      "sourceUrl": "https://www.usnews.com/news/business/articles/2026-12-23/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-is-soon-to-become-law",
+      "publishedAt": "2026-12-23T01:29:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Kz-TRBp6zvBh5q-bcdtOpg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers is about to become law ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "dea-won-t-approve-any-california-medical-marijuana-businesses-fo-31cfcc",
@@ -1655,24 +1677,6 @@
       ],
       "quote": "",
       "imageCredit": "25 News KXXV"
-    },
-    {
-      "id": "dea-judge-recommends-keeping-recreational-marijuana-in-schedule--4cca48",
-      "title": "DEA judge recommends keeping recreational marijuana in Schedule I",
-      "dek": "A Drug Enforcement Administration administrative law judge has recommended keeping marijuana not covered by federal medical marijuana exemptions classified as a Schedule I controlled substance, ...",
-      "author": "News Tribune",
-      "source": "News Tribune",
-      "sourceUrl": "https://www.newstribune.com/news/2026/dec/22/dea-judge-recommends-keeping-recreational/",
-      "publishedAt": "2026-12-22T01:59:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.CrtwJTIABJ5-oLMH5TiHEw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Drug Enforcement Administration administrative law judge has recommended keeping marijuana not covered by federal medical marijuana exemptions classified as a Schedule I controlled substance, ..."
-      ],
-      "quote": "",
-      "imageCredit": "News Tribune"
     },
     {
       "id": "fincen-banking-guidance",
