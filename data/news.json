@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T20:46:31.988Z",
+  "generatedAt": "2026-12-25T01:02:16.509Z",
   "sources": [
     "Marijuana Moment",
-    "Forbes",
     "OK Magazine",
+    "Forbes",
     "AOL",
     "WBUR",
     "WEAR-TV",
@@ -11,8 +11,9 @@
     "The Oklahoman",
     "The Gazette",
     "Newsweek",
-    "WNCN Raleigh",
+    "CBS 17",
     "WTKR",
+    "Public Broadcasting Service (PBS)",
     "The White House",
     "Eurasia Review",
     "NORML",
@@ -24,10 +25,10 @@
     "InForum",
     "The Guardian",
     "WJW-TV Cleveland",
+    "Bangor Daily News",
     "Associated Press News",
     "HuffPost",
     "High Times",
-    "Bangor Daily News",
     "WTOP",
     "NorthJersey.com",
     "mlive",
@@ -35,7 +36,7 @@
     "Hoodline",
     "The Austin Chronicle",
     "Spectrum News",
-    "Inc.com",
+    "Inc.",
     "The Business Journals",
     "The News & Observer",
     "Bloomberg Tax News",
@@ -51,6 +52,31 @@
     "Yahoo"
   ],
   "articles": [
+    {
+      "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
+      "title": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
+      "dek": "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a cannabis…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
+      "publishedAt": "2026-12-24T23:34:02.000Z",
+      "category": "Federal",
+      "states": [
+        "HI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a cannabis legalization bill to sign.",
+        "Gov. Josh Green (D), a physician who was reelected last month, announced the blanket pardon on Thursday in a press release and a video posted to social media.",
+        "“Now the things I’m pardoning them for are not even crimes for the most part anymore, because the law has changed,” Green said in the video. “We’re talking about lower level like marijuana crimes and so on. But I want people to move on with their lives and be really productive citizens. That’s what this is about.”",
+        "The action covers people convicted of promoting a detrimental drug in the third degree from January 1, 1973 to the present. Under state law, someone commits that offense by knowingly possessing “any marijuana or any Schedule V substance in any amount,” with Schedule V being the state’s lowest tier of controlled substances.",
+        "Hawaii removed the threat of jail time for possessing up to three grams of marijuana in 2020, making it punishable by a $130 fine. Possessing more than that remains a petty misdemeanor, except for registered medical cannabis patients.",
+        "The governor’s office didn’t say in its announcement how many of the convictions being pardoned were for marijuana as opposed to other substances."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
     {
       "id": "federal-marijuana-rescheduling-has-been-followed-by-one-turn-aft-63487f",
       "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
@@ -98,6 +124,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "joe-rogan-says-republicans-have-made-cannabis-users-criminals-as-cdff96",
+      "title": "Joe Rogan says Republicans have made cannabis users criminals, asks why weed is treated differently from Klonopin and alcohol",
+      "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
+      "author": "OK Magazine",
+      "source": "OK Magazine",
+      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
+      "publishedAt": "2026-12-24T14:34:54.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
+      ],
+      "quote": "",
+      "imageCredit": "OK Magazine"
     },
     {
       "id": "9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-9aef97",
@@ -166,24 +210,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "joe-rogan-says-republicans-have-made-cannabis-users-criminals-as-cdff96",
-      "title": "Joe Rogan says Republicans have made cannabis users criminals, asks why weed is treated differently from Klonopin and alcohol",
-      "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
-      "author": "OK Magazine",
-      "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
-      "publishedAt": "2026-12-24T11:08:13.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
-      ],
-      "quote": "",
-      "imageCredit": "OK Magazine"
-    },
-    {
       "id": "south-carolina-house-democrats-aim-to-change-state-marijuana-law-d59cea",
       "title": "South Carolina House Democrats aim to change state marijuana laws",
       "dek": "South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for certain drug offenses. Under ...",
@@ -227,7 +253,7 @@
       "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
       "author": "WEAR-TV",
       "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
       "publishedAt": "2026-12-24T08:12:32.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -344,8 +370,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "WNCN Raleigh",
-      "source": "WNCN Raleigh",
+      "author": "CBS 17",
+      "source": "CBS 17",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -353,12 +379,12 @@
         "NC"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.y8jYzaZJVoDxI_w61F8tCg&pid=News&w=900&h=520&c=7",
       "body": [
         "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ..."
       ],
       "quote": "",
-      "imageCredit": "U.S. News & World Report"
+      "imageCredit": "CBS 17"
     },
     {
       "id": "cannabis-can-t-build-a-sustainable-future-by-destroying-its-own--0919e7",
@@ -402,6 +428,24 @@
       ],
       "quote": "",
       "imageCredit": "WTKR"
+    },
+    {
+      "id": "federal-hemp-thc-ban-puts-popular-products-at-risk-64d379",
+      "title": "Federal hemp THC ban puts popular products at risk",
+      "dek": "Major corporate funding for the PBS News Hour is provided by BDO, BNSF, Consumer Cellular, American Cruise Lines, and Raymond James. Funding for the PBS NewsHour Weekend is provided by ...",
+      "author": "Public Broadcasting Service (PBS)",
+      "source": "Public Broadcasting Service (PBS)",
+      "sourceUrl": "https://www.pbs.org/video/hemp-ban-1798146467/",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Major corporate funding for the PBS News Hour is provided by BDO, BNSF, Consumer Cellular, American Cruise Lines, and Raymond James. Funding for the PBS NewsHour Weekend is provided by ..."
+      ],
+      "quote": "",
+      "imageCredit": "CBS News"
     },
     {
       "id": "rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedul-6cd294",
@@ -740,6 +784,26 @@
       "imageCredit": "WJW-TV Cleveland"
     },
     {
+      "id": "maine-warns-patients-about-medical-marijuana-strain-over-yeast-a-f06d87",
+      "title": "Maine warns patients about medical marijuana strain over yeast and mold contamination",
+      "dek": "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco.",
+      "author": "Bangor Daily News",
+      "source": "Bangor Daily News",
+      "sourceUrl": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/",
+      "publishedAt": "2026-12-23T06:41:00.000Z",
+      "category": "Federal",
+      "states": [
+        "ME"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.t6jEAe0jfqSPLiy_hpYfgQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco."
+      ],
+      "quote": "",
+      "imageCredit": "Bangor Daily News"
+    },
+    {
       "id": "a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap--5e35cd",
       "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
       "dek": "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers has become law.",
@@ -835,26 +899,6 @@
       ],
       "quote": "",
       "imageCredit": "City Journal"
-    },
-    {
-      "id": "maine-warns-patients-about-medical-marijuana-strain-over-yeast-a-f06d87",
-      "title": "Maine warns patients about medical marijuana strain over yeast and mold contamination",
-      "dek": "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco.",
-      "author": "Bangor Daily News",
-      "source": "Bangor Daily News",
-      "sourceUrl": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/",
-      "publishedAt": "2026-12-22T22:41:00.000Z",
-      "category": "Federal",
-      "states": [
-        "ME"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.t6jEAe0jfqSPLiy_hpYfgQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco."
-      ],
-      "quote": "",
-      "imageCredit": "Bangor Daily News"
     },
     {
       "id": "kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-s-d716ed",
@@ -1245,10 +1289,10 @@
     },
     {
       "id": "big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-b2fc6d",
-      "title": "Big beer backed a push against THC drinks. Now a hemp group wants the DOJ to investigate",
+      "title": "Big Beer Backed a Push Against THC Drinks. Now a Hemp Group Wants the DOJ to Investigate",
       "dek": "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect.",
-      "author": "Inc.com",
-      "source": "Inc.com",
+      "author": "Inc.",
+      "source": "Inc.",
       "sourceUrl": "https://www.msn.com/en-us/news/other/big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-the-doj-to-investigate/ar-AA2ke4YW",
       "publishedAt": "2026-12-22T12:39:22.000Z",
       "category": "Hemp & THC",
@@ -1259,7 +1303,7 @@
         "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect."
       ],
       "quote": "",
-      "imageCredit": "Inc.com"
+      "imageCredit": "Inc."
     },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-each-to-appl-9c1575",
@@ -1344,7 +1388,7 @@
     {
       "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
       "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
-      "dek": "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ...",
+      "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
       "author": "The Business Journals",
       "source": "The Business Journals",
       "sourceUrl": "https://www.bizjournals.com/houston/news/2026/12/22/texas-bill-could-expand-medical-marijuana-program.html",
@@ -1354,12 +1398,12 @@
         "TX"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bv5L2jZlKlDTXgKq3w29qg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.MKtKmY9EB_X8OExLIlm4aw&pid=News&w=900&h=520&c=7",
       "body": [
         "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ..."
       ],
       "quote": "",
-      "imageCredit": "The Business Journals"
+      "imageCredit": "Newswest 9"
     },
     {
       "id": "north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-ef-517e85",
@@ -1367,7 +1411,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1628,56 +1672,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo"
-    },
-    {
-      "id": "north-carolina-voters-should-be-able-to-decide-on-marijuana-lega-7820ee",
-      "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
-      "dek": "“I support a constitutional amendment to send this to the people—ask them what they want with regards to cannabis specifically in the hemp industry.” By Clayton Henkel, NC Newsline Senate Democratic Leader Sydney Batch says when…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/north-carolina-voters-should-be-able-to-decide-on-marijuana-legalization-at-the-ballot-top-senate-democrat-says/",
-      "publishedAt": "2026-12-21T21:22:49.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "“I support a constitutional amendment to send this to the people—ask them what they want with regards to cannabis specifically in the hemp industry.”",
-        "Senate Democratic Leader Sydney Batch says when it comes to cannabis legalization in North Carolina, she favors letting the voters decide.",
-        "“You can send a constitutional amendment to the people and say, ‘What do you want?’” Batch, D-Wake County, told reporters on the final day of the legislative session.",
-        "Batch said there’s a lot of conversations right now about whether or not legalization should be strictly for medicinal use, or whether it should extend to recreational use as well.",
-        "Last week, the North Carolina Advisory Council on Cannabis approved a comprehensive list of recommendations to regulate cannabis sales in the state if the legislature and governor approve legalization.",
-        "Gov. Josh Stein, a Democrat, has said he supports a controlled cannabis marketplace and wants lawmakers to advance legislation that protects young people and puts strong safeguards in place for adults."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-dec-8c1496",
-      "title": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares ‘Victory’ On Federal THC Ban",
-      "dek": "Texas’s Republican lieutenant governor—who lost his bid for reelection last month in a result that some observers have attributed in part to his crusade against hemp—is now declaring “victory” because a federal THC product ban…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-declares-victory-on-federal-thc-ban/",
-      "publishedAt": "2026-12-21T20:48:19.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/roberto-valdivia-HrRm_V-V0sM-unsplash-scaled.webp",
-      "body": [
-        "Texas’s Republican lieutenant governor—who lost his bid for reelection last month in a result that some observers have attributed in part to his crusade against hemp—is now declaring “victory” because a federal THC product ban has taken effect.",
-        "Lt. Gov. Dan Patrick (R) issued a statement on Monday praising Congress for recriminalizing the products nationwide, a policy he tried and failed to enact at the state level last year when Gov. Greg Abbott (R) vetoed a ban he had championed.",
-        "“I thank Congress for its decisive action to keep our children safe from dangerous, highly potent THC,” Patrick said. “Victory has been achieved on this important issue.”",
-        "The federal ban, included in legislation that President Donald Trump signed late last year, took effect for most products on December 11. It makes it so only hemp products with 0.4 milligrams of total THC per container remain federally legal, sweeping in many of the edibles, drinks and vapes that have been sold by thousands of Texas retailers.",
-        "Patrick’s victory lap comes weeks after Texas voters ousted him in an election that boosted the prospects for legal marijuana and hemp access in the state. He was defeated by Lt. Gov.-elect Vikki Goodwin (D), who repeatedly criticized the incumbent’s THC ban push on the campaign trail and supports regulating the products instead.",
-        "At a news conference last year, Patrick said he was willing to put his job on the line over the issue."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
