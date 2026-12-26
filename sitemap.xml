@@ -81,6 +81,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal--070691</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.7</priority>
@@ -476,11 +481,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/the-federal-hemp-ban-is-a-masterclass-in-cronyism-column-069fb4</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/fincen-banking-guidance</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -866,6 +866,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/wral</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/foreign-policy-journal</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -931,7 +936,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wncn-raleigh</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-17</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1097,11 +1102,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/the-baltimore-sun</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/tampa-bay-times</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>

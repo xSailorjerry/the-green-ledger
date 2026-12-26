@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-26T00:51:50.093Z",
+  "generatedAt": "2026-12-26T06:57:25.086Z",
   "sources": [
+    "WRAL",
     "Foreign Policy Journal",
     "Marijuana Moment",
     "WJW-TV Cleveland",
@@ -14,7 +15,7 @@
     "Forbes",
     "The Gazette",
     "Newsweek",
-    "WNCN Raleigh",
+    "CBS 17",
     "Public Broadcasting Service (PBS)",
     "The White House",
     "Eurasia Review",
@@ -47,10 +48,29 @@
     "St. Louis Post-Dispatch",
     "The Knoxville News-Sentinel",
     "bankingjournal.aba",
-    "The Baltimore Sun",
-    "Tampa Bay Times"
+    "The Baltimore Sun"
   ],
   "articles": [
+    {
+      "id": "nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6",
+      "title": "NC hemp company lays off one-third of employees after federal THC ban",
+      "dek": "A North Carolina Hemp company lays off nearly one-third of their staff after a federal ban on most THC products went into effect.",
+      "author": "WRAL",
+      "source": "WRAL",
+      "sourceUrl": "https://www.wral.com/news/local/nc-hemp-compay-lays-off-employees-after-federal-thc-ban-december-2026/",
+      "publishedAt": "2026-12-25T16:01:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.LqMm-xKNtWUxQtMc2deW5g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A North Carolina Hemp company lays off nearly one-third of their staff after a federal ban on most THC products went into effect."
+      ],
+      "quote": "",
+      "imageCredit": "WRAL"
+    },
     {
       "id": "tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal--070691",
       "title": "Tax Windfall For Cannabis Firms Hangs In The Balance As Federal Judge Deals Blow To Marijuana Rescheduling Push",
@@ -448,8 +468,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "WNCN Raleigh",
-      "source": "WNCN Raleigh",
+      "author": "CBS 17",
+      "source": "CBS 17",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -717,12 +737,12 @@
       "dek": "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ...",
       "author": "The Hill",
       "source": "The Hill",
-      "sourceUrl": "https://www.msn.com/en-us/news/politics/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
       "publishedAt": "2026-12-23T10:11:36.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2XxK9f0gP4DJNp98Z3OIgg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.jIx1nNIvaglSP1_rQ5I76A&pid=News&w=900&h=520&c=7",
       "body": [
         "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ..."
       ],
@@ -1469,7 +1489,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1657,24 +1677,6 @@
       ],
       "quote": "",
       "imageCredit": "Fort Worth Star-Telegram"
-    },
-    {
-      "id": "the-federal-hemp-ban-is-a-masterclass-in-cronyism-column-069fb4",
-      "title": "The federal hemp ban is a masterclass in cronyism | Column",
-      "dek": "After years of rapid development, the U.S. hemp industry faced a massive regulatory block. On Dec. 11, new federal law rewrote statutory definitions for hemp-based products, essentially wiping ...",
-      "author": "Tampa Bay Times",
-      "source": "Tampa Bay Times",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/the-federal-hemp-ban-is-a-masterclass-in-cronyism-column/ar-AA2k7s5I",
-      "publishedAt": "2026-12-22T04:15:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.UL1EXVbsBEhV9sVNrrTWHg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After years of rapid development, the U.S. hemp industry faced a massive regulatory block. On Dec. 11, new federal law rewrote statutory definitions for hemp-based products, essentially wiping ..."
-      ],
-      "quote": "",
-      "imageCredit": "Tampa Bay Times"
     },
     {
       "id": "fincen-banking-guidance",
