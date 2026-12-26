@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-12-25T20:45:28.817Z",
+  "generatedAt": "2026-12-26T00:51:50.093Z",
   "sources": [
+    "Foreign Policy Journal",
     "Marijuana Moment",
+    "WJW-TV Cleveland",
     "Fox News",
     "OK Magazine",
-    "Forbes",
     "AOL",
     "WBUR",
     "WEAR-TV",
     "The Portland Press Herald",
     "The Oklahoman",
+    "Forbes",
     "The Gazette",
     "Newsweek",
     "WNCN Raleigh",
@@ -24,7 +26,6 @@
     "CNBC",
     "InForum",
     "The Guardian",
-    "WJW-TV Cleveland",
     "WTKR",
     "Bangor Daily News",
     "HuffPost",
@@ -47,10 +48,27 @@
     "The Knoxville News-Sentinel",
     "bankingjournal.aba",
     "The Baltimore Sun",
-    "Tampa Bay Times",
-    "25 News KXXV"
+    "Tampa Bay Times"
   ],
   "articles": [
+    {
+      "id": "tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal--070691",
+      "title": "Tax Windfall For Cannabis Firms Hangs In The Balance As Federal Judge Deals Blow To Marijuana Rescheduling Push",
+      "dek": "A federal ruling that could strip the cannabis sector of a potentially massive tax benefit has exposed deep fault lines within the Trump administration's own ...",
+      "author": "Foreign Policy Journal",
+      "source": "Foreign Policy Journal",
+      "sourceUrl": "https://www.foreignpolicyjournal.com/2026/12/25/tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal-judge-deals-blow-to-marijuana-rescheduling-push/",
+      "publishedAt": "2026-12-25T15:56:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.-mOW2APwV-fZwPVuDaRYgQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ruling that could strip the cannabis sector of a potentially massive tax benefit has exposed deep fault lines within the Trump administration's own ..."
+      ],
+      "quote": "",
+      "imageCredit": "Foreign Policy Journal"
+    },
     {
       "id": "researchers-are-on-track-to-publish-a-record-number-of-marijuana-d4b86b",
       "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
@@ -73,6 +91,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "can-you-fly-with-marijuana-what-tsa-rules-say-2d7145",
+      "title": "Can you fly with marijuana? What TSA rules say",
+      "dek": "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?",
+      "author": "WJW-TV Cleveland",
+      "source": "WJW-TV Cleveland",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/can-you-fly-with-marijuana-what-tsa-rules-say/ar-AA2kdvOA",
+      "publishedAt": "2026-12-25T03:43:00.000Z",
+      "category": "Federal",
+      "states": [
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._d2gMa0YndXNOZVQai7FqQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?"
+      ],
+      "quote": "",
+      "imageCredit": "WJW-TV Cleveland"
     },
     {
       "id": "trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-im-c30161",
@@ -171,12 +209,12 @@
       "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
       "author": "OK Magazine",
       "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-ca/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khaZP",
+      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
       "publishedAt": "2026-12-24T14:34:54.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IjUMAaLWy377bAQm2UazwA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
       "body": [
         "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
       ],
@@ -207,24 +245,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
-      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
-      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
-      "publishedAt": "2026-12-24T11:41:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newslett-c5fb6e",
@@ -293,7 +313,7 @@
       "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
       "author": "WEAR-TV",
       "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
       "publishedAt": "2026-12-24T08:12:32.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -369,6 +389,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
+      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
+      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "editorial-pot-s-perils-reaffirmed-rescheduling-derailed-8a4716",
@@ -679,12 +717,12 @@
       "dek": "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ...",
       "author": "The Hill",
       "source": "The Hill",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
+      "sourceUrl": "https://www.msn.com/en-us/news/politics/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
       "publishedAt": "2026-12-23T10:11:36.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.jIx1nNIvaglSP1_rQ5I76A&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.2XxK9f0gP4DJNp98Z3OIgg&pid=News&w=900&h=520&c=7",
       "body": [
         "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ..."
       ],
@@ -782,26 +820,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "can-you-fly-with-marijuana-what-tsa-rules-say-2d7145",
-      "title": "Can you fly with marijuana? What TSA rules say",
-      "dek": "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?",
-      "author": "WJW-TV Cleveland",
-      "source": "WJW-TV Cleveland",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/can-you-fly-with-marijuana-what-tsa-rules-say/ar-AA2kdvOA",
-      "publishedAt": "2026-12-23T08:35:15.000Z",
-      "category": "Federal",
-      "states": [
-        "OH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._d2gMa0YndXNOZVQai7FqQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?"
-      ],
-      "quote": "",
-      "imageCredit": "WJW-TV Cleveland"
     },
     {
       "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
@@ -1657,26 +1675,6 @@
       ],
       "quote": "",
       "imageCredit": "Tampa Bay Times"
-    },
-    {
-      "id": "texas-bill-would-expand-medical-marijuana-access-allow-flower-an-e4a94f",
-      "title": "Texas bill would expand medical marijuana access, allow flower and remove THC limits",
-      "dek": "A new Texas bill would expand medical marijuana access, allow cannabis flower and remove THC limits for patients.",
-      "author": "25 News KXXV",
-      "source": "25 News KXXV",
-      "sourceUrl": "https://www.kxxv.com/news/local-news/texas-bill-would-expand-medical-marijuana-access-allow-flower-and-remove-thc-limits",
-      "publishedAt": "2026-12-22T03:16:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2K2UvePBsoGaCXxTghPv2A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new Texas bill would expand medical marijuana access, allow cannabis flower and remove THC limits for patients."
-      ],
-      "quote": "",
-      "imageCredit": "25 News KXXV"
     },
     {
       "id": "fincen-banking-guidance",
