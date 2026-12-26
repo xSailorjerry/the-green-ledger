@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-26T18:43:21.480Z",
+  "generatedAt": "2026-12-26T22:36:44.399Z",
   "sources": [
     "Marijuana Moment",
+    "KNOP",
+    "Wonderwall",
+    "chronicleonline.com",
     "The Republic",
     "Forbes",
+    "Tahoe Daily Tribune",
     "Orlando Sentinel",
     "WRAL",
     "Foreign Policy Journal",
@@ -18,7 +22,7 @@
     "The Oklahoman",
     "The Gazette",
     "Newsweek",
-    "CBS 17",
+    "WNCN Raleigh",
     "The White House",
     "Eurasia Review",
     "NORML",
@@ -44,9 +48,7 @@
     "Inc.",
     "The Business Journals",
     "The (Raleigh) News & Observer",
-    "Bloomberg Tax News",
-    "Fort Worth Star-Telegram",
-    "City Journal"
+    "Bloomberg Tax News"
   ],
   "articles": [
     {
@@ -98,6 +100,62 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat.",
+      "author": "KNOP",
+      "source": "KNOP",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/ar-AA2ko3tw",
+      "publishedAt": "2026-12-26T13:34:42.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.TMWzMDN-s6_kG3c5j_oMHA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat."
+      ],
+      "quote": "",
+      "imageCredit": "KNOP"
+    },
+    {
+      "id": "joe-rogan-slams-republicans-for-opposing-marijuana-legalization--5bf610",
+      "title": "Joe Rogan slams Republicans for opposing marijuana legalization and says it helps explain their midterm losses",
+      "dek": "Podcaster Joe Rogan has accused Republicans of misunderstanding how important marijuana legalization is to voters, arguing that the party's position on cannabis makes little political sense.",
+      "author": "Wonderwall",
+      "source": "Wonderwall",
+      "sourceUrl": "https://www.wonderwall.com/politics/joe-rogan-slams-republicans-for-opposing-marijuana-legalization-says-helps-explain-their-midterm-losses/",
+      "publishedAt": "2026-12-26T13:14:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.44D0hkNlbeHWOdp080xOpw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Podcaster Joe Rogan has accused Republicans of misunderstanding how important marijuana legalization is to voters, arguing that the party's position on cannabis makes little political sense."
+      ],
+      "quote": "",
+      "imageCredit": "Wonderwall"
+    },
+    {
+      "id": "florida-hemp-companies-file-lawsuit-against-state-for-enforcing--9e8bef",
+      "title": "Florida hemp companies file lawsuit against state for enforcing federal ban",
+      "dek": "A group of hemp companies based in Florida has filed a lawsuit in Broward County against the Florida Department of Agriculture and Consumer Services (FDACS) over its plan to enforce ...",
+      "author": "chronicleonline.com",
+      "source": "chronicleonline.com",
+      "sourceUrl": "https://www.chronicleonline.com/news/state/florida-hemp-companies-file-lawsuit-against-state-for-enforcing-federal-ban/article_605c5fc1-5f00-5399-8080-2f78253d67ce.html",
+      "publishedAt": "2026-12-26T12:59:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.TogLssCsdZIFVdvYzUhGxA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A group of hemp companies based in Florida has filed a lawsuit in Broward County against the Florida Department of Agriculture and Consumer Services (FDACS) over its plan to enforce ..."
+      ],
+      "quote": "",
+      "imageCredit": "chronicleonline.com"
+    },
+    {
       "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-528f30",
       "title": "Indiana hemp-cannabis businesses fight to survive following federal ban",
       "dek": "In most states that have legalized marijuana either recreationally or medicinally, including all of the states surrounding Indiana, hemp products can move into the dispensary system to be sold legally ...",
@@ -134,6 +192,26 @@
       ],
       "quote": "",
       "imageCredit": "Forbes"
+    },
+    {
+      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
+      "title": "Nevada’s new laws cover everything from cannabis to parking",
+      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
+      "author": "Tahoe Daily Tribune",
+      "source": "Tahoe Daily Tribune",
+      "sourceUrl": "https://www.tahoedailytribune.com/news/nevadas-new-laws-cover-everything-from-cannabis-to-parking/",
+      "publishedAt": "2026-12-26T04:01:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NV"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.eC0GS_KRQtMSg6a1KyeI7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits."
+      ],
+      "quote": "",
+      "imageCredit": "Tahoe Daily Tribune"
     },
     {
       "id": "guest-commentary-marijuana-corporations-are-lying-to-you-f0b77f",
@@ -590,8 +668,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "CBS 17",
-      "source": "CBS 17",
+      "author": "WNCN Raleigh",
+      "source": "WNCN Raleigh",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -1529,7 +1607,7 @@
     {
       "id": "cannabis-group-asks-doj-to-investigate-if-beer-giants-made-priva-ecc2de",
       "title": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
-      "dek": "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust complaint sent to…",
+      "dek": "Save Our Relief's antitrust complaint cites beer industry lobbying ahead of the federal ban on hemp THC products, including cannabis drinks.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
@@ -1537,7 +1615,7 @@
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/beer-alcohol-marijuana.webp",
+      "image": "https://www.bing.com/th?id=ONUT.R6RGiNH3GDCq3BnO0m9zYQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust complaint sent to the U.S. Department of Justice (DOJ) less than two weeks after a ban on most hemp THC products took effect.",
         "Save Our Relief submitted the complaint on Monday. The filing is not a lawsuit, and the group says on its website that it “requests an investigation” but “does not announce a DOJ investigation or establish wrongdoing.”",
@@ -1603,86 +1681,7 @@
         "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ..."
       ],
       "quote": "",
-      "imageCredit": "Newswest 9"
-    },
-    {
-      "id": "north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-ef-517e85",
-      "title": "North Texas hemp businesses scramble as federal THC ban takes effect",
-      "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
-      "author": "Fort Worth Star-Telegram",
-      "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
-      "publishedAt": "2026-12-22T11:14:05.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.OQ1fTgl-BahvlspZ5nLIPg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds."
-      ],
-      "quote": "",
-      "imageCredit": "Fort Worth Star-Telegram"
-    },
-    {
-      "id": "cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-bdac34",
-      "title": "Cannabis rescheduling now up to “just say no” DEA chief (Newsletter: December 22, 2026)",
-      "dek": "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/cannabis-rescheduling-now-up-to-just-say-no-dea-chief-newsletter-december-22-2026/",
-      "publishedAt": "2026-12-22T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/03/marijuana-plants-13-scaled.webp",
-      "body": [
-        "IA gov-elect: “high time” to legalize marijuana; TX lt gov celebrates hemp ban; New FL legalization initiative; MI leaders talk cannabis tax",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "BREAKING: Journalism is often consumed for free, but costs money to produce! While this newsletter is proudly sent without cost to you, our ability to send it each day depends on the financial support of readers who can afford to give it. So if you’ve got a few dollars to spare each month and believe in the work we do, please consider joining us on Patreon today.",
-        "The fate of broader marijuana rescheduling is now in the hands of Drug Enforcement Administration head Terrance Cole, who has linked cannabis use to suicide and schizophrenia and selected only opponents of the reform to take part in the hearing on the proposal —though he also pledged to make the rescheduling process a top priority and has overseen his agency’s defense of the Trump administration’s proposal.",
-        "“Everybody knows my stance on marijuana after 30 plus years in law enforcement, so don’t even ask!… #justsayno” Iowa Gov.-elect Rob Sand (D) sent a fundraising email asking supporters to chip in to help his push to legalize marijuana —saying he’s no longer the only statewide elected official there who backs the reform and that “it’s high time we get with the times and legalize weed in Iowa.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "rescheduling-marijuana-would-be-a-huge-mistake-967ce0",
-      "title": "Rescheduling Marijuana Would Be a Huge Mistake",
-      "dek": "Last Friday, the chief administrative law judge within the Drug Enforcement Administration rejected the Trump administration’s effort to reschedule marijuana. Judge Derek Julius recommended that ...",
-      "author": "City Journal",
-      "source": "City Journal",
-      "sourceUrl": "https://www.city-journal.org/article/marijuana-legal-status-schedule-1",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YA-L4lvkbLbhXSznC0wToA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Last Friday, the chief administrative law judge within the Drug Enforcement Administration rejected the Trump administration’s effort to reschedule marijuana. Judge Derek Julius recommended that ..."
-      ],
-      "quote": "",
-      "imageCredit": "City Journal"
-    },
-    {
-      "id": "one-toke-over-the-line-mmj-takes-cms-s-deleted-marijuana-announc-868cdc",
-      "title": "One Toke Over the Line: MMJ Takes CMS's Deleted Marijuana Announcement to Federal Court",
-      "dek": "Now the federal court has been put on notice. The government cannot erase its regulatory contradictions with the click of a delete button.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/one-toke-over-line-mmj-164500112.html",
-      "publishedAt": "2026-12-22T08:45:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.hj8kiraXcNEPzFTh4xgtCA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Now the federal court has been put on notice. The government cannot erase its regulatory contradictions with the click of a delete button."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
+      "imageCredit": "KHOU"
     },
     {
       "id": "fincen-banking-guidance",
