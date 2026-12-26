@@ -1,13 +1,15 @@
 {
-  "generatedAt": "2026-12-26T13:58:55.409Z",
+  "generatedAt": "2026-12-26T18:43:21.480Z",
   "sources": [
+    "Marijuana Moment",
+    "The Republic",
     "Forbes",
     "Orlando Sentinel",
     "WRAL",
     "Foreign Policy Journal",
-    "Marijuana Moment",
     "WJW-TV Cleveland",
     "Fox News",
+    "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
     "WBUR",
@@ -16,8 +18,7 @@
     "The Oklahoman",
     "The Gazette",
     "Newsweek",
-    "WNCN Raleigh",
-    "Public Broadcasting Service (PBS)",
+    "CBS 17",
     "The White House",
     "Eurasia Review",
     "NORML",
@@ -42,15 +43,80 @@
     "Spectrum News",
     "Inc.",
     "The Business Journals",
-    "The News & Observer",
+    "The (Raleigh) News & Observer",
     "Bloomberg Tax News",
     "Fort Worth Star-Telegram",
-    "City Journal",
-    "St. Louis Post-Dispatch",
-    "The Knoxville News-Sentinel",
-    "bankingjournal.aba"
+    "City Journal"
   ],
   "articles": [
+    {
+      "id": "white-house-office-overseeing-war-on-drugs-still-isn-t-meeting-l-f03ea3",
+      "title": "White House Office Overseeing War On Drugs Still Isn’t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
+      "dek": "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.” By Morgan Sweeney, The Center Square The federal office overseeing the nation’s drug control…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/white-house-office-overseeing-war-on-drugs-still-isnt-meeting-legal-requirements-to-measure-effectiveness-of-its-efforts-federal-watchdog-says/",
+      "publishedAt": "2026-12-26T16:44:13.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
+      "body": [
+        "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.”",
+        "The federal office overseeing the nation’s drug control efforts continues to fall short of statutory requirements for measuring their effectiveness, according to a government watchdog report.",
+        "The Office of National Drug Control Policy, which coordinates activities across 18 federal agencies and oversees the government’s $44 billion drug control budget, has faced similar findings from the Government Accountability Office dating back to 1993.",
+        "Congress acted on the watchdog’s recommendations in 1994, establishing more specific requirements for measuring the effectiveness of federal drug control efforts.",
+        "Established under the Anti-Drug Abuse Act of 1988, the ONDCP is responsible for developing and overseeing the implementation of the National Drug Control Strategy , coordinating federal drug control activities and overseeing the national drug control budget. Evaluating the effectiveness of federal drug control efforts has been among its responsibilities since its inception.",
+        "While the GAO found that the office had made progress in meeting certain statutory requirements with the latest version of its strategy, it still fell short of others."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-hampshire-medical-marijuana-businesses-could-trade-across-st-6f8958",
+      "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
+      "dek": "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that officials warn…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+      "publishedAt": "2026-12-26T14:27:27.000Z",
+      "category": "Federal",
+      "states": [
+        "NH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that officials warn patients they could lose their gun rights.",
+        "Under the proposal, sponsored by Rep. Wendy Thomas (D), the state Department of Health and Human Services could adopt rules to permit and regulate cannabis commerce, “including interstate purchases and sales and international imports and exports.”",
+        "That authority would only be triggered “if federal law or policy allows commerce between alternative treatment centers and other businesses that are registered with or otherwise authorized by the Drug Enforcement Administration, or that are lawfully authorized to import or export cannabis in other countries,” the bill says, using the state’s term for its medical marijuana providers.",
+        "Current law limits the nonprofit alternative treatment centers (ATCs) to supplying registered patients, their caregivers, visiting patients from elsewhere and one another. The legislation, HB 192, would add “other businesses” to that list, as long as the transactions are allowed under the new commerce rules.",
+        "The measure would separately revise a statement that the department must give to patients and caregivers along with their registry identification cards—making it so officials would no longer have to tell them “that possession of a state registry identification card does not protect a person from federal criminal penalties.”",
+        "They also wouldn’t need to say that using marijuana could lead federal agencies to deny patients “the right to own, possess, or purchase a firearm and/or ammunition.”"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-528f30",
+      "title": "Indiana hemp-cannabis businesses fight to survive following federal ban",
+      "dek": "In most states that have legalized marijuana either recreationally or medicinally, including all of the states surrounding Indiana, hemp products can move into the dispensary system to be sold legally ...",
+      "author": "The Republic",
+      "source": "The Republic",
+      "sourceUrl": "https://www.therepublic.com/2026/12/26/indiana-hemp-cannabis-businesses-fight-to-survive-following-federal-ban/",
+      "publishedAt": "2026-12-26T07:05:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "IN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.J692Pfv9zBQioscbqJlB1w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "In most states that have legalized marijuana either recreationally or medicinally, including all of the states surrounding Indiana, hemp products can move into the dispensary system to be sold legally ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Republic"
+    },
     {
       "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
       "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
@@ -239,6 +305,24 @@
       "imageCredit": "City Journal"
     },
     {
+      "id": "federal-hemp-thc-ban-puts-popular-products-and-businesses-at-ris-40c51f",
+      "title": "Federal hemp THC ban puts popular products and businesses at risk",
+      "dek": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, ...",
+      "author": "Public Broadcasting Service (PBS)",
+      "source": "Public Broadcasting Service (PBS)",
+      "sourceUrl": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+      "publishedAt": "2026-12-24T15:39:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ZhGSeuxowCgAv4SlkxZ6kw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Public Broadcasting Service (PBS)"
+    },
+    {
       "id": "new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-h-5ec40b",
       "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
       "dek": "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on most…",
@@ -371,7 +455,7 @@
       "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
       "author": "WEAR-TV",
       "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits/ar-AA2khg3k",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
       "publishedAt": "2026-12-24T08:12:32.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -506,8 +590,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "WNCN Raleigh",
-      "source": "WNCN Raleigh",
+      "author": "CBS 17",
+      "source": "CBS 17",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -1469,8 +1553,8 @@
       "id": "will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-f1ebda",
       "title": "Will NC change its marijuana and hemp laws? What incoming leaders have said",
       "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
-      "author": "The News & Observer",
-      "source": "The News & Observer",
+      "author": "The (Raleigh) News & Observer",
+      "source": "The (Raleigh) News & Observer",
       "sourceUrl": "https://www.msn.com/en-us/money/general/will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-have-said/ar-AA2k9tdM",
       "publishedAt": "2026-12-22T11:53:56.000Z",
       "category": "Hemp & THC",
@@ -1481,7 +1565,7 @@
         "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban."
       ],
       "quote": "",
-      "imageCredit": "The News & Observer"
+      "imageCredit": "The (Raleigh) News & Observer"
     },
     {
       "id": "irs-issues-transitional-guidance-on-i-r-c-280e-following-medical-9cbaef",
@@ -1527,7 +1611,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1596,84 +1680,6 @@
       "image": "https://www.bing.com/th?id=ONUT.hj8kiraXcNEPzFTh4xgtCA&pid=News&w=900&h=520&c=7",
       "body": [
         "Now the federal court has been put on notice. The government cannot erase its regulatory contradictions with the click of a delete button."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "missouri-marijuana-license-winners-were-paid-10-000-to-apply-fil-42f2bd",
-      "title": "Missouri marijuana license winners were paid $10,000 to apply, filings show",
-      "dek": "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle ...",
-      "author": "St. Louis Post-Dispatch",
-      "source": "St. Louis Post-Dispatch",
-      "sourceUrl": "https://www.stltoday.com/news/local/government-politics/article_fefe783f-b4a3-5457-9e7f-27687c097e1f.html",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "category": "Business",
-      "states": [
-        "MI",
-        "MO"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea",
-      "title": "North Carolina eyes legal marijuana. What does it mean for Tennessee?",
-      "dek": "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee.",
-      "author": "The Knoxville News-Sentinel",
-      "source": "The Knoxville News-Sentinel",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennessee/ar-AA2k2jZc",
-      "publishedAt": "2026-12-22T07:37:09.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC",
-        "TN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ysYz7ouwnAQ3iqsv3RUDmA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "After sweeping federal regulations on hemp products took effect, North Carolina is proposing its own regulations which could affect neighboring Tennessee."
-      ],
-      "quote": "",
-      "imageCredit": "The Knoxville News-Sentinel"
-    },
-    {
-      "id": "dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60",
-      "title": "DEA review recommends keeping legal restrictions on non-medical marijuana",
-      "dek": "Non-medical marijuana should remain a strictly controlled Schedule I drug with “a high overall potential for abuse,” the Drug Enforcement ...",
-      "author": "bankingjournal.aba",
-      "source": "bankingjournal.aba",
-      "sourceUrl": "https://bankingjournal.aba.com/2026/12/dea-review-recommends-keeping-legal-restrictions-on-non-medical-marijuana/",
-      "publishedAt": "2026-12-22T07:31:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Non-medical marijuana should remain a strictly controlled Schedule I drug with “a high overall potential for abuse,” the Drug Enforcement ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "cannabis-operator-vrno-plummets-53-in-a-week-how-to-play-the-sto-a9a3a6",
-      "title": "Cannabis Operator VRNO Plummets 53% in a Week: How to Play the Stock?",
-      "dek": "Verano's 53% weekly plunge follows a setback to marijuana rescheduling; see how growth and tax risks shape the stock's outlook.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/cannabis-operator-vrno-plummets-53-132700204.html",
-      "publishedAt": "2026-12-22T05:27:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Y1BpN86nhQpM3J0waUXs2A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Verano's 53% weekly plunge follows a setback to marijuana rescheduling; see how growth and tax risks shape the stock's outlook."
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"

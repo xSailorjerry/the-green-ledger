@@ -81,6 +81,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/white-house-office-overseeing-war-on-drugs-still-isn-t-meeting-l-f03ea3</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/new-hampshire-medical-marijuana-businesses-could-trade-across-st-6f8958</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-528f30</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
@@ -122,6 +137,11 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/federal-marijuana-rescheduling-has-been-followed-by-one-turn-aft-63487f</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/federal-hemp-thc-ban-puts-popular-products-and-businesses-at-ris-40c51f</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
@@ -457,26 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/one-toke-over-the-line-mmj-takes-cms-s-deleted-marijuana-announc-868cdc</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/missouri-marijuana-license-winners-were-paid-10-000-to-apply-fil-42f2bd</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/north-carolina-eyes-legal-marijuana-what-does-it-mean-for-tennes-6d96ea</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/dea-review-recommends-keeping-legal-restrictions-on-non-medical--bfbc60</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/cannabis-operator-vrno-plummets-53-in-a-week-how-to-play-the-sto-a9a3a6</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
@@ -866,6 +866,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/marijuana-moment</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-republic</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/forbes</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -886,17 +896,17 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/marijuana-moment</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/wjw-tv-cleveland</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/fox-news</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/public-broadcasting-service-pbs</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -941,12 +951,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/wncn-raleigh</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/public-broadcasting-service-pbs</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/cbs-17</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1071,7 +1076,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-news-observer</loc>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-raleigh-news-observer</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1087,21 +1092,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/city-journal</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/st-louis-post-dispatch</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-knoxville-news-sentinel</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/bankingjournal-aba</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
