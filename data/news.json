@@ -1,21 +1,22 @@
 {
-  "generatedAt": "2026-12-26T06:57:25.086Z",
+  "generatedAt": "2026-12-26T13:58:55.409Z",
   "sources": [
+    "Forbes",
+    "Orlando Sentinel",
     "WRAL",
     "Foreign Policy Journal",
     "Marijuana Moment",
     "WJW-TV Cleveland",
     "Fox News",
     "OK Magazine",
-    "AOL",
+    "KOLR Springfield",
     "WBUR",
     "WEAR-TV",
     "The Portland Press Herald",
     "The Oklahoman",
-    "Forbes",
     "The Gazette",
     "Newsweek",
-    "CBS 17",
+    "WNCN Raleigh",
     "Public Broadcasting Service (PBS)",
     "The White House",
     "Eurasia Review",
@@ -39,7 +40,7 @@
     "Hoodline",
     "The Austin Chronicle",
     "Spectrum News",
-    "Inc.com",
+    "Inc.",
     "The Business Journals",
     "The News & Observer",
     "Bloomberg Tax News",
@@ -47,10 +48,47 @@
     "City Journal",
     "St. Louis Post-Dispatch",
     "The Knoxville News-Sentinel",
-    "bankingjournal.aba",
-    "The Baltimore Sun"
+    "bankingjournal.aba"
   ],
   "articles": [
+    {
+      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
+      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
+      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
+      "publishedAt": "2026-12-26T05:30:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
+      "id": "guest-commentary-marijuana-corporations-are-lying-to-you-f0b77f",
+      "title": "Guest Commentary: Marijuana corporations are lying to you",
+      "dek": "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located.",
+      "author": "Orlando Sentinel",
+      "source": "Orlando Sentinel",
+      "sourceUrl": "https://www.orlandosentinel.com/2026/12/26/guest-commentary-marijuana-corporations-are-lying-to-you/",
+      "publishedAt": "2026-12-26T02:30:00.000Z",
+      "category": "Federal",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.RFWSieStlkr82bmPdnvoPg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located."
+      ],
+      "quote": "",
+      "imageCredit": "Orlando Sentinel"
+    },
     {
       "id": "nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6",
       "title": "NC hemp company lays off one-third of employees after federal THC ban",
@@ -292,22 +330,22 @@
     {
       "id": "south-carolina-house-democrats-aim-to-change-state-marijuana-law-d59cea",
       "title": "South Carolina House Democrats aim to change state marijuana laws",
-      "dek": "South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for certain drug offenses. Under ...",
-      "author": "AOL",
-      "source": "AOL",
-      "sourceUrl": "https://www.aol.com/articles/south-carolina-house-democrats-aim-190140000.html",
-      "publishedAt": "2026-12-24T11:01:00.000Z",
+      "dek": "COLUMBIA, S.C. (WSPA) – South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for ...",
+      "author": "KOLR Springfield",
+      "source": "KOLR Springfield",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/south-carolina-house-democrats-aim-to-change-state-marijuana-laws/ar-AA2khr3W",
+      "publishedAt": "2026-12-24T11:01:40.000Z",
       "category": "Federal",
       "states": [
         "SC"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Jaw8zMZQSJm56IWDNVKAnA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.ZO4fOzSC20WLw9cHkhUODQ&pid=News&w=900&h=520&c=7",
       "body": [
-        "South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for certain drug offenses. Under ..."
+        "COLUMBIA, S.C. (WSPA) – South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for ..."
       ],
       "quote": "",
-      "imageCredit": "AOL"
+      "imageCredit": "KOLR Springfield"
     },
     {
       "id": "some-states-say-they-won-t-enforce-the-federal-thc-ban-can-they--9215c6",
@@ -468,8 +506,8 @@
       "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
       "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
       "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "CBS 17",
-      "source": "CBS 17",
+      "author": "WNCN Raleigh",
+      "source": "WNCN Raleigh",
       "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
       "publishedAt": "2026-12-23T18:52:55.000Z",
       "category": "Federal",
@@ -1367,10 +1405,10 @@
     },
     {
       "id": "big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-b2fc6d",
-      "title": "Big beer backed a push against THC drinks. Now a hemp group wants the DOJ to investigate",
+      "title": "Big Beer Backed a Push Against THC Drinks. Now a Hemp Group Wants the DOJ to Investigate",
       "dek": "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect.",
-      "author": "Inc.com",
-      "source": "Inc.com",
+      "author": "Inc.",
+      "source": "Inc.",
       "sourceUrl": "https://www.msn.com/en-us/news/other/big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-the-doj-to-investigate/ar-AA2ke4YW",
       "publishedAt": "2026-12-22T12:39:22.000Z",
       "category": "Hemp & THC",
@@ -1381,7 +1419,7 @@
         "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect."
       ],
       "quote": "",
-      "imageCredit": "Inc.com"
+      "imageCredit": "Inc."
     },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-each-to-appl-9c1575",
@@ -1489,7 +1527,7 @@
       "dek": "Shop owners call it a \"final death blow\" and a \"rug pull,\" while Texas officials say they'll keep enforcing state rules - leaving retailers caught between two legal worlds.",
       "author": "Fort Worth Star-Telegram",
       "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/north-texas-hemp-businesses-scramble-as-federal-thc-ban-takes-effect/ar-AA2k9Cte",
       "publishedAt": "2026-12-22T11:14:05.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1639,44 +1677,6 @@
       ],
       "quote": "",
       "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "dea-judge-recommends-keeping-recreational-marijuana-as-a-schedul-9a07dd",
-      "title": "DEA judge recommends keeping recreational marijuana as a Schedule I drug",
-      "dek": "The recommendation by the DEA’s chief administrative law judge to keep recreational marijuana ‌classified as a Schedule I ⁠controlled substance is nonbinding. DEA Administrator Terrance Cole will make ...",
-      "author": "The Baltimore Sun",
-      "source": "The Baltimore Sun",
-      "sourceUrl": "https://www.baltimoresun.com/2026/12/22/dea-judge-recommends-keeping-recreational-marijuana-as-a-schedule-i-drug/",
-      "publishedAt": "2026-12-22T04:58:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.OmmZvwTVAI-Lxs8UgsUvWQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The recommendation by the DEA’s chief administrative law judge to keep recreational marijuana ‌classified as a Schedule I ⁠controlled substance is nonbinding. DEA Administrator Terrance Cole will make ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Baltimore Sun"
-    },
-    {
-      "id": "year-from-hell-tx-cannabis-businesses-face-another-round-of-thc--dee2b5",
-      "title": "‘Year from hell’: TX cannabis businesses face another round of THC restrictions",
-      "dek": "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses.",
-      "author": "Fort Worth Star-Telegram",
-      "source": "Fort Worth Star-Telegram",
-      "sourceUrl": "https://www.star-telegram.com/news/politics-government/article318668841.html",
-      "publishedAt": "2026-12-22T04:47:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.lqD6huYlB5IdPJIz0yXDWA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Some stores have closed. For others, it’s business as “normal-ish.” How new federal THC hemp rules are affecting North Texas businesses."
-      ],
-      "quote": "",
-      "imageCredit": "Fort Worth Star-Telegram"
     },
     {
       "id": "fincen-banking-guidance",
