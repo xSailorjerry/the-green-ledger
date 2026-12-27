@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-27T16:27:32.686Z",
+  "generatedAt": "2026-12-27T20:53:22.822Z",
   "sources": [
     "Marijuana Moment",
     "Hoodline",
+    "Rockland County Business Journal",
     "Minneapolis Bulletin",
     "The State",
     "CNN",
@@ -23,6 +24,7 @@
     "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
+    "The White House",
     "WBUR",
     "WEAR-TV",
     "The Portland Press Herald",
@@ -30,7 +32,6 @@
     "The Gazette",
     "Newsweek",
     "WNCN Raleigh",
-    "The White House",
     "Eurasia Review",
     "NORML",
     "Yahoo Finance",
@@ -122,6 +123,26 @@
       ],
       "quote": "",
       "imageCredit": "Hoodline"
+    },
+    {
+      "id": "breaking-news-dispensary-openings-legal-wrangling-cannabis-licen-c2b012",
+      "title": "Breaking News; Dispensary Openings; Legal Wrangling; Cannabis Licensing",
+      "dek": "Cannabis is legal in New York. Get the latest business news on cannabis production, retailing, municipal opt-outs, and business opportunities.",
+      "author": "Rockland County Business Journal",
+      "source": "Rockland County Business Journal",
+      "sourceUrl": "https://rcbizjournal.com/2026/12/27/hudson-valley-cannabis-news/",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.rYCQ7m2dpBXr9ls0KWdChQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Cannabis is legal in New York. Get the latest business news on cannabis production, retailing, municipal opt-outs, and business opportunities."
+      ],
+      "quote": "",
+      "imageCredit": "Rockland County Business Journal"
     },
     {
       "id": "hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-d-bfdc4f",
@@ -694,6 +715,24 @@
       ],
       "quote": "",
       "imageCredit": "KOLR Springfield"
+    },
+    {
+      "id": "what-they-are-saying-president-trump-signs-historic-farm-bill-in-aabb37",
+      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+      "dek": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President ...",
+      "author": "The White House",
+      "source": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+      "publishedAt": "2026-12-24T09:19:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President ..."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "some-states-say-they-won-t-enforce-the-federal-thc-ban-can-they--9215c6",
@@ -1645,49 +1684,6 @@
       ],
       "quote": "",
       "imageCredit": "Spectrum News"
-    },
-    {
-      "id": "medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-c88d57",
-      "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
-      "dek": "Rep. Wendy Thomas's bill would let patients or caregivers grow three mature marijuana plants, but the governor has opposed expanding cultivation.",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-home-and-possess-up-to-eight-ounces-under-new-bill/",
-      "publishedAt": "2026-12-22T14:35:09.000Z",
-      "category": "Federal",
-      "states": [
-        "NH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.lXfUw9euVvGqfYu6kRL0NA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats won control of both legislative chambers in the November elections.",
-        "Rep. Wendy Thomas (D) is sponsoring the legislation, HB 127, which is scheduled to be formally introduced on January 6 and referred to the House Health, Human Services and Elderly Affairs Committee.",
-        "Registered patients and caregivers who follow the proposal’s cultivation rules “shall not be subject to arrest by state or local law enforcement, prosecution, or penalty under state or municipal law, or denied any right or privilege for the therapeutic use of cannabis,” the bill says.",
-        "They could grow up to three mature marijuana plants, three immature plants and 12 seedlings. At the grow site, they could also have up to eight ounces of usable cannabis and “any amount of unusable cannabis.”",
-        "Current law, by comparison, bars patients from obtaining more than two ounces of marijuana in any 10-day period from the state’s dispensaries, which are known as alternative treatment centers (ATCs).",
-        "Homegrown plants “shall not be subject to public view, including from another private property, without the use of optical aids,” the measure says."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b",
-      "title": "The Hemp Ban Could Trigger A Major Tax Problem: Section 280E",
-      "dek": "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/small-business/articles/hemp-ban-could-trigger-major-223028266.html",
-      "publishedAt": "2026-12-22T14:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ghMN5TqiyoGw901YvPd4tQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New federal hemp restrictions could expose businesses to Section 280E, eliminate ordinary tax deductions and create significant liabilities for 2026."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "fincen-banking-guidance",

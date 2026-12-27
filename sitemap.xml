@@ -96,6 +96,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/breaking-news-dispensary-openings-legal-wrangling-cannabis-licen-c2b012</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-d-bfdc4f</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
@@ -232,6 +237,11 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/south-carolina-house-democrats-aim-to-change-state-marijuana-law-d59cea</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/what-they-are-saying-president-trump-signs-historic-farm-bill-in-aabb37</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
@@ -467,16 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/cornbread-hemp-lays-off-staff-following-federal-hemp-ban-3181a9</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-c88d57</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
@@ -876,6 +876,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/rockland-county-business-journal</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/minneapolis-bulletin</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
@@ -976,6 +981,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/the-white-house</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/wbur</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
@@ -1007,11 +1017,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/wncn-raleigh</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/the-white-house</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
