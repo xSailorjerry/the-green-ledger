@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:12:57.089Z",
+  "generatedAt": "2026-12-27T09:10:48.246Z",
   "sources": [
     "Marijuana Moment",
     "KIRO Seattle",
@@ -15,6 +15,7 @@
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
+    "The Tennessean",
     "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
@@ -48,8 +49,7 @@
     "The Austin Chronicle",
     "Spectrum News",
     "Inc.",
-    "The Business Journals",
-    "The (Raleigh) News & Observer"
+    "The Business Journals"
   ],
   "articles": [
     {
@@ -370,6 +370,26 @@
       ],
       "quote": "",
       "imageCredit": "Fox News"
+    },
+    {
+      "id": "florida-s-medical-marijuana-market-grows-as-hemp-ban-takes-effec-37dcbe",
+      "title": "Florida's medical marijuana market grows as hemp ban takes effect",
+      "dek": "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth.",
+      "author": "The Tennessean",
+      "source": "The Tennessean",
+      "sourceUrl": "https://www.tennessean.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
+      "publishedAt": "2026-12-25T02:02:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "FL"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.aqteaDy6BxS3pqZW7221sg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth."
+      ],
+      "quote": "",
+      "imageCredit": "The Tennessean"
     },
     {
       "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
@@ -1502,7 +1522,7 @@
     {
       "id": "medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-c88d57",
       "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
-      "dek": "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats…",
+      "dek": "Rep. Wendy Thomas's bill would let patients or caregivers grow three mature marijuana plants, but the governor has opposed expanding cultivation.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-home-and-possess-up-to-eight-ounces-under-new-bill/",
@@ -1512,7 +1532,7 @@
         "NH"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.lXfUw9euVvGqfYu6kRL0NA&pid=News&w=900&h=520&c=7",
       "body": [
         "A New Hampshire lawmaker is renewing her push to let medical marijuana patients and their caregivers grow cannabis at home, filing a bill for the 2027 session after Republican senators blocked the reform last year and Democrats won control of both legislative chambers in the November elections.",
         "Rep. Wendy Thomas (D) is sponsoring the legislation, HB 127, which is scheduled to be formally introduced on January 6 and referred to the House Health, Human Services and Elderly Affairs Committee.",
@@ -1522,7 +1542,7 @@
         "Homegrown plants “shall not be subject to public view, including from another private property, without the use of optical aids,” the measure says."
       ],
       "quote": "",
-      "imageCredit": "U.S. News & World Report"
+      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "the-hemp-ban-could-trigger-a-major-tax-problem-section-280e-b47b8b",
@@ -1665,24 +1685,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-f1ebda",
-      "title": "Will NC change its marijuana and hemp laws? What incoming leaders have said",
-      "dek": "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban.",
-      "author": "The (Raleigh) News & Observer",
-      "source": "The (Raleigh) News & Observer",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/will-nc-change-its-marijuana-and-hemp-laws-what-incoming-leaders-have-said/ar-AA2k9tdM",
-      "publishedAt": "2026-12-22T11:53:56.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KCZd4Me_z3RwZhC1L8C1mQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Democrats will control the state House and Republicans the state Senate in January, as hemp businesses face a legal gray area after a federal ban."
-      ],
-      "quote": "",
-      "imageCredit": "The (Raleigh) News & Observer"
     },
     {
       "id": "fincen-banking-guidance",
