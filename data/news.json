@@ -1,7 +1,11 @@
 {
-  "generatedAt": "2026-12-27T09:10:48.246Z",
+  "generatedAt": "2026-12-27T16:27:32.686Z",
   "sources": [
     "Marijuana Moment",
+    "Hoodline",
+    "Minneapolis Bulletin",
+    "The State",
+    "CNN",
     "KIRO Seattle",
     "KNOP",
     "Wonderwall",
@@ -15,7 +19,7 @@
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
-    "The Tennessean",
+    "USA TODAY",
     "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
@@ -45,13 +49,136 @@
     "NorthJersey.com",
     "mlive",
     "KXAN Austin",
-    "Hoodline",
     "The Austin Chronicle",
-    "Spectrum News",
-    "Inc.",
-    "The Business Journals"
+    "Spectrum News"
   ],
   "articles": [
+    {
+      "id": "the-federal-hemp-ban-is-already-disrupting-spring-planting-decis-8a30c2",
+      "title": "The Federal Hemp Ban Is Already Disrupting Spring Planting Decisions, And Many Farmers May Abandon The Crop If Congress Doesn’t Act (Op-Ed)",
+      "dek": "“I firmly believe industrial hemp has a significant role to play in the future of American agriculture.” By Ben Watson via Daily Montanan In the small farming community of Fairfield, Montana, where I grew up, our family leases…",
+      "author": "Marijuana Moment",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/the-federal-hemp-ban-is-already-disrupting-spring-planting-decisions-and-many-farmers-may-abandon-the-crop-if-congress-doesnt-act-op-ed/",
+      "publishedAt": "2026-12-27T16:24:46.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MT"
+      ],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2019/02/cannabis-2773112_1280-e1550522099138.webp",
+      "body": [
+        "“I firmly believe industrial hemp has a significant role to play in the future of American agriculture.”",
+        "In the small farming community of Fairfield, Montana, where I grew up, our family leases 320 acres of farmland to our neighbor, Mark Coverdell, an agricultural producer who has invested considerable time and resources in developing hemp as an alternative crop to the malt barley, wheat and hay for which our region is known.",
+        "“Declining commodity prices over the past decade have reinforced the importance of diversifying our agricultural operations,” Coverdell said. “Recognizing this need, I have made a significant investment of time, resources, and education in learning how to successfully produce both grain and fiber hemp.”",
+        "For American farmers who have made similar investments, recent developments in Washington have created considerable uncertainty about the future of the industry.",
+        "On December 11, the remaining federal hemp restrictions established under Section 781 of a government funding bill passed last year took effect, threatening many of the domestic markets that American farmers have worked to develop since the passage of the 2018 Farm Bill.",
+        "While much of the national debate has centered on consumer safety and the fate of retailers and manufacturers, relatively little attention has been given to the agricultural producers who supply the industry."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-a-f63d99",
+      "title": "Michigan Governor Pledges To Sign Marijuana Testing Bill Aimed At Stopping THC ‘Potency Inflation’ Though New State-Run Lab",
+      "dek": "Michigan’s governor says she will sign a bill to let state regulators run their own marijuana testing laboratory, giving officials a way to double-check results from private facilities amid concerns about contaminated products…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
+      "publishedAt": "2026-12-27T15:48:19.000Z",
+      "category": "Science",
+      "states": [
+        "MI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.JzwZcoBj4xbHbsaa09-vPw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Michigan’s governor says she will sign a bill to let state regulators run their own marijuana testing laboratory, giving officials a way to double-check results from private facilities amid concerns about contaminated products and inflated potency claims.",
+        "Gov. Gretchen Whitmer (D) announced that the cannabis legislation from Sen. Sam Singh (D), which Michigan lawmakers passed last week to create a marijuana testing reference lab , is among 73 bipartisan bills she intends to enact.",
+        "The measure, SB 704, “keeps Michiganders safe by allowing the establishment of a marijuana reference laboratory so that the Cannabis Regulatory Agency can directly test Michigan product,” the governor’s office said in a press release.",
+        "“This will cut down on issues such as lacing and potency inflation, help Michigan compete in the larger market, and ensure safe, quality products,” it says.",
+        "State law doesn’t currently let the Cannabis Regulatory Agency (CRA) accept or transport marijuana, which has kept a finished and fully staffed state lab from beginning its work. Under the bill, regulators could collect, transport, possess, test and research cannabis.",
+        "Money for the project dates back to the Fiscal Year 2024 budget, which included $2.8 million."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-st-974cf8",
+      "title": "NC Hemp Shop Cuts Third of Staff as Federal THC Ban Scrambles Stores",
+      "dek": "A North Carolina hemp retailer just lost a third of its workforce overnight. The reason: a new federal THC ban that state law doesn't even recognize.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-stores/",
+      "publishedAt": "2026-12-27T07:01:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.W23IkZc0hwVSYGiNIOcBaQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A North Carolina hemp retailer just lost a third of its workforce overnight. The reason: a new federal THC ban that state law doesn't even recognize."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
+    },
+    {
+      "id": "hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-d-bfdc4f",
+      "title": "Hemp ban puts 225,000 jobs at risk and leaves workers laid off days before Christmas",
+      "dek": "A stricter federal hemp definition took effect December 11, criminalizing most hemp-derived THC products. CNN reports layoffs and an estimate of 30,000 business ...",
+      "author": "Minneapolis Bulletin",
+      "source": "Minneapolis Bulletin",
+      "sourceUrl": "https://www.msn.com/en-us/money/economy/hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-days-before-christmas/ar-AA2kpYBJ",
+      "publishedAt": "2026-12-27T05:24:26.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ghM-6LyOoSmvQLOJKFMCCg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A stricter federal hemp definition took effect December 11, criminalizing most hemp-derived THC products. CNN reports layoffs and an estimate of 30,000 business ..."
+      ],
+      "quote": "",
+      "imageCredit": "Minneapolis Bulletin"
+    },
+    {
+      "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
+      "title": "Texas restricts medical marijuana to a list of conditions. New bill would let doctors decide",
+      "dek": "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program.",
+      "author": "The State",
+      "source": "The State",
+      "sourceUrl": "https://www.msn.com/en-us/health/general/texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bill-would-let-doctors-decide/ar-AA2kpHpj",
+      "publishedAt": "2026-12-27T05:02:00.000Z",
+      "category": "States",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.kjgpyDT9S93xBSMOk5nXig&pid=News&w=900&h=520&c=7",
+      "body": [
+        "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program."
+      ],
+      "quote": "",
+      "imageCredit": "The State"
+    },
+    {
+      "id": "laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses--51b9b6",
+      "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
+      "dek": "The federal criminalization of many hemp-derived THC products could shutter about 30,000 businesses and put 225,000 jobs at risk.",
+      "author": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses-and-left-thousands-without-a-job/ar-AA2koWU7",
+      "publishedAt": "2026-12-27T01:01:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._tDVFkFZoI8e8L6ZWZWH8w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The federal criminalization of many hemp-derived THC products could shutter about 30,000 businesses and put 225,000 jobs at risk."
+      ],
+      "quote": "",
+      "imageCredit": "CNN"
+    },
     {
       "id": "white-house-office-overseeing-war-on-drugs-still-isn-t-meeting-l-f03ea3",
       "title": "White House Office Overseeing War On Drugs Still Isn’t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
@@ -375,21 +502,21 @@
       "id": "florida-s-medical-marijuana-market-grows-as-hemp-ban-takes-effec-37dcbe",
       "title": "Florida's medical marijuana market grows as hemp ban takes effect",
       "dek": "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth.",
-      "author": "The Tennessean",
-      "source": "The Tennessean",
-      "sourceUrl": "https://www.tennessean.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
       "publishedAt": "2026-12-25T02:02:00.000Z",
       "category": "Hemp & THC",
       "states": [
         "FL"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.aqteaDy6BxS3pqZW7221sg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.n4DDXQGhicZ77C0Xavf_Ig&pid=News&w=900&h=520&c=7",
       "body": [
         "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth."
       ],
       "quote": "",
-      "imageCredit": "The Tennessean"
+      "imageCredit": "USA TODAY"
     },
     {
       "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
@@ -1561,130 +1688,6 @@
       ],
       "quote": "",
       "imageCredit": "Forbes"
-    },
-    {
-      "id": "statement-from-marimed-ceo-and-president-jon-levine-regarding-th-68a35b",
-      "title": "Statement From MariMed CEO And President Jon Levine Regarding The Administrative Law Judge’s Recommendation On Adult-Use Cannabis Rescheduling",
-      "dek": "The following is a statement from Jon Levine, CEO and President of leading multi-state cannabis operator, (“MariMed”) (CSE: MRMD) (OTCQB: MRMD). We are extremely disappointed by Friday’s ...",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/statement-marimed-ceo-president-jon-220000892.html",
-      "publishedAt": "2026-12-22T14:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3XcIx_qx5boyUqNwBs0oWg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The following is a statement from Jon Levine, CEO and President of leading multi-state cannabis operator, (“MariMed”) (CSE: MRMD) (OTCQB: MRMD). We are extremely disappointed by Friday’s ..."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "firefighters-and-rescue-workers-who-live-out-of-state-can-now-re-ca728e",
-      "title": "Firefighters And Rescue Workers Who Live Out Of State Can Now Register For Medical Marijuana Protections In Maryland, Officials Announce",
-      "dek": "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first responders from…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/firefighters-and-rescue-workers-who-live-out-of-state-can-now-register-for-medical-marijuana-protections-in-maryland-officials-announce/",
-      "publishedAt": "2026-12-22T13:21:08.000Z",
-      "category": "Federal",
-      "states": [
-        "MD"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Firefighters and rescue workers who are employed in Maryland but live in other states can now register as legal medical marijuana patients, opening the door for them to benefit from a new law that protects first responders from being punished for using medical cannabis off duty .",
-        "The Maryland Cannabis Administration (MCA) announced on Monday that it has launched a registration form for out-of-state workers, about two months after officials said they were creating a process for firefighters and rescue workers who live outside the state to qualify for the medical marijuana protections .",
-        "The agency sent the notice to workers who had previously signed up to be alerted once the registration process was ready.",
-        "The new policy, which was sponsored by Sen. Carl Jackson (D), generally says that first responders will not face employment discrimination or retaliation for testing positive for cannabis metabolites if they’re a registered patient and are not impaired on the job.",
-        "Gov. Wes Moore (D) gave final approval to the measure in April after it cleared the Senate and House of Delegates, and it officially became operative on October 1.",
-        "The new bulletin lays out which first responders can sign up:"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "norml-op-ed-dire-warnings-regarding-cannabis-and-cancer-risk-are-402c46",
-      "title": "NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive",
-      "dek": "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms and ways…",
-      "author": "Paul Armentano, NORML Deputy Director",
-      "source": "NORML",
-      "sourceUrl": "https://norml.org/blog/2026/12/22/norml-op-ed-dire-warnings-regarding-cannabis-and-cancer-risk-are-neither-new-nor-definitive/",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2025/06/woman-legal-cannabis-joint.png?fit=730%2C411&ssl=1",
-      "body": [
-        "Longitudinal studies have stubbornly failed to substantiate an increased cancer risk in humans who smoke marijuana. Further, consumers concerned about such risks can mitigate them by consuming cannabis in various forms and ways that do not involve combustion.",
-        "The post NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive appeared first on NORML ."
-      ],
-      "quote": "",
-      "imageCredit": "NORML"
-    },
-    {
-      "id": "big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-b2fc6d",
-      "title": "Big Beer Backed a Push Against THC Drinks. Now a Hemp Group Wants the DOJ to Investigate",
-      "dek": "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect.",
-      "author": "Inc.",
-      "source": "Inc.",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/big-beer-backed-a-push-against-thc-drinks-now-a-hemp-group-wants-the-doj-to-investigate/ar-AA2ke4YW",
-      "publishedAt": "2026-12-22T12:39:22.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Nsr-2M6EPoYrFuyWbLuyJQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A hemp advocacy group is asking the DOJ to investigate two of America’s biggest brewers. The filing comes just days after a federal hemp ban went into effect."
-      ],
-      "quote": "",
-      "imageCredit": "Inc."
-    },
-    {
-      "id": "missouri-marijuana-license-winners-were-paid-10-000-each-to-appl-9c1575",
-      "title": "Missouri marijuana license winners were paid $10,000 each to apply, filings show",
-      "dek": "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle over the ...",
-      "author": "The Business Journals",
-      "source": "The Business Journals",
-      "sourceUrl": "https://www.bizjournals.com/stlouis/news/2026/12/22/marijuana-license-winners-paid-10k-each.html",
-      "publishedAt": "2026-12-22T12:35:00.000Z",
-      "category": "Business",
-      "states": [
-        "MI",
-        "MO"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._cRPJGRWHFdp-ngL3MBBAQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Two men who won Missouri marijuana dispensary licenses in 2023 acknowledged being paid $10,000 each by a Michigan cannabis company to apply, according to new filings in a legal battle over the ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Business Journals"
-    },
-    {
-      "id": "cannabis-group-asks-doj-to-investigate-if-beer-giants-made-priva-ecc2de",
-      "title": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
-      "dek": "Save Our Relief's antitrust complaint cites beer industry lobbying ahead of the federal ban on hemp THC products, including cannabis drinks.",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
-      "publishedAt": "2026-12-22T12:26:23.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.R6RGiNH3GDCq3BnO0m9zYQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Anheuser-Busch, Molson Coors and other alcohol producers should face a federal probe into whether they made private agreements to limit competition from hemp drinks, a cannabis advocacy group say in an antitrust complaint sent to the U.S. Department of Justice (DOJ) less than two weeks after a ban on most hemp THC products took effect.",
-        "Save Our Relief submitted the complaint on Monday. The filing is not a lawsuit, and the group says on its website that it “requests an investigation” but “does not announce a DOJ investigation or establish wrongdoing.”",
-        "The organization’s founders, Brian and Trevor Baum, also co-founded Cannovia, a hemp business affected by the ban.",
-        "“The public record shows joint advocacy,” the complaint says. “The question for DOJ is whether rivals also made private commitments about how they would compete.”",
-        "The dispute stems from a federal law that took effect for most hemp products on December 11, making it so only those with 0.4 milligrams of total THC per container remain legal. The complaint points to a November 2025 letter in which the Beer Institute and four other alcohol industry groups pushed Congress to remove hemp THC products from the market “until a robust federal regulatory framework is established.” President Donald Trump signed the ban into law eight days later.",
-        "The CEOs of Anheuser-Busch and Molson Coors have served as successive chairs of the Beer Institute, according to the filing, which says investigators should look into whether rival producers “agreed to restrict dealings with independent hemp beverage brands or coordinate their own entry into the U.S. market while sales were lawful.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
