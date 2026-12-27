@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-26T22:36:44.399Z",
+  "generatedAt": "2026-12-27T02:12:57.089Z",
   "sources": [
     "Marijuana Moment",
+    "KIRO Seattle",
     "KNOP",
     "Wonderwall",
     "chronicleonline.com",
+    "KFYR-TV",
     "The Republic",
     "Forbes",
     "Tahoe Daily Tribune",
@@ -47,8 +49,7 @@
     "Spectrum News",
     "Inc.",
     "The Business Journals",
-    "The (Raleigh) News & Observer",
-    "Bloomberg Tax News"
+    "The (Raleigh) News & Observer"
   ],
   "articles": [
     {
@@ -73,6 +74,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid--6b6b6c",
+      "title": "Southwest WA marijuana producer to pay $403K over improper COVID-19 relief loan",
+      "dek": "A Southwest Washington marijuana producer has agreed to pay more than $400,000 to settle allegations it improperly received a federal COVID-19 relief loan.",
+      "author": "KIRO Seattle",
+      "source": "KIRO Seattle",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid-19-relief-loan/ar-AA2ko8n2",
+      "publishedAt": "2026-12-26T15:30:28.000Z",
+      "category": "Federal",
+      "states": [
+        "WA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Southwest Washington marijuana producer has agreed to pay more than $400,000 to settle allegations it improperly received a federal COVID-19 relief loan."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "new-hampshire-medical-marijuana-businesses-could-trade-across-st-6f8958",
@@ -154,6 +175,24 @@
       ],
       "quote": "",
       "imageCredit": "chronicleonline.com"
+    },
+    {
+      "id": "possession-of-less-than-half-an-ounce-of-marijuana-penalties-a0c4f0",
+      "title": "Possession of less than half an ounce of marijuana penalties",
+      "dek": "Marijuana laws look different depending on where you live. The National Conference of State Legislatures says 24 states have legalized small amounts for adult recreational use.",
+      "author": "KFYR-TV",
+      "source": "KFYR-TV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/possession-of-less-than-half-an-ounce-of-marijuana-penalties/ar-AA2ko7Ae",
+      "publishedAt": "2026-12-26T11:40:45.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.zjYYnecog_LziBJFqFuJbg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Marijuana laws look different depending on where you live. The National Conference of State Legislatures says 24 states have legalized small amounts for adult recreational use."
+      ],
+      "quote": "",
+      "imageCredit": "KFYR-TV"
     },
     {
       "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-528f30",
@@ -1644,44 +1683,6 @@
       ],
       "quote": "",
       "imageCredit": "The (Raleigh) News & Observer"
-    },
-    {
-      "id": "irs-issues-transitional-guidance-on-i-r-c-280e-following-medical-9cbaef",
-      "title": "IRS Issues Transitional Guidance on I.R.C. §280E Following Medical Marijuana Rescheduling",
-      "dek": "The IRS issued transitional guidance on the application of I.R.C. § 280E following the rescheduling of certain medical marijuana products to Schedule III. The guidance allows affected taxpayers to ...",
-      "author": "Bloomberg Tax News",
-      "source": "Bloomberg Tax News",
-      "sourceUrl": "https://news.bloombergtax.com/daily-tax-report/irs-issues-transitional-guidance-on-i-r-c-280e-following-medical-marijuana-rescheduling",
-      "publishedAt": "2026-12-22T11:51:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The IRS issued transitional guidance on the application of I.R.C. § 280E following the rescheduling of certain medical marijuana products to Schedule III. The guidance allows affected taxpayers to ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "new-texas-bill-would-expand-state-medical-marijuana-program-to-a-1d04dd",
-      "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
-      "dek": "Doctors could use their discretion to prescribe medical cannabis under the new bill, instead of relying on a list of qualifying conditions.",
-      "author": "The Business Journals",
-      "source": "The Business Journals",
-      "sourceUrl": "https://www.bizjournals.com/houston/news/2026/12/22/texas-bill-could-expand-medical-marijuana-program.html",
-      "publishedAt": "2026-12-22T11:47:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.MKtKmY9EB_X8OExLIlm4aw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Under a new bill filed in Texas Legislature, doctors would be allowed to prescribe medical-grade cannabis flower to patients for wider range of reasons across the state. If passed in 2027, the bill ..."
-      ],
-      "quote": "",
-      "imageCredit": "KHOU"
     },
     {
       "id": "fincen-banking-guidance",
