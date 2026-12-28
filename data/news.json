@@ -1,14 +1,16 @@
 {
-  "generatedAt": "2026-12-27T20:53:22.822Z",
+  "generatedAt": "2026-12-28T00:32:27.171Z",
   "sources": [
     "Marijuana Moment",
     "Hoodline",
     "Rockland County Business Journal",
     "Minneapolis Bulletin",
+    "Independent Journal Review",
     "The State",
     "CNN",
+    "The Dominion Post",
+    "Times Republican",
     "KIRO Seattle",
-    "KNOP",
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
@@ -50,8 +52,7 @@
     "NorthJersey.com",
     "mlive",
     "KXAN Austin",
-    "The Austin Chronicle",
-    "Spectrum News"
+    "The Austin Chronicle"
   ],
   "articles": [
     {
@@ -150,7 +151,7 @@
       "dek": "A stricter federal hemp definition took effect December 11, criminalizing most hemp-derived THC products. CNN reports layoffs and an estimate of 30,000 business ...",
       "author": "Minneapolis Bulletin",
       "source": "Minneapolis Bulletin",
-      "sourceUrl": "https://www.msn.com/en-us/money/economy/hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-days-before-christmas/ar-AA2kpYBJ",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-ban-puts-225000-jobs-at-risk-and-leaves-workers-laid-off-days-before-christmas/ar-AA2kpYBJ",
       "publishedAt": "2026-12-27T05:24:26.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -161,6 +162,26 @@
       ],
       "quote": "",
       "imageCredit": "Minneapolis Bulletin"
+    },
+    {
+      "id": "federal-hemp-thc-ban-expected-to-reshape-industry-93339b",
+      "title": "Federal Hemp THC Ban Expected to Reshape Industry",
+      "dek": "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ...",
+      "author": "Independent Journal Review",
+      "source": "Independent Journal Review",
+      "sourceUrl": "https://ijr.com/discover/federal-hemp-thc-ban-expected-to-reshape-industry-67cddad8",
+      "publishedAt": "2026-12-27T05:02:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.8C39ngyxbeHe3GMFEs_zjw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ..."
+      ],
+      "quote": "",
+      "imageCredit": "Independent Journal Review"
     },
     {
       "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
@@ -224,6 +245,45 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "not-left-high-and-dry-local-business-not-worried-about-federal-h-0ec301",
+      "title": "Not left high and dry: Local business not worried about federal hemp ban",
+      "dek": "MORGANTOWN – While West Virginia is protected from the federal hemp ban, the new legislation causes confusion over the legality of CBD and THC products. The federal hemp ban, also known as the Lawful ...",
+      "author": "The Dominion Post",
+      "source": "The Dominion Post",
+      "sourceUrl": "https://www.dominionpost.com/2026/12/27/not-left-high-and-dry-local-business-not-worried-about-federal-hemp-ban/",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WV",
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.vPGay5Y3yhU1vqlP6QOxgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "MORGANTOWN – While West Virginia is protected from the federal hemp ban, the new legislation causes confusion over the legality of CBD and THC products. The federal hemp ban, also known as the Lawful ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Dominion Post"
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
+      "author": "Times Republican",
+      "source": "Times Republican",
+      "sourceUrl": "https://www.timesrepublican.com/news/todays-news/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Gr0OLQh_yWrk56jDmE89bg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
+      ],
+      "quote": "",
+      "imageCredit": "Times Republican"
+    },
+    {
       "id": "southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid--6b6b6c",
       "title": "Southwest WA marijuana producer to pay $403K over improper COVID-19 relief loan",
       "dek": "A Southwest Washington marijuana producer has agreed to pay more than $400,000 to settle allegations it improperly received a federal COVID-19 relief loan.",
@@ -267,24 +327,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat.",
-      "author": "KNOP",
-      "source": "KNOP",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/ar-AA2ko3tw",
-      "publishedAt": "2026-12-26T13:34:42.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.TMWzMDN-s6_kG3c5j_oMHA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat."
-      ],
-      "quote": "",
-      "imageCredit": "KNOP"
     },
     {
       "id": "joe-rogan-slams-republicans-for-opposing-marijuana-legalization--5bf610",
@@ -1641,49 +1683,6 @@
       ],
       "quote": "",
       "imageCredit": "The Austin Chronicle"
-    },
-    {
-      "id": "all-delaware-s-top-cannabis-regulator-wants-for-christmas-is-coo-6135f7",
-      "title": "All Delaware’s Top Cannabis Regulator Wants For Christmas Is Cooperation On Hemp And Marijuana Policy (Op-Ed)",
-      "dek": "“I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.” By Joshua Sanderlin, Delaware Marijuana Commissioner The debate over the hemp loophole has exposed a larger problem: Federal…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/all-delawares-top-cannabis-regulator-wants-for-christmas-is-cooperation-on-hemp-and-marijuana-policy-op-ed/",
-      "publishedAt": "2026-12-22T15:36:14.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "DE"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "“I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.”",
-        "By Joshua Sanderlin, Delaware Marijuana Commissioner",
-        "The debate over the hemp loophole has exposed a larger problem: Federal cannabis policy does not match the marketplace that exists today. Products with similar effects can be subject to different rules, while state regulators work to protect consumers within a system shaped by conflicting laws.",
-        "Now that federal restrictions on most intoxicating hemp products have taken effect , the debate is shifting to what comes next. As that conversation unfolds, I have a Christmas wish: that everyone with a stake in this issue finally sits down at the same table.",
-        "That includes state regulators, cannabis and hemp businesses and their associations, alcohol producers and distributors, public health experts, consumers and lawmakers. We do not need to agree on every decision that brought us here. We do need to work toward a shared vision for what comes next.",
-        "Americans have made clear that they want access to THC. As a state regulator, my responsibility is to help ensure that access comes with appropriate safeguards. That work becomes harder when similar intoxicating products are governed by different rules depending on how they are classified."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "cornbread-hemp-lays-off-staff-following-federal-hemp-ban-3181a9",
-      "title": "Cornbread Hemp lays off staff following federal hemp ban",
-      "dek": "LOUISVILLE, Ky. — A ban on nearly all hemp-derived THC products went into effect earlier this month after efforts to pause its implementation failed in Congress. Businesses are already feeling the ...",
-      "author": "Spectrum News",
-      "source": "Spectrum News",
-      "sourceUrl": "https://spectrumnews1.com/ky/louisville/news/2026/12/22/cornbread-hemp-cuts-staff-amid-federal-ban",
-      "publishedAt": "2026-12-22T15:32:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ThN77mhjl1QvWWe-PCA57w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "LOUISVILLE, Ky. — A ban on nearly all hemp-derived THC products went into effect earlier this month after efforts to pause its implementation failed in Congress. Businesses are already feeling the ..."
-      ],
-      "quote": "",
-      "imageCredit": "Spectrum News"
     },
     {
       "id": "fincen-banking-guidance",
