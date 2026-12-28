@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-28T00:32:27.171Z",
+  "generatedAt": "2026-12-28T07:41:17.727Z",
   "sources": [
     "Marijuana Moment",
+    "Times Observer",
     "Hoodline",
     "Rockland County Business Journal",
     "Minneapolis Bulletin",
@@ -14,7 +15,6 @@
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
-    "The Republic",
     "Forbes",
     "Tahoe Daily Tribune",
     "Orlando Sentinel",
@@ -79,6 +79,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "marijuana-legalization-splits-fetterman-mccormick-4bbaff",
+      "title": "Marijuana legalization splits Fetterman, McCormick",
+      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ...",
+      "author": "Times Observer",
+      "source": "Times Observer",
+      "sourceUrl": "https://www.timesobserver.com/news/local-news/2026/12/marijuana-legalization-splits-fetterman-mccormick/",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.hSZ7Z_mYrFeki_zmV8DVXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ..."
+      ],
+      "quote": "",
+      "imageCredit": "Times Observer"
     },
     {
       "id": "michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-a-f63d99",
@@ -383,26 +403,6 @@
       ],
       "quote": "",
       "imageCredit": "KFYR-TV"
-    },
-    {
-      "id": "indiana-hemp-cannabis-businesses-fight-to-survive-following-fede-528f30",
-      "title": "Indiana hemp-cannabis businesses fight to survive following federal ban",
-      "dek": "In most states that have legalized marijuana either recreationally or medicinally, including all of the states surrounding Indiana, hemp products can move into the dispensary system to be sold legally ...",
-      "author": "The Republic",
-      "source": "The Republic",
-      "sourceUrl": "https://www.therepublic.com/2026/12/26/indiana-hemp-cannabis-businesses-fight-to-survive-following-federal-ban/",
-      "publishedAt": "2026-12-26T07:05:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.J692Pfv9zBQioscbqJlB1w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "In most states that have legalized marijuana either recreationally or medicinally, including all of the states surrounding Indiana, hemp products can move into the dispensary system to be sold legally ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Republic"
     },
     {
       "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
@@ -716,6 +716,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
+      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
+      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
+      "publishedAt": "2026-12-24T11:41:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
       "id": "trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newslett-c5fb6e",
       "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
       "dek": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make…",
@@ -876,24 +894,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
-      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
-      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "editorial-pot-s-perils-reaffirmed-rescheduling-derailed-8a4716",
