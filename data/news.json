@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-29T02:03:16.028Z",
+  "generatedAt": "2026-12-29T09:50:58.245Z",
   "sources": [
     "Marijuana Moment",
     "ABC 11 Raleigh, NC",
     "The Baltimore Sun",
     "New York Post",
+    "KUTV",
     "The Business Journals",
     "cleveland.com",
     "Hoodline",
@@ -49,9 +50,7 @@
     "The Hill",
     "The New York Times",
     "CNBC",
-    "InForum",
-    "The Guardian",
-    "WTKR"
+    "InForum"
   ],
   "articles": [
     {
@@ -196,18 +195,18 @@
     },
     {
       "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
-      "title": "Police seize 69 cannabis plants, Severn man charged",
+      "title": "Police seize 69 cannabis plants; Severn man charged",
       "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
       "author": "The Baltimore Sun",
       "source": "The Baltimore Sun",
       "sourceUrl": "https://www.baltimoresun.com/2026/12/28/69-cannabis-plants-severn-man-charged/",
-      "publishedAt": "2026-12-28T14:50:00.000Z",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
       "category": "Federal",
       "states": [
         "MD"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KNdcKfKaBP2lf5aIJqwoBg&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.Bxm4XuJ00SLvyiluIeyCYQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household."
       ],
@@ -231,6 +230,26 @@
       ],
       "quote": "",
       "imageCredit": "New York Post"
+    },
+    {
+      "id": "utah-medical-marijuana-patients-face-possible-supply-shortages-a-68d6f2",
+      "title": "Utah medical marijuana patients face possible supply shortages as DEA rules head to court",
+      "dek": "Utah's medical marijuana supply could be at risk because of new federal rules that have left some medical cannabis growers and pharmacies unable to obtain approval from the U.S. Drug Enforcement ...",
+      "author": "KUTV",
+      "source": "KUTV",
+      "sourceUrl": "https://kutv.com/news/eye-on-your-money/utah-medical-marijuana-patients-face-possible-supply-shortages-as-dea-rules-head-to-court",
+      "publishedAt": "2026-12-28T14:18:00.000Z",
+      "category": "Federal",
+      "states": [
+        "UT"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bLaBw1pmUFOH36odSTauCw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Utah's medical marijuana supply could be at risk because of new federal rules that have left some medical cannabis growers and pharmacies unable to obtain approval from the U.S. Drug Enforcement ..."
+      ],
+      "quote": "",
+      "imageCredit": "KUTV"
     },
     {
       "id": "anti-tobacco-group-s-plan-to-prevent-youth-marijuana-use-calls-f-29ea64",
@@ -320,6 +339,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "ny-marijuana-industry-wants-hundreds-of-local-towns-to-reconside-a00953",
+      "title": "NY marijuana industry wants hundreds of local towns to reconsider their weed bans",
+      "dek": "The regulated marijuana industry is urging Gov. Kathy Hochul and the legislature to make it easier to expand weed sales in New York municipalities that have blocked access.",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://nypost.com/2026/12/28/us-news/ny-marijuana-merchants-want-hundreds-of-local-towns-to-reconsider-their-weed-bans/",
+      "publishedAt": "2026-12-28T10:37:00.000Z",
+      "category": "States",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.JhvVrU-U4O7-AJhv6J91mw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The regulated marijuana industry is urging Gov. Kathy Hochul and the legislature to make it easier to expand weed sales in New York municipalities that have blocked access."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
     },
     {
       "id": "bay-village-city-council-votes-5-1-to-extend-marijuana-business--e15d8f",
@@ -688,7 +727,7 @@
     {
       "id": "new-hampshire-medical-marijuana-businesses-could-trade-across-st-6f8958",
       "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
-      "dek": "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that officials warn…",
+      "dek": "Rep. Wendy Thomas's bill would let state officials adopt rules for marijuana imports and exports, but only if federal law or policy allows the trade.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
@@ -698,7 +737,7 @@
         "NH"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.r9WrMf3PXJq0bdekD-6iSA&pid=News&w=900&h=520&c=7",
       "body": [
         "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that officials warn patients they could lose their gun rights.",
         "Under the proposal, sponsored by Rep. Wendy Thomas (D), the state Department of Health and Human Services could adopt rules to permit and regulate cannabis commerce, “including interstate purchases and sales and international imports and exports.”",
@@ -708,7 +747,7 @@
         "They also wouldn’t need to say that using marijuana could lead federal agencies to deny patients “the right to own, possess, or purchase a firearm and/or ammunition.”"
       ],
       "quote": "",
-      "imageCredit": "U.S. News & World Report"
+      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "joe-rogan-slams-republicans-for-opposing-marijuana-legalization--5bf610",
@@ -1651,44 +1690,6 @@
       ],
       "quote": "",
       "imageCredit": "InForum"
-    },
-    {
-      "id": "demand-for-medical-cannabis-is-soaring-could-it-soon-be-availabl-2e7765",
-      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-      "dek": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ...",
-      "author": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-      "publishedAt": "2026-12-23T08:48:00.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-o-2150e5",
-      "title": "Virginia prepares for legal cannabis sales as hopeful business owners learn about licensing",
-      "dek": "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027.",
-      "author": "WTKR",
-      "source": "WTKR",
-      "sourceUrl": "https://www.wtkr.com/news/in-the-community/virginia-beach/virginia-prepares-for-legal-cannabis-sales-as-hopeful-business-owners-learn-about-licensing",
-      "publishedAt": "2026-12-23T08:01:00.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Jvka8TxP8yVE9HZGFVvn7w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Virginia Cannabis Control Authority held a town hall in Virginia Beach to help prospective business owners prepare for legal cannabis sales beginning in July 2027."
-      ],
-      "quote": "",
-      "imageCredit": "WTKR"
     },
     {
       "id": "fincen-banking-guidance",
