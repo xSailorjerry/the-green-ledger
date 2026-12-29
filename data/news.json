@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-28T18:29:40.946Z",
+  "generatedAt": "2026-12-29T02:03:16.028Z",
   "sources": [
     "Marijuana Moment",
+    "ABC 11 Raleigh, NC",
+    "The Baltimore Sun",
+    "New York Post",
+    "The Business Journals",
+    "cleveland.com",
     "Hoodline",
     "The San Diego Union-Tribune",
+    "MJBizDaily",
     "BusinessDen",
     "Times Observer",
     "Rockland County Business Journal",
@@ -17,9 +23,9 @@
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
-    "Forbes",
     "Tahoe Daily Tribune",
     "Orlando Sentinel",
+    "Forbes",
     "WRAL",
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
@@ -45,14 +51,80 @@
     "CNBC",
     "InForum",
     "The Guardian",
-    "WTKR",
-    "Bangor Daily News",
-    "HuffPost",
-    "High Times",
-    "U.S. News & World Report",
-    "WTOP"
+    "WTKR"
   ],
   "articles": [
+    {
+      "id": "marijuana-legalization-and-hemp-regulation-on-the-agenda-for-fir-048a2a",
+      "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
+      "dek": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control of both…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/marijuana-legalization-and-hemp-regulation-on-the-agenda-for-first-100-days-of-wisconsins-2027-session-new-senate-president-says/",
+      "publishedAt": "2026-12-28T22:28:10.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ubOsRhgX_P-ZUzoIJn6G1w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control of both chambers following last month’s midterm elections.",
+        "Sen. Mark Spreitzer (D), whose tenure as Senate president begins next week, laid out that timeline in comments published by The Beloit Daily News on Monday.",
+        "“In the first 100 days, we will look at regulation of cannabis and hemp,” he said.",
+        "“We are surrounded by states that have legalized [recreational] cannabis,” Spreitzer said . “Many of my constituents are going to pay sales tax in Illinois for marijuana products.”",
+        "The published remarks don’t specify whether a vote on full marijuana legalization could come within that window. Cannabis bills in the Senate will also need a committee assignment from Spreitzer, since deciding where legislation goes is part of his new job.",
+        "The day after the November election, Spreitzer said he was “very optimistic about the possibility of marijuana being legalized” as he and other top Wisconsin lawmakers predicted the state will legalize marijuana under Democratic control . “I know that being an island of prohibition surrounded by legalization is not good for Wisconsin,” he said at the time."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-sympt-c5f20c",
+      "title": "Women Are Using Marijuana, Hemp And CBD To Manage Menopause Symptoms Like Sleep Problems And Anxiety, With Most Describing Positive Experiences, Study Shows",
+      "dek": "Women are using marijuana, hemp and CBD products to manage menopause symptoms such as sleep problems, anxiety, pain and hot flashes—and most of their posts about it in a large online menopause community describe positive…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-symptoms-like-sleep-problems-and-anxiety-with-most-describing-positive-experiences-study-shows/",
+      "publishedAt": "2026-12-28T19:59:52.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Women are using marijuana, hemp and CBD products to manage menopause symptoms such as sleep problems, anxiety, pain and hot flashes—and most of their posts about it in a large online menopause community describe positive experiences, a new study shows.",
+        "The paper was published days after a federal ban on hemp THC products took effect, a change the researchers said “could affect women’s use” of the products. They also said that moving medical marijuana to Schedule III “is expected to facilitate research” on them.",
+        "“This Reddit-based analysis provides insight into how women are using phytocannabinoid products in real-world settings to manage menopause-related symptoms,” the paper, published in the journal npj Women’s Health, says.",
+        "Of the 703 posts the researchers analyzed, 70.1 percent described positive experiences, compared with 13.8 percent that described negative ones. The rest were advice-seeking (10.7 percent) or neutral (5.4 percent).",
+        "Posts were most positive about products combining multiple cannabinoids (79.6 percent) and products containing only one cannabinoid other than CBD—such as THC, delta-8 THC, cannabinol (CBN) or cannabigerol (CBG)—at 80 percent. Posts about marijuana—products with more than 0.3 percent THC—were positive 73.2 percent of the time, while 51.5 percent of posts about CBD were positive.",
+        "“Improved sleep quality was the most frequently coded content pattern found among positive posts,” the study says, a theme that was mentioned in 59.6 percent of them. A quarter of positive posts (25.6 percent) described finding products that improve mood or anxiety."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "fda-says-it-could-take-until-2028-to-release-records-about-feder-24d8e4",
+      "title": "FDA Says It Could Take Until 2028 To Release Records About Federal Hemp THC Ban, New Filing In Industry Lawsuit Shows",
+      "dek": "The Food and Drug Administration (FDA) is telling a hemp advocacy group that it could take until 2028 to turn over records related to the new federal ban on THC products, according to a filing in a lawsuit seeking to block the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/fda-says-it-could-take-until-2028-to-release-records-about-federal-hemp-thc-ban-new-filing-in-industry-lawsuit-shows/",
+      "publishedAt": "2026-12-28T18:32:11.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.WV0I92CO1901AIeS2daGgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Food and Drug Administration (FDA) is telling a hemp advocacy group that it could take until 2028 to turn over records related to the new federal ban on THC products, according to a filing in a lawsuit seeking to block the policy—even as the agency remains more than 10 months overdue in publishing cannabinoid guidance that the same law requires.",
+        "Brian Baum, managing director of Save Our Relief (SOR), described the projected delay in a supplemental declaration filed last week in the U.S. District Court for the Northern District of Texas, Lubbock Division.",
+        "“Due to the multifaceted nature of the records you have requested, your request, 2026-7407 (Hemp Act, etc.), has been assigned to our complex track,” an FDA public records official told Baum in an email this month that is attached to the new filing. “The turnaround time is 18-24 months from the date we received the request (August 2026).”",
+        "The lawsuit seeks to block enforcement of Section 781—the part of a large-scale spending bill that Congress included the ban in—which redefined hemp so that only products with 0.4 milligrams of total THC per container remain federally legal. U.S. District Judge James Wesley Hendrix rejected the hemp industry’s last-minute bid to block the federal THC product ban earlier this month, faulting the businesses for waiting until less than two days before the effective date to file suit.",
+        "The judge did signal that the plaintiffs could prevail on one claim: that FDA violated the Administrative Procedure Act by failing to publish lists of cannabinoids that the law required to be finalized back in February and still haven’t been released. He also wrote that “the federal government cannot enforce this part of Section 781 until the FDA performs its duty, and the plaintiffs provide no evidence that the government would prosecute them before this congressionally-mandated process occurs.”",
+        "Baum, who is also chief executive officer of the hemp company Cannovia, wrote in the new declaration that, based on the agency’s email, “it is apparent that FDA does not anticipate completing its response until approximately February to August 2028.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-each-by-out--3241e3",
       "title": "Missouri Marijuana License Winners Were Paid $10,000 Each By Out-Of-State Company To Apply, Filings In Legal Battle Show",
@@ -103,6 +175,64 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
+      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
+      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
+      "author": "ABC 11 Raleigh, NC",
+      "source": "ABC 11 Raleigh, NC",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
+      "publishedAt": "2026-12-28T15:14:19.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
+      ],
+      "quote": "",
+      "imageCredit": "ABC 11 Raleigh, NC"
+    },
+    {
+      "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
+      "title": "Police seize 69 cannabis plants, Severn man charged",
+      "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
+      "author": "The Baltimore Sun",
+      "source": "The Baltimore Sun",
+      "sourceUrl": "https://www.baltimoresun.com/2026/12/28/69-cannabis-plants-severn-man-charged/",
+      "publishedAt": "2026-12-28T14:50:00.000Z",
+      "category": "Federal",
+      "states": [
+        "MD"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.KNdcKfKaBP2lf5aIJqwoBg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household."
+      ],
+      "quote": "",
+      "imageCredit": "The Baltimore Sun"
+    },
+    {
+      "id": "new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-il-d4326a",
+      "title": "New Yorkers could soon get $50 for ratting out bodegas selling illegal THC drinks",
+      "dek": "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ...",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
+      "publishedAt": "2026-12-28T14:42:33.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.c40o9mRJSYdARA02rGEIog&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ..."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
+    },
+    {
       "id": "anti-tobacco-group-s-plan-to-prevent-youth-marijuana-use-calls-f-29ea64",
       "title": "Anti-Tobacco Group’s Plan To Prevent Youth Marijuana Use Calls For Licensing, ID Checks, Taxes And Other Rules Largely Unavailable Under Prohibition",
       "dek": "A leading anti-tobacco organization is calling on states where marijuana is legal to license retailers, tax cannabis products and ban added flavors to protect young people—steps that are largely unavailable where sales remain…",
@@ -151,6 +281,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "minneapolis-brewery-skipped-thc-drinks-and-now-watches-rivals-sc-ef5a17",
+      "title": "Minneapolis brewery skipped THC drinks, and now watches rivals scramble after federal hemp ban",
+      "dek": "\"We're focused on beer.\" Pryes's bet against THC is paying off as the hemp ban leaves Twin Cities breweries scrambling to offset losses.",
+      "author": "The Business Journals",
+      "source": "The Business Journals",
+      "sourceUrl": "https://www.bizjournals.com/twincities/news/2026/12/28/pryes-brewing-hemp-focus-minneapolis.html",
+      "publishedAt": "2026-12-28T11:36:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.xJHjver_gTbM6aNc1DNZLw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "\"We're focused on beer.\" Pryes's bet against THC is paying off as the hemp ban leaves Twin Cities breweries scrambling to offset losses."
+      ],
+      "quote": "",
+      "imageCredit": "The Business Journals"
+    },
+    {
       "id": "cannabis-research-studies-on-track-for-new-annual-record-in-2026-faebfc",
       "title": "Cannabis research studies on track for new annual record in 2026 (Newsletter: December 28, 2026)",
       "dek": "HI gov drug pardons; NY hemp THC drink report rewards bill; MI gov to sign marijuana testing lab bill; NH medical cannabis interstate commerce bill Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
@@ -172,6 +320,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "bay-village-city-council-votes-5-1-to-extend-marijuana-business--e15d8f",
+      "title": "Bay Village City Council votes 5-1 to extend marijuana business moratorium",
+      "dek": "City Council during its Dec. 21 meeting voted 5-1 to extend a moratorium on marijuana-related businesses that has existed since 2024.",
+      "author": "cleveland.com",
+      "source": "cleveland.com",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/bay-village-city-council-votes-5-1-to-extend-marijuana-business-moratorium/ar-AA2kunXH",
+      "publishedAt": "2026-12-28T09:21:04.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ORMS.d8969ff63d89497a202dd71ab1345ba5&pid=News&w=900&h=520&c=7",
+      "body": [
+        "City Council during its Dec. 21 meeting voted 5-1 to extend a moratorium on marijuana-related businesses that has existed since 2024."
+      ],
+      "quote": "",
+      "imageCredit": "cleveland.com"
     },
     {
       "id": "kentucky-dui-and-marijuana-laws-what-the-statutes-say-e83045",
@@ -210,6 +376,26 @@
       ],
       "quote": "",
       "imageCredit": "The San Diego Union-Tribune"
+    },
+    {
+      "id": "is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis-cb0140",
+      "title": "Is the cannabis industry at risk of another vape-lung crisis?",
+      "dek": "Recent recalls and identified safety lapses in Colorado underscore a long-running risk with cannabis vaporizers, a leading chemist warns.",
+      "author": "MJBizDaily",
+      "source": "MJBizDaily",
+      "sourceUrl": "https://mjbizdaily.com/news/is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis/619837/",
+      "publishedAt": "2026-12-28T03:30:00.000Z",
+      "category": "Federal",
+      "states": [
+        "CO"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "Recent recalls and identified safety lapses in Colorado underscore a long-running risk with cannabis vaporizers, a leading chemist warns."
+      ],
+      "quote": "",
+      "imageCredit": ""
     },
     {
       "id": "as-federal-hemp-ban-goes-through-one-colorado-thc-bev-maker-is-d-184a5e",
@@ -581,24 +767,6 @@
       "imageCredit": "KFYR-TV"
     },
     {
-      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
-      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
-      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
-      "publishedAt": "2026-12-26T05:30:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
       "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
       "title": "Nevada’s new laws cover everything from cannabis to parking",
       "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
@@ -637,6 +805,24 @@
       ],
       "quote": "",
       "imageCredit": "Orlando Sentinel"
+    },
+    {
+      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
+      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
+      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6",
@@ -785,7 +971,7 @@
     {
       "id": "federal-marijuana-rescheduling-has-been-followed-by-one-turn-aft-63487f",
       "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
-      "dek": "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.” By Rebecca Rivas, Missouri Independent Missouri issued 42 marijuana microbusiness licenses in December, the…",
+      "dek": "Missouri's top cannabis regulator says the state should see how more microbusinesses affect marijuana supply before deciding whether to add licenses.",
       "author": "Marijuana Moment",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
@@ -795,7 +981,7 @@
         "MO"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YA-L4lvkbLbhXSznC0wToA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.IzPAb5H4wdRtMgITuNftDA&pid=News&w=900&h=520&c=7",
       "body": [
         "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.”",
         "Missouri issued 42 marijuana microbusiness licenses in December, the first batch from its third lottery for a program designed to give smaller operators a foothold in the industry. The state will eventually have 144 of these small-scale dispensary and wholesale licenses.",
@@ -805,7 +991,7 @@
         "Pretty early in the year is when we finally got our revisions to the microbusiness rule finalized. Though edits happen along the way, I think we were successful in accomplishing our main goals for the rule. Of course, we’re in the application period right now, so we’ll see if we were successful in the goals of the rule. So that was a big event."
       ],
       "quote": "",
-      "imageCredit": "City Journal"
+      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "federal-hemp-thc-ban-puts-popular-products-and-businesses-at-ris-40c51f",
@@ -1503,188 +1689,6 @@
       ],
       "quote": "",
       "imageCredit": "WTKR"
-    },
-    {
-      "id": "maine-warns-patients-about-medical-marijuana-strain-over-yeast-a-f06d87",
-      "title": "Maine warns patients about medical marijuana strain over yeast and mold contamination",
-      "dek": "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco.",
-      "author": "Bangor Daily News",
-      "source": "Bangor Daily News",
-      "sourceUrl": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/",
-      "publishedAt": "2026-12-23T06:41:00.000Z",
-      "category": "Federal",
-      "states": [
-        "ME"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.t6jEAe0jfqSPLiy_hpYfgQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Maine regulators warned that the \"Strawberry Candy\" medical marijuana strain from Brigid Farms tested positive for yeast and mold contamination. Products were sold in South Portland and Saco."
-      ],
-      "quote": "",
-      "imageCredit": "Bangor Daily News"
-    },
-    {
-      "id": "joe-rogan-slams-republicans-over-1-law-that-doesn-t-make-any-f-k-c93d91",
-      "title": "Joe Rogan Slams Republicans Over 1 Law That ‘Doesn’t Make Any F**king Sense’",
-      "dek": "The “Joe Rogan Experience” podcast host was discussing prescription drug abuse with guest and comedian Matt McCusker when he noted that benzodiazepines such as Klonopin, a controlled substance with a ...",
-      "author": "HuffPost",
-      "source": "HuffPost",
-      "sourceUrl": "https://www.huffpost.com/entry/joe-rogan-slams-republicans-marijuana-schedule-i-any-fking-sense_n_6b2ba8fee4b001816a7e96a9",
-      "publishedAt": "2026-12-23T05:27:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.wGeaMYaGU5eN16ADRPZl6g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The “Joe Rogan Experience” podcast host was discussing prescription drug abuse with guest and comedian Matt McCusker when he noted that benzodiazepines such as Klonopin, a controlled substance with a ..."
-      ],
-      "quote": "",
-      "imageCredit": "HuffPost"
-    },
-    {
-      "id": "former-wh-drug-policy-advisor-kevin-sabet-on-the-government-figh-aa1f01",
-      "title": "Former WH drug policy advisor Kevin Sabet on the government fight over marijuana",
-      "dek": "Kevin Sabet, Smart Approaches to Marijuana president and CEO, ‘Smokescreen’ author and former White House drug policy advisor, joins 'Squawk Box' to discuss his evolution on marijuana policy, the ...",
-      "author": "CNBC",
-      "source": "CNBC",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/former-wh-drug-policy-advisor-kevin-sabet-on-the-government-fight-over-marijuana/vi-AA2kbLvb",
-      "publishedAt": "2026-12-23T04:53:30.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.o3s-oKzX9v4cMAnVGa_LNg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Kevin Sabet, Smart Approaches to Marijuana president and CEO, ‘Smokescreen’ author and former White House drug policy advisor, joins 'Squawk Box' to discuss his evolution on marijuana policy, the ..."
-      ],
-      "quote": "",
-      "imageCredit": "CNBC"
-    },
-    {
-      "id": "medical-marijuana-is-coming-to-a-medicare-program-in-2027-with-a-dd4017",
-      "title": "Medical Marijuana Is Coming to a Medicare Program in 2027—With a $500 Annual Cap",
-      "dek": "Eligible Medicare patients could gain access to qualifying medical marijuana products beginning in June 2027 under an expanded initiative that allows ...",
-      "author": "High Times",
-      "source": "High Times",
-      "sourceUrl": "https://hightimes.com/news/medical-marijuana-is-coming-to-a-medicare-program-in-2027-with-a-500-annual-cap/",
-      "publishedAt": "2026-12-23T02:32:00.000Z",
-      "category": "States",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.b4SuFF49aIwd_yVl7yCJMw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Eligible Medicare patients could gain access to qualifying medical marijuana products beginning in June 2027 under an expanded initiative that allows ..."
-      ],
-      "quote": "",
-      "imageCredit": "High Times"
-    },
-    {
-      "id": "a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap--5e35cd",
-      "title": "A 5-Year Farm Bill to Expand Ethanol in Gasoline and Delay SNAP Changes Becomes Law",
-      "dek": "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers is about to become law ...",
-      "author": "U.S. News & World Report",
-      "source": "U.S. News & World Report",
-      "sourceUrl": "https://www.usnews.com/news/business/articles/2026-12-23/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-is-soon-to-become-law",
-      "publishedAt": "2026-12-23T01:29:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Kz-TRBp6zvBh5q-bcdtOpg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers is about to become law ..."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "dea-won-t-approve-any-california-medical-marijuana-businesses-fo-31cfcc",
-      "title": "DEA Won’t Approve Any California Medical Marijuana Businesses For Rescheduling Protections Unless State Addresses Its Concerns, Officials Say",
-      "dek": "California officials say the Drug Enforcement Administration (DEA) told them it won’t grant federal registration and protections to any of the state’s medical marijuana businesses under cannabis rescheduling unless regulators…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/",
-      "publishedAt": "2026-12-22T23:27:36.000Z",
-      "category": "Federal",
-      "states": [
-        "CA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YA-L4lvkbLbhXSznC0wToA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "California officials say the Drug Enforcement Administration (DEA) told them it won’t grant federal registration and protections to any of the state’s medical marijuana businesses under cannabis rescheduling unless regulators address certain concerns—but it hasn’t clarified how far the changes would need to go.",
-        "In an update for licensees on Tuesday, the state Department of Cannabis Control (DCC) said that “recent developments have been less favorable than we hoped, and several questions remain unresolved” for the businesses it regulates.",
-        "“Last week, DEA headquarters told DCC it would not approve any California applicants unless the state addresses the following two issues identified in DEA orders to show cause,” the department said, referring to notices the federal agency has sent to businesses it is refusing to register. The issues are the “separation of medicinal and adult-use operations” and “California’s requirements for written medical recommendations.”",
-        "After Attorney General Todd Blanche issued an order in April that immediately moved marijuana products regulated by a state medical cannabis license from Schedule I of the Controlled Substances Act (CSA) to Schedule III, DEA began accepting registrations from medical cannabis dispensaries with a new form , giving expedited processing to those who applied within a 60-day window.",
-        "But DEA has been refusing to grant federal registration and protections to medical marijuana businesses in several states. In orders to show cause sent to applicants in at least California, Delaware, the District of Columbia, Illinois, Minnesota, North Dakota and Oregon, the agency has cited various provisions of those states’ laws as reasons it cannot register any business within those jurisdictions.",
-        "In May, California regulators proposed emergency marijuana rules to help the state’s businesses benefit from federal rescheduling . The change lets companies that serve both patients and recreational consumers split their operations under two licenses."
-      ],
-      "quote": "",
-      "imageCredit": "City Journal"
-    },
-    {
-      "id": "kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-s-d716ed",
-      "title": "Kansas Senate Has No ‘Appetite’ For Medical Marijuana, GOP Leader Says Despite Incoming Governor’s Legalization Push",
-      "dek": "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get cannabis…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-says-despite-incoming-governors-legalization-push/",
-      "publishedAt": "2026-12-22T21:47:24.000Z",
-      "category": "Science",
-      "states": [
-        "KS"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The top Republican in the Kansas Senate says his chamber has no “appetite” to pass medical marijuana legislation—a sign that a pro-legalization Democrat’s win in last month’s governor’s race may not be enough to get cannabis reform through the legislature when lawmakers return next month.",
-        "Senate President Ty Masterson (R) made the remarks in a statement to The Kansas City Star. According to the paper, it’s the first time he has weighed in publicly on the issue since Gov.-elect Cindy Holscher (D), a vocal supporter of legalizing cannabis, defeated him in the governor’s race.",
-        "“I don’t believe the Senate currently has an appetite for an expanded medical marijuana program in Kansas,” Masterson said, adding that patients in the state can already get some cannabis-based medicines with a prescription.",
-        "“Kansas already has [Food and Drug Administration]-approved cannabinoid medications that are legal through prescription,” he said. “We believe this is sufficient as the federal government continues to do research into the medical applications of marijuana.”",
-        "Holscher’s office, however, says she still sees a way forward on the issue.",
-        "“Gov.-elect Holscher believes there is a path forward in the Legislature to move Kansas forward with responsible cannabis policy and she is committed to working with leaders in both chambers to get it done,” Holscher spokesperson Hans Torgerson said."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "texas-lawmaker-seeks-major-expansion-of-medical-cannabis-program-eece65",
-      "title": "Texas Lawmaker Seeks Major Expansion Of Medical Cannabis Program",
-      "dek": "A Texas lawmaker has proposed expanding the state's medical cannabis program, allowing medical-grade flower, widening patient access and easing industry restrictions.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/dariosabaghi/2026/12/23/texas-lawmaker-seeks-major-expansion-of-medical-cannabis-program/",
-      "publishedAt": "2026-12-22T21:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.MKtKmY9EB_X8OExLIlm4aw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Texas lawmaker has proposed expanding the state's medical cannabis program, allowing medical-grade flower, widening patient access and easing industry restrictions."
-      ],
-      "quote": "",
-      "imageCredit": "KHOU"
-    },
-    {
-      "id": "what-s-the-sweet-spot-for-retail-marijuana-stores-in-northern-vi-d1a767",
-      "title": "What’s the ‘sweet spot’ for retail marijuana stores in Northern Virginia?",
-      "dek": "During a Virginia Cannabis Control Authority meeting last week, the group said it will make 163 retail marijuana licenses available across the Commonwealth.",
-      "author": "WTOP",
-      "source": "WTOP",
-      "sourceUrl": "https://wtop.com/virginia/2026/12/whats-the-sweet-spot-for-retail-marijuana-stores-in-northern-virginia/",
-      "publishedAt": "2026-12-22T20:53:00.000Z",
-      "category": "Federal",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.rNXmHpKt3Th52qdPiLHd6w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "During a Virginia Cannabis Control Authority meeting last week, the group said it will make 163 retail marijuana licenses available across the Commonwealth."
-      ],
-      "quote": "",
-      "imageCredit": "WTOP"
     },
     {
       "id": "fincen-banking-guidance",
