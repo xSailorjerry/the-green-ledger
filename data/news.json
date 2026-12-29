@@ -1,8 +1,11 @@
 {
-  "generatedAt": "2026-12-29T09:50:58.245Z",
+  "generatedAt": "2026-12-29T17:41:13.240Z",
   "sources": [
     "Marijuana Moment",
-    "ABC 11 Raleigh, NC",
+    "Yahoo",
+    "KTTC",
+    "USA TODAY",
+    "ABC11",
     "The Baltimore Sun",
     "New York Post",
     "KUTV",
@@ -10,6 +13,7 @@
     "cleveland.com",
     "Hoodline",
     "The San Diego Union-Tribune",
+    "WKRN News 2",
     "MJBizDaily",
     "BusinessDen",
     "Times Observer",
@@ -31,7 +35,6 @@
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
-    "USA TODAY",
     "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
@@ -44,15 +47,188 @@
     "Newsweek",
     "WNCN Raleigh",
     "Eurasia Review",
-    "NORML",
-    "Yahoo Finance",
-    "95.3 MNC",
-    "The Hill",
-    "The New York Times",
-    "CNBC",
-    "InForum"
+    "NORML"
   ],
   "articles": [
+    {
+      "id": "lack-of-federal-dea-registration-won-t-trigger-state-action-agai-3c8716",
+      "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
+      "dek": "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug Enforcement…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/lack-of-federal-dea-registration-wont-trigger-state-action-against-medical-marijuana-businesses-mississippi-officials-say/",
+      "publishedAt": "2026-12-29T15:33:17.000Z",
+      "category": "Federal",
+      "states": [
+        "MS"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug Enforcement Administration (DEA)—an assurance that comes amid a wave of closures and layoffs tied to the Trump administration’s rescheduling rollout.",
+        "The policy is laid out in a letter sent to licensees earlier this month by Marcus Davenport, director of the Mississippi State Department of Health Medical Cannabis Program. “Recent federal developments do not, in themselves, alter the validity of licenses issued by the Department or relieve licensees of their obligations under Mississippi law,” it says.",
+        "“The Department will not initiate state licensing enforcement action solely because a licensee has not applied for or obtained DEA registration,” he wrote. “All licensees remain subject to applicable Mississippi statutory and regulatory requirements, regardless of their federal registration or application status.”",
+        "After Attorney General Todd Blanche issued an order in April that immediately moved marijuana products regulated by a state medical cannabis license from Schedule I of the Controlled Substances Act to Schedule III, DEA began accepting registrations from medical cannabis dispensaries with a new form , giving expedited processing to those who applied within a 60-day window.",
+        "DEA also issued guidance warning that cannabis companies had until November 29 to begin sourcing product only from and to other operators that have also been granted or applied for registration in a timely fashion. Several companies filed now-consolidated lawsuits arguing that the policy will harm state programs, licensed operators and patients by upending existing markets.",
+        "The Mississippi health department isn’t steering licensees one way or the other on whether to seek federal registration, however."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-0d7632",
+      "title": "Medical Marijuana Has The Potential To ‘Nearly Replace Opioids’ In Chronic Pain Treatment, New Study Finds",
+      "dek": "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows. “These results suggest that prolonged use of medical cannabis has the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-chronic-pain-treatment-new-study-finds/",
+      "publishedAt": "2026-12-29T14:06:19.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.UAqC3RD8xgG3mJ-BSdwsBg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows.",
+        "“These results suggest that prolonged use of medical cannabis has the potential to significantly substitute or nearly replace opioids in the management of chronic pain,” the authors wrote.",
+        "All but one of the study’s 302 participants reported using opioids when it began. “By month 6, 81.8% of participants reported complete cessation of opioid use, while 93% mean reduction was observed overall,” the paper, which was posted on the website Preprints.org on Wednesday and has not yet been peer-reviewed, said.",
+        "“Cannabis emerges as a promising alternative to opioids, devoid of the risk of respiratory depression, which could potentially reduce mortality rates amidst the ongoing opioid crisis.”",
+        "The drop in opioid use grew steadily larger the longer patients used marijuana. The average reduction was 29 percent at two months, 64 percent at four months and 93 percent at six months—which the researchers said indicates “a strong temporal association between initiation of medical cannabis and progressive opioid tapering.”",
+        "“In our study, we have demonstrated high rates of opioid discontinuation and significant pain relief thus supporting medical cannabis as a potential alternative to opioids,” they wrote."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veter-7eb39b",
+      "title": "Massachusetts Lawmakers Reach Deal On Bill To Let Military Veterans Get Medical Marijuana Without A Doctor’s Recommendation And Add New Qualifying Conditions",
+      "dek": "Massachusetts House and Senate negotiators have reached a deal on legislation that would let military veterans get medical marijuana without a doctor’s recommendation while also adding post-traumatic stress disorder, chronic pain…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/",
+      "publishedAt": "2026-12-29T13:27:26.000Z",
+      "category": "Science",
+      "states": [
+        "MA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Massachusetts House and Senate negotiators have reached a deal on legislation that would let military veterans get medical marijuana without a doctor’s recommendation while also adding post-traumatic stress disorder, chronic pain and opioid use disorder as qualifying conditions for the state’s cannabis program.",
+        "The House and Senate each passed their own iterations of the large-scale supplemental budget bill this fall, both of which included versions of the marijuana provisions. A bicameral conference committee filed its negotiated report on Monday.",
+        "The compromise measure now needs final approval from both chambers before it can go to Gov. Maura Healey (D), who proposed an earlier version of the veterans language in September.",
+        "Under the agreement, the Cannabis Control Commission (CCC) “may issue a registration card to a veteran receiving their health care at a federal Veterans Administration facility who provides official documentation from the federal Veterans Administration indicating a diagnosis of a debilitating medical condition.”",
+        "Regulators “shall not require a written or electronic certification from a healthcare professional” for those veterans, the legislation says.",
+        "Because the U.S. Department of Veterans Affairs (VA) continues to prohibit its providers from filling out medical marijuana recommendation forms, many of their veteran patients are forced to either seek outside, often expensive physician consultations or go without legal access to medical cannabis."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "2026-was-a-huge-year-for-marijuana-from-federal-rescheduling-to--808f4f",
+      "title": "2026 Was A Huge Year For Marijuana—From Federal Rescheduling To A Hemp Ban And Elections That Tee Up Reform In 2027",
+      "dek": "2026 brought some of the most significant changes for marijuana policy in decades, with the Trump administration moving medical cannabis out of Schedule I, a federal ban on hemp THC products taking effect and voters handing…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/2026-was-a-huge-year-for-marijuana-from-federal-rescheduling-to-a-hemp-ban-and-elections-that-tee-up-reform-in-2027/",
+      "publishedAt": "2026-12-29T13:02:16.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.O_EADPPgLhNkLsr_cS7NjQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "2026 brought some of the most significant changes for marijuana policy in decades, with the Trump administration moving medical cannabis out of Schedule I, a federal ban on hemp THC products taking effect and voters handing pro-reform candidates new power in Congress and statehouses heading into 2027.",
+        "The year also brought a Supreme Court ruling on marijuana users’ gun rights, new federal banking and tax guidance, a Medicare initiative on hemp and medical marijuana products, a presidential order on psychedelics, ballot box defeats for prohibitionists and legislative wins for legalization supporters in several states.",
+        "Here’s a look back at the biggest cannabis policy developments of 2026:",
+        "Trump Administration Moves Medical Marijuana To Schedule III Four months after President Donald Trump signed an executive order in December 2025 directing the Department of Justice to expeditiously finish the process of moving cannabis from Schedule I to Schedule III of the Controlled Substances Act, Attorney General Todd Blanche in April issued an order that immediately transferred marijuana products regulated by a state medical cannabis license from Schedule I to Schedule III , along with any marijuana products approved by the Food…",
+        "“The Department of Justice is delivering on President Trump’s promise to expand Americans’ access to medical treatment options,” Blanche, who was then serving as acting attorney general, said. “This rescheduling action allows for research on the safety and efficacy of this substance, ultimately providing patients with better care and doctors with more reliable information.”",
+        "The move came days after Trump appeared to complain that federal officials were “slow-walking” marijuana rescheduling . “You know, they’re slow-walking me on rescheduling. You’re going to get it done, right?” the president said during an Oval Office event."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "fda-says-hemp-policy-records-search-could-take-a-long-time-newsl-f90a42",
+      "title": "FDA says hemp policy records search could take a long time (Newsletter: December 29, 2026)",
+      "dek": "Anti-tobacco group’s marijuana policy stance; NY counties want cannabis tax fix; Study: Menopause, marijuana & hemp; DEA rescheduling op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/fda-says-hemp-policy-records-search-could-take-a-long-time-newsletter-december-29-2026/",
+      "publishedAt": "2026-12-29T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2023/07/20230725_192054-scaled.webp",
+      "body": [
+        "Anti-tobacco group’s marijuana policy stance; NY counties want cannabis tax fix; Study: Menopause, marijuana & hemp; DEA rescheduling op-ed",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Before you dig into today’s cannabis news, I wanted you to know you can keep this resource free and published daily by subscribing to Marijuana Moment on Patreon. We’re a small independent publication diving deep into the cannabis world and rely on readers like you to keep going.",
+        "Join us at https://www.patreon.com/marijuanamoment",
+        "The Food and Drug Administration is telling a hemp advocacy group that it could take until 2028 to turn over records related to the federal THC product ban , according to a new filing in businesses’ lawsuit challenging the policy—even as the agency remains more than 10 months overdue in publishing cannabinoid guidance that the law requires."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "tim-young-where-are-texas-12-new-medical-marijuana-licenses-d1bf8c",
+      "title": "TIM YOUNG | Where Are Texas’ 12 New Medical Marijuana Licenses?",
+      "dek": "Texas expanded medical marijuana access in 2025. Tim Young urges lawmakers to follow through on the 12 additional licenses for dispensing companies.",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/tim-young-where-texas-12-150022593.html",
+      "publishedAt": "2026-12-29T07:00:00.000Z",
+      "category": "States",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas expanded medical marijuana access in 2025. Tim Young urges lawmakers to follow through on the 12 additional licenses for dispensing companies."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "ocm-announces-canrenew-grants-for-communities-affected-by-cannab-42d0b5",
+      "title": "OCM announces CanRenew grants for communities affected by cannabis laws",
+      "dek": "For the 2026-2027 fiscal year, Minnesota’s Office of Cannabis Management totaled $10.98 million across 56 organizations in the state.",
+      "author": "KTTC",
+      "source": "KTTC",
+      "sourceUrl": "https://www.kttc.com/2026/12/29/ocm-announces-canrenew-grants-communities-affected-by-cannabis-laws/",
+      "publishedAt": "2026-12-29T06:11:00.000Z",
+      "category": "Business",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://gray-kttc-prod.gtv-cdn.com/resizer/v2/RO6Q2YQ54JDORDH6CMAXGIASUY.jpg?auth=c6d53a3be96d27a94e50975f477790dbd114948a7de6c7e29a99f6c7b22e7cef&width=1200&height=600&smart=true",
+      "body": [
+        "For the 2026-2027 fiscal year, Minnesota’s Office of Cannabis Management totaled $10.98 million across 56 organizations in the state."
+      ],
+      "quote": "",
+      "imageCredit": "KTTC"
+    },
+    {
+      "id": "new-federal-hemp-ban-leaves-minnesota-stores-in-legal-limbo-164e16",
+      "title": "New federal hemp ban leaves Minnesota stores in legal limbo",
+      "dek": "A federal ban on intoxicating hemp products has retailers pulling goods as Minnesota and other states scramble to respond.",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/local/minnesota/2026/12/29/minnesota-and-other-states-react-to-new-federal-hemp-product-ban/93395018007/",
+      "publishedAt": "2026-12-29T03:02:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3XOpSD6gntBYceYI5xLtvA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on intoxicating hemp products has retailers pulling goods as Minnesota and other states scramble to respond."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
     {
       "id": "marijuana-legalization-and-hemp-regulation-on-the-agenda-for-fir-048a2a",
       "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
@@ -151,6 +327,46 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
+      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
+      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
+      "author": "ABC11",
+      "source": "ABC11",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
+      "publishedAt": "2026-12-28T16:03:23.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.rdrLXIT1KmqAeeLJB6zuXQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
+      ],
+      "quote": "",
+      "imageCredit": "ABC11"
+    },
+    {
+      "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
+      "title": "Police seize 69 cannabis plants; Severn man charged",
+      "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
+      "author": "The Baltimore Sun",
+      "source": "The Baltimore Sun",
+      "sourceUrl": "https://www.baltimoresun.com/2026/12/28/69-cannabis-plants-severn-man-charged/",
+      "publishedAt": "2026-12-28T15:33:00.000Z",
+      "category": "Federal",
+      "states": [
+        "MD"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Bxm4XuJ00SLvyiluIeyCYQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household."
+      ],
+      "quote": "",
+      "imageCredit": "The Baltimore Sun"
+    },
+    {
       "id": "dea-judge-s-marijuana-rescheduling-recommendation-shows-why-cann-cde76d",
       "title": "DEA Judge’s Marijuana Rescheduling Recommendation Shows Why Cannabis Doesn’t Belong In The Controlled Substances Act (Op-Ed)",
       "dek": "“The evidence favoring rescheduling was not rebutted; it was excluded or discounted because it was not separated by schedule.” By Eric Berlin and Joanne Caceres, Dentons This month, the Drug Enforcement Administration’s (DEA)…",
@@ -172,46 +388,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
-      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
-      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
-      "author": "ABC 11 Raleigh, NC",
-      "source": "ABC 11 Raleigh, NC",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
-      "publishedAt": "2026-12-28T15:14:19.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
-      ],
-      "quote": "",
-      "imageCredit": "ABC 11 Raleigh, NC"
-    },
-    {
-      "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
-      "title": "Police seize 69 cannabis plants; Severn man charged",
-      "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
-      "author": "The Baltimore Sun",
-      "source": "The Baltimore Sun",
-      "sourceUrl": "https://www.baltimoresun.com/2026/12/28/69-cannabis-plants-severn-man-charged/",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "MD"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Bxm4XuJ00SLvyiluIeyCYQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household."
-      ],
-      "quote": "",
-      "imageCredit": "The Baltimore Sun"
     },
     {
       "id": "new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-il-d4326a",
@@ -415,6 +591,26 @@
       ],
       "quote": "",
       "imageCredit": "The San Diego Union-Tribune"
+    },
+    {
+      "id": "tennessee-weighs-smokeless-pharmacy-model-for-medical-marijuana-c158c7",
+      "title": "Tennessee weighs smokeless pharmacy model for medical marijuana",
+      "dek": "A proposed framework for medical marijuana in Tennessee diverges heavily from models used in other states.",
+      "author": "WKRN News 2",
+      "source": "WKRN News 2",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/tennessee-weighs-smokeless-pharmacy-model-for-medical-marijuana/ar-AA2ksI1o",
+      "publishedAt": "2026-12-28T03:38:09.000Z",
+      "category": "Federal",
+      "states": [
+        "TN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A proposed framework for medical marijuana in Tennessee diverges heavily from models used in other states."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis-cb0140",
@@ -1514,182 +1710,6 @@
       ],
       "quote": "",
       "imageCredit": "NORML"
-    },
-    {
-      "id": "as-dea-judge-rejects-rescheduling-recreational-marijuana-trump-s-b2d980",
-      "title": "As DEA Judge Rejects Rescheduling Recreational Marijuana, Trump’s Comments Raise Questions About Whether He Just Wants Medical Reform",
-      "dek": "As a Drug Enforcement Administration (DEA) judge recommends keeping non-medical marijuana in Schedule I, President Donald Trump’s long history of comments on cannabis raises questions about how far he really wants reform to go…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/as-dea-judge-rejects-rescheduling-recreational-marijuana-trumps-comments-raise-questions-about-whether-he-just-wants-medical-reform/",
-      "publishedAt": "2026-12-23T12:48:15.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "As a Drug Enforcement Administration (DEA) judge recommends keeping non-medical marijuana in Schedule I, President Donald Trump’s long history of comments on cannabis raises questions about how far he really wants reform to go beyond medical use.",
-        "The president has called medical marijuana “the best of all the alternatives” for people suffering from illnesses and said it can be a “substitute for addictive and potentially lethal opioid painkillers.” But he has also complained that cities run by Democrats smell like cannabis, suggested that “genetically engineered” marijuana may be causing mass shootings and claimed that it “does cause an IQ problem.”",
-        "At the same time, however, he endorsed a 2024 ballot measure to legalize recreational marijuana in Florida, saying it was “going to be very good” for the state.",
-        "Trump laid out his conflicted thinking on cannabis at a White House press conference last year. “I’ve heard great things having to do with medical [cannabis], and I’ve heard bad things having to do with just about everything else,” he said. “But medical, for pain and various things, I’ve heard some pretty good things—but for other things, I’ve heard some pretty bad things.”",
-        "An executive order Trump signed last December directed the attorney general to quickly complete the process of moving marijuana from Schedule I to Schedule III, without limiting that to medical use. But the president also stressed at the signing that it “ doesn’t legalize marijuana in any way, shape or form , and in no way sanctions its use as a recreational drug.”",
-        "That split between medical and other cannabis is now at the center of the federal rescheduling process. Last week, DEA Chief Administrative Law Judge Derek Julius recommended that non-medical marijuana remain in Schedule I, rejecting the Trump administration’s rescheduling proposal following a multi-day hearing. Medical cannabis was already moved to Schedule III of the Controlled Substances Act (CSA) in April, and the judge said he couldn’t review that action."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "cannabis-group-asks-doj-to-probe-beer-giants-over-thc-drinks-e1b330",
-      "title": "Cannabis Group Asks DOJ To Probe Beer Giants Over THC Drinks",
-      "dek": "A cannabis advocacy group has asked the Justice Department to investigate whether Anheuser-Busch and Molson Coors agreed to limit competition from hemp THC drinks.",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/cannabis-group-asks-doj-probe-203025758.html",
-      "publishedAt": "2026-12-23T12:30:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.QQsyY5zqlQx1wb9yK7GUwA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A cannabis advocacy group has asked the Justice Department to investigate whether Anheuser-Busch and Molson Coors agreed to limit competition from hemp THC drinks."
-      ],
-      "quote": "",
-      "imageCredit": "Yahoo Finance"
-    },
-    {
-      "id": "ag-rokita-enforces-nationwide-hemp-ban-27144d",
-      "title": "AG Rokita enforces nationwide hemp ban",
-      "dek": "Indiana Attorney General Todd Rokita is enforcing the nationwide hemp ban that recently took effect. When Rokita was a part of Congress, lawmakers passed the ...",
-      "author": "95.3 MNC",
-      "source": "95.3 MNC",
-      "sourceUrl": "https://www.953mnc.com/2026/12/23/ag-rokita-enforces-nationwide-hemp-ban/",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zyZbLJAXpfR6IzPl_W9_fQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Indiana Attorney General Todd Rokita is enforcing the nationwide hemp ban that recently took effect. When Rokita was a part of Congress, lawmakers passed the ..."
-      ],
-      "quote": "",
-      "imageCredit": "95.3 MNC"
-    },
-    {
-      "id": "feds-announce-medicare-cannabis-coverage-plan-newsletter-decembe-729a61",
-      "title": "Feds announce Medicare cannabis coverage plan (Newsletter: December 23, 2026)",
-      "dek": "DOJ complaint over big alcohol & THC drinks; KS medical cannabis; UT interstate commerce bill; NH homegrow; Top DE marijuana regulator op-ed Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning.…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/feds-announce-medicare-cannabis-coverage-plan-newsletter-december-23-2026/",
-      "publishedAt": "2026-12-23T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2018/05/leaf-3065616_1920.webp",
-      "body": [
-        "DOJ complaint over big alcohol & THC drinks; KS medical cannabis; UT interstate commerce bill; NH homegrow; Top DE marijuana regulator op-ed",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Your good deed for the day: donate to an independent publisher like Marijuana Moment and ensure that as many voters as possible have access to the most in-depth cannabis reporting out there.",
-        "Support our work at https://www.patreon.com/marijuanamoment",
-        "The Centers for Medicare & Medicaid Services restored an announcement that a Trump administration program allowing doctors to provide hemp products to Medicare patients will expand to include state-licensed medical marijuana —days after the language was deleted from its website—and released new details on which products and patients will be eligible."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "joe-rogan-slams-gop-stance-on-marijuana-legalization-e825f1",
-      "title": "Joe Rogan slams GOP stance on marijuana legalization",
-      "dek": "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ...",
-      "author": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://www.msn.com/en-us/news/politics/joe-rogan-slams-gop-stance-on-marijuana-legalization/ar-AA2ke31f",
-      "publishedAt": "2026-12-23T10:11:36.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2XxK9f0gP4DJNp98Z3OIgg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Podcaster Joe Rogan blasted Republicans for their stance on legalizing marijuana for recreational and medical use, saying the GOP is not in tune with public opinion on the issue. “I don’t know what’s ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Hill"
-    },
-    {
-      "id": "map-shows-states-that-could-legalize-weed-next-year-7609ff",
-      "title": "Map shows states that could legalize weed next year",
-      "dek": "Several states could legalize recreational marijuana, ending a three-year stretch without any new states approving its use.",
-      "author": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/map-shows-states-that-could-legalize-weed-next-year/ar-AA2kdALV",
-      "publishedAt": "2026-12-23T09:43:41.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.3yFhdVI8ed-eU4AMR-RFFQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Several states could legalize recreational marijuana, ending a three-year stretch without any new states approving its use."
-      ],
-      "quote": "",
-      "imageCredit": "Newsweek"
-    },
-    {
-      "id": "trump-signs-sweeping-bill-that-protects-farmers-and-delays-food--78c1cd",
-      "title": "Trump Signs Sweeping Bill That Protects Farmers and Delays Food Aid Cuts",
-      "dek": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
-      "author": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-      "publishedAt": "2026-12-23T09:41:00.000Z",
-      "category": "States",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.1HS0l2Hun92YFx3HHwBeqw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud."
-      ],
-      "quote": "",
-      "imageCredit": "The New York Times"
-    },
-    {
-      "id": "trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-an-510de2",
-      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "dek": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-      "author": "CNBC",
-      "source": "CNBC",
-      "sourceUrl": "https://www.msn.com/en-us/money/markets/trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-and-delaying-snap-cuts/ar-AA2kcZNV",
-      "publishedAt": "2026-12-23T09:36:45.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ORMS.6b443bb0f609f9727af2905ea1c3ec70&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
-      ],
-      "quote": "",
-      "imageCredit": "CNBC"
-    },
-    {
-      "id": "laduke-hating-on-hemp-thc-a-dumb-idea-42073d",
-      "title": "LaDuke: Hating on hemp, THC a dumb idea",
-      "dek": "A column by Winona LaDuke, an Ojibwe writer and economist on Minnesota’s White Earth Reservation. She also is co-curator of the Giiwedinong Museum in Park Rapids, Minnesota.",
-      "author": "InForum",
-      "source": "InForum",
-      "sourceUrl": "https://www.inforum.com/opinion/columns/laduke-hating-on-hemp-thc-a-dumb-idea",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.sUeyUWysPqE1mq1kbIHsdA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A column by Winona LaDuke, an Ojibwe writer and economist on Minnesota’s White Earth Reservation. She also is co-curator of the Giiwedinong Museum in Park Rapids, Minnesota."
-      ],
-      "quote": "",
-      "imageCredit": "InForum"
     },
     {
       "id": "fincen-banking-guidance",
