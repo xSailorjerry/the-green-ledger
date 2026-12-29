@@ -1,17 +1,20 @@
 {
-  "generatedAt": "2026-12-29T17:41:13.240Z",
+  "generatedAt": "2026-12-29T23:01:45.484Z",
   "sources": [
     "Marijuana Moment",
+    "Spectrum News",
+    "KAAL TV",
     "Yahoo",
     "KTTC",
+    "Hoodline",
     "USA TODAY",
+    "WMTV 15 News",
     "ABC11",
     "The Baltimore Sun",
     "New York Post",
     "KUTV",
     "The Business Journals",
     "cleveland.com",
-    "Hoodline",
     "The San Diego Union-Tribune",
     "WKRN News 2",
     "MJBizDaily",
@@ -28,13 +31,13 @@
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
-    "Tahoe Daily Tribune",
     "Orlando Sentinel",
     "Forbes",
     "WRAL",
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
+    "Texans Wire",
     "Public Broadcasting Service (PBS)",
     "OK Magazine",
     "KOLR Springfield",
@@ -46,10 +49,57 @@
     "The Gazette",
     "Newsweek",
     "WNCN Raleigh",
-    "Eurasia Review",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "dea-judge-gives-trump-administration-more-time-to-object-to-his--914bcf",
+      "title": "DEA Judge Gives Trump Administration More Time To Object To His Marijuana Rescheduling Recommendation, Potentially Delaying Final Decision",
+      "dek": "A Drug Enforcement Administration (DEA) judge is giving the Trump administration more time to formally object to his recommendation that non-medical marijuana stay in Schedule I—a move that could keep the issue from reaching the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
+      "publishedAt": "2026-12-29T21:22:42.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Oulf5ToblzjeQi0wTZ5Dzw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Drug Enforcement Administration (DEA) judge is giving the Trump administration more time to formally object to his recommendation that non-medical marijuana stay in Schedule I—a move that could keep the issue from reaching the agency’s head for a final decision until at least mid-February.",
+        "DEA Chief Administrative Law Judge Derek Julius on Tuesday granted the government an additional 20 days to file what are known as “exceptions” to his findings from earlier this month, which rejected the administration’s proposal to reschedule non-medical marijuana . The new deadline is January 27, instead of January 7.",
+        "“Given the length of the decision and the holiday time period, I find good cause and will GRANT the Government’s request for an extension of time to file exceptions,” Julius wrote.",
+        "The dispute is over whether to move all cannabis from Schedule I to Schedule III of the Controlled Substances Act. Attorney General Todd Blanche in April issued an order that immediately reclassified state-licensed medical marijuana , but Julius found after a summer hearing on broader reform that “the Government failed to meet its burden of proof.”",
+        "In seeking the extension, the government said the judge’s recommendation is, substantively, 55 pages long and that it needs more time “to comprehensively address” the material. The request signals that DEA, which was charged with defending the rescheduling proposal, intends to contest at least some of his conclusions.",
+        "Phillip A. Drum, a pharmacist who took part in the proceedings as an opponent of the reform and has already submitted his own exceptions, objected to giving the government extra time. All other parties in the case consented."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-york-lawmaker-s-bill-aims-to-fix-local-marijuana-tax-payment-135bba",
+      "title": "New York Lawmaker’s Bill Aims To Fix Local Marijuana Tax Payments After Comptroller Warns Of ‘Discrepancies And Confusion’",
+      "dek": "A Republican New York lawmaker has drafted a bill to change how local marijuana tax revenue shares are calculated for communities that host dispensaries, after the state comptroller said the process for distributing cannabis…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-york-lawmakers-bill-aims-to-fix-local-marijuana-tax-payments-after-comptroller-warns-of-discrepancies-and-confusion/",
+      "publishedAt": "2026-12-29T17:41:47.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.dmnMTjrAPck8j1FO6j9lKA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Republican New York lawmaker has drafted a bill to change how local marijuana tax revenue shares are calculated for communities that host dispensaries, after the state comptroller said the process for distributing cannabis money is causing “discrepancies and confusion” and county governments called on lawmakers to fix the marijuana tax system.",
+        "Assemblymember Brian Maher (R) announced the proposal in a press release, saying he wants to advance it during the 2027 legislative session that begins next week.",
+        "“As a former mayor and town supervisor, I understand the importance of providing our local governments with reliable revenue and the financial certainty necessary to plan their budgets,” Maher said. “These funds are necessary to support infrastructure projects, social services programs and other cost-saving measures that can help alleviate financial pressures on local taxpayers.”",
+        "Under the state’s legalization law, a 4 percent local tax is imposed on retail marijuana sales. Counties outside New York City keep 25 percent of the revenue they receive and are required to distribute the remaining 75 percent within 30 days to municipalities with dispensaries, based on each one’s share of countywide sales recorded in the seed-to-sale tracking system managed by the Office of Cannabis Management (OCM). New York City keeps all of its share.",
+        "State Comptroller Thomas DiNapoli’s (D) report, published earlier this month, found that the sales figures counties use to divide the money don’t always match the tax dollars they receive from the state, which can be affected by late filings, refunds and other adjustments. If a dispensary records sales but fails to pay its taxes, for example, its municipality is still credited with those sales—shrinking the shares sent to towns whose shops are paying.",
+        "Maher’s bill, which doesn’t appear to have been formally filed yet, would take that math out of counties’ hands and instead charge the state Department of Taxation and Finance with calculating how much cannabis tax revenue each municipality is owed."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "lack-of-federal-dea-registration-won-t-trigger-state-action-agai-3c8716",
       "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
@@ -76,6 +126,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "hemp-products-remain-in-texas-but-new-financial-hurdles-pop-up-a-778a90",
+      "title": "Hemp products remain in Texas, but new financial hurdles pop up as federal ban takes effect",
+      "dek": "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11.",
+      "author": "Spectrum News",
+      "source": "Spectrum News",
+      "sourceUrl": "https://spectrumlocalnews.com/tx/austin/news/2026/12/29/federal-hemp-ban-financial-impacts",
+      "publishedAt": "2026-12-29T14:22:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.HtLP-BY1MqXVlDItU1yRgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11."
+      ],
+      "quote": "",
+      "imageCredit": "Spectrum News"
+    },
+    {
       "id": "medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-0d7632",
       "title": "Medical Marijuana Has The Potential To ‘Nearly Replace Opioids’ In Chronic Pain Treatment, New Study Finds",
       "dek": "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows. “These results suggest that prolonged use of medical cannabis has the…",
@@ -97,6 +167,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-study-shows-medical-cannabis-providing-relief-for-terminally-e0924f",
+      "title": "New study shows medical cannabis providing relief for terminally ill",
+      "dek": "The Minnesota Office of Cannabis Management (OCM) announced that a new study is showing significant symptom relief for terminally ill patients.",
+      "author": "KAAL TV",
+      "source": "KAAL TV",
+      "sourceUrl": "https://www.kaaltv.com/news/top-news/new-study-shows-medical-cannabis-providing-relief-for-terminally-ill/",
+      "publishedAt": "2026-12-29T13:46:00.000Z",
+      "category": "Science",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.gmhwEr5a19bO3J2gHEle7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Minnesota Office of Cannabis Management (OCM) announced that a new study is showing significant symptom relief for terminally ill patients."
+      ],
+      "quote": "",
+      "imageCredit": "KAAL TV"
     },
     {
       "id": "massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veter-7eb39b",
@@ -210,6 +300,26 @@
       "imageCredit": "KTTC"
     },
     {
+      "id": "new-york-weighs-50-payouts-for-tipsters-who-catch-bodegas-sellin-913bf8",
+      "title": "New York Weighs $50 Payouts for Tipsters Who Catch Bodegas Selling Illegal THC Drinks",
+      "dek": "A newly filed bill would pay residents up to $50 for turning in bodegas and grocery stores caught selling illegal hemp-based THC drinks, but only after a formal violation is confirmed. The proposal ...",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/new-york-weighs-50-payouts-for-tipsters-who-catch-bodegas-selling-illegal-thc-drinks/",
+      "publishedAt": "2026-12-29T05:58:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3yo8VYN-l-mEpYNNwo9l1g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A newly filed bill would pay residents up to $50 for turning in bodegas and grocery stores caught selling illegal hemp-based THC drinks, but only after a formal violation is confirmed. The proposal ..."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
+    },
+    {
       "id": "new-federal-hemp-ban-leaves-minnesota-stores-in-legal-limbo-164e16",
       "title": "New federal hemp ban leaves Minnesota stores in legal limbo",
       "dek": "A federal ban on intoxicating hemp products has retailers pulling goods as Minnesota and other states scramble to respond.",
@@ -299,6 +409,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "hesselbein-bill-to-legalize-marijuana-coming-in-session-s-first--c0f2ec",
+      "title": "Hesselbein: Bill to legalize marijuana coming in session’s first 100 days",
+      "dek": "For the first time in 16 years, Democrats will control both chambers of the Wisconsin Legislature and the governor’s office.",
+      "author": "WMTV 15 News",
+      "source": "WMTV 15 News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/hesselbein-bill-to-legalize-marijuana-coming-in-session-s-first-100-days/ar-AA2kyckB",
+      "publishedAt": "2026-12-28T18:17:13.000Z",
+      "category": "States",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.QqVuFLsv2QOzqGIvZMUhdw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "For the first time in 16 years, Democrats will control both chambers of the Wisconsin Legislature and the governor’s office."
+      ],
+      "quote": "",
+      "imageCredit": "WMTV 15 News"
     },
     {
       "id": "missouri-marijuana-license-winners-were-paid-10-000-each-by-out--3241e3",
@@ -430,7 +560,7 @@
     {
       "id": "anti-tobacco-group-s-plan-to-prevent-youth-marijuana-use-calls-f-29ea64",
       "title": "Anti-Tobacco Group’s Plan To Prevent Youth Marijuana Use Calls For Licensing, ID Checks, Taxes And Other Rules Largely Unavailable Under Prohibition",
-      "dek": "A leading anti-tobacco organization is calling on states where marijuana is legal to license retailers, tax cannabis products and ban added flavors to protect young people—steps that are largely unavailable where sales remain…",
+      "dek": "Truth Initiative isn't endorsing legalization, but says studies don't establish that ending marijuana prohibition always increases youth use.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/anti-tobacco-groups-plan-to-prevent-youth-marijuana-use-calls-for-licensing-id-checks-taxes-and-other-rules-largely-unavailable-under-prohibition/",
@@ -1002,26 +1132,6 @@
       "imageCredit": "KFYR-TV"
     },
     {
-      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
-      "title": "Nevada’s new laws cover everything from cannabis to parking",
-      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
-      "author": "Tahoe Daily Tribune",
-      "source": "Tahoe Daily Tribune",
-      "sourceUrl": "https://www.tahoedailytribune.com/news/nevadas-new-laws-cover-everything-from-cannabis-to-parking/",
-      "publishedAt": "2026-12-26T04:01:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NV"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.eC0GS_KRQtMSg6a1KyeI7A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits."
-      ],
-      "quote": "",
-      "imageCredit": "Tahoe Daily Tribune"
-    },
-    {
       "id": "guest-commentary-marijuana-corporations-are-lying-to-you-f0b77f",
       "title": "Guest Commentary: Marijuana corporations are lying to you",
       "dek": "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located.",
@@ -1162,21 +1272,21 @@
       "id": "florida-s-medical-marijuana-market-grows-as-hemp-ban-takes-effec-37dcbe",
       "title": "Florida's medical marijuana market grows as hemp ban takes effect",
       "dek": "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
+      "author": "Texans Wire",
+      "source": "Texans Wire",
+      "sourceUrl": "https://texanswire.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
       "publishedAt": "2026-12-25T02:02:00.000Z",
       "category": "Hemp & THC",
       "states": [
         "FL"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.n4DDXQGhicZ77C0Xavf_Ig&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.68Ox6XNIJXalwSUuNHrNtQ&pid=News&w=900&h=520&c=7",
       "body": [
         "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth."
       ],
       "quote": "",
-      "imageCredit": "USA TODAY"
+      "imageCredit": "Texans Wire"
     },
     {
       "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
@@ -1275,12 +1385,12 @@
       "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
       "author": "OK Magazine",
       "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
+      "sourceUrl": "https://www.msn.com/en-ca/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khaZP",
       "publishedAt": "2026-12-24T14:34:54.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.IjUMAaLWy377bAQm2UazwA&pid=News&w=900&h=520&c=7",
       "body": [
         "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
       ],
@@ -1611,105 +1721,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "president-trump-signs-farm-bill-into-law-delivering-historic-vic-29804f",
-      "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
-      "dek": "In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill ...",
-      "author": "The White House",
-      "source": "The White House",
-      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
-      "publishedAt": "2026-12-23T14:11:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Social-Share-Card.jpg",
-      "body": [
-        "In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill ..."
-      ],
-      "quote": "",
-      "imageCredit": "The White House"
-    },
-    {
-      "id": "fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law-185c20",
-      "title": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
-      "dek": "Today, President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 – the first ...",
-      "author": "The White House",
-      "source": "The White House",
-      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
-      "publishedAt": "2026-12-23T14:04:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Social-Share-Card.jpg",
-      "body": [
-        "Today, President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 – the first ..."
-      ],
-      "quote": "",
-      "imageCredit": "The White House"
-    },
-    {
-      "id": "confusion-reigns-as-some-us-states-try-to-protect-hemp-following-133354",
-      "title": "Confusion Reigns As Some US States Try To Protect Hemp Following Federal Ban",
-      "dek": "Following the December 11, 2026 federal ban on most intoxicating hemp products, at least 10 states moved to protect in-state operators or decline enforcement, while Florida and Indiana’s attorney ...",
-      "author": "Eurasia Review",
-      "source": "Eurasia Review",
-      "sourceUrl": "https://www.eurasiareview.com/23122026-confusion-reigns-as-some-us-states-try-to-protect-hemp-following-federal-ban/",
-      "publishedAt": "2026-12-23T13:37:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL",
-        "IN"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LBL73IB7WJkTgMYLykEWEA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Following the December 11, 2026 federal ban on most intoxicating hemp products, at least 10 states moved to protect in-state operators or decline enforcement, while Florida and Indiana’s attorney ..."
-      ],
-      "quote": "",
-      "imageCredit": "Eurasia Review"
-    },
-    {
-      "id": "hemp-farmers-can-keep-using-labs-that-aren-t-dea-registered-for--ee77f8",
-      "title": "Hemp Farmers Can Keep Using Labs That Aren’t DEA-Registered For Another Year, USDA Says, Citing ‘Setbacks’ For Cannabis Testing Facilities",
-      "dek": "The U.S. Department of Agriculture (USDA) is yet again delaying enforcement of a rule requiring hemp to be tested at laboratories registered with the Drug Enforcement Administration (DEA), giving growers another year to use other…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
-      "publishedAt": "2026-12-23T13:18:32.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/11/Grow_Max-Jackson_0109.webp",
-      "body": [
-        "The U.S. Department of Agriculture (USDA) is yet again delaying enforcement of a rule requiring hemp to be tested at laboratories registered with the Drug Enforcement Administration (DEA), giving growers another year to use other facilities because there isn’t enough capacity at those that have completed the federal registration process.",
-        "USDA’s Agricultural Marketing Service announced on Tuesday that crops can be tested by labs that aren’t registered with DEA until December 31, 2027. The previous extension was set to expire at the end of this month.",
-        "“USDA is delaying enforcement of this requirement based on input received from state and tribal governments and third-party cannabis testing facilities that have experienced delays in completing the DEA laboratory registration process,” the department said.",
-        "The policy applies to hemp grown under the USDA Domestic Hemp Production Program, which must be tested for THC content. Industry stakeholders have consistently criticized the DEA registration requirement, arguing that limited capacity creates bottlenecks and that other labs can conduct the testing just as effectively.",
-        "“Because of these setbacks in the completion of the DEA process, USDA is concerned there will be inadequate approved hemp laboratory testing capacity for the 2027 growing season,” the notice says. “Laboratories testing hemp must comply with all other regulatory requirements.”",
-        "While the notice describes this as “the second time USDA has delayed enforcement of the requirement,” it’s actually the fifth year in a row that the department has put off the rule. It delayed enforcement of the DEA hemp testing requirement in December 2022 and has done so every year since. A November 2024 extension of the hemp lab policy already marked the third straight year."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "2027-could-be-a-landmark-year-for-cannabis-legalization-876f3c",
-      "title": "2027 Could Be a Landmark Year for Cannabis Legalization",
-      "dek": "NORML anticipates major progress and victories in 2027, and so should you. The post 2027 Could Be a Landmark Year for Cannabis Legalization appeared first on NORML .",
-      "author": "Paul Armentano, NORML Deputy Director",
-      "source": "NORML",
-      "sourceUrl": "https://norml.org/blog/2026/12/23/2027-could-be-a-landmark-year-for-cannabis-legalization/",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/12/2027-marijuana.png?fit=730%2C411&ssl=1",
-      "body": [
-        "NORML anticipates major progress and victories in 2027, and so should you.",
-        "The post 2027 Could Be a Landmark Year for Cannabis Legalization appeared first on NORML ."
-      ],
-      "quote": "",
-      "imageCredit": "NORML"
     },
     {
       "id": "fincen-banking-guidance",
