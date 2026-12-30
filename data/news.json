@@ -1,7 +1,10 @@
 {
-  "generatedAt": "2026-12-30T03:36:54.360Z",
+  "generatedAt": "2026-12-30T11:30:43.546Z",
   "sources": [
     "Marijuana Moment",
+    "The Columbus Dispatch",
+    "MassLive",
+    "Latin Times",
     "WWL-TV",
     "Spectrum News",
     "KAAL TV",
@@ -13,8 +16,8 @@
     "Hoodline",
     "USA TODAY",
     "WMTV 15 News",
-    "ABC11",
     "The Baltimore Sun",
+    "ABC11",
     "New York Post",
     "KUTV",
     "The Business Journals",
@@ -49,12 +52,72 @@
     "WEAR-TV",
     "The Portland Press Herald",
     "The Oklahoman",
-    "The Gazette",
-    "Newsweek",
-    "WNCN Raleigh",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "dea-judge-pushes-back-cannabis-rescheduling-filing-due-dates-new-48d7f0",
+      "title": "DEA judge pushes back cannabis rescheduling filing due dates (Newsletter: December 30, 2026)",
+      "dek": "2026 was huge for marijuana; WI Senate leader: legalization a priority; MS officials on DEA rescheduling issues; Study: Cannabis as opioid substitute Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/dea-judge-pushes-back-cannabis-rescheduling-filing-due-dates-newsletter-december-30-2026/",
+      "publishedAt": "2026-12-30T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bY-_HxFgt57HmNQl1CpPdQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "2026 was huge for marijuana; WI Senate leader: legalization a priority; MS officials on DEA rescheduling issues; Study: Cannabis as opioid substitute",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "*Rattling the tip jar* Got a few dollars you can spare to help Marijuana Moment pay our writers, keep our website running and grow into the kind of robust news organization the fast-paced world of drug policy deserves?",
+        "Join us for $25/month and be a part of our work: https://www.patreon.com/marijuanamoment",
+        "A Drug Enforcement Administration judge is giving the Trump administration more time to object to his recommendation that non-medical marijuana stay in Schedule I —and is allowing rescheduling opponents to reply to that forthcoming filing, meaning the issue may not reach the agency’s head for a final decision until at least mid-February."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "ohio-marijuana-money-helps-communities-avoid-tax-hikes-study-fin-5ec18f",
+      "title": "Ohio marijuana money helps communities avoid tax hikes, study finds",
+      "dek": "Ohio's recreational marijuana program helps municipalities avoid property tax levies and pay for police, fire and parks, a new study found.",
+      "author": "The Columbus Dispatch",
+      "source": "The Columbus Dispatch",
+      "sourceUrl": "https://www.dispatch.com/story/news/politics/state/2026/12/30/ohio-marijuana-money-helps-cities-avoid-tax-levies-fund-services/93035042007/",
+      "publishedAt": "2026-12-30T01:24:00.000Z",
+      "category": "Science",
+      "states": [
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.b6EXAbnw5B6nG1lmk3cfmA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Ohio's recreational marijuana program helps municipalities avoid property tax levies and pay for police, fire and parks, a new study found."
+      ],
+      "quote": "",
+      "imageCredit": "The Columbus Dispatch"
+    },
+    {
+      "id": "more-mass-colleges-are-adding-cannabis-workforce-programs-as-the-40939f",
+      "title": "More Mass. colleges are adding cannabis workforce programs as the weed industry booms",
+      "dek": "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry.",
+      "author": "MassLive",
+      "source": "MassLive",
+      "sourceUrl": "https://www.masslive.com/cannabis/2026/12/more-mass-colleges-are-adding-cannabis-workforce-programs-as-the-weed-industry-booms.html",
+      "publishedAt": "2026-12-29T21:32:00.000Z",
+      "category": "Federal",
+      "states": [
+        "MA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.IQf2XlM9rbA6T3XG-06nRA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry."
+      ],
+      "quote": "",
+      "imageCredit": "MassLive"
+    },
     {
       "id": "dea-judge-gives-trump-administration-more-time-to-object-to-his--914bcf",
       "title": "DEA Judge Gives Trump Administration More Time To Object To His Marijuana Rescheduling Recommendation, Potentially Delaying Final Decision",
@@ -79,8 +142,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "what-the-federal-hemp-ban-means-for-jobs-who-is-being-laid-off-a-d51bc5",
+      "title": "What the Federal Hemp Ban Means for Jobs: Who Is Being Laid Off and What Comes Next",
+      "dek": "A new federal limit on total THC in hemp products is driving layoffs, closures and lost sales, though the full impact on jobs remains uncertain and states are responding differently.",
+      "author": "Latin Times",
+      "source": "Latin Times",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/what-the-federal-hemp-ban-means-for-jobs-who-is-being-laid-off-and-what-comes-next/ar-AA2kACNJ",
+      "publishedAt": "2026-12-29T20:50:09.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ORMS.d6782802b31d58cc6ce06cac7b475ca3&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new federal limit on total THC in hemp products is driving layoffs, closures and lost sales, though the full impact on jobs remains uncertain and states are responding differently."
+      ],
+      "quote": "",
+      "imageCredit": "Latin Times"
+    },
+    {
       "id": "what-s-next-for-louisiana-s-hemp-beverage-industry-after-federal-6ad349",
-      "title": "What's next for Louisiana's hemp beverage industry after federal THC ban?",
+      "title": "What’s next for Louisiana's hemp beverage industry after federal THC ban?",
       "dek": "Products exceeding 0.4 milligrams of total THC can not be sold in Louisiana due to a trigger law.",
       "author": "WWL-TV",
       "source": "WWL-TV",
@@ -91,12 +172,12 @@
         "LA"
       ],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ORMS.47b417a8b9123d8645b5b620412fdc7e&pid=News&w=900&h=520&c=7",
       "body": [
         "Products exceeding 0.4 milligrams of total THC can not be sold in Louisiana due to a trigger law."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "WWL-TV"
     },
     {
       "id": "new-york-lawmaker-s-bill-aims-to-fix-local-marijuana-tax-payment-135bba",
@@ -538,26 +619,6 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
-      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
-      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
-      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
-      "author": "ABC11",
-      "source": "ABC11",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
-      "publishedAt": "2026-12-28T16:03:23.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.rdrLXIT1KmqAeeLJB6zuXQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
-      ],
-      "quote": "",
-      "imageCredit": "ABC11"
-    },
-    {
       "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
       "title": "Police seize 69 cannabis plants; Severn man charged",
       "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
@@ -599,6 +660,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
+      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
+      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
+      "author": "ABC11",
+      "source": "ABC11",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
+      "publishedAt": "2026-12-28T15:14:19.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
+      ],
+      "quote": "",
+      "imageCredit": "ABC11"
     },
     {
       "id": "new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-il-d4326a",
@@ -1448,12 +1529,12 @@
       "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
       "author": "OK Magazine",
       "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-ca/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khaZP",
+      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
       "publishedAt": "2026-12-24T14:34:54.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IjUMAaLWy377bAQm2UazwA&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
       "body": [
         "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
       ],
@@ -1646,80 +1727,6 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-inta-1acc4a",
-      "title": "Trump Signs Farm Bill Easing Hemp Rules But Leaving THC Ban Intact",
-      "dek": "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/ajherrington/2026/12/24/trump-signs-farm-bill-easing-hemp-rules-but-leaving-thc-ban-intact/",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Donald Trump signed a new farm bill easing restrictions on industrial hemp farmers while leaving a federal ban on most hemp-derived THC products in place."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "editorial-pot-s-perils-reaffirmed-rescheduling-derailed-8a4716",
-      "title": "EDITORIAL: Pot’s perils reaffirmed; rescheduling derailed",
-      "dek": "The Trump administration has hit a roadblock in its reckless attempt to “reschedule” marijuana. An administrative law judge at the U.S. Drug Enforcement Administration (DEA) ruled last Friday the ...",
-      "author": "The Gazette",
-      "source": "The Gazette",
-      "sourceUrl": "https://gazette.com/2026/12/24/editorial-pots-perils-reaffirmed-rescheduling-derailed/",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A5vno3qmzvvy_XBSsZP2yw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The Trump administration has hit a roadblock in its reckless attempt to “reschedule” marijuana. An administrative law judge at the U.S. Drug Enforcement Administration (DEA) ruled last Friday the ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Gazette"
-    },
-    {
-      "id": "joe-rogan-calls-out-corrupt-republicans-over-marijuana-reform-331a81",
-      "title": "Joe Rogan calls out \"corrupt\" Republicans over marijuana reform",
-      "dek": "The podcaster questioned lawmakers' motivations, arguing that financial interests are taking priority over public health.",
-      "author": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/joe-rogan-calls-out-corrupt-republicans-over-marijuana-reform/ar-AA2kf6og",
-      "publishedAt": "2026-12-23T19:36:24.000Z",
-      "category": "States",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IEAsETOcZehp9w7rhL3Ohw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The podcaster questioned lawmakers' motivations, arguing that financial interests are taking priority over public health."
-      ],
-      "quote": "",
-      "imageCredit": "Newsweek"
-    },
-    {
-      "id": "nc-senate-democratic-leader-wants-marijuana-legalization-on-the--3a1863",
-      "title": "NC Senate Democratic leader wants marijuana legalization on the ballot",
-      "dek": "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ...",
-      "author": "WNCN Raleigh",
-      "source": "WNCN Raleigh",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/nc-senate-democratic-leader-wants-marijuana-legalization-on-the-ballot/ar-AA2kfbn9",
-      "publishedAt": "2026-12-23T18:52:55.000Z",
-      "category": "Federal",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.y8jYzaZJVoDxI_w61F8tCg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "RALEIGH, N.C. (WNCN) — North Carolina’s top Senate Democrat wants voters to decide whether marijuana should be legal in the state. Senate Democratic Leader Sydney Batch (D-Wake) is floating the idea ..."
-      ],
-      "quote": "",
-      "imageCredit": "CBS 17"
     },
     {
       "id": "fincen-banking-guidance",
