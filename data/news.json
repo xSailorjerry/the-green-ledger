@@ -1,20 +1,23 @@
 {
-  "generatedAt": "2026-12-30T11:30:43.546Z",
+  "generatedAt": "2026-12-30T18:59:07.811Z",
   "sources": [
     "Marijuana Moment",
+    "USA TODAY",
+    "Yahoo Finance",
+    "Masslive.com, Western MA (English) – News",
     "The Columbus Dispatch",
     "MassLive",
     "Latin Times",
     "WWL-TV",
-    "Spectrum News",
     "KAAL TV",
+    "Spectrum News",
     "NJBIZ",
     "Index-Journal",
+    "VegNews",
     "New Jersey Globe",
     "Yahoo",
     "KTTC",
     "Hoodline",
-    "USA TODAY",
     "WMTV 15 News",
     "The Baltimore Sun",
     "ABC11",
@@ -24,7 +27,6 @@
     "cleveland.com",
     "The San Diego Union-Tribune",
     "WKRN News 2",
-    "MJBizDaily",
     "BusinessDen",
     "Times Observer",
     "Rockland County Business Journal",
@@ -37,24 +39,138 @@
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
+    "Tahoe Daily Tribune",
     "Orlando Sentinel",
     "Forbes",
     "WRAL",
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
-    "Texans Wire",
     "Public Broadcasting Service (PBS)",
-    "OK Magazine",
-    "KOLR Springfield",
-    "The White House",
-    "WBUR",
-    "WEAR-TV",
-    "The Portland Press Herald",
-    "The Oklahoman",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "marijuana-would-be-legalized-without-possession-limits-or-regula-65b653",
+      "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
+      "dek": "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate bills…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+      "publishedAt": "2026-12-30T16:58:26.000Z",
+      "category": "Federal",
+      "states": [
+        "NH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Y1NNLlApWZccZ5QJaDn5DA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New Hampshire would legalize marijuana by removing it from the state’s list of controlled drugs, with no possession limits or regulated market, under a Democratic lawmaker’s proposal for the 2027 session—while separate bills would let patients use medical cannabis in hospitals and allow dispensaries to convert to for-profit businesses.",
+        "The text of the legalization measure from Rep. Alissandra Murray (D), HB 262, was posted on Wednesday.",
+        "If the legislation is enacted, it would take effect on January 1, 2028. The commissioner of the state Department of Health and Human Services would then have 30 days to “delete cannabis from the schedule of controlled drugs.”",
+        "An official analysis says the bill “legalizes the possession and use of cannabis for persons 21 years of age and older,” but it sets no cap on how much marijuana adults could have or grow. Nor does it create a system for licensing businesses, testing products or taxing sales.",
+        "The proposal would also provide relief to people with cannabis cases on their records.",
+        "“Any person convicted or sentenced to imprisonment for a cannabis-related offense, or who is serving a sentence for a cannabis-related offense as of the effective date of this act shall have his or her conviction or sentence of imprisonment annulled by the sentencing court on the effective date of this act,” it says. “Any person who has been arrested for a cannabis-related offense as of the effective date of this act shall have the criminal charges dismissed on the effective date of this act.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "medical-marijuana-helps-terminally-ill-patients-with-nausea-anxi-d68d07",
+      "title": "Medical Marijuana Helps Terminally Ill Patients With Nausea, Anxiety, Depression And Sleep, Government Study Shows",
+      "dek": "More than half of terminally ill patients struggling with nausea, vomiting, anxiety, depression, disturbed sleep or lack of appetite reported significant relief within four months of starting medical marijuana, new research…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-helps-terminally-ill-patients-with-nausea-anxiety-depression-and-sleep-government-study-shows/",
+      "publishedAt": "2026-12-30T15:25:15.000Z",
+      "category": "Science",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.pdNF_emsVQGt1EsSvMPfLg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "More than half of terminally ill patients struggling with nausea, vomiting, anxiety, depression, disturbed sleep or lack of appetite reported significant relief within four months of starting medical marijuana, new research conducted by Minnesota state officials shows.",
+        "“This study demonstrates that legal medical cannabis gives terminally ill patients options for easing symptoms and offers them a measure of agency as they navigate complex end-of-life challenges,” Eric Taubel, executive director of the state’s Office of Cannabis Management (OCM), said in a press release.",
+        "The report, which OCM published on Tuesday, focuses on nearly 600 people who qualified for Minnesota’s medical marijuana program with a probable life expectancy of less than one year.",
+        "“The results of this study show a clinically significant change that meaningfully impacts the quality of the rest of their lives,” said Grace Christensen, a senior research analyst at the agency.",
+        "The biggest gains were for vomiting. Among participants who rated it as moderate to severe when they enrolled, 68.6 percent reported a drop of at least 30 percent in their score within four months of their first purchase, a threshold that officials consider clinically significant.",
+        "The same was true for 57.1 percent of those with depression, 55.5 percent with lack of appetite, 53.6 percent with disturbed sleep, 53.5 percent with anxiety and 52.5 percent with nausea."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "international-athletes-will-be-allowed-to-use-more-cannabis-comp-b007c0",
+      "title": "International Athletes Will Be Allowed To Use More Cannabis Compounds Than Just CBD, But THC Is Still Banned Under New Anti-Doping List",
+      "dek": "International athletes will face narrower marijuana-related restrictions under a new policy taking effect on Friday that focuses on THC and substances that mimic it—with one country’s anti-doping agency saying the change means…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/international-athletes-will-be-allowed-to-use-more-cannabis-compounds-than-just-cbd-but-thc-is-still-banned-under-new-anti-doping-list/",
+      "publishedAt": "2026-12-30T14:29:55.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/12/olympic-athlete-runner-sports-marijuana-cannabis.webp",
+      "body": [
+        "International athletes will face narrower marijuana-related restrictions under a new policy taking effect on Friday that focuses on THC and substances that mimic it—with one country’s anti-doping agency saying the change means natural cannabinoids like CBN and CBG will no longer be prohibited.",
+        "The update is part of the World Anti-Doping Agency’s (WADA) 2027 Prohibited List, which the agency published in September and which sports organizations around the world will begin following this week. Cannabis itself will still be forbidden in competition.",
+        "“Tetrahydrocannabinols (THCs), as well as semi-synthetic and synthetic cannabinoids that mimic the effects of [delta-9 THC], are prohibited,” the revised cannabinoids section says.",
+        "The outgoing 2026 version, by contrast, says that “all natural and synthetic cannabinoids are prohibited.” Its lone exception is CBD, which WADA cleared for use by athletes in 2017.",
+        "“The changes were made to reflect current scientific knowledge on the delta-9-tetrahydrocannabinol (Δ9-THC) like-effects of commonly encountered cannabinoids,” WADA said in a summary of the modifications.",
+        "The list gives examples of what remains prohibited during competition: delta-9 THC “as found in cannabis (hashish, marijuana),” delta-8 THC, delta-10 THC, hexahydrocannabinols (HHC) and the synthetic compounds AB-FUBINACA and 5F-ADB."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-federal-worker-drug-testing-rules-should-account-for-medical-e56834",
+      "title": "New Federal Worker Drug Testing Rules Should Account For Medical Marijuana’s Rescheduling, Patient Advocates Tell Trump Officials",
+      "dek": "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient advocates and…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/new-federal-worker-drug-testing-rules-should-account-for-medical-marijuanas-rescheduling-patient-advocates-tell-trump-officials/",
+      "publishedAt": "2026-12-30T13:26:14.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient advocates and others to call on the Trump administration to address the gap.",
+        "The public comment period closed on Monday for a pair of proposals from the Substance Abuse and Mental Health Services Administration (SAMHSA) to revise mandatory guidelines for urine and saliva testing in federal workplace programs. The agency published them in October, six months after the Department of Justice moved state-licensed medical marijuana from Schedule I to Schedule III .",
+        "“Federal employees should not be left to navigate conflicting federal policies without clear direction,” one anonymous commenter wrote in a submission to the docket. “The federal government has changed the scheduling classification of qualifying medical marijuana. Its workplace drug-testing policies should reflect that change.”",
+        "Both proposals say agencies must “ensure that each specimen is tested for marijuana.” They also keep a provision saying that a “physician’s authorization or medical recommendation for a Schedule 1 controlled substance is not a legitimate medical explanation for a positive drug test result,” but don’t say whether it applies to patients whose marijuana is now in Schedule III.",
+        "SAMHSA, which is part of the U.S. Department of Health and Human Services (HHS), adopted that language in 2023 to clarify that doctor-recommended medical marijuana is no excuse for a positive THC test by a federal worker. It reasoned at the time that “marijuana remains a Schedule I controlled substance and cannot be prescribed under Federal law.”",
+        "But when the Congressional Research Service analyzed what the federal marijuana rescheduling move means for patients and the industry , it noted that even though medical cannabis isn’t dispensed by prescription, the new policy makes certifications from medical providers “sufficient to permit dispensing of medical marijuana to users as long as the certifications satisfy certain requirements.”"
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "military-veterans-could-get-medical-marijuana-without-a-doctor-s-686ada",
+      "title": "Military Veterans Could Get Medical Marijuana Without A Doctor’s Recommendation Under Bill On Massachusetts Governor’s Desk",
+      "dek": "Massachusetts lawmakers have given final approval to a bill that would let military veterans get medical marijuana without a doctor’s recommendation and add post-traumatic stress disorder, chronic pain and opioid use disorder as…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/military-veterans-could-get-medical-marijuana-without-a-doctors-recommendation-under-bill-on-massachusetts-governors-desk/",
+      "publishedAt": "2026-12-30T12:32:50.000Z",
+      "category": "Science",
+      "states": [
+        "MA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.V494otcM2HOWeXTbJ_Qp-g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Massachusetts lawmakers have given final approval to a bill that would let military veterans get medical marijuana without a doctor’s recommendation and add post-traumatic stress disorder, chronic pain and opioid use disorder as qualifying conditions for the state’s cannabis program, sending it to the governor’s desk.",
+        "The House of Representatives voted 141-0 on Tuesday to enact large-scale supplemental budget legislation that includes the provisions, and the Senate gave its approval in a 38-2 vote. The measure is now before Gov. Maura Healey (D), who in September filed her own proposal to expand military veterans’ access to medical marijuana .",
+        "If Healey signs it into law, the Cannabis Control Commission (CCC) “may issue a registration card to a veteran receiving their health care at a federal Veterans Administration facility who provides official documentation from the federal Veterans Administration indicating a diagnosis of a debilitating medical condition.”",
+        "Regulators “shall not require a written or electronic certification from a healthcare professional” for those veterans, the final text says.",
+        "Because the U.S. Department of Veterans Affairs (VA) continues to prohibit its providers from filling out medical marijuana recommendation forms, many of their veteran patients are forced to either seek outside, often expensive physician consultations or go without legal access to medical cannabis.",
+        "In other words, VA doctors wouldn’t have to specifically recommend medical cannabis in order to help their patients get legal access and could instead just diagnose them with a qualifying condition under the state’s law."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "dea-judge-pushes-back-cannabis-rescheduling-filing-due-dates-new-48d7f0",
       "title": "DEA judge pushes back cannabis rescheduling filing due dates (Newsletter: December 30, 2026)",
@@ -77,6 +193,84 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "how-new-virginia-laws-could-affect-you-in-2027-8d6587",
+      "title": "How new Virginia laws could affect you in 2027",
+      "dek": "Virginia's 2027 laws bring a higher minimum wage, paid sick leave, new homeowner protections and recreational marijuana sales. Here's what's changing.",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/state/washington-dc/2026/12/30/how-new-virginia-laws-will-change-your-paycheck-health-care-and-more/93424089007/",
+      "publishedAt": "2026-12-30T10:04:00.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._J5RWfVGnHlQzQHQvktfpQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Virginia's 2027 laws bring a higher minimum wage, paid sick leave, new homeowner protections and recreational marijuana sales. Here's what's changing."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
+    },
+    {
+      "id": "veriheal-updates-pennsylvania-medical-marijuana-guide-with-feder-5dec71",
+      "title": "Veriheal Updates Pennsylvania Medical Marijuana Guide With Federal Hemp THC Limits That Took Effect Dec. 11",
+      "dek": "Veriheal's updated Pennsylvania guide now covers the federal hemp THC limits that took effect December 11, 2026, and explains why the PA medical marijuana program remains the state-authorized route, ...",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/healthcare/articles/veriheal-updates-pennsylvania-medical-marijuana-175000641.html",
+      "publishedAt": "2026-12-30T09:50:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Veriheal's updated Pennsylvania guide now covers the federal hemp THC limits that took effect December 11, 2026, and explains why the PA medical marijuana program remains the state-authorized route, ..."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
+    {
+      "id": "agawam-revisits-cannabis-ban-after-decade-of-legalization-c1ff0b",
+      "title": "Agawam revisits cannabis ban after decade of legalization",
+      "dek": "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ...",
+      "author": "Masslive.com, Western MA (English) – News",
+      "source": "Masslive.com, Western MA (English) – News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/agawam-revisits-cannabis-ban-after-decade-of-legalization/ar-AA2kCfgd",
+      "publishedAt": "2026-12-30T08:26:46.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "",
+      "body": [
+        "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ..."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
+    {
+      "id": "cannabis-surpassed-cranberries-as-mass-s-top-crop-now-colleges-a-ca8b84",
+      "title": "Cannabis surpassed cranberries as Mass.'s top crop. Now colleges are training people to grow it",
+      "dek": "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry.",
+      "author": "Masslive.com, Western MA (English) – News",
+      "source": "Masslive.com, Western MA (English) – News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-surpassed-cranberries-as-masss-top-crop-now-colleges-are-training-people-to-grow-it/ar-AA2kBoSj",
+      "publishedAt": "2026-12-30T02:32:55.000Z",
+      "category": "Federal",
+      "states": [
+        "MA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.3H9u__kNyc2-ru5CcviBug&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry."
+      ],
+      "quote": "",
+      "imageCredit": "Masslive.com, Western MA (English) – News"
     },
     {
       "id": "ohio-marijuana-money-helps-communities-avoid-tax-hikes-study-fin-5ec18f",
@@ -205,26 +399,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "hemp-products-remain-in-texas-but-new-financial-hurdles-pop-up-a-778a90",
-      "title": "Hemp products remain in Texas, but new financial hurdles pop up as federal ban takes effect",
-      "dek": "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11.",
-      "author": "Spectrum News",
-      "source": "Spectrum News",
-      "sourceUrl": "https://spectrumlocalnews.com/tx/austin/news/2026/12/29/federal-hemp-ban-financial-impacts",
-      "publishedAt": "2026-12-29T17:20:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.HtLP-BY1MqXVlDItU1yRgA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11."
-      ],
-      "quote": "",
-      "imageCredit": "Spectrum News"
-    },
-    {
       "id": "lack-of-federal-dea-registration-won-t-trigger-state-action-agai-3c8716",
       "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
       "dek": "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug Enforcement…",
@@ -291,6 +465,26 @@
       ],
       "quote": "",
       "imageCredit": "KAAL TV"
+    },
+    {
+      "id": "hemp-products-remain-in-texas-but-new-financial-hurdles-pop-up-a-778a90",
+      "title": "Hemp products remain in Texas, but new financial hurdles pop up as federal ban takes effect",
+      "dek": "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11.",
+      "author": "Spectrum News",
+      "source": "Spectrum News",
+      "sourceUrl": "https://spectrumlocalnews.com/tx/austin/news/2026/12/29/federal-hemp-ban-financial-impacts",
+      "publishedAt": "2026-12-29T13:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.HtLP-BY1MqXVlDItU1yRgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11."
+      ],
+      "quote": "",
+      "imageCredit": "Spectrum News"
     },
     {
       "id": "massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veter-7eb39b",
@@ -400,6 +594,24 @@
       ],
       "quote": "",
       "imageCredit": "Index-Journal"
+    },
+    {
+      "id": "americans-were-trading-alcohol-for-thc-drinks-now-a-federal-ban--e2f141",
+      "title": "Americans Were Trading Alcohol for THC Drinks. Now a Federal Ban Threatens the Boom.",
+      "dek": "New federal hemp restrictions are reshaping the market for THC drinks and gummies. Here’s what changed and what it means for popular vegan-friendly brands like Cann and Wynk.",
+      "author": "VegNews",
+      "source": "VegNews",
+      "sourceUrl": "https://vegnews.com/thc-drinks-federal-ban",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.rOfuDKIBf-r72Iug64kHkA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New federal hemp restrictions are reshaping the market for THC drinks and gummies. Here’s what changed and what it means for popular vegan-friendly brands like Cann and Wynk."
+      ],
+      "quote": "",
+      "imageCredit": "VegNews"
     },
     {
       "id": "davenport-touts-39-arrests-in-multi-county-marijuana-vape-crackd-82ecfe",
@@ -688,7 +900,7 @@
       "author": "New York Post",
       "source": "New York Post",
       "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
-      "publishedAt": "2026-12-28T14:43:00.000Z",
+      "publishedAt": "2026-12-28T14:42:33.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
@@ -903,26 +1115,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis-cb0140",
-      "title": "Is the cannabis industry at risk of another vape-lung crisis?",
-      "dek": "Recent recalls and identified safety lapses in Colorado underscore a long-running risk with cannabis vaporizers, a leading chemist warns.",
-      "author": "MJBizDaily",
-      "source": "MJBizDaily",
-      "sourceUrl": "https://mjbizdaily.com/news/is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis/619837/",
-      "publishedAt": "2026-12-28T03:30:00.000Z",
-      "category": "Federal",
-      "states": [
-        "CO"
-      ],
-      "tags": [],
-      "image": "",
-      "body": [
-        "Recent recalls and identified safety lapses in Colorado underscore a long-running risk with cannabis vaporizers, a leading chemist warns."
-      ],
-      "quote": "",
-      "imageCredit": ""
     },
     {
       "id": "as-federal-hemp-ban-goes-through-one-colorado-thc-bev-maker-is-d-184a5e",
@@ -1276,6 +1468,26 @@
       "imageCredit": "KFYR-TV"
     },
     {
+      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
+      "title": "Nevada’s new laws cover everything from cannabis to parking",
+      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
+      "author": "Tahoe Daily Tribune",
+      "source": "Tahoe Daily Tribune",
+      "sourceUrl": "https://www.tahoedailytribune.com/news/nevadas-new-laws-cover-everything-from-cannabis-to-parking/",
+      "publishedAt": "2026-12-26T04:01:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NV"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.eC0GS_KRQtMSg6a1KyeI7A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits."
+      ],
+      "quote": "",
+      "imageCredit": "Tahoe Daily Tribune"
+    },
+    {
       "id": "guest-commentary-marijuana-corporations-are-lying-to-you-f0b77f",
       "title": "Guest Commentary: Marijuana corporations are lying to you",
       "dek": "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located.",
@@ -1416,21 +1628,21 @@
       "id": "florida-s-medical-marijuana-market-grows-as-hemp-ban-takes-effec-37dcbe",
       "title": "Florida's medical marijuana market grows as hemp ban takes effect",
       "dek": "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth.",
-      "author": "Texans Wire",
-      "source": "Texans Wire",
-      "sourceUrl": "https://texanswire.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
+      "author": "USA TODAY",
+      "source": "USA TODAY",
+      "sourceUrl": "https://www.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
       "publishedAt": "2026-12-25T02:02:00.000Z",
       "category": "Hemp & THC",
       "states": [
         "FL"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.68Ox6XNIJXalwSUuNHrNtQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.n4DDXQGhicZ77C0Xavf_Ig&pid=News&w=900&h=520&c=7",
       "body": [
         "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth."
       ],
       "quote": "",
-      "imageCredit": "Texans Wire"
+      "imageCredit": "USA TODAY"
     },
     {
       "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
@@ -1519,211 +1731,6 @@
         "Applicants would also have to provide their name, address, phone number and email. Regulators could use those details only to identify who submitted the complaint and to distribute the award, and the bill says they “shall not distribute the identifiable information of a complainant to any individual or entity, or their agents, accused of violating this chapter.”",
         "While the initiative would be called the New York State Illegal Cannabis Reward Program, the legislation as drafted would only pay people for reports about cannabinoid hemp beverages, not unlicensed marijuana sales more broadly.",
         "Submitting a tip wouldn’t guarantee a payout, either. Awards would be subject to appropriation, and OCM would forward a complainant’s information to the state comptroller’s office for payment after finding a violation."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "joe-rogan-says-republicans-have-made-cannabis-users-criminals-as-cdff96",
-      "title": "Joe Rogan says Republicans have made cannabis users criminals, asks why weed is treated differently from Klonopin and alcohol",
-      "dek": "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ...",
-      "author": "OK Magazine",
-      "source": "OK Magazine",
-      "sourceUrl": "https://www.msn.com/en-au/news/other/joe-rogan-says-republicans-have-made-cannabis-users-criminals-asks-why-weed-is-treated-differently-from-klonopin-and-alcohol/ar-AA2khBhi",
-      "publishedAt": "2026-12-24T14:34:54.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.KwRNP4OGu5qRF_hrh_Zp_Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Joe Rogan criticized the GOP over cannabis laws on the December 22 episode of The Joe Rogan Experience, arguing that Republicans have turned law-abiding Americans into criminals while alcohol and ..."
-      ],
-      "quote": "",
-      "imageCredit": "OK Magazine"
-    },
-    {
-      "id": "9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-9aef97",
-      "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
-      "dek": "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy with how…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
-      "publishedAt": "2026-12-24T12:39:35.000Z",
-      "category": "Science",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it reduces their need for prescription pain drugs—but most aren’t happy with how much it costs as the state prepares to launch legal recreational marijuana sales next year.",
-        "The Virginia Cannabis Control Authority (CCA) on Tuesday announced the results of its latest survey of patients in the state’s medical marijuana program , as well as a separate one of health care practitioners who certify them. A total of 348 patients and 90 practitioners responded between September 14 and October 16.",
-        "“Nearly all patients reported health benefits from medical cannabis use, with 94% agreeing that medical cannabis improved their diagnosed condition or symptoms and 91% agreeing that it reduced their need for prescription drugs for pain, up from 82% in 2024,” the agency’s report says.",
-        "“Practitioners also reported strong benefits, though at lower levels than patients,” it says, with 84 percent agreeing that medical cannabis improved their patients’ conditions and 74 percent saying it reduced their need for prescription pain medication.",
-        "More than nine in 10 practitioners said marijuana is helpful in treating insomnia (96 percent), pain (94 percent), anxiety (91 percent) and loss of appetite (91 percent).",
-        "At the same time, 70 percent of practitioners said there are mental health risks associated with using medical cannabis and 59 percent said there are physical health risks. Fifty-three percent of patients reported experiencing at least one side effect, with dry mouth, increased appetite and drowsiness or fatigue being the most common."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newslett-c5fb6e",
-      "title": "Trump signs Farm Bill with some hemp fixes—and an error (Newsletter: December 24, 2026)",
-      "dek": "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/trump-signs-farm-bill-with-some-hemp-fixes-and-an-error-newsletter-december-24-2026/",
-      "publishedAt": "2026-12-24T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2021/01/Screen-Shot-2021-01-28-at-10.58.02-AM-e1611860353683.webp",
-      "body": [
-        "CA vs DEA on marijuana biz registration; USDA hemp testing move; RFK & Rogan on cannabis rescheduling opponents",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Free to read (but not free to produce)! We’re proud of our newsletter and the reporting we publish at Marijuana Moment, and we’re happy to provide it for free. But it takes a lot of work and resources to make this happen.",
-        "If you value Marijuana Moment, invest in our success on Patreon so we can expand our coverage and more readers can benefit: https://www.patreon.com/marijuanamoment",
-        "President Donald Trump signed a Farm Bill that changes rules for hemp crop testing and industry participation —and an industry group says it will work with Congress on “a technical fix” to an apparent drafting error that writes a key farmer protection backwards."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "south-carolina-house-democrats-aim-to-change-state-marijuana-law-d59cea",
-      "title": "South Carolina House Democrats aim to change state marijuana laws",
-      "dek": "COLUMBIA, S.C. (WSPA) – South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for ...",
-      "author": "KOLR Springfield",
-      "source": "KOLR Springfield",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/south-carolina-house-democrats-aim-to-change-state-marijuana-laws/ar-AA2khr3W",
-      "publishedAt": "2026-12-24T11:01:40.000Z",
-      "category": "Federal",
-      "states": [
-        "SC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZO4fOzSC20WLw9cHkhUODQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "COLUMBIA, S.C. (WSPA) – South Carolina House Democrats are pushing bills that could change the state’s marijuana laws. House Minority Leader Kambrell Garvin said he wants to reduce penalties for ..."
-      ],
-      "quote": "",
-      "imageCredit": "KOLR Springfield"
-    },
-    {
-      "id": "what-they-are-saying-president-trump-signs-historic-farm-bill-in-aabb37",
-      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
-      "dek": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President ...",
-      "author": "The White House",
-      "source": "The White House",
-      "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
-      "publishedAt": "2026-12-24T09:19:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A-p4Gj6vI10z-onUXZWO_A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President ..."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "some-states-say-they-won-t-enforce-the-federal-thc-ban-can-they--9215c6",
-      "title": "Some states say they won't enforce the federal THC ban. Can they do that",
-      "dek": "About a dozen states say they won't enforce a new federal law banning many hemp-derived THC products, including gummies and seltzers. Can states do that, and will it help hemp companies?",
-      "author": "WBUR",
-      "source": "WBUR",
-      "sourceUrl": "https://www.wbur.org/hereandnow/2026/12/24/hemp-derived-thc-products",
-      "publishedAt": "2026-12-24T08:58:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.hrwJXvqUkkgh9G_19TualQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "About a dozen states say they won't enforce a new federal law banning many hemp-derived THC products, including gummies and seltzers. Can states do that, and will it help hemp companies?"
-      ],
-      "quote": "",
-      "imageCredit": "NPR"
-    },
-    {
-      "id": "pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-d-016221",
-      "title": "Pensacola-area Legal Leaf shuts five stores after federal hemp-derived THC ban",
-      "dek": "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida.",
-      "author": "WEAR-TV",
-      "source": "WEAR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban/ar-AA2khg3k",
-      "publishedAt": "2026-12-24T08:12:32.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YBGDvzWhmDHGkMsn8D-ZPQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "PENSACOLA, Fla. -- A federal ban on hemp-derived THC products is already having a major impact in Northwest Florida."
-      ],
-      "quote": "",
-      "imageCredit": "WEAR-TV"
-    },
-    {
-      "id": "maine-warns-of-moldy-medical-marijuana-flower-pre-rolls-36e418",
-      "title": "Maine warns of moldy medical marijuana flower, pre-rolls",
-      "dek": "Testing revealed unsafe levels of yeast and mold in flower and pre-rolls sold at 7 dispensaries across the state.",
-      "author": "The Portland Press Herald",
-      "source": "The Portland Press Herald",
-      "sourceUrl": "https://www.pressherald.com/2026/12/24/maine-warns-of-moldy-medical-marijuana-flower-pre-rolls/",
-      "publishedAt": "2026-12-24T05:29:00.000Z",
-      "category": "Federal",
-      "states": [
-        "ME"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.6nv5pNTZJ1_IAmbkI0mJgw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Testing revealed unsafe levels of yeast and mold in flower and pre-rolls sold at 7 dispensaries across the state."
-      ],
-      "quote": "",
-      "imageCredit": "The Portland Press Herald"
-    },
-    {
-      "id": "oklahoma-marijuana-tax-revenue-lowest-since-industry-launched-fecb92",
-      "title": "Oklahoma marijuana tax revenue lowest since industry launched",
-      "dek": "Oklahoma medical marijuana tax revenue is set to drop below $100 million this year as market competition and regulations shift.",
-      "author": "The Oklahoman",
-      "source": "The Oklahoman",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/oklahoma-marijuana-tax-revenue-lowest-since-industry-launched/ar-AA2kgkQI",
-      "publishedAt": "2026-12-24T03:01:41.000Z",
-      "category": "Business",
-      "states": [
-        "OK"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.WIiZ6Grt62LgnhVP-jDu3Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Oklahoma medical marijuana tax revenue is set to drop below $100 million this year as market competition and regulations shift."
-      ],
-      "quote": "",
-      "imageCredit": "The Oklahoman"
-    },
-    {
-      "id": "trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-b99841",
-      "title": "Trump Signs Farm Bill Changing Hemp Crop Rules, As Industry Group Pledges To Push Congress For ‘Technical Fix’ To Drafting Error",
-      "dek": "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp—as an industry group says it will press Congress to…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
-      "publishedAt": "2026-12-23T22:01:51.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
-      "body": [
-        "President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for producers of industrial hemp —as an industry group says it will press Congress to fix an apparent drafting error in the bill that writes a key protection for farmers backwards.",
-        "The president gave final approval to the Farm Bill on Wednesday, following the Senate’s passage of the measure in an 88-9 vote last week. The House of Representatives cleared the legislation to change rules for hemp crop testing and industry participation by a 376-43 tally earlier this month.",
-        "The Hemp Feed Coalition, which applauded Congress for passing the bill, said in a press release following the Senate vote that it will work with lawmakers on “a technical fix to the 1 percent negligence clause.”",
-        "The legislation, which was negotiated by House and Senate leaders, seeks to set a safe harbor negligence threshold for farmers of 1 percent total THC in order to avoid having to undergo a corrective action plan for plants that test too potent.",
-        "But as written, the Farm Bill that Trump signed contains an apparent hemp drafting error that writes that key farmer protection backwards .",
-        "Under prior law, farmers committed a negligent violation—which requires a corrective action plan but can’t lead to criminal charges—for “producing Cannabis sativa L. with a delta-9 tetrahydrocannabinol concentration of more than 0.3 percent.” The Farm Bill replaces that language with “total tetrahydrocannabinol concentration (including tetrahydrocannabinolic acid) of not more than 1 percent in the plant.”"
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
