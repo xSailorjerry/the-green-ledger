@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-29T23:01:45.484Z",
+  "generatedAt": "2026-12-30T03:36:54.360Z",
   "sources": [
     "Marijuana Moment",
+    "WWL-TV",
     "Spectrum News",
     "KAAL TV",
+    "NJBIZ",
+    "Index-Journal",
+    "New Jersey Globe",
     "Yahoo",
     "KTTC",
     "Hoodline",
@@ -26,7 +30,6 @@
     "The State",
     "CNN",
     "The Dominion Post",
-    "Times Republican",
     "KIRO Seattle",
     "Wonderwall",
     "chronicleonline.com",
@@ -76,6 +79,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "what-s-next-for-louisiana-s-hemp-beverage-industry-after-federal-6ad349",
+      "title": "What's next for Louisiana's hemp beverage industry after federal THC ban?",
+      "dek": "Products exceeding 0.4 milligrams of total THC can not be sold in Louisiana due to a trigger law.",
+      "author": "WWL-TV",
+      "source": "WWL-TV",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/whats-next-for-louisianas-hemp-beverage-industry-after-federal-thc-ban/ar-AA2kzXZo",
+      "publishedAt": "2026-12-29T19:07:16.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "LA"
+      ],
+      "tags": [],
+      "image": "",
+      "body": [
+        "Products exceeding 0.4 milligrams of total THC can not be sold in Louisiana due to a trigger law."
+      ],
+      "quote": "",
+      "imageCredit": ""
+    },
+    {
       "id": "new-york-lawmaker-s-bill-aims-to-fix-local-marijuana-tax-payment-135bba",
       "title": "New York Lawmaker’s Bill Aims To Fix Local Marijuana Tax Payments After Comptroller Warns Of ‘Discrepancies And Confusion’",
       "dek": "A Republican New York lawmaker has drafted a bill to change how local marijuana tax revenue shares are calculated for communities that host dispensaries, after the state comptroller said the process for distributing cannabis…",
@@ -101,6 +124,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "hemp-products-remain-in-texas-but-new-financial-hurdles-pop-up-a-778a90",
+      "title": "Hemp products remain in Texas, but new financial hurdles pop up as federal ban takes effect",
+      "dek": "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11.",
+      "author": "Spectrum News",
+      "source": "Spectrum News",
+      "sourceUrl": "https://spectrumlocalnews.com/tx/austin/news/2026/12/29/federal-hemp-ban-financial-impacts",
+      "publishedAt": "2026-12-29T17:20:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.HtLP-BY1MqXVlDItU1yRgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11."
+      ],
+      "quote": "",
+      "imageCredit": "Spectrum News"
+    },
+    {
       "id": "lack-of-federal-dea-registration-won-t-trigger-state-action-agai-3c8716",
       "title": "Lack Of Federal DEA Registration Won’t Trigger State Action Against Medical Marijuana Businesses, Mississippi Officials Say",
       "dek": "Mississippi medical marijuana regulators are telling state-licensed cannabis businesses that they won’t face state enforcement action against their licenses simply for lacking federal registration from the Drug Enforcement…",
@@ -124,26 +167,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "hemp-products-remain-in-texas-but-new-financial-hurdles-pop-up-a-778a90",
-      "title": "Hemp products remain in Texas, but new financial hurdles pop up as federal ban takes effect",
-      "dek": "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11.",
-      "author": "Spectrum News",
-      "source": "Spectrum News",
-      "sourceUrl": "https://spectrumlocalnews.com/tx/austin/news/2026/12/29/federal-hemp-ban-financial-impacts",
-      "publishedAt": "2026-12-29T14:22:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.HtLP-BY1MqXVlDItU1yRgA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas hemp shops are breathing a sigh of relief after state agencies announced they will not be enforcing the new federal hemp ban, which took effect on Dec. 11."
-      ],
-      "quote": "",
-      "imageCredit": "Spectrum News"
     },
     {
       "id": "medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-0d7632",
@@ -214,6 +237,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "new-nj-laws-for-2027-what-employers-need-to-know-749075",
+      "title": "New NJ laws for 2027: What employers need to know",
+      "dek": "New Jersey's 2027 laws raise the minimum wage, boost worker benefits, change cannabis and gas taxes, and add pet insurance protections.",
+      "author": "NJBIZ",
+      "source": "NJBIZ",
+      "sourceUrl": "https://njbiz.com/new-jersey-laws-2027-employers-minimum-wage/",
+      "publishedAt": "2026-12-29T13:26:00.000Z",
+      "category": "Federal",
+      "states": [
+        "NJ"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.QsgeQ-HObTmx8WEeUrZj4Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New Jersey's 2027 laws raise the minimum wage, boost worker benefits, change cannabis and gas taxes, and add pet insurance protections."
+      ],
+      "quote": "",
+      "imageCredit": "NJBIZ"
+    },
+    {
       "id": "2026-was-a-huge-year-for-marijuana-from-federal-rescheduling-to--808f4f",
       "title": "2026 Was A Huge Year For Marijuana—From Federal Rescheduling To A Hemp Ban And Elections That Tee Up Reform In 2027",
       "dek": "2026 brought some of the most significant changes for marijuana policy in decades, with the Trump administration moving medical cannabis out of Schedule I, a federal ban on hemp THC products taking effect and voters handing…",
@@ -258,6 +301,44 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat.",
+      "author": "Index-Journal",
+      "source": "Index-Journal",
+      "sourceUrl": "https://www.indexjournal.com/news/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/article_f01ec949-de52-4a0c-aa16-c388d406f11e.html",
+      "publishedAt": "2026-12-29T11:03:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.gh4q62KtzgsgbCKlJijK4g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat."
+      ],
+      "quote": "",
+      "imageCredit": "Index-Journal"
+    },
+    {
+      "id": "davenport-touts-39-arrests-in-multi-county-marijuana-vape-crackd-82ecfe",
+      "title": "Davenport touts 39 arrests in multi-county marijuana, vape crackdown",
+      "dek": "Attorney General Jennifer Davenport said Tuesday that a crackdown on the illegal sale of marijuana, hemp, and vape products in five New Jersey counties ...",
+      "author": "New Jersey Globe",
+      "source": "New Jersey Globe",
+      "sourceUrl": "https://newjerseyglobe.com/state-government/davenport-touts-39-arrests-in-multi-county-marijuana-vape-crackdown/",
+      "publishedAt": "2026-12-29T09:27:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NJ"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.zYdeaKuwJJ1iwrLCWIXYnA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Attorney General Jennifer Davenport said Tuesday that a crackdown on the illegal sale of marijuana, hemp, and vape products in five New Jersey counties ..."
+      ],
+      "quote": "",
+      "imageCredit": "New Jersey Globe"
     },
     {
       "id": "tim-young-where-are-texas-12-new-medical-marijuana-licenses-d1bf8c",
@@ -526,7 +607,7 @@
       "author": "New York Post",
       "source": "New York Post",
       "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
-      "publishedAt": "2026-12-28T14:42:33.000Z",
+      "publishedAt": "2026-12-28T14:43:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
@@ -1011,24 +1092,6 @@
       ],
       "quote": "",
       "imageCredit": "The Dominion Post"
-    },
-    {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ...",
-      "author": "Times Republican",
-      "source": "Times Republican",
-      "sourceUrl": "https://www.timesrepublican.com/news/todays-news/2026/12/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Gr0OLQh_yWrk56jDmE89bg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat. Despite bipartisan lobbying efforts for a ..."
-      ],
-      "quote": "",
-      "imageCredit": "Times Republican"
     },
     {
       "id": "southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid--6b6b6c",
@@ -1657,70 +1720,6 @@
       ],
       "quote": "",
       "imageCredit": "CBS 17"
-    },
-    {
-      "id": "cannabis-can-t-build-a-sustainable-future-by-destroying-its-own--0919e7",
-      "title": "Cannabis Can’t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
-      "dek": "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.” By Gretchen Gailey, Project Champion The warnings were there. The opportunities to act were…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/cannabis-cant-build-a-sustainable-future-by-destroying-its-own-and-the-hemp-debate-shows-why-op-ed/",
-      "publishedAt": "2026-12-23T16:16:39.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2021/02/Screen-Shot-2021-02-26-at-11.25.41-AM-e1614367594554.webp",
-      "body": [
-        "“No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.”",
-        "The warnings were there. The opportunities to act were there. The conversations were happening on Capitol Hill. And yet, here we are.",
-        "As of last week, the federal government’s new definition of hemp has taken effect, devastating the nation’s hemp-derived cannabinoid marketplace . Businesses are closing. Employees are losing their jobs. Farmers, manufacturers, retailers and countless small businesses are facing an uncertain future. An industry representing an estimated $32 billion in economic activity and supporting more than 300,000 jobs is confronting an existential crisis.",
-        "We warned that sweeping federal restrictions would not simply eliminate questionable products. They would devastate an ecosystem of American businesses, punish responsible operators and leave consumers with fewer choices.",
-        "But the lesson cannot simply be that we lost a fight. It must be that we cannot keep fighting these battles as separate industries with separate interests and competing priorities. We have to start acting like one industry.",
-        "Hemp and marijuana are not competing plants. They are different expressions and uses of the same plant, Cannabis sativa. Yet for years, we have allowed arbitrary legal distinctions, business interests and internal disagreements to divide us."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "federal-hemp-thc-ban-puts-popular-products-at-risk-64d379",
-      "title": "Federal hemp THC ban puts popular products at risk",
-      "dek": "Major corporate funding for the PBS News Hour is provided by BDO, BNSF, Consumer Cellular, American Cruise Lines, and Raymond James. Funding for the PBS NewsHour Weekend is provided by ...",
-      "author": "Public Broadcasting Service (PBS)",
-      "source": "Public Broadcasting Service (PBS)",
-      "sourceUrl": "https://www.pbs.org/video/hemp-ban-1798146467/",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.YlNPlkH-KxIJAFqNIvaS9Q&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Major corporate funding for the PBS News Hour is provided by BDO, BNSF, Consumer Cellular, American Cruise Lines, and Raymond James. Funding for the PBS NewsHour Weekend is provided by ..."
-      ],
-      "quote": "",
-      "imageCredit": "CBS News"
-    },
-    {
-      "id": "rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedul-6cd294",
-      "title": "RFK Jr. Said There Are ‘Forces’ Trying To Keep Marijuana In Schedule I, Joe Rogan Recalls",
-      "dek": "Joe Rogan says the Trump administration’s top health official has explained to him the “different forces” that are trying to keep marijuana in Schedule I, with the podcaster arguing that resistance to reform has nothing to do…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedule-i-joe-rogan-recalls/",
-      "publishedAt": "2026-12-23T14:36:05.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Joe Rogan says the Trump administration’s top health official has explained to him the “different forces” that are trying to keep marijuana in Schedule I, with the podcaster arguing that resistance to reform has nothing to do with health and “everything to do with money.”",
-        "On an episode of his podcast that was released on Tuesday, Rogan told his guest, comedian Matt McCusker, about a discussion he had with Health and Human Services (HHS) Secretary Robert F. Kennedy Jr.",
-        "“I had a conversation with RFK Jr. about this, about like what’s going on, like why is this happening, and he was explaining to me the different forces that are trying to keep marijuana Schedule I,” Rogan said. “And it has nothing to do with health or welfare. It has everything to do with money. Everything, 100 percent. It’s all worrying about their bottom line.”",
-        "While state-licensed medical cannabis was moved to Schedule III in April, most other marijuana remains in Schedule I. A Drug Enforcement Administration (DEA) judge last week recommended rejecting the Trump administration’s proposal to reschedule non-medical marijuana , but the decision is now in the hands of the agency’s administrator.",
-        "It’s not clear from Rogan’s comments when his conversation with Kennedy took place or whether the secretary named specific industries. But the podcaster himself pointed to two.",
-        "“There’s already a big dip in the alcohol sales in this country, especially with young people, and so the alcohol lobby pushes for that,” he said just before bringing up Kennedy. “And then you get the pharmaceutical drug lobby, they push through that.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "fincen-banking-guidance",
