@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-31T00:24:18.224Z",
+  "generatedAt": "2026-12-31T07:01:36.184Z",
   "sources": [
     "Marijuana Moment",
+    "KWTX",
     "Hoodline",
     "USA TODAY",
     "Yahoo Finance",
-    "MassLive",
+    "Masslive.com, Western MA (English) – News",
     "Loveland Reporter-Herald",
     "Agweek",
-    "Masslive.com, Western MA (English) – News",
     "The Columbus Dispatch",
+    "MassLive",
     "Latin Times",
     "WWL-TV",
     "KAAL TV",
@@ -40,9 +41,9 @@
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
+    "Forbes",
     "Tahoe Daily Tribune",
     "Orlando Sentinel",
-    "Forbes",
     "WRAL",
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
@@ -99,6 +100,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "federal-hemp-ban-raises-questions-about-texas-thc-rules-15ef83",
+      "title": "Federal hemp ban raises questions about Texas THC rules",
+      "dek": "On Dec. 11 a federal hemp ban took effect, many Texans now looking to see what state lawmakers will do with THC regulations in the upcoming legislative session.",
+      "author": "KWTX",
+      "source": "KWTX",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-hemp-ban-raises-questions-about-texas-thc-rules/ar-AA2kDPWP",
+      "publishedAt": "2026-12-30T16:32:50.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.TEt0yaJ6TIzk7YBOT3oHhg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "On Dec. 11 a federal hemp ban took effect, many Texans now looking to see what state lawmakers will do with THC regulations in the upcoming legislative session."
+      ],
+      "quote": "",
+      "imageCredit": "KWTX"
     },
     {
       "id": "medical-marijuana-helps-terminally-ill-patients-with-nausea-anxi-d68d07",
@@ -299,8 +320,8 @@
       "id": "agawam-revisits-cannabis-ban-after-decade-of-legalization-c1ff0b",
       "title": "Agawam revisits cannabis ban after decade of legalization",
       "dek": "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ...",
-      "author": "MassLive",
-      "source": "MassLive",
+      "author": "Masslive.com, Western MA (English) – News",
+      "source": "Masslive.com, Western MA (English) – News",
       "sourceUrl": "https://www.msn.com/en-us/news/other/agawam-revisits-cannabis-ban-after-decade-of-legalization/ar-AA2kCfgd",
       "publishedAt": "2026-12-30T08:26:46.000Z",
       "category": "Federal",
@@ -1547,6 +1568,24 @@
       "imageCredit": "KFYR-TV"
     },
     {
+      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
+      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
+      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
+      "publishedAt": "2026-12-26T05:30:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
+    },
+    {
       "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
       "title": "Nevada’s new laws cover everything from cannabis to parking",
       "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
@@ -1585,24 +1624,6 @@
       ],
       "quote": "",
       "imageCredit": "Orlando Sentinel"
-    },
-    {
-      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
-      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
-      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
-      "publishedAt": "2026-12-25T21:00:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
     },
     {
       "id": "nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6",
@@ -1702,26 +1723,6 @@
       ],
       "quote": "",
       "imageCredit": "Fox News"
-    },
-    {
-      "id": "florida-s-medical-marijuana-market-grows-as-hemp-ban-takes-effec-37dcbe",
-      "title": "Florida's medical marijuana market grows as hemp ban takes effect",
-      "dek": "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/state/2026/12/25/more-thc-more-dispensaries-but-fewer-new-marijuana-patients/93262014007/",
-      "publishedAt": "2026-12-25T02:02:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.n4DDXQGhicZ77C0Xavf_Ig&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Florida's medical marijuana industry is expanding dispensaries and distributing more cannabis despite slowing patient growth."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
     },
     {
       "id": "fincen-banking-guidance",
