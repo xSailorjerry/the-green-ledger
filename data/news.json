@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-31T15:35:35.772Z",
+  "generatedAt": "2026-12-31T21:42:20.781Z",
   "sources": [
     "Marijuana Moment",
+    "Yahoo",
+    "Kalkine Media",
     "UNILAD",
     "Seeking Alpha",
     "News 12 Long Island",
@@ -22,7 +24,6 @@
     "NJBIZ",
     "VegNews",
     "New Jersey Globe",
-    "Yahoo",
     "KTTC",
     "USA TODAY",
     "WMTV 15 News",
@@ -35,7 +36,6 @@
     "The San Diego Union-Tribune",
     "WKRN News 2",
     "BusinessDen",
-    "Times Observer",
     "Rockland County Business Journal",
     "Minneapolis Bulletin",
     "Independent Journal Review",
@@ -43,13 +43,84 @@
     "CNN",
     "Forbes",
     "The Dominion Post",
-    "KIRO Seattle",
-    "Wonderwall",
-    "chronicleonline.com",
-    "KFYR-TV",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "south-carolina-will-reschedule-medical-marijuana-next-week-and-m-1ad94d",
+      "title": "South Carolina Will Reschedule Medical Marijuana Next Week And Move To Implement Decades-Old Patient Access Law, Health Officials Tell Marijuana Moment",
+      "dek": "South Carolina health officials say they expect to reschedule medical marijuana next week and will take steps to carry out a long-dormant 1980 law on access to cannabis for certain patients, after the office of the state’s…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/",
+      "publishedAt": "2026-12-31T19:33:17.000Z",
+      "category": "Science",
+      "states": [
+        "SC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YI9AfYWQlBB9Sr5ViUhsGA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "South Carolina health officials say they expect to reschedule medical marijuana next week and will take steps to carry out a long-dormant 1980 law on access to cannabis for certain patients, after the office of the state’s attorney general—who is also the incoming governor—said they are legally required to act.",
+        "The Department of Public Health (DPH) told Marijuana Moment in an email on Thursday that it is moving to comply with an attorney general opinion that federal marijuana rescheduling means South Carolina must implement its patient access law .",
+        "“DPH has started drafting a scheduling order to mirror the federal rescheduling of medical marijuana, and we anticipate the order will be signed and issued by DPH early next week,” a department spokesperson said.",
+        "One says that “if a substance is added, deleted, or rescheduled as a controlled substance pursuant to federal law or regulation,” officials then have 30 days to reschedule the drug in the “appropriate schedule” in South Carolina. That deadline passed in May following the Trump administration’s move to federally reschedule marijuana that is state-licensed for medical use or approved by the Food and Drug Administration.",
+        "The other, the Controlled Substances Therapeutic Research Act, sets up a program through which patients with cancer and glaucoma could obtain medical cannabis “through whatever means” the state health director “deems most appropriate consistent with federal law.” It was never implemented.",
+        "“DPH will also take the necessary steps to fulfill its obligations under the South Carolina Controlled Substances Therapeutic Research Act of 1980, including identifying potential members of the Patient Qualification Review Advisory Board and preparing a Notice of Drafting for regulations to implement the Act,” the spokesperson told Marijuana Moment."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "federal-marijuana-rescheduling-means-south-carolina-must-impleme-94cdec",
+      "title": "Federal Marijuana Rescheduling Means South Carolina Must Implement Patient Access Law, Incoming Governor And AG Says",
+      "dek": "South Carolina health officials have “no discretion to refuse” to reschedule medical marijuana under state law now that the federal government has done so, according to a new legal opinion from the office of the state’s attorney…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-means-south-carolina-must-implement-patient-access-law-incoming-governor-and-ag-says/",
+      "publishedAt": "2026-12-31T16:54:15.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "SC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.WV0I92CO1901AIeS2daGgA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "South Carolina health officials have “no discretion to refuse” to reschedule medical marijuana under state law now that the federal government has done so, according to a new legal opinion from the office of the state’s attorney general, who is also the incoming governor.",
+        "The analysis, issued on Thursday by the office of Attorney General Alan Wilson (R) at the request of Sen. Tom Davis (R), also says the Department of Public Health (DPH) has mandatory duties under a long-dormant 1980 statute that created a program to provide cannabis to patients with cancer and glaucoma.",
+        "After this story was first published, DPH told Marijuana Moment that it is moving to comply with the opinion, with South Carolina officials planning to reschedule medical marijuana next week and take steps to implement the patient access law .",
+        "“While the authority of the Attorney General of the United States to reschedule marijuana, as was done this past April, is being challenged in the D.C. Court of Appeals, DPH has no discretion to refuse to reschedule that substance in the way federal authorities have now done,” the opinion says.",
+        "At issue are two South Carolina laws. One says that “if a substance is added, deleted, or rescheduled as a controlled substance pursuant to federal law or regulation,” officials then have 30 days to reschedule the drug in the “appropriate schedule” in the state. That deadline passed in May following the Trump administration’s move to federally reschedule marijuana that is state-licensed for medical use or approved by the Food and Drug Administration, but DPH has not yet issued an order.",
+        "The other, the South Carolina Controlled Substances Therapeutic Research Act, sets up a program through which certain patients could obtain medical cannabis “through whatever means” the state health director “deems most appropriate consistent with federal law.” It was never implemented."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "senior-citizens-will-get-free-shuttle-rides-to-marijuana-dispens-cdfc6e",
+      "title": "Senior Citizens Will Get Free Shuttle Rides To Marijuana Dispensaries Under New Pilot Program In Arizona",
+      "dek": "Senior citizens at some independent living communities in Arizona will soon be able to take free shuttle rides to marijuana dispensaries under a company’s pilot program aimed at older adults who are interested in cannabis but…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/senior-citizens-will-get-free-shuttle-rides-to-marijuana-dispensaries-under-new-pilot-program-in-arizona/",
+      "publishedAt": "2026-12-31T15:59:29.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "AZ"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Senior citizens at some independent living communities in Arizona will soon be able to take free shuttle rides to marijuana dispensaries under a company’s pilot program aimed at older adults who are interested in cannabis but don’t have an easy way to get to a store.",
+        "Life Is Chill, a brand that has also been working to bring marijuana ordering kiosks to senior communities across Arizona , announced on Tuesday that its new transportation service, The Chill Ride, will launch in the first week of February. The three-month trial will feature scheduled routes in the East and West Valley, with an initial focus on Mesa and Phoenix.",
+        "“After our educational presentations, we often see residents develop the confidence to visit a dispensary and explore their options,” Dr. Dana Lillestol, the company’s senior education advisor, said. “Then comes a simple question, ‘How do I get there?’ That question became the inspiration behind The Chill Ride.”",
+        "The rides will be offered in partnership with a local transportation provider, along with select retailers and cannabis brands. Life Is Chill did not name any of those partners, or the communities where pickups will take place, in its announcement.",
+        "The move comes five months after the company said that the first of its kiosks was coming to an independent living community in Chandler, Arizona, with an “Easy Mode” for ordering marijuana . The devices are meant to let seniors learn about products and have them delivered without needing to travel.",
+        "But Lillestol indicated that not everyone was on board with that approach."
+      ],
+      "quote": "",
+      "imageCredit": "U.S. News & World Report"
+    },
     {
       "id": "michigan-governor-signs-marijuana-testing-bill-to-let-officials--c9f6e4",
       "title": "Michigan Governor Signs Marijuana Testing Bill To Let Officials Audit Private Labs And Combat THC ‘Potency Inflation’",
@@ -99,6 +170,24 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "door-opens-for-medical-marijuana-in-sc-after-federal-re-classifi-4fbd1d",
+      "title": "Door opens for medical marijuana in SC after federal re-classification, AG's new opinion suggests",
+      "dek": "COLUMBIA — A 2026 change in federal law requires the S.C. Department of Public Health to reschedule cannabis for certain medical conditions and to obtain and supply medical marijuana to such patients, ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/politics/articles/door-opens-medical-marijuana-sc-203000913.html",
+      "publishedAt": "2026-12-31T12:30:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.wwLT9507VVZhyhuAYc521Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "COLUMBIA — A 2026 change in federal law requires the S.C. Department of Public Health to reschedule cannabis for certain medical conditions and to obtain and supply medical marijuana to such patients, ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
       "id": "fed-worker-drug-testing-plan-ignores-medical-cannabis-rescheduli-971a30",
       "title": "Fed worker drug testing plan ignores medical cannabis rescheduling (Newsletter: December 31, 2026)",
       "dek": "NH legalization bill; MA medical marijuana reforms to gov; Looser cannabinoid restrictions for athletes; Study: Medical cannabis for terminally ill patients Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
@@ -120,6 +209,44 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "study-shows-legal-marijuana-has-high-taxpayer-impact-b867bf",
+      "title": "Study shows legal marijuana has high taxpayer impact",
+      "dek": "A new study by Ohio State University is high on legalized recreational marijuana, and its impact on taxpayers. Ohio voters legalized cannabis for adult recreational use in ...",
+      "author": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/news/us/articles/study-shows-legal-marijuana-high-173000418.html",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "category": "Science",
+      "states": [
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.-FEiuXa9maKn_ijbXa5YyQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new study by Ohio State University is high on legalized recreational marijuana, and its impact on taxpayers. Ohio voters legalized cannabis for adult recreational use in ..."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo"
+    },
+    {
+      "id": "curaleaf-tsx-cura-regulatory-diversity-makes-its-cannabis-reboun-c9c1cc",
+      "title": "Curaleaf (TSX:CURA) Regulatory Diversity Makes Its Cannabis Rebound Distinct",
+      "dek": "Curaleaf operates across regulated cannabis markets, mainly in the United States, where rules differ by jurisdiction. Key details and market context.",
+      "author": "Kalkine Media",
+      "source": "Kalkine Media",
+      "sourceUrl": "https://kalkinemedia.com/ca/stocks/cannabis/curaleaf-tsxcura-regulatory-diversity-makes-its-cannabis-rebound-distinct",
+      "publishedAt": "2026-12-31T08:50:00.000Z",
+      "category": "Business",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.tQSmqE6Z3YMgMBM9r-STKQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Curaleaf operates across regulated cannabis markets, mainly in the United States, where rules differ by jurisdiction. Key details and market context."
+      ],
+      "quote": "",
+      "imageCredit": "Kalkine Media"
     },
     {
       "id": "map-shows-eight-us-states-that-could-legalize-recreational-marij-74584e",
@@ -147,17 +274,17 @@
     {
       "id": "village-farms-to-close-botanical-business-on-federal-hemp-ban-cf5f6e",
       "title": "Village Farms to close botanical business on federal hemp ban",
-      "dek": "As a result of the recent restrictions on hemp-derived THC products, Village Farms (VFF) is shutting down its Balanced Health Botanicals subsidiary due to the “untenable compliance risks” related to ...",
+      "dek": "Village Farms shuts Balanced Health Botanicals after federal hemp limits; the unit had about $2.7 million in quarterly sales and roughly broke even.",
       "author": "Seeking Alpha",
       "source": "Seeking Alpha",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/village-farms-to-close-botanical-business-on-federal-hemp-ban/ar-AA2kGMU1",
-      "publishedAt": "2026-12-31T05:11:53.000Z",
+      "sourceUrl": "https://seekingalpha.com/news/4687816-village-farms-to-close-botanicals-business-on-federal-hemp-ban",
+      "publishedAt": "2026-12-31T05:11:00.000Z",
       "category": "Hemp & THC",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.A_HYH9h0-fGv2T4fqsR8Mw&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.tCtGM2mt1xZopb3CRJio6Q&pid=News&w=900&h=520&c=7",
       "body": [
-        "As a result of the recent restrictions on hemp-derived THC products, Village Farms (VFF) is shutting down its Balanced Health Botanicals subsidiary due to the “untenable compliance risks” related to ..."
+        "Village Farms shuts Balanced Health Botanicals after federal hemp limits; the unit had about $2.7 million in quarterly sales and roughly broke even."
       ],
       "quote": "",
       "imageCredit": "Seeking Alpha"
@@ -1409,26 +1536,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "marijuana-legalization-splits-fetterman-mccormick-4bbaff",
-      "title": "Marijuana legalization splits Fetterman, McCormick",
-      "dek": "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ...",
-      "author": "Times Observer",
-      "source": "Times Observer",
-      "sourceUrl": "https://www.timesobserver.com/news/local-news/2026/12/marijuana-legalization-splits-fetterman-mccormick/",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "PA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.hSZ7Z_mYrFeki_zmV8DVXA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Pennsylvania’s senators – who have recently united on foreign policy issues and started fundraising together – likely won’t be aligned when it comes to possible cannabis legalization in the new ..."
-      ],
-      "quote": "",
-      "imageCredit": "Times Observer"
-    },
-    {
       "id": "michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-a-f63d99",
       "title": "Michigan Governor Pledges To Sign Marijuana Testing Bill Aimed At Stopping THC ‘Potency Inflation’ Though New State-Run Lab",
       "dek": "Michigan’s governor says she will sign a bill to let state regulators run their own marijuana testing laboratory, giving officials a way to double-check results from private facilities amid concerns about contaminated products…",
@@ -1630,107 +1737,6 @@
       ],
       "quote": "",
       "imageCredit": "The Dominion Post"
-    },
-    {
-      "id": "southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid--6b6b6c",
-      "title": "Southwest WA marijuana producer to pay $403K over improper COVID-19 relief loan",
-      "dek": "A Southwest Washington marijuana producer has agreed to pay more than $400,000 to settle allegations it improperly received a federal COVID-19 relief loan.",
-      "author": "KIRO Seattle",
-      "source": "KIRO Seattle",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/southwest-wa-marijuana-producer-to-pay-403k-over-improper-covid-19-relief-loan/ar-AA2ko8n2",
-      "publishedAt": "2026-12-26T15:30:28.000Z",
-      "category": "Federal",
-      "states": [
-        "WA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A Southwest Washington marijuana producer has agreed to pay more than $400,000 to settle allegations it improperly received a federal COVID-19 relief loan."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "new-hampshire-medical-marijuana-businesses-could-trade-across-st-6f8958",
-      "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
-      "dek": "Rep. Wendy Thomas's bill would let state officials adopt rules for marijuana imports and exports, but only if federal law or policy allows the trade.",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
-      "publishedAt": "2026-12-26T14:27:27.000Z",
-      "category": "Federal",
-      "states": [
-        "NH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.r9WrMf3PXJq0bdekD-6iSA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A New Hampshire lawmaker filed a bill to let the state’s medical marijuana businesses buy and sell cannabis across state lines and internationally if federal policy allows it—while also ending a requirement that officials warn patients they could lose their gun rights.",
-        "Under the proposal, sponsored by Rep. Wendy Thomas (D), the state Department of Health and Human Services could adopt rules to permit and regulate cannabis commerce, “including interstate purchases and sales and international imports and exports.”",
-        "That authority would only be triggered “if federal law or policy allows commerce between alternative treatment centers and other businesses that are registered with or otherwise authorized by the Drug Enforcement Administration, or that are lawfully authorized to import or export cannabis in other countries,” the bill says, using the state’s term for its medical marijuana providers.",
-        "Current law limits the nonprofit alternative treatment centers (ATCs) to supplying registered patients, their caregivers, visiting patients from elsewhere and one another. The legislation, HB 192, would add “other businesses” to that list, as long as the transactions are allowed under the new commerce rules.",
-        "The measure would separately revise a statement that the department must give to patients and caregivers along with their registry identification cards—making it so officials would no longer have to tell them “that possession of a state registry identification card does not protect a person from federal criminal penalties.”",
-        "They also wouldn’t need to say that using marijuana could lead federal agencies to deny patients “the right to own, possess, or purchase a firearm and/or ammunition.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "joe-rogan-slams-republicans-for-opposing-marijuana-legalization--5bf610",
-      "title": "Joe Rogan slams Republicans for opposing marijuana legalization and says it helps explain their midterm losses",
-      "dek": "Podcaster Joe Rogan has accused Republicans of misunderstanding how important marijuana legalization is to voters, arguing that the party's position on cannabis makes little political sense.",
-      "author": "Wonderwall",
-      "source": "Wonderwall",
-      "sourceUrl": "https://www.wonderwall.com/politics/joe-rogan-slams-republicans-for-opposing-marijuana-legalization-says-helps-explain-their-midterm-losses/",
-      "publishedAt": "2026-12-26T13:14:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.44D0hkNlbeHWOdp080xOpw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Podcaster Joe Rogan has accused Republicans of misunderstanding how important marijuana legalization is to voters, arguing that the party's position on cannabis makes little political sense."
-      ],
-      "quote": "",
-      "imageCredit": "Wonderwall"
-    },
-    {
-      "id": "florida-hemp-companies-file-lawsuit-against-state-for-enforcing--9e8bef",
-      "title": "Florida hemp companies file lawsuit against state for enforcing federal ban",
-      "dek": "A group of hemp companies based in Florida has filed a lawsuit in Broward County against the Florida Department of Agriculture and Consumer Services (FDACS) over its plan to enforce ...",
-      "author": "chronicleonline.com",
-      "source": "chronicleonline.com",
-      "sourceUrl": "https://www.chronicleonline.com/news/state/florida-hemp-companies-file-lawsuit-against-state-for-enforcing-federal-ban/article_605c5fc1-5f00-5399-8080-2f78253d67ce.html",
-      "publishedAt": "2026-12-26T12:59:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.TogLssCsdZIFVdvYzUhGxA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A group of hemp companies based in Florida has filed a lawsuit in Broward County against the Florida Department of Agriculture and Consumer Services (FDACS) over its plan to enforce ..."
-      ],
-      "quote": "",
-      "imageCredit": "chronicleonline.com"
-    },
-    {
-      "id": "possession-of-less-than-half-an-ounce-of-marijuana-penalties-a0c4f0",
-      "title": "Possession of less than half an ounce of marijuana penalties",
-      "dek": "Marijuana laws look different depending on where you live. The National Conference of State Legislatures says 24 states have legalized small amounts for adult recreational use.",
-      "author": "KFYR-TV",
-      "source": "KFYR-TV",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/possession-of-less-than-half-an-ounce-of-marijuana-penalties/ar-AA2ko7Ae",
-      "publishedAt": "2026-12-26T11:40:45.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.zjYYnecog_LziBJFqFuJbg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Marijuana laws look different depending on where you live. The National Conference of State Legislatures says 24 states have legalized small amounts for adult recreational use."
-      ],
-      "quote": "",
-      "imageCredit": "KFYR-TV"
     },
     {
       "id": "fincen-banking-guidance",
