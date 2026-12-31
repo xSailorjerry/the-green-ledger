@@ -1,16 +1,20 @@
 {
-  "generatedAt": "2026-12-31T07:01:36.184Z",
+  "generatedAt": "2026-12-31T15:35:35.772Z",
   "sources": [
     "Marijuana Moment",
+    "UNILAD",
+    "Seeking Alpha",
+    "News 12 Long Island",
+    "UPI",
     "KWTX",
     "Hoodline",
-    "USA TODAY",
     "Yahoo Finance",
-    "Masslive.com, Western MA (English) – News",
-    "Loveland Reporter-Herald",
-    "Agweek",
-    "The Columbus Dispatch",
     "MassLive",
+    "Loveland Reporter-Herald",
+    "Miami Herald",
+    "Agweek",
+    "Masslive.com, Western MA (English) – News",
+    "The Columbus Dispatch",
     "Latin Times",
     "WWL-TV",
     "KAAL TV",
@@ -20,6 +24,7 @@
     "New Jersey Globe",
     "Yahoo",
     "KTTC",
+    "USA TODAY",
     "WMTV 15 News",
     "The Baltimore Sun",
     "ABC11",
@@ -33,24 +38,166 @@
     "Times Observer",
     "Rockland County Business Journal",
     "Minneapolis Bulletin",
-    "The State",
     "Independent Journal Review",
+    "The State",
     "CNN",
+    "Forbes",
     "The Dominion Post",
     "KIRO Seattle",
     "Wonderwall",
     "chronicleonline.com",
     "KFYR-TV",
-    "Forbes",
-    "Tahoe Daily Tribune",
-    "Orlando Sentinel",
-    "WRAL",
-    "Foreign Policy Journal",
-    "WJW-TV Cleveland",
-    "Fox News",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "michigan-governor-signs-marijuana-testing-bill-to-let-officials--c9f6e4",
+      "title": "Michigan Governor Signs Marijuana Testing Bill To Let Officials Audit Private Labs And Combat THC ‘Potency Inflation’",
+      "dek": "With just days left in office, Michigan’s governor has signed a bill allowing state regulators to run their own marijuana testing laboratory and audit results from private facilities amid concerns about contaminated products and…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation/",
+      "publishedAt": "2026-12-31T13:55:22.000Z",
+      "category": "Science",
+      "states": [
+        "MI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.BCEUzHSiCGLEgYE_z9TA7w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "With just days left in office, Michigan’s governor has signed a bill allowing state regulators to run their own marijuana testing laboratory and audit results from private facilities amid concerns about contaminated products and inflated THC potency claims.",
+        "Gov. Gretchen Whitmer (D) gave final approval on Tuesday to the legislation from Sen. Sam Singh (D), which Michigan lawmakers passed earlier this month to create a marijuana testing reference lab .",
+        "Her signature came one week after she pledged to enact the cannabis measure aimed at stopping THC “potency inflation.”",
+        "SB 704 “keeps Michiganders safe by allowing the establishment of a marijuana reference laboratory so that the Cannabis Regulatory Agency can directly test Michigan product,” the governor’s office said in a press release last week.",
+        "“This will cut down on issues such as lacing and potency inflation, help Michigan compete in the larger market, and ensure safe, quality products,” it says.",
+        "Under the new law, the Cannabis Regulatory Agency (CRA) can run its own reference lab and “collect, transport, and possess marihuana for the purpose of testing and conducting research in support of cannabis regulatory agency investigations and the development and optimization of testing methods,” the text of the measure says."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-pr-41c7e0",
+      "title": "White House Asked Hemp Industry To Hold Off On Suing Over THC Product Ban, Businesses Say After DOJ Faults Them For Filing Too Late",
+      "dek": "The Trump administration’s Department of Justice is urging a federal judge to stand by his refusal to block the new ban on hemp THC products, saying that businesses challenging the policy “offer only excuses” for suing at the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-product-ban-businesses-say-after-doj-faults-them-for-filing-too-late/",
+      "publishedAt": "2026-12-31T12:56:56.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.AAq5OZfemSRjEhYOU-rHqg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Trump administration’s Department of Justice is urging a federal judge to stand by his refusal to block the new ban on hemp THC products, saying that businesses challenging the policy “offer only excuses” for suing at the last minute—but lawyers for the companies now say that they held off after the White House asked them to wait.",
+        "In a brief filed on Wednesday evening in the U.S. District Court for the Northern District of Texas, Lubbock Division, DOJ attorneys said the hemp businesses’ motion to reconsider “does not argue that the Court erred in its evaluation of the merits” of the case. The companies hit back in a reply on Thursday morning.",
+        "“The undersigned certifies the Plaintiffs even acceded to a West Wing request to hold any filing until the end of the political process,” David K. Sergi, the lead lawyer behind the case, wrote in a footnote.",
+        "The filing doesn’t say who at the White House made the request or when. It says the plaintiffs waited to sue in order “to allow the political process to play out and exhaust all non-judicial alternatives.”",
+        "The White House did not immediately respond to Marijuana Moment’s request for additional information, and a hemp industry attorney on the case declined to provide more details.",
+        "The lawsuit seeks to block enforcement of Section 781—the part of a large-scale spending bill that Congress included the ban in—which redefined hemp so that only products with 0.4 milligrams of total THC per container remain federally legal. U.S. District Judge James Wesley Hendrix rejected the hemp industry’s last-minute bid to block the federal THC product ban earlier this month, faulting the businesses for waiting until less than two days before the effective date to file suit."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "fed-worker-drug-testing-plan-ignores-medical-cannabis-rescheduli-971a30",
+      "title": "Fed worker drug testing plan ignores medical cannabis rescheduling (Newsletter: December 31, 2026)",
+      "dek": "NH legalization bill; MA medical marijuana reforms to gov; Looser cannabinoid restrictions for athletes; Study: Medical cannabis for terminally ill patients Subscribe to receive Marijuana Moment’s newsletter in your inbox every…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/fed-worker-drug-testing-plan-ignores-medical-cannabis-rescheduling-newsletter-december-31-2026/",
+      "publishedAt": "2026-12-31T11:10:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.CNkEW8sIBphT9qdi1ZPiSg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "NH legalization bill; MA medical marijuana reforms to gov; Looser cannabinoid restrictions for athletes; Study: Medical cannabis for terminally ill patients",
+        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
+        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
+        "Your good deed for the day: donate to an independent publisher like Marijuana Moment and ensure that as many voters as possible have access to the most in-depth cannabis reporting out there.",
+        "Support our work at https://www.patreon.com/marijuanamoment",
+        "The Substance Abuse and Mental Health Services Administration is proposing federal worker drug testing rules that would keep requiring marijuana tests without mentioning medical cannabis’s move to Schedule III —and patient advocates used a public comment period that closed this week to ask officials to address how the policy applies to people in state programs whose medicine is now federally legal."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "map-shows-eight-us-states-that-could-legalize-recreational-marij-74584e",
+      "title": "Map shows eight US states that could legalize recreational marijuana in 2027, including Texas and Iowa",
+      "dek": "A handful of states could be eyeing to legalize the recreational use of marijuana in the new year. The last time there were changes made to recreational cannabis laws was in 2023 when Ohio, Minnesota, ...",
+      "author": "UNILAD",
+      "source": "UNILAD",
+      "sourceUrl": "https://www.unilad.com/news/us-news/states-that-might-legalize-marijuana-448413-20261231",
+      "publishedAt": "2026-12-31T05:30:00.000Z",
+      "category": "Federal",
+      "states": [
+        "MN",
+        "TX",
+        "IA",
+        "OH"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.OUP25us74RWPqM0PxZNnEA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A handful of states could be eyeing to legalize the recreational use of marijuana in the new year. The last time there were changes made to recreational cannabis laws was in 2023 when Ohio, Minnesota, ..."
+      ],
+      "quote": "",
+      "imageCredit": "UNILAD"
+    },
+    {
+      "id": "village-farms-to-close-botanical-business-on-federal-hemp-ban-cf5f6e",
+      "title": "Village Farms to close botanical business on federal hemp ban",
+      "dek": "As a result of the recent restrictions on hemp-derived THC products, Village Farms (VFF) is shutting down its Balanced Health Botanicals subsidiary due to the “untenable compliance risks” related to ...",
+      "author": "Seeking Alpha",
+      "source": "Seeking Alpha",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/village-farms-to-close-botanical-business-on-federal-hemp-ban/ar-AA2kGMU1",
+      "publishedAt": "2026-12-31T05:11:53.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.A_HYH9h0-fGv2T4fqsR8Mw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "As a result of the recent restrictions on hemp-derived THC products, Village Farms (VFF) is shutting down its Balanced Health Botanicals subsidiary due to the “untenable compliance risks” related to ..."
+      ],
+      "quote": "",
+      "imageCredit": "Seeking Alpha"
+    },
+    {
+      "id": "cannabis-advocacy-group-proposes-2028-reset-of-long-island-marij-d87393",
+      "title": "Cannabis advocacy group proposes 2028 reset of Long Island marijuana sales bans",
+      "dek": "The proposal would require local governments to reconsider their decisions to prohibit legal cannabis sales or automatically allow dispensaries in their communities.",
+      "author": "News 12 Long Island",
+      "source": "News 12 Long Island",
+      "sourceUrl": "https://longisland.news12.com/2026/12/31/cannabis-advocacy-group-proposes-2028-reset-of-long-island-marijuana-sales-bans/1OcD08UeFjlrtnf3iku5BQ",
+      "publishedAt": "2026-12-30T22:22:00.000Z",
+      "category": "Business",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.kEYa7EWvikOD-CTaY5zrSw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The proposal would require local governments to reconsider their decisions to prohibit legal cannabis sales or automatically allow dispensaries in their communities."
+      ],
+      "quote": "",
+      "imageCredit": "News 12 Long Island"
+    },
+    {
+      "id": "new-laws-in-2027-minimum-wage-hikes-child-safety-online-97718b",
+      "title": "New laws in 2027: Minimum wage hikes, child safety online",
+      "dek": "New state laws taking effect on Friday include efforts to clamp down on child safety online, changes to gun laws, minimum wage increases and oversight for data centers.",
+      "author": "UPI",
+      "source": "UPI",
+      "sourceUrl": "https://www.upi.com/Top_News/US/2026/12/31/new-laws-2027/7311798713962/",
+      "publishedAt": "2026-12-30T22:02:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.dwaVnUIzy-BUxmoRC0zByw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New state laws taking effect on Friday include efforts to clamp down on child safety online, changes to gun laws, minimum wage increases and oversight for data centers."
+      ],
+      "quote": "",
+      "imageCredit": "UPI"
+    },
     {
       "id": "dea-s-refusal-to-approve-california-medical-marijuana-businesses-0e9060",
       "title": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
@@ -277,26 +424,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "how-new-virginia-laws-could-affect-you-in-2027-8d6587",
-      "title": "How new Virginia laws could affect you in 2027",
-      "dek": "Virginia's 2027 laws bring a higher minimum wage, paid sick leave, new homeowner protections and recreational marijuana sales. Here's what's changing.",
-      "author": "USA TODAY",
-      "source": "USA TODAY",
-      "sourceUrl": "https://www.usatoday.com/story/news/state/washington-dc/2026/12/30/how-new-virginia-laws-will-change-your-paycheck-health-care-and-more/93424089007/",
-      "publishedAt": "2026-12-30T10:04:00.000Z",
-      "category": "Business",
-      "states": [
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._J5RWfVGnHlQzQHQvktfpQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Virginia's 2027 laws bring a higher minimum wage, paid sick leave, new homeowner protections and recreational marijuana sales. Here's what's changing."
-      ],
-      "quote": "",
-      "imageCredit": "USA TODAY"
-    },
-    {
       "id": "veriheal-updates-pennsylvania-medical-marijuana-guide-with-feder-5dec71",
       "title": "Veriheal Updates Pennsylvania Medical Marijuana Guide With Federal Hemp THC Limits That Took Effect Dec. 11",
       "dek": "Veriheal's updated Pennsylvania guide now covers the federal hemp THC limits that took effect December 11, 2026, and explains why the PA medical marijuana program remains the state-authorized route, ...",
@@ -320,19 +447,19 @@
       "id": "agawam-revisits-cannabis-ban-after-decade-of-legalization-c1ff0b",
       "title": "Agawam revisits cannabis ban after decade of legalization",
       "dek": "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ...",
-      "author": "Masslive.com, Western MA (English) – News",
-      "source": "Masslive.com, Western MA (English) – News",
+      "author": "MassLive",
+      "source": "MassLive",
       "sourceUrl": "https://www.msn.com/en-us/news/other/agawam-revisits-cannabis-ban-after-decade-of-legalization/ar-AA2kCfgd",
       "publishedAt": "2026-12-30T08:26:46.000Z",
       "category": "Federal",
       "states": [],
       "tags": [],
-      "image": "",
+      "image": "https://www.bing.com/th?id=ONUT.mzm9k6cZtr9uUN-M41iHxw&pid=News&w=900&h=520&c=7",
       "body": [
         "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ..."
       ],
       "quote": "",
-      "imageCredit": ""
+      "imageCredit": "MassLive"
     },
     {
       "id": "loveland-marijuana-pioneers-return-to-local-market-4c82a7",
@@ -351,6 +478,26 @@
       ],
       "quote": "",
       "imageCredit": "Loveland Reporter-Herald"
+    },
+    {
+      "id": "how-new-virginia-laws-could-affect-you-in-2027-8d6587",
+      "title": "How new Virginia laws could affect you in 2027",
+      "dek": "Virginia residents will see several changes in 2027, from higher minimum wages and new workplace protections to expanded health insurance coverage and the launch of recreational marijuana sales.",
+      "author": "Miami Herald",
+      "source": "Miami Herald",
+      "sourceUrl": "https://www.miamiherald.com/news/nation-world/national/article318798060.html",
+      "publishedAt": "2026-12-30T05:22:00.000Z",
+      "category": "Business",
+      "states": [
+        "VA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT._J5RWfVGnHlQzQHQvktfpQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Virginia residents will see several changes in 2027, from higher minimum wages and new workplace protections to expanded health insurance coverage and the launch of recreational marijuana sales."
+      ],
+      "quote": "",
+      "imageCredit": "USA TODAY"
     },
     {
       "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
@@ -999,7 +1146,7 @@
       "dek": "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
       "publishedAt": "2026-12-28T14:42:33.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -1365,26 +1512,6 @@
       "imageCredit": "Minneapolis Bulletin"
     },
     {
-      "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
-      "title": "Texas restricts medical marijuana to a list of conditions. New bill would let doctors decide",
-      "dek": "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program.",
-      "author": "The State",
-      "source": "The State",
-      "sourceUrl": "https://www.msn.com/en-us/health/general/texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bill-would-let-doctors-decide/ar-AA2kpHpj",
-      "publishedAt": "2026-12-27T05:02:00.000Z",
-      "category": "States",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.kjgpyDT9S93xBSMOk5nXig&pid=News&w=900&h=520&c=7",
-      "body": [
-        "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program."
-      ],
-      "quote": "",
-      "imageCredit": "The State"
-    },
-    {
       "id": "federal-hemp-thc-ban-expected-to-reshape-industry-93339b",
       "title": "Federal Hemp THC Ban Expected to Reshape Industry",
       "dek": "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ...",
@@ -1405,6 +1532,26 @@
       "imageCredit": "Independent Journal Review"
     },
     {
+      "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
+      "title": "Texas restricts medical marijuana to a list of conditions. New bill would let doctors decide",
+      "dek": "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program.",
+      "author": "The State",
+      "source": "The State",
+      "sourceUrl": "https://www.msn.com/en-us/health/general/texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bill-would-let-doctors-decide/ar-AA2kpHpj",
+      "publishedAt": "2026-12-27T05:02:00.000Z",
+      "category": "States",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.kjgpyDT9S93xBSMOk5nXig&pid=News&w=900&h=520&c=7",
+      "body": [
+        "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program."
+      ],
+      "quote": "",
+      "imageCredit": "The State"
+    },
+    {
       "id": "laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses--51b9b6",
       "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
       "dek": "The federal criminalization of many hemp-derived THC products could shutter about 30,000 businesses and put 225,000 jobs at risk.",
@@ -1421,6 +1568,24 @@
       ],
       "quote": "",
       "imageCredit": "CNN"
+    },
+    {
+      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
+      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
+      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
+      "publishedAt": "2026-12-26T18:21:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
+      ],
+      "quote": "",
+      "imageCredit": "Forbes"
     },
     {
       "id": "white-house-office-overseeing-war-on-drugs-still-isn-t-meeting-l-f03ea3",
@@ -1566,163 +1731,6 @@
       ],
       "quote": "",
       "imageCredit": "KFYR-TV"
-    },
-    {
-      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
-      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
-      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
-      "publishedAt": "2026-12-26T05:30:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "nevada-s-new-laws-cover-everything-from-cannabis-to-parking-307a34",
-      "title": "Nevada’s new laws cover everything from cannabis to parking",
-      "dek": "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits.",
-      "author": "Tahoe Daily Tribune",
-      "source": "Tahoe Daily Tribune",
-      "sourceUrl": "https://www.tahoedailytribune.com/news/nevadas-new-laws-cover-everything-from-cannabis-to-parking/",
-      "publishedAt": "2026-12-26T04:01:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NV"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.eC0GS_KRQtMSg6a1KyeI7A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Five new Nevada laws will take effect when the clock strikes midnight on New Year’s Eve. Here’s the breakdown on laws ranging from crosswalk parking citations to cannabis tax permits."
-      ],
-      "quote": "",
-      "imageCredit": "Tahoe Daily Tribune"
-    },
-    {
-      "id": "guest-commentary-marijuana-corporations-are-lying-to-you-f0b77f",
-      "title": "Guest Commentary: Marijuana corporations are lying to you",
-      "dek": "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located.",
-      "author": "Orlando Sentinel",
-      "source": "Orlando Sentinel",
-      "sourceUrl": "https://www.orlandosentinel.com/2026/12/26/guest-commentary-marijuana-corporations-are-lying-to-you/",
-      "publishedAt": "2026-12-26T02:30:00.000Z",
-      "category": "Federal",
-      "states": [
-        "FL"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RFWSieStlkr82bmPdnvoPg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Medical marijuana treatment centers are being sued by the state of Florida for deceptive marketing. Municipalities should have more control over where they are located."
-      ],
-      "quote": "",
-      "imageCredit": "Orlando Sentinel"
-    },
-    {
-      "id": "nc-hemp-company-lays-off-one-third-of-employees-after-federal-th-c404d6",
-      "title": "NC hemp company lays off one-third of employees after federal THC ban",
-      "dek": "A North Carolina Hemp company lays off nearly one-third of their staff after a federal ban on most THC products went into effect.",
-      "author": "WRAL",
-      "source": "WRAL",
-      "sourceUrl": "https://www.wral.com/news/local/nc-hemp-compay-lays-off-employees-after-federal-thc-ban-december-2026/",
-      "publishedAt": "2026-12-25T16:01:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.LqMm-xKNtWUxQtMc2deW5g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A North Carolina Hemp company lays off nearly one-third of their staff after a federal ban on most THC products went into effect."
-      ],
-      "quote": "",
-      "imageCredit": "WRAL"
-    },
-    {
-      "id": "tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal--070691",
-      "title": "Tax Windfall For Cannabis Firms Hangs In The Balance As Federal Judge Deals Blow To Marijuana Rescheduling Push",
-      "dek": "A federal ruling that could strip the cannabis sector of a potentially massive tax benefit has exposed deep fault lines within the Trump administration's own ...",
-      "author": "Foreign Policy Journal",
-      "source": "Foreign Policy Journal",
-      "sourceUrl": "https://www.foreignpolicyjournal.com/2026/12/25/tax-windfall-for-cannabis-firms-hangs-in-the-balance-as-federal-judge-deals-blow-to-marijuana-rescheduling-push/",
-      "publishedAt": "2026-12-25T15:56:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.-mOW2APwV-fZwPVuDaRYgQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ruling that could strip the cannabis sector of a potentially massive tax benefit has exposed deep fault lines within the Trump administration's own ..."
-      ],
-      "quote": "",
-      "imageCredit": "Foreign Policy Journal"
-    },
-    {
-      "id": "researchers-are-on-track-to-publish-a-record-number-of-marijuana-d4b86b",
-      "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
-      "dek": "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the advocacy group…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
-      "publishedAt": "2026-12-25T15:27:43.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/11/Stock-8.webp",
-      "body": [
-        "For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana—and they are on track to set a new annual record in 2026, according to a new analysis by the advocacy group NORML.",
-        "So far this year, “over 4,300 cannabis-specific scientific papers have been published internationally,” the group said.",
-        "“By year’s end, it is expected that scientists will have published more total papers about cannabis in 2026 than in any previous single year,” NORML said.",
-        "That would top the previous one-year record from 2022, when more than 4,300 papers on cannabis were published .",
-        "“Despite the perception that marijuana has yet to be subject to adequate scientific scrutiny, scientists’ interest in studying cannabis has increased exponentially in recent years, as has our understanding of the plant, its active constituents, their mechanisms of action, and their effects on both the user and upon society,” NORML Deputy Director Paul Armentano said.",
-        "“It is time for politicians and others to stop assessing cannabis through the lens of ‘what we don’t know’ and instead start engaging in evidence-based discussions about marijuana and marijuana reform policies that are indicative of all that we do know,” he said."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "can-you-fly-with-marijuana-what-tsa-rules-say-2d7145",
-      "title": "Can you fly with marijuana? What TSA rules say",
-      "dek": "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?",
-      "author": "WJW-TV Cleveland",
-      "source": "WJW-TV Cleveland",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/can-you-fly-with-marijuana-what-tsa-rules-say/ar-AA2kdvOA",
-      "publishedAt": "2026-12-25T03:43:00.000Z",
-      "category": "Federal",
-      "states": [
-        "OH"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._d2gMa0YndXNOZVQai7FqQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Marijuana is recreationally legalized in Ohio and about 2 dozen other states. So what are the rules when you fly?"
-      ],
-      "quote": "",
-      "imageCredit": "WJW-TV Cleveland"
-    },
-    {
-      "id": "trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-im-c30161",
-      "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
-      "dek": "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
-      "author": "Fox News",
-      "source": "Fox News",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/trump-s-weed-push-dealt-blow-in-legal-fight-led-by-his-former-impeachment-lawyer/ar-AA2kjJQL",
-      "publishedAt": "2026-12-25T03:01:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.XFseWGkR08Q_Jy-dW6GxVQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says."
-      ],
-      "quote": "",
-      "imageCredit": "Fox News"
     },
     {
       "id": "fincen-banking-guidance",
