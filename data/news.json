@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-12-30T18:59:07.811Z",
+  "generatedAt": "2026-12-31T00:24:18.224Z",
   "sources": [
     "Marijuana Moment",
+    "Hoodline",
     "USA TODAY",
     "Yahoo Finance",
+    "MassLive",
+    "Loveland Reporter-Herald",
+    "Agweek",
     "Masslive.com, Western MA (English) – News",
     "The Columbus Dispatch",
-    "MassLive",
     "Latin Times",
     "WWL-TV",
     "KAAL TV",
     "Spectrum News",
     "NJBIZ",
-    "Index-Journal",
     "VegNews",
     "New Jersey Globe",
     "Yahoo",
     "KTTC",
-    "Hoodline",
     "WMTV 15 News",
     "The Baltimore Sun",
     "ABC11",
@@ -31,8 +32,8 @@
     "Times Observer",
     "Rockland County Business Journal",
     "Minneapolis Bulletin",
-    "Independent Journal Review",
     "The State",
+    "Independent Journal Review",
     "CNN",
     "The Dominion Post",
     "KIRO Seattle",
@@ -46,10 +47,34 @@
     "Foreign Policy Journal",
     "WJW-TV Cleveland",
     "Fox News",
-    "Public Broadcasting Service (PBS)",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "dea-s-refusal-to-approve-california-medical-marijuana-businesses-0e9060",
+      "title": "DEA’s Refusal To Approve California Medical Marijuana Businesses Should Be Addressed With New Rules And Legislation, Advocates Say",
+      "dek": "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/deas-refusal-to-approve-california-medical-marijuana-businesses-should-be-addressed-with-new-rules-and-legislation-advocates-say/",
+      "publishedAt": "2026-12-30T20:45:16.000Z",
+      "category": "Federal",
+      "states": [
+        "CA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.zPuBcYeWt-nSbYPxjsCRwA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A marijuana reform advocacy group is pushing California to adopt new rules that would apply only to companies seeking federal registration—and is also working on legislation—in an effort to resolve the Drug Enforcement Administration’s (DEA) refusal to approve any of the state’s medical cannabis businesses under rescheduling.",
+        "California NORML Director Dale Gieringer laid out suggested regulatory language in a letter to the state Department of Cannabis Control (DCC) earlier this month. In a press release on Wednesday, the organization said it’s working with a coalition of medical marijuana advocates on “steps to implement Schedule 3 in California.”",
+        "State officials have already moved to let licensees split up their medical and recreational operations, but “that separation, as now structured, is not enough for California medical businesses seeking DEA registration,” Gieringer wrote.",
+        "After Attorney General Todd Blanche issued an order in April that immediately moved marijuana products regulated by a state medical cannabis license from Schedule I of the Controlled Substances Act to Schedule III, DEA began accepting registrations from medical cannabis dispensaries with a new form , giving expedited processing to those who applied within a 60-day window.",
+        "But the agency recently told DCC that it “would not approve any California applicants unless the state addresses” two issues—the “separation of medicinal and adult-use operations” and “California’s requirements for written medical recommendations”—according to an update that the department sent to licensees last week.",
+        "Marijuana Moment asked DEA last week what specific changes California would need to make to get businesses approved and whether it had responded to state regulators’ request for clarification. A reply from its media affairs office said that “DEA does not publicly discuss correspondence between the agency and registrants” and pointed to a public list of applicants."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "marijuana-would-be-legalized-without-possession-limits-or-regula-65b653",
       "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
@@ -147,6 +172,24 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "nulu-hemp-shop-bourbon-country-cannabis-fights-to-reopen-after-c-bc7391",
+      "title": "NuLu Hemp Shop Bourbon Country Cannabis Fights to Reopen After Closing Before Federal THC Limit Takes Effect",
+      "dek": "A Louisville hemp shop went dark overnight when a new federal THC rule kicked in. Now it's scrambling to come back.",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/nulu-hemp-shop-bourbon-country-cannabis-fights-to-reopen-after-closing-before-federal-thc-limit-takes-effect/",
+      "publishedAt": "2026-12-30T12:58:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.w6keA69K8MDweB2-XA6iXg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A Louisville hemp shop went dark overnight when a new federal THC rule kicked in. Now it's scrambling to come back."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
+    },
+    {
       "id": "military-veterans-could-get-medical-marijuana-without-a-doctor-s-686ada",
       "title": "Military Veterans Could Get Medical Marijuana Without A Doctor’s Recommendation Under Bill On Massachusetts Governor’s Desk",
       "dek": "Massachusetts lawmakers have given final approval to a bill that would let military veterans get medical marijuana without a doctor’s recommendation and add post-traumatic stress disorder, chronic pain and opioid use disorder as…",
@@ -170,6 +213,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "agawam-council-sends-cannabis-ban-to-2027-ballot-but-keeps-final-99054b",
+      "title": "Agawam Council Sends Cannabis Ban to 2027 Ballot, But Keeps Final Say",
+      "dek": "Agawam's City Council voted Dec. 21 to place a nonbinding cannabis question on the 2027 ballot, reopening a debate that has simmered since the city banned marijuana businesses a decade ago. But even ...",
+      "author": "Hoodline",
+      "source": "Hoodline",
+      "sourceUrl": "https://hoodline.com/2026/12/agawam-council-sends-cannabis-ban-to-2027-ballot-but-keeps-final-say/",
+      "publishedAt": "2026-12-30T12:10:00.000Z",
+      "category": "States",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.J1-3nrXC-4uY9AzrubqFbg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Agawam's City Council voted Dec. 21 to place a nonbinding cannabis question on the 2027 ballot, reopening a debate that has simmered since the city banned marijuana businesses a decade ago. But even ..."
+      ],
+      "quote": "",
+      "imageCredit": "Hoodline"
     },
     {
       "id": "dea-judge-pushes-back-cannabis-rescheduling-filing-due-dates-new-48d7f0",
@@ -238,8 +299,8 @@
       "id": "agawam-revisits-cannabis-ban-after-decade-of-legalization-c1ff0b",
       "title": "Agawam revisits cannabis ban after decade of legalization",
       "dek": "The town has shown “a significant shift in public opinion on this issue,” Hendrickson said. “We, as a council, should therefore also look into whether our laws on this reflect the will of the people.” ...",
-      "author": "Masslive.com, Western MA (English) – News",
-      "source": "Masslive.com, Western MA (English) – News",
+      "author": "MassLive",
+      "source": "MassLive",
       "sourceUrl": "https://www.msn.com/en-us/news/other/agawam-revisits-cannabis-ban-after-decade-of-legalization/ar-AA2kCfgd",
       "publishedAt": "2026-12-30T08:26:46.000Z",
       "category": "Federal",
@@ -251,6 +312,42 @@
       ],
       "quote": "",
       "imageCredit": ""
+    },
+    {
+      "id": "loveland-marijuana-pioneers-return-to-local-market-4c82a7",
+      "title": "Loveland marijuana pioneers return to local market",
+      "dek": "Autumn Todd, who began welcoming customers to his new store in early December, is one of two former dispensary owners to return to the local market this month, bringing the number of operating ...",
+      "author": "Loveland Reporter-Herald",
+      "source": "Loveland Reporter-Herald",
+      "sourceUrl": "https://www.reporterherald.com/2026/12/30/loveland-marijuana-pioneers-return-to-local-market/",
+      "publishedAt": "2026-12-30T06:14:00.000Z",
+      "category": "Business",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.9sMamS5zA-eGcM6qkG3G7Q&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Autumn Todd, who began welcoming customers to his new store in early December, is one of two former dispensary owners to return to the local market this month, bringing the number of operating ..."
+      ],
+      "quote": "",
+      "imageCredit": "Loveland Reporter-Herald"
+    },
+    {
+      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
+      "title": "Confusion reigns as some states try to protect hemp following federal ban",
+      "dek": "Despite bipartisan lobbying efforts for a delay, the federal hemp ban went into effect Dec. 11, pushing many retailers to pull hemp seltzers, gummies and oils from their shelves.",
+      "author": "Agweek",
+      "source": "Agweek",
+      "sourceUrl": "https://www.agweek.com/crops/other-crops/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban",
+      "publishedAt": "2026-12-30T03:30:00.000Z",
+      "category": "Hemp & THC",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.D-et3wW04eQLU8MUsxOZ9A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Despite bipartisan lobbying efforts for a delay, the federal hemp ban went into effect Dec. 11, pushing many retailers to pull hemp seltzers, gummies and oils from their shelves."
+      ],
+      "quote": "",
+      "imageCredit": "Agweek"
     },
     {
       "id": "cannabis-surpassed-cranberries-as-mass-s-top-crop-now-colleges-a-ca8b84",
@@ -578,24 +675,6 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "confusion-reigns-as-some-states-try-to-protect-hemp-following-fe-28e849",
-      "title": "Confusion reigns as some states try to protect hemp following federal ban",
-      "dek": "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat.",
-      "author": "Index-Journal",
-      "source": "Index-Journal",
-      "sourceUrl": "https://www.indexjournal.com/news/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/article_f01ec949-de52-4a0c-aa16-c388d406f11e.html",
-      "publishedAt": "2026-12-29T11:03:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.gh4q62KtzgsgbCKlJijK4g&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A federal ban on most intoxicating hemp products has set off a flurry of confusion as several states look to keep the multibillion dollar industry afloat."
-      ],
-      "quote": "",
-      "imageCredit": "Index-Journal"
-    },
-    {
       "id": "americans-were-trading-alcohol-for-thc-drinks-now-a-federal-ban--e2f141",
       "title": "Americans Were Trading Alcohol for THC Drinks. Now a Federal Ban Threatens the Boom.",
       "dek": "New federal hemp restrictions are reshaping the market for THC drinks and gummies. Here’s what changed and what it means for popular vegan-friendly brands like Cann and Wynk.",
@@ -716,7 +795,7 @@
     {
       "id": "marijuana-legalization-and-hemp-regulation-on-the-agenda-for-fir-048a2a",
       "title": "Marijuana Legalization And Hemp Regulation On The Agenda For First 100 Days Of Wisconsin’s 2027 Session, New Senate President Says",
-      "dek": "The incoming president of Wisconsin’s Senate says lawmakers will take steps toward legalizing marijuana and regulating hemp within the first 100 days of the new legislative session, as Democrats prepare to take control of both…",
+      "dek": "Sen. Mark Spreitzer says many of his constituents are paying sales tax on marijuana products in Illinois as Wisconsin Democrats prepare to take power.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/marijuana-legalization-and-hemp-regulation-on-the-agenda-for-first-100-days-of-wisconsins-2027-session-new-senate-president-says/",
@@ -1265,26 +1344,6 @@
       "imageCredit": "Minneapolis Bulletin"
     },
     {
-      "id": "federal-hemp-thc-ban-expected-to-reshape-industry-93339b",
-      "title": "Federal Hemp THC Ban Expected to Reshape Industry",
-      "dek": "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ...",
-      "author": "Independent Journal Review",
-      "source": "Independent Journal Review",
-      "sourceUrl": "https://ijr.com/discover/federal-hemp-thc-ban-expected-to-reshape-industry-67cddad8",
-      "publishedAt": "2026-12-27T05:02:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.8C39ngyxbeHe3GMFEs_zjw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ..."
-      ],
-      "quote": "",
-      "imageCredit": "Independent Journal Review"
-    },
-    {
       "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
       "title": "Texas restricts medical marijuana to a list of conditions. New bill would let doctors decide",
       "dek": "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program.",
@@ -1303,6 +1362,26 @@
       ],
       "quote": "",
       "imageCredit": "The State"
+    },
+    {
+      "id": "federal-hemp-thc-ban-expected-to-reshape-industry-93339b",
+      "title": "Federal Hemp THC Ban Expected to Reshape Industry",
+      "dek": "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ...",
+      "author": "Independent Journal Review",
+      "source": "Independent Journal Review",
+      "sourceUrl": "https://ijr.com/discover/federal-hemp-thc-ban-expected-to-reshape-industry-67cddad8",
+      "publishedAt": "2026-12-27T05:02:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "TX"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.8C39ngyxbeHe3GMFEs_zjw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ..."
+      ],
+      "quote": "",
+      "imageCredit": "Independent Journal Review"
     },
     {
       "id": "laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses--51b9b6",
@@ -1643,97 +1722,6 @@
       ],
       "quote": "",
       "imageCredit": "USA TODAY"
-    },
-    {
-      "id": "hawaii-governor-issues-mass-pardon-for-marijuana-possession-and--5d9a65",
-      "title": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
-      "dek": "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a cannabis…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
-      "publishedAt": "2026-12-24T23:34:02.000Z",
-      "category": "Federal",
-      "states": [
-        "HI"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Hawaii’s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possession—taking the clemency step as lawmakers have repeatedly failed to send him a cannabis legalization bill to sign.",
-        "Gov. Josh Green (D), a physician who was reelected last month, announced the blanket pardon on Thursday in a press release and a video posted to social media.",
-        "“Now the things I’m pardoning them for are not even crimes for the most part anymore, because the law has changed,” Green said in the video. “We’re talking about lower level like marijuana crimes and so on. But I want people to move on with their lives and be really productive citizens. That’s what this is about.”",
-        "The action covers people convicted of promoting a detrimental drug in the third degree from January 1, 1973 to the present. Under state law, someone commits that offense by knowingly possessing “any marijuana or any Schedule V substance in any amount,” with Schedule V being the state’s lowest tier of controlled substances.",
-        "Hawaii removed the threat of jail time for possessing up to three grams of marijuana in 2020, making it punishable by a $130 fine. Possessing more than that remains a petty misdemeanor, except for registered medical cannabis patients.",
-        "The governor’s office didn’t say in its announcement how many of the convictions being pardoned were for marijuana as opposed to other substances."
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "federal-marijuana-rescheduling-has-been-followed-by-one-turn-aft-63487f",
-      "title": "Federal Marijuana Rescheduling Has Been Followed By ‘One Turn After Another On A Roller Coaster,’ Top Missouri Cannabis Regulator Says",
-      "dek": "Missouri's top cannabis regulator says the state should see how more microbusinesses affect marijuana supply before deciding whether to add licenses.",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
-      "publishedAt": "2026-12-24T16:03:45.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "MO"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.IzPAb5H4wdRtMgITuNftDA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "“By some measures, we have a very successful program, and that doesn’t mean it’s easy, particularly for the operators.”",
-        "Missouri issued 42 marijuana microbusiness licenses in December, the first batch from its third lottery for a program designed to give smaller operators a foothold in the industry. The state will eventually have 144 of these small-scale dispensary and wholesale licenses.",
-        "At the same time, state regulators saw no need to raise the broader limits on marijuana licenses after studying the market . They want to see what happens when more of those smaller businesses open.",
-        "Amy Moore, director of Missouri’s Division of Cannabis Regulation, spoke with The Independent about that decision, the rollout of the state’s intoxicating hemp law and what federal rescheduling meant for a year of change in the industry.",
-        "What were some of the big events in cannabis this year?",
-        "Pretty early in the year is when we finally got our revisions to the microbusiness rule finalized. Though edits happen along the way, I think we were successful in accomplishing our main goals for the rule. Of course, we’re in the application period right now, so we’ll see if we were successful in the goals of the rule. So that was a big event."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "federal-hemp-thc-ban-puts-popular-products-and-businesses-at-ris-40c51f",
-      "title": "Federal hemp THC ban puts popular products and businesses at risk",
-      "dek": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, ...",
-      "author": "Public Broadcasting Service (PBS)",
-      "source": "Public Broadcasting Service (PBS)",
-      "sourceUrl": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
-      "publishedAt": "2026-12-24T15:39:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ZhGSeuxowCgAv4SlkxZ6kw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, ..."
-      ],
-      "quote": "",
-      "imageCredit": "Public Broadcasting Service (PBS)"
-    },
-    {
-      "id": "new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-h-5ec40b",
-      "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
-      "dek": "Assemblymember John Zaccaro, Jr.'s bill would set aside at least $25,000 in cannabis revenue to reward people who report unlicensed hemp beverage sales.",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
-      "publishedAt": "2026-12-24T15:05:11.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.b7-QCUie-AHTg5d1VrWYHA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local stores under a newly filed bill that comes on the heels of a federal ban on most intoxicating hemp products taking effect this month.",
-        "The legislative intent section of the new proposal from Assemblymember John Zaccaro, Jr. (D) says that “enlisting the help of everyday New Yorkers to report the sale of cannabinoid hemp beverages to the Office of Cannabis Management for further investigation, and providing eligibility to receive a financial reward of up to fifty dollars is a unique, yet impactful way to prevent the continued violation of state law and ensure these unlicensed products are removed from stores and those who sell them are held accountable.”",
-        "To claim the money, a person would need to give the Office of Cannabis Management (OCM) a picture of the beverage, the location where it was sold, the date and time the photo was taken and “any other identifiable information related to the advertisement and/or sale of such beverage.”",
-        "Applicants would also have to provide their name, address, phone number and email. Regulators could use those details only to identify who submitted the complaint and to distribute the award, and the bill says they “shall not distribute the identifiable information of a complainant to any individual or entity, or their agents, accused of violating this chapter.”",
-        "While the initiative would be called the New York State Illegal Cannabis Reward Program, the legislation as drafted would only pay people for reports about cannabinoid hemp beverages, not unlicensed marijuana sales more broadly.",
-        "Submitting a tip wouldn’t guarantee a payout, either. Awards would be subject to appropriation, and OCM would forward a complainant’s information to the state comptroller’s office for payment after finding a violation."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
