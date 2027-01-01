@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2027-01-01T02:23:45.051Z",
+  "generatedAt": "2027-01-01T09:59:57.803Z",
   "sources": [
     "Marijuana Moment",
+    "Yahoo Finance",
     "FOX 9 Minneapolis-St. Paul",
     "FITSNews",
     "FOX 13 Utah",
@@ -15,7 +16,6 @@
     "KWTX",
     "TheGrio",
     "Hoodline",
-    "Yahoo Finance",
     "MassLive",
     "Loveland Reporter-Herald",
     "Miami Herald",
@@ -67,6 +67,24 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "a-dea-judge-just-rattled-marijuana-stocks-here-s-everything-tilr-ae81ec",
+      "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
+      "dek": "The non-binding recommendation would impact U.S. recreational marijuana sales, which isn't Tilray's biggest focus.",
+      "author": "Yahoo Finance",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/dea-judge-just-rattled-marijuana-043502637.html",
+      "publishedAt": "2026-12-31T20:35:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.c5XuxNIHfuu8xjyoxQ9fBA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The non-binding recommendation would impact U.S. recreational marijuana sales, which isn't Tilray's biggest focus."
+      ],
+      "quote": "",
+      "imageCredit": "Yahoo Finance"
     },
     {
       "id": "south-carolina-will-reschedule-medical-marijuana-next-week-and-m-1ad94d",
@@ -942,7 +960,7 @@
     {
       "id": "medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-0d7632",
       "title": "Medical Marijuana Has The Potential To ‘Nearly Replace Opioids’ In Chronic Pain Treatment, New Study Finds",
-      "dek": "More than eight in 10 chronic pain patients who started using medical marijuana stopped taking opioids completely within six months, a new study shows. “These results suggest that prolonged use of medical cannabis has the…",
+      "dek": "Average opioid use fell 93 percent in six months among chronic pain patients using medical cannabis, and most reported better sleep and physical function.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/medical-marijuana-has-the-potential-to-nearly-replace-opioids-in-chronic-pain-treatment-new-study-finds/",
@@ -1417,7 +1435,7 @@
       "dek": "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
+      "sourceUrl": "https://www.msn.com/en-us/money/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
       "publishedAt": "2026-12-28T14:42:33.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -1723,26 +1741,6 @@
       ],
       "quote": "",
       "imageCredit": "Chicago Tribune"
-    },
-    {
-      "id": "nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-st-974cf8",
-      "title": "NC Hemp Shop Cuts Third of Staff as Federal THC Ban Scrambles Stores",
-      "dek": "A North Carolina hemp retailer just lost a third of its workforce overnight. The reason: a new federal THC ban that state law doesn't even recognize.",
-      "author": "Hoodline",
-      "source": "Hoodline",
-      "sourceUrl": "https://hoodline.com/2026/12/nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-stores/",
-      "publishedAt": "2026-12-27T07:01:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.W23IkZc0hwVSYGiNIOcBaQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A North Carolina hemp retailer just lost a third of its workforce overnight. The reason: a new federal THC ban that state law doesn't even recognize."
-      ],
-      "quote": "",
-      "imageCredit": "Hoodline"
     },
     {
       "id": "fincen-banking-guidance",

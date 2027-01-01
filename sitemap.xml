@@ -86,6 +86,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/article/a-dea-judge-just-rattled-marijuana-stocks-here-s-everything-tilr-ae81ec</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/south-carolina-will-reschedule-medical-marijuana-next-week-and-m-1ad94d</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
@@ -472,11 +477,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/article/indiana-and-federal-hemp-laws-cause-confusion-for-local-business-bd14d9</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/article/nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-st-974cf8</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
@@ -871,6 +871,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://the-green-ledger.freemilk.app/#/source/yahoo-finance</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/fox-9-minneapolis-st-paul</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -932,11 +937,6 @@
   </url>
   <url>
     <loc>https://the-green-ledger.freemilk.app/#/source/hoodline</loc>
-    <lastmod>2027-01-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://the-green-ledger.freemilk.app/#/source/yahoo-finance</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
