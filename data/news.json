@@ -1,21 +1,25 @@
 {
-  "generatedAt": "2026-12-31T21:42:20.781Z",
+  "generatedAt": "2027-01-01T02:23:45.051Z",
   "sources": [
     "Marijuana Moment",
+    "FOX 9 Minneapolis-St. Paul",
+    "FITSNews",
+    "FOX 13 Utah",
     "Yahoo",
     "Kalkine Media",
+    "KOCO 5 News",
     "UNILAD",
     "Seeking Alpha",
     "News 12 Long Island",
     "UPI",
     "KWTX",
+    "TheGrio",
     "Hoodline",
     "Yahoo Finance",
     "MassLive",
     "Loveland Reporter-Herald",
     "Miami Herald",
     "Agweek",
-    "Masslive.com, Western MA (English) – News",
     "The Columbus Dispatch",
     "Latin Times",
     "WWL-TV",
@@ -25,10 +29,11 @@
     "VegNews",
     "New Jersey Globe",
     "KTTC",
+    "The Tennessean",
     "USA TODAY",
     "WMTV 15 News",
+    "ABC 11 Raleigh, NC",
     "The Baltimore Sun",
-    "ABC11",
     "New York Post",
     "KUTV",
     "The Business Journals",
@@ -36,16 +41,33 @@
     "The San Diego Union-Tribune",
     "WKRN News 2",
     "BusinessDen",
-    "Rockland County Business Journal",
-    "Minneapolis Bulletin",
-    "Independent Journal Review",
-    "The State",
-    "CNN",
-    "Forbes",
-    "The Dominion Post",
+    "Chicago Tribune",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "feds-and-marijuana-opponents-seek-delay-in-rescheduling-lawsuit--e0ba6a",
+      "title": "Feds And Marijuana Opponents Seek Delay In Rescheduling Lawsuit, With Arguments On Same Day As Medical Cannabis Companies’ Case Against DEA",
+      "dek": "The Justice Department wants two more weeks to prepare its defense of the Trump administration’s marijuana rescheduling move in court, and it has joined with the reform’s opponents in asking that their lawsuit be argued on the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/feds-and-marijuana-opponents-seek-delay-in-rescheduling-lawsuit-with-arguments-on-same-day-as-medical-cannabis-companies-case-against-dea/",
+      "publishedAt": "2026-12-31T22:06:14.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YKhimxBOT536sZeTmv5jIw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The Justice Department wants two more weeks to prepare its defense of the Trump administration’s marijuana rescheduling move in court, and it has joined with the reform’s opponents in asking that their lawsuit be argued on the same day as a separate case from medical cannabis companies.",
+        "In a joint motion filed on Thursday, the two sides asked the U.S. Court of Appeals for the District of Columbia Circuit to push back the deadline for the government’s response brief from January 13 to January 27 and to expedite oral argument so that both disputes can be heard together.",
+        "“Hearing them together would conserve judicial resources, since the Court could address the related questions in a single sitting, and a single panel would become familiar with the regulatory framework and record,” the filing says. “It would also reduce the risk of inconsistent rulings on overlapping issues and let the Court consider the order and its implementation in context.”",
+        "The first challenge, made up of three consolidated lawsuits, comes from a prohibitionist organization, a drug testing industry association, two states, a pharmaceutical company and others that say President Donald Trump’s marijuana rescheduling move is illegal and must be overturned .",
+        "They are targeting an order that Attorney General Todd Blanche issued in April to immediately move state-licensed medical marijuana to Schedule III of the Controlled Substances Act, along with cannabis products approved by the Food and Drug Administration.",
+        "The other case was brought by Standard Wellness Utah and additional medical marijuana businesses, which object to Drug Enforcement Administration (DEA) guidance from October warning cannabis companies to source products only from federally registered operators or those that applied for registration on time. They argue that the policy will upend existing markets and harm patients."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "south-carolina-will-reschedule-medical-marijuana-next-week-and-m-1ad94d",
       "title": "South Carolina Will Reschedule Medical Marijuana Next Week And Move To Implement Decades-Old Patient Access Law, Health Officials Tell Marijuana Moment",
@@ -70,6 +92,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-minnesota-laws-in-2027-marijuana-products-minimum-wage-incre-a5e81a",
+      "title": "New Minnesota laws in 2027: Marijuana products, minimum wage increases, HOA Bill of Rights and more",
+      "dek": "New laws and law changes that begin in 2027 will affect a wide range of Minnesotans, including widening the products offered to cannabis users, a new homeowner's associations (HOA) bill of rights, ...",
+      "author": "FOX 9 Minneapolis-St. Paul",
+      "source": "FOX 9 Minneapolis-St. Paul",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-minnesota-laws-in-2027-marijuana-products-minimum-wage-increases-hoa-bill-of-rights-and-more/ar-AA2kHPfd",
+      "publishedAt": "2026-12-31T17:35:26.000Z",
+      "category": "Federal",
+      "states": [
+        "MN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.YnRGvsj410OzYlPerPncXA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New laws and law changes that begin in 2027 will affect a wide range of Minnesotans, including widening the products offered to cannabis users, a new homeowner's associations (HOA) bill of rights, ..."
+      ],
+      "quote": "",
+      "imageCredit": "FOX 9 Minneapolis-St. Paul"
     },
     {
       "id": "federal-marijuana-rescheduling-means-south-carolina-must-impleme-94cdec",
@@ -122,6 +164,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "s-c-attorney-general-palmetto-state-s-health-agency-must-follow--b94b06",
+      "title": "S.C. Attorney General: Palmetto State’s Health Agency Must Follow Cannabis Law",
+      "dek": "WILL FOLKS *** A month after South Carolina state senator Tom Davis called on the Palmetto State’s public health agency to fulfill its duties related to the federal reschedul ...",
+      "author": "FITSNews",
+      "source": "FITSNews",
+      "sourceUrl": "https://www.fitsnews.com/2026/12/31/s-c-attorney-general-palmetto-states-health-agency-must-follow-cannabis-law/",
+      "publishedAt": "2026-12-31T15:47:00.000Z",
+      "category": "Federal",
+      "states": [
+        "SC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.dBOr6xLdPfeG0HtVkbFnAQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "WILL FOLKS *** A month after South Carolina state senator Tom Davis called on the Palmetto State’s public health agency to fulfill its duties related to the federal reschedul ..."
+      ],
+      "quote": "",
+      "imageCredit": "FITSNews"
+    },
+    {
       "id": "michigan-governor-signs-marijuana-testing-bill-to-let-officials--c9f6e4",
       "title": "Michigan Governor Signs Marijuana Testing Bill To Let Officials Audit Private Labs And Combat THC ‘Potency Inflation’",
       "dek": "With just days left in office, Michigan’s governor has signed a bill allowing state regulators to run their own marijuana testing laboratory and audit results from private facilities amid concerns about contaminated products and…",
@@ -145,6 +207,28 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-bill-could-export-utah-s-medical-cannabis-to-idaho-and-wyomi-db3c6d",
+      "title": "New bill could export Utah's medical cannabis to Idaho and Wyoming",
+      "dek": "A new bill introduced ahead of the 2027 Utah State Legislature could export medical cannabis to neighboring states without it.",
+      "author": "FOX 13 Utah",
+      "source": "FOX 13 Utah",
+      "sourceUrl": "https://www.fox13now.com/news/politics/new-bill-could-export-utahs-medical-cannabis-to-idaho-and-wyoming",
+      "publishedAt": "2026-12-31T13:35:00.000Z",
+      "category": "States",
+      "states": [
+        "WY",
+        "ID",
+        "UT"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.7DMQjpPdYcLj_qOnr7uEpg&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new bill introduced ahead of the 2027 Utah State Legislature could export medical cannabis to neighboring states without it."
+      ],
+      "quote": "",
+      "imageCredit": "FOX 13 Utah"
     },
     {
       "id": "white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-pr-41c7e0",
@@ -247,6 +331,26 @@
       ],
       "quote": "",
       "imageCredit": "Kalkine Media"
+    },
+    {
+      "id": "new-rule-puts-oklahoma-medical-marijuana-workers-with-criminal-p-8568f7",
+      "title": "New rule puts Oklahoma medical marijuana workers with criminal pasts under review",
+      "dek": "A new emergency rule is requiring the Oklahoma Bureau of Narcotics to review medical marijuana workers with criminal records, prompting confusion, layoffs and more than 100 waiver applications in 48 ...",
+      "author": "KOCO 5 News",
+      "source": "KOCO 5 News",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-rule-puts-oklahoma-medical-marijuana-workers-with-criminal-pasts-under-review/ar-AA2kFWFi",
+      "publishedAt": "2026-12-31T05:32:00.000Z",
+      "category": "Federal",
+      "states": [
+        "OK"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Ba9RdiU9_cKySi19lZLjug&pid=News&w=900&h=520&c=7",
+      "body": [
+        "A new emergency rule is requiring the Oklahoma Bureau of Narcotics to review medical marijuana workers with criminal records, prompting confusion, layoffs and more than 100 waiver applications in 48 ..."
+      ],
+      "quote": "",
+      "imageCredit": "KOCO 5 News"
     },
     {
       "id": "map-shows-eight-us-states-that-could-legalize-recreational-marij-74584e",
@@ -396,6 +500,26 @@
       "imageCredit": "KWTX"
     },
     {
+      "id": "glorilla-indicted-on-felony-marijuana-charge-stemming-from-burgl-5644f1",
+      "title": "GloRilla indicted on felony marijuana charge stemming from burglary at her own home",
+      "dek": "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home.",
+      "author": "TheGrio",
+      "source": "TheGrio",
+      "sourceUrl": "https://thegrio.com/2026/12/31/glorilla-felony-marijuana-indictment-georgia/",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "category": "Federal",
+      "states": [
+        "GA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.AjC6vXK0J3GV-e2ZjUQphQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home."
+      ],
+      "quote": "",
+      "imageCredit": "TheGrio"
+    },
+    {
       "id": "medical-marijuana-helps-terminally-ill-patients-with-nausea-anxi-d68d07",
       "title": "Medical Marijuana Helps Terminally Ill Patients With Nausea, Anxiety, Depression And Sleep, Government Study Shows",
       "dek": "More than half of terminally ill patients struggling with nausea, vomiting, anxiety, depression, disturbed sleep or lack of appetite reported significant relief within four months of starting medical marijuana, new research…",
@@ -446,7 +570,7 @@
     {
       "id": "new-federal-worker-drug-testing-rules-should-account-for-medical-e56834",
       "title": "New Federal Worker Drug Testing Rules Should Account For Medical Marijuana’s Rescheduling, Patient Advocates Tell Trump Officials",
-      "dek": "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient advocates and…",
+      "dek": "Proposed federal workplace rules would keep requiring marijuana tests but don't say how they apply to patients in state medical cannabis programs.",
       "author": "Tom Angell",
       "source": "Marijuana Moment",
       "sourceUrl": "https://www.marijuanamoment.net/new-federal-worker-drug-testing-rules-should-account-for-medical-marijuanas-rescheduling-patient-advocates-tell-trump-officials/",
@@ -454,7 +578,7 @@
       "category": "Science",
       "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ONUT.boHHaLfkLM4mmANxLLCJJg&pid=News&w=900&h=520&c=7",
       "body": [
         "Federal health officials are proposing new drug testing rules for government workers that would keep requiring marijuana tests without ever mentioning that medical cannabis is now in Schedule III—prompting patient advocates and others to call on the Trump administration to address the gap.",
         "The public comment period closed on Monday for a pair of proposals from the Substance Abuse and Mental Health Services Administration (SAMHSA) to revise mandatory guidelines for urine and saliva testing in federal workplace programs. The agency published them in October, six months after the Department of Justice moved state-licensed medical marijuana from Schedule I to Schedule III .",
@@ -464,7 +588,7 @@
         "But when the Congressional Research Service analyzed what the federal marijuana rescheduling move means for patients and the industry , it noted that even though medical cannabis isn’t dispensed by prescription, the new policy makes certifications from medical providers “sufficient to permit dispensing of medical marijuana to users as long as the certifications satisfy certain requirements.”"
       ],
       "quote": "",
-      "imageCredit": "U.S. News & World Report"
+      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "nulu-hemp-shop-bourbon-country-cannabis-fights-to-reopen-after-c-bc7391",
@@ -648,8 +772,8 @@
       "id": "cannabis-surpassed-cranberries-as-mass-s-top-crop-now-colleges-a-ca8b84",
       "title": "Cannabis surpassed cranberries as Mass.'s top crop. Now colleges are training people to grow it",
       "dek": "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry.",
-      "author": "Masslive.com, Western MA (English) – News",
-      "source": "Masslive.com, Western MA (English) – News",
+      "author": "MassLive",
+      "source": "MassLive",
       "sourceUrl": "https://www.msn.com/en-us/news/other/cannabis-surpassed-cranberries-as-masss-top-crop-now-colleges-are-training-people-to-grow-it/ar-AA2kBoSj",
       "publishedAt": "2026-12-30T02:32:55.000Z",
       "category": "Federal",
@@ -662,7 +786,7 @@
         "Massachusetts colleges are expanding cannabis certificate programs to meet workforce demand in the state's fast-growing legal marijuana industry."
       ],
       "quote": "",
-      "imageCredit": "Masslive.com, Western MA (English) – News"
+      "imageCredit": "MassLive"
     },
     {
       "id": "ohio-marijuana-money-helps-communities-avoid-tax-hikes-study-fin-5ec18f",
@@ -1068,6 +1192,26 @@
       "imageCredit": "Hoodline"
     },
     {
+      "id": "new-tennessee-laws-bring-changes-to-gun-rights-child-care-and-mo-de71cd",
+      "title": "New Tennessee laws bring changes to gun rights, child care and more in 2027",
+      "dek": "State laws ranging from child care and health care to gun rights are set to take effect in 2027. Here's what residents need to know.",
+      "author": "The Tennessean",
+      "source": "The Tennessean",
+      "sourceUrl": "https://www.tennessean.com/story/news/politics/2026/12/29/new-tennessee-laws-2027-what-residents-need-to-know/93395459007/",
+      "publishedAt": "2026-12-29T03:06:00.000Z",
+      "category": "Federal",
+      "states": [
+        "TN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.xiBKZ3OVBOS00bxXjPyjJw&pid=News&w=900&h=520&c=7",
+      "body": [
+        "State laws ranging from child care and health care to gun rights are set to take effect in 2027. Here's what residents need to know."
+      ],
+      "quote": "",
+      "imageCredit": "The Tennessean"
+    },
+    {
       "id": "new-federal-hemp-ban-leaves-minnesota-stores-in-legal-limbo-164e16",
       "title": "New federal hemp ban leaves Minnesota stores in legal limbo",
       "dek": "A federal ban on intoxicating hemp products has retailers pulling goods as Minnesota and other states scramble to respond.",
@@ -1205,6 +1349,26 @@
       "imageCredit": "U.S. News & World Report"
     },
     {
+      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
+      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
+      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
+      "author": "ABC 11 Raleigh, NC",
+      "source": "ABC 11 Raleigh, NC",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
+      "publishedAt": "2026-12-28T16:03:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "NC"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
+      "body": [
+        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
+      ],
+      "quote": "",
+      "imageCredit": "ABC 11 Raleigh, NC"
+    },
+    {
       "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
       "title": "Police seize 69 cannabis plants; Severn man charged",
       "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
@@ -1248,32 +1412,12 @@
       "imageCredit": "Marijuana Moment"
     },
     {
-      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
-      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
-      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
-      "author": "ABC11",
-      "source": "ABC11",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
-      "publishedAt": "2026-12-28T15:14:19.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
-      ],
-      "quote": "",
-      "imageCredit": "ABC11"
-    },
-    {
       "id": "new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-il-d4326a",
       "title": "New Yorkers could soon get $50 for ratting out bodegas selling illegal THC drinks",
       "dek": "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
       "publishedAt": "2026-12-28T14:42:33.000Z",
       "category": "Hemp & THC",
       "states": [],
@@ -1561,6 +1705,26 @@
       "imageCredit": "Marijuana Moment"
     },
     {
+      "id": "indiana-and-federal-hemp-laws-cause-confusion-for-local-business-bd14d9",
+      "title": "Indiana and federal hemp laws cause confusion for local businesses",
+      "dek": "Craig Bady decided to work for The Lifted Leaf in Schererville because he has had a passion for cannabis. He invested money to become a co-owner.",
+      "author": "Chicago Tribune",
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/27/indiana-federal-hemp-laws-cause-confusion/",
+      "publishedAt": "2026-12-27T10:48:00.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "IN"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.N-n7NsI9vgrl-6FUOex0_g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "Craig Bady decided to work for The Lifted Leaf in Schererville because he has had a passion for cannabis. He invested money to become a co-owner."
+      ],
+      "quote": "",
+      "imageCredit": "Chicago Tribune"
+    },
+    {
       "id": "nc-hemp-shop-cuts-third-of-staff-as-federal-thc-ban-scrambles-st-974cf8",
       "title": "NC Hemp Shop Cuts Third of Staff as Federal THC Ban Scrambles Stores",
       "dek": "A North Carolina hemp retailer just lost a third of its workforce overnight. The reason: a new federal THC ban that state law doesn't even recognize.",
@@ -1579,164 +1743,6 @@
       ],
       "quote": "",
       "imageCredit": "Hoodline"
-    },
-    {
-      "id": "breaking-news-dispensary-openings-legal-wrangling-cannabis-licen-c2b012",
-      "title": "Breaking News; Dispensary Openings; Legal Wrangling; Cannabis Licensing",
-      "dek": "Cannabis is legal in New York. Get the latest business news on cannabis production, retailing, municipal opt-outs, and business opportunities.",
-      "author": "Rockland County Business Journal",
-      "source": "Rockland County Business Journal",
-      "sourceUrl": "https://rcbizjournal.com/2026/12/27/hudson-valley-cannabis-news/",
-      "publishedAt": "2026-12-27T06:00:00.000Z",
-      "category": "Federal",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.rYCQ7m2dpBXr9ls0KWdChQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Cannabis is legal in New York. Get the latest business news on cannabis production, retailing, municipal opt-outs, and business opportunities."
-      ],
-      "quote": "",
-      "imageCredit": "Rockland County Business Journal"
-    },
-    {
-      "id": "hemp-ban-puts-225-000-jobs-at-risk-and-leaves-workers-laid-off-d-bfdc4f",
-      "title": "Hemp ban puts 225,000 jobs at risk and leaves workers laid off days before Christmas",
-      "dek": "A stricter federal hemp definition took effect December 11, criminalizing most hemp-derived THC products. CNN reports layoffs and an estimate of 30,000 business ...",
-      "author": "Minneapolis Bulletin",
-      "source": "Minneapolis Bulletin",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/hemp-ban-puts-225000-jobs-at-risk-and-leaves-workers-laid-off-days-before-christmas/ar-AA2kpYBJ",
-      "publishedAt": "2026-12-27T05:24:26.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.ghM-6LyOoSmvQLOJKFMCCg&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A stricter federal hemp definition took effect December 11, criminalizing most hemp-derived THC products. CNN reports layoffs and an estimate of 30,000 business ..."
-      ],
-      "quote": "",
-      "imageCredit": "Minneapolis Bulletin"
-    },
-    {
-      "id": "federal-hemp-thc-ban-expected-to-reshape-industry-93339b",
-      "title": "Federal Hemp THC Ban Expected to Reshape Industry",
-      "dek": "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ...",
-      "author": "Independent Journal Review",
-      "source": "Independent Journal Review",
-      "sourceUrl": "https://ijr.com/discover/federal-hemp-thc-ban-expected-to-reshape-industry-67cddad8",
-      "publishedAt": "2026-12-27T05:02:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.8C39ngyxbeHe3GMFEs_zjw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Texas lawmakers have proposed expanding the state’s medical marijuana program by letting doctors decide which patients qualify and loosening product restrictions. At the same time, new federal limits ..."
-      ],
-      "quote": "",
-      "imageCredit": "Independent Journal Review"
-    },
-    {
-      "id": "texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bi-81736e",
-      "title": "Texas restricts medical marijuana to a list of conditions. New bill would let doctors decide",
-      "dek": "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program.",
-      "author": "The State",
-      "source": "The State",
-      "sourceUrl": "https://www.msn.com/en-us/health/general/texas-restricts-medical-marijuana-to-a-list-of-conditions-new-bill-would-let-doctors-decide/ar-AA2kpHpj",
-      "publishedAt": "2026-12-27T05:02:00.000Z",
-      "category": "States",
-      "states": [
-        "TX"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.kjgpyDT9S93xBSMOk5nXig&pid=News&w=900&h=520&c=7",
-      "body": [
-        "It's one of several marijuana bills filed before Texas lawmakers convene Jan. 12. This one also changes who would oversee the program."
-      ],
-      "quote": "",
-      "imageCredit": "The State"
-    },
-    {
-      "id": "laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses--51b9b6",
-      "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
-      "dek": "The federal criminalization of many hemp-derived THC products could shutter about 30,000 businesses and put 225,000 jobs at risk.",
-      "author": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses-and-left-thousands-without-a-job/ar-AA2koWU7",
-      "publishedAt": "2026-12-27T01:01:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT._tDVFkFZoI8e8L6ZWZWH8w&pid=News&w=900&h=520&c=7",
-      "body": [
-        "The federal criminalization of many hemp-derived THC products could shutter about 30,000 businesses and put 225,000 jobs at risk."
-      ],
-      "quote": "",
-      "imageCredit": "CNN"
-    },
-    {
-      "id": "cannabis-industry-2026-recap-demand-held-as-the-map-shifted-ee28c1",
-      "title": "Cannabis Industry 2026 Recap: Demand Held As The Map Shifted",
-      "dek": "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027.",
-      "author": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petersu/2026/12/26/cannabis-industry-2026-recap-demand-held-as-the-map-shifted/",
-      "publishedAt": "2026-12-26T18:21:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.RY0f3fjL20zEU6aPPlNBXA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Executives weigh in on voter support, consumer demand, hiring, expansion and federal policy shifts, plus what to watch in 2027."
-      ],
-      "quote": "",
-      "imageCredit": "Forbes"
-    },
-    {
-      "id": "white-house-office-overseeing-war-on-drugs-still-isn-t-meeting-l-f03ea3",
-      "title": "White House Office Overseeing War On Drugs Still Isn’t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
-      "dek": "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.” By Morgan Sweeney, The Center Square The federal office overseeing the nation’s drug control…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/white-house-office-overseeing-war-on-drugs-still-isnt-meeting-legal-requirements-to-measure-effectiveness-of-its-efforts-federal-watchdog-says/",
-      "publishedAt": "2026-12-26T16:44:13.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2024/03/white-house-marijuana-1.webp",
-      "body": [
-        "“It’s just inexcusable that they still don’t even have measurements and targets for some of the goals that have been set in statute.”",
-        "The federal office overseeing the nation’s drug control efforts continues to fall short of statutory requirements for measuring their effectiveness, according to a government watchdog report.",
-        "The Office of National Drug Control Policy, which coordinates activities across 18 federal agencies and oversees the government’s $44 billion drug control budget, has faced similar findings from the Government Accountability Office dating back to 1993.",
-        "Congress acted on the watchdog’s recommendations in 1994, establishing more specific requirements for measuring the effectiveness of federal drug control efforts.",
-        "Established under the Anti-Drug Abuse Act of 1988, the ONDCP is responsible for developing and overseeing the implementation of the National Drug Control Strategy , coordinating federal drug control activities and overseeing the national drug control budget. Evaluating the effectiveness of federal drug control efforts has been among its responsibilities since its inception.",
-        "While the GAO found that the office had made progress in meeting certain statutory requirements with the latest version of its strategy, it still fell short of others."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "not-left-high-and-dry-local-business-not-worried-about-federal-h-0ec301",
-      "title": "Not left high and dry: Local business not worried about federal hemp ban",
-      "dek": "MORGANTOWN – While West Virginia is protected from the federal hemp ban, the new legislation causes confusion over the legality of CBD and THC products. The federal hemp ban, also known as the Lawful ...",
-      "author": "The Dominion Post",
-      "source": "The Dominion Post",
-      "sourceUrl": "https://www.dominionpost.com/2026/12/27/not-left-high-and-dry-local-business-not-worried-about-federal-hemp-ban/",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "WV",
-        "VA"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.vPGay5Y3yhU1vqlP6QOxgA&pid=News&w=900&h=520&c=7",
-      "body": [
-        "MORGANTOWN – While West Virginia is protected from the federal hemp ban, the new legislation causes confusion over the legality of CBD and THC products. The federal hemp ban, also known as the Lawful ..."
-      ],
-      "quote": "",
-      "imageCredit": "The Dominion Post"
     },
     {
       "id": "fincen-banking-guidance",

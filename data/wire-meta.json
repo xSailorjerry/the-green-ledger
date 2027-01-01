@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-31T21:42:20.781Z",
-  "generatedAt": "2026-12-31T21:42:20.781Z",
+  "lastRun": "2027-01-01T02:23:45.051Z",
+  "generatedAt": "2027-01-01T02:23:45.051Z",
   "total": 90,
-  "fetched": 183,
+  "fetched": 185,
   "images": 90,
-  "borrowed": 21,
+  "borrowed": 15,
   "resolved": 0,
   "feeds": [
     {
@@ -71,7 +71,7 @@
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=cannabis%20legalization%20when:2d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 28
+      "count": 30
     },
     {
       "name": "Google News",
