@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:05:11.683Z",
+  "generatedAt": "2027-01-01T23:56:41.666Z",
   "sources": [
     "Marijuana Moment",
     "WTHI News10",
@@ -47,6 +47,31 @@
     "NORML"
   ],
   "articles": [
+    {
+      "id": "top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-k-f0e6da",
+      "title": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+      "dek": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in response to the…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+      "publishedAt": "2027-01-01T19:28:25.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "IN"
+      ],
+      "tags": [],
+      "image": "https://www.marijuanamoment.net/wp-content/uploads/2025/06/hemp-4438794-scaled.webp",
+      "body": [
+        "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in response to the federal ban that took effect last month.",
+        "House Majority Whip Stephen Bartels (R) and Democratic Whip Justin Moed (D) previewed their plan in an op-ed published by the Indianapolis Business Journal on Friday.",
+        "“Regulation, not prohibition, is how we keep these products away from kids and keep contaminated products off Indiana shelves,” they wrote.",
+        "Hemp derivatives with less than 0.3 percent delta-9 THC on a dry-weight basis were federally legalized under the 2018 Farm Bill that President Donald Trump signed during his first term in office. But in November 2025, the president signed new legislation redefining the crop so that only products with 0.4 milligrams of total THC per container would remain legal.",
+        "That federal hemp THC ban took effect in December after Congress declined to act and a judge rejected an industry request to block it.",
+        "“Congress hasn’t agreed on a replacement, and Indiana’s own rules have been murky for years,” Bartels and Moed wrote. “Until that changes, the path to safe, regulated access runs through the Statehouse.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
     {
       "id": "new-york-should-prepare-for-federal-marijuana-and-hemp-policy-ch-7c8b6e",
       "title": "New York Should Prepare For Federal Marijuana And Hemp Policy Changes And Weigh Social Consumption Rules, Officials Say In Annual Report",
@@ -689,7 +714,7 @@
       "dek": "On Dec. 11 a federal hemp ban took effect, many Texans now looking to see what state lawmakers will do with THC regulations in the upcoming legislative session.",
       "author": "KWTX",
       "source": "KWTX",
-      "sourceUrl": "https://www.msn.com/en-us/news/other/federal-hemp-ban-raises-questions-about-texas-thc-rules/ar-AA2kDPWP",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-hemp-ban-raises-questions-about-texas-thc-rules/ar-AA2kDPWP",
       "publishedAt": "2026-12-30T16:32:50.000Z",
       "category": "Hemp & THC",
       "states": [
@@ -1718,29 +1743,6 @@
       ],
       "quote": "",
       "imageCredit": "The Business Journals"
-    },
-    {
-      "id": "cannabis-research-studies-on-track-for-new-annual-record-in-2026-faebfc",
-      "title": "Cannabis research studies on track for new annual record in 2026 (Newsletter: December 28, 2026)",
-      "dek": "HI gov drug pardons; NY hemp THC drink report rewards bill; MI gov to sign marijuana testing lab bill; NH medical cannabis interstate commerce bill Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/cannabis-research-studies-on-track-for-new-annual-record-in-2026-newsletter-december-28-2026/",
-      "publishedAt": "2026-12-28T11:10:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.marijuanamoment.net/wp-content/uploads/2017/10/marijuana_1509130862.webp",
-      "body": [
-        "HI gov drug pardons; NY hemp THC drink report rewards bill; MI gov to sign marijuana testing lab bill; NH medical cannabis interstate commerce bill",
-        "Subscribe to receive Marijuana Moment’s newsletter in your inbox every weekday morning. It’s the best way to make sure you know which cannabis stories are shaping the day.",
-        "Leave this field empty if you're human: Your support makes Marijuana Moment possible…",
-        "Your good deed for the day: donate to an independent publisher like Marijuana Moment and ensure that as many voters as possible have access to the most in-depth cannabis reporting out there.",
-        "Support our work at https://www.patreon.com/marijuanamoment",
-        "Hawaii Gov. Josh Green (D) pardoned more than 10,000 people for low-level drug convictions going back to the 1970s , including marijuana possession."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
     },
     {
       "id": "fincen-banking-guidance",
