@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2027-01-02T12:30:54.933Z",
+  "generatedAt": "2027-01-02T18:50:25.833Z",
   "sources": [
-    "Minneapolis Bulletin",
     "Marijuana Moment",
+    "internationalcbc.com",
+    "The Daily Advance",
+    "Minneapolis Bulletin",
     "The Times-Tribune",
     "New York Post",
     "WTHI News10",
@@ -12,6 +14,7 @@
     "Business Record",
     "The Motley Fool",
     "Forbes",
+    "TheGrio",
     "FOX 9 Minneapolis-St. Paul",
     "FITSNews",
     "Yahoo",
@@ -24,7 +27,7 @@
     "News 12 Long Island",
     "UPI",
     "KWTX",
-    "TheGrio",
+    "The Roanoke Times",
     "Hoodline",
     "Yahoo Finance",
     "MassLive",
@@ -43,12 +46,93 @@
     "The Tennessean",
     "USA TODAY",
     "WMTV 15 News",
-    "ABC 11 Raleigh, NC",
-    "The Baltimore Sun",
-    "KUTV",
     "NORML"
   ],
   "articles": [
+    {
+      "id": "wisconsin-s-new-senate-president-hopes-to-quickly-pass-a-compreh-43adb9",
+      "title": "Wisconsin’s New Senate President Hopes To Quickly Pass A Comprehensive Marijuana Bill Instead Of Focusing On Narrow Hemp Legislation First",
+      "dek": "The incoming president of Wisconsin’s Senate tells Marijuana Moment that he hopes to quickly pass a comprehensive cannabis bill instead of handling hemp separately, as the chamber’s next majority leader is separately committing…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/wisconsins-new-senate-president-hopes-to-quickly-pass-a-comprehensive-marijuana-bill-instead-of-focusing-on-narrow-hemp-legislation-first/",
+      "publishedAt": "2027-01-02T17:46:12.000Z",
+      "category": "Hemp & THC",
+      "states": [
+        "WI"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.ubOsRhgX_P-ZUzoIJn6G1w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "The incoming president of Wisconsin’s Senate tells Marijuana Moment that he hopes to quickly pass a comprehensive cannabis bill instead of handling hemp separately, as the chamber’s next majority leader is separately committing to unveiling a legalization proposal within 100 days of the new session’s start.",
+        "“Wisconsin is an island of prohibition surrounded by states that have legalized cannabis,” Sen. Mark Spreitzer (D), whose tenure as Senate president begins next week, told Marijuana Moment. “That is not good for our state.”",
+        "“Our focus is on getting this right, and hopefully passing a comprehensive cannabis bill quickly rather than a separate hemp bill,” he said. “I look forward to working with my colleagues in both chambers on this issue.”",
+        "Sen. Dianne Hesselbein (D), who will take over as majority leader when the legislature convenes in January, said last month that her caucus had discussed both a comprehensive marijuana legalization bill and a narrower measure to address hemp first .",
+        "The federal ban on hemp THC products took effect earlier this month, and Hesselbein pledged state-level action to help Wisconsin hemp businesses that are affected by it.",
+        "Spreitzer said in separate comments published on Monday that marijuana and hemp are on the agenda for the first 100 days of Wisconsin’s 2027 session ."
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "dea-ignores-marijuana-rescheduling-in-roundup-of-2026-accomplish-e8de6c",
+      "title": "DEA Ignores Marijuana Rescheduling In Roundup Of 2026 Accomplishments And Look Ahead To 2027, As Agency Head Is Set To Decide On Broader Reform",
+      "dek": "As the head of the Drug Enforcement Administration (DEA) prepares to decide whether to move non-medical marijuana out of Schedule I, the agency is touting its 2026 accomplishments in a year-end roundup that doesn’t mention…",
+      "author": "Tom Angell",
+      "source": "Marijuana Moment",
+      "sourceUrl": "https://www.marijuanamoment.net/dea-ignores-marijuana-rescheduling-in-roundup-of-2026-accomplishments-and-look-ahead-to-2027-as-agency-head-is-set-to-decide-on-broader-reform/",
+      "publishedAt": "2027-01-02T15:20:54.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.W6lQV2TMmwAL5pSS_G9h4g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "As the head of the Drug Enforcement Administration (DEA) prepares to decide whether to move non-medical marijuana out of Schedule I, the agency is touting its 2026 accomplishments in a year-end roundup that doesn’t mention cannabis once—even though DEA spent much of the year putting the historic rescheduling of medical cannabis into effect and holding a hearing on broader reform.",
+        "The post on the agency’s site, titled “DEA in 2026: Saving Lives, Dismantling Cartels, and Building a Safer America,” says it “delivered meaningful results in its mission to protect the American people” over the past year. The agency’s work implementing medical marijuana’s move to Schedule III—including granting federal registration and protections to more than 900 medical marijuana dispensaries —apparently wasn’t among them, as the words “marijuana,” “cannabis” and “rescheduling” don’t appear anywhere in the recap.",
+        "DEA promoted the year-in-review in an email bulletin to subscribers on Thursday.",
+        "“Throughout 2026, the men and women of the Drug Enforcement Administration worked across the United States and around the world to confront the criminal networks threatening the safety and security of American communities,” the agency said. “From dismantling violent drug cartels and disrupting international drug supply chains to mobilizing communities in the fight against fentanyl, DEA made significant strides in its mission to save lives.”",
+        "DEA Administrator Terrance Cole will decide whether to accept or reject the findings of the agency’s chief administrative law judge, Derek Julius, who concluded that non-medical marijuana should stay in Schedule I. On Tuesday, Julius gave the Trump administration more time to object to his marijuana rescheduling recommendation , and the matter won’t go to Cole until all of the filings are in, with the last responses due February 17.",
+        "The dispute is over whether to move all cannabis from Schedule I to Schedule III of the Controlled Substances Act. Attorney General Todd Blanche last April issued an order that immediately reclassified state-licensed medical marijuana , but Julius found after a hearing last summer on broader reform that “the Government failed to meet its burden of proof.”"
+      ],
+      "quote": "",
+      "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "swiss-cannabis-pilot-trial-significantly-reduces-problematic-use-8207ca",
+      "title": "Swiss Cannabis Pilot Trial ‘Significantly Reduces Problematic Use’",
+      "dek": "A team of researchers affiliated with various health and academic institutions in Switzerland examined data spanning a two-year period from the Weed Care pilot trial.",
+      "author": "internationalcbc.com",
+      "source": "internationalcbc.com",
+      "sourceUrl": "https://internationalcbc.com/swiss-cannabis-pilot-trial-significantly-reduces-problematic-use/",
+      "publishedAt": "2027-01-02T08:48:00.000Z",
+      "category": "Science",
+      "states": [],
+      "tags": [],
+      "image": "https://internationalcbc.com/wp-content/uploads/2026/03/basel-switzerland-1200x628.jpg",
+      "body": [
+        "A team of researchers affiliated with various health and academic institutions in Switzerland examined data spanning a two-year period from the Weed Care pilot trial."
+      ],
+      "quote": "",
+      "imageCredit": "internationalcbc.com"
+    },
+    {
+      "id": "2027-the-year-the-marijuana-industry-meets-the-court-room-gavel-e4783e",
+      "title": "2027 The Year The Marijuana Industry Meets The Court Room Gavel",
+      "dek": "\"The government now wants another two weeks to defend its marijuana rescheduling order. MMJ has waited eight years for its federal manufacturing registration. We are ready for our day in ...",
+      "author": "The Daily Advance",
+      "source": "The Daily Advance",
+      "sourceUrl": "https://www.dailyadvance.com/news/national/2027-the-year-the-marijuana-industry-meets-the-court-room-gavel/article_6efbd15d-a5b7-588d-886a-78a9bd2a9520.html",
+      "publishedAt": "2027-01-02T05:46:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.oj_YPEYdpynNnMgzeys03g&pid=News&w=900&h=520&c=7",
+      "body": [
+        "\"The government now wants another two weeks to defend its marijuana rescheduling order. MMJ has waited eight years for its federal manufacturing registration. We are ready for our day in ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Daily Advance"
+    },
     {
       "id": "new-york-marijuana-industry-pushes-to-overturn-local-weed-bans-i-274b82",
       "title": "New York marijuana industry pushes to overturn local weed bans in over 700 communities",
@@ -365,6 +449,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "glorilla-indicted-on-felony-marijuana-charge-stemming-from-burgl-5644f1",
+      "title": "GloRilla indicted on felony marijuana charge stemming from burglary at her own home",
+      "dek": "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home.",
+      "author": "TheGrio",
+      "source": "TheGrio",
+      "sourceUrl": "https://thegrio.com/2026/12/31/glorilla-felony-marijuana-indictment-georgia/",
+      "publishedAt": "2026-12-31T18:11:00.000Z",
+      "category": "Federal",
+      "states": [
+        "GA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.AjC6vXK0J3GV-e2ZjUQphQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home."
+      ],
+      "quote": "",
+      "imageCredit": "TheGrio"
     },
     {
       "id": "new-minnesota-laws-in-2027-marijuana-products-minimum-wage-incre-a5e81a",
@@ -791,24 +895,22 @@
       "imageCredit": "KWTX"
     },
     {
-      "id": "glorilla-indicted-on-felony-marijuana-charge-stemming-from-burgl-5644f1",
-      "title": "GloRilla indicted on felony marijuana charge stemming from burglary at her own home",
-      "dek": "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home.",
-      "author": "TheGrio",
-      "source": "TheGrio",
-      "sourceUrl": "https://thegrio.com/2026/12/31/glorilla-felony-marijuana-indictment-georgia/",
+      "id": "where-can-marijuana-be-sold-blacksburg-prepares-for-legalization-3f0671",
+      "title": "Where can marijuana be sold? Blacksburg prepares for legalization",
+      "dek": "BLACKSBURG — Town officials Tuesday began preparing for the likely statewide legalization of marijuana, taking initial steps to regulate where retail stores could crop up within town limits.",
+      "author": "The Roanoke Times",
+      "source": "The Roanoke Times",
+      "sourceUrl": "https://roanoke.com/news/local/business/article_a1cfc052-b01d-4c0e-8a2a-cf2683957495.html",
       "publishedAt": "2026-12-30T16:00:00.000Z",
       "category": "Federal",
-      "states": [
-        "GA"
-      ],
+      "states": [],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.AjC6vXK0J3GV-e2ZjUQphQ&pid=News&w=900&h=520&c=7",
+      "image": "https://bloximages.newyork1.vip.townnews.com/roanoke.com/content/tncms/assets/v3/editorial/a/1c/a1cfc052-b01d-4c0e-8a2a-cf2683957495/69c318db67a05.preview.jpg?crop=1736%2C911%2C0%2C140&resize=1200%2C630&order=crop%2Cresize",
       "body": [
-        "GloRilla faces a felony marijuana possession charge in Georgia following a police investigation into the 2025 burglary of her home."
+        "BLACKSBURG — Town officials Tuesday began preparing for the likely statewide legalization of marijuana, taking initial steps to regulate where retail stores could crop up within town limits."
       ],
       "quote": "",
-      "imageCredit": "TheGrio"
+      "imageCredit": "The Roanoke Times"
     },
     {
       "id": "medical-marijuana-helps-terminally-ill-patients-with-nausea-anxi-d68d07",
@@ -1638,107 +1740,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina-a770c7",
-      "title": "Federal THC ban threatens hemp businesses, jobs in North Carolina",
-      "dek": "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open.",
-      "author": "ABC 11 Raleigh, NC",
-      "source": "ABC 11 Raleigh, NC",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/federal-thc-ban-threatens-hemp-businesses-jobs-in-north-carolina/ar-AA2kvnCd",
-      "publishedAt": "2026-12-28T16:03:00.000Z",
-      "category": "Hemp & THC",
-      "states": [
-        "NC"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.H8OQXGME5RdtPgmsHTCs5A&pid=News&w=900&h=520&c=7",
-      "body": [
-        "North Carolina businesses are facing growing uncertainty over lost sales, jobs, and their ability to stay open."
-      ],
-      "quote": "",
-      "imageCredit": "ABC 11 Raleigh, NC"
-    },
-    {
-      "id": "police-seize-69-cannabis-plants-severn-man-charged-5404ab",
-      "title": "Police seize 69 cannabis plants; Severn man charged",
-      "dek": "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household.",
-      "author": "The Baltimore Sun",
-      "source": "The Baltimore Sun",
-      "sourceUrl": "https://www.baltimoresun.com/2026/12/28/69-cannabis-plants-severn-man-charged/",
-      "publishedAt": "2026-12-28T15:33:00.000Z",
-      "category": "Federal",
-      "states": [
-        "MD"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.Bxm4XuJ00SLvyiluIeyCYQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Police say Leon Anthony Scott, 54, grew 69 cannabis plants at an unsuspecting family member’s home in Severn. Maryland law typically limits cultivation to two plants per household."
-      ],
-      "quote": "",
-      "imageCredit": "The Baltimore Sun"
-    },
-    {
-      "id": "dea-judge-s-marijuana-rescheduling-recommendation-shows-why-cann-cde76d",
-      "title": "DEA Judge’s Marijuana Rescheduling Recommendation Shows Why Cannabis Doesn’t Belong In The Controlled Substances Act (Op-Ed)",
-      "dek": "“The evidence favoring rescheduling was not rebutted; it was excluded or discounted because it was not separated by schedule.” By Eric Berlin and Joanne Caceres, Dentons This month, the Drug Enforcement Administration’s (DEA)…",
-      "author": "Marijuana Moment",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/dea-judges-marijuana-rescheduling-recommendation-shows-why-cannabis-doesnt-belong-in-the-controlled-substances-act-op-ed/",
-      "publishedAt": "2026-12-28T15:16:10.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.lpjCUtDvbfjtqH6iodJ-xw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "“The evidence favoring rescheduling was not rebutted; it was excluded or discounted because it was not separated by schedule.”",
-        "This month, the Drug Enforcement Administration’s (DEA) Chief Administrative Law Judge (ALJ) Derek C. Julius recommended that all marijuana not already moved to Schedule III by the Attorney General Todd Blanche’s April final rule remain in Schedule I.",
-        "The final rule moved only U.S. Food and Drug Administration (FDA)-approved marijuana products and state-licensed medical marijuana to Schedule III , and the expedited hearing before the ALJ addressed whether all marijuana remaining in Schedule I should follow.",
-        "The ALJ’s report is a “non-binding recommendation[ ] to the DEA Administrator, who conducts a de novo review of the record in making the final Agency decision.” In other words, the ALJ’s report is not the final word.",
-        "The DEA administrator can schedule a substance differently from an ALJ’s recommendation and has in the past. The parties have 20 days to file exceptions, after which the record goes to the administrator.",
-        "The ALJ’s decision rests on asymmetric reasoning: each evidentiary and interpretive choice cut against rescheduling."
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-il-d4326a",
-      "title": "New Yorkers could soon get $50 for ratting out bodegas selling illegal THC drinks",
-      "dek": "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ...",
-      "author": "New York Post",
-      "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/other/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/ar-AA2kvgbL",
-      "publishedAt": "2026-12-28T14:42:33.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.c40o9mRJSYdARA02rGEIog&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New Yorkers could net $50 for ratting out bodegas and grocery stores that sell illegal hemp-based THC drinks, according to a new Albany proposal. A Post exposé revealed earlier this month how the ..."
-      ],
-      "quote": "",
-      "imageCredit": "New York Post"
-    },
-    {
-      "id": "utah-medical-marijuana-patients-face-possible-supply-shortages-a-68d6f2",
-      "title": "Utah medical marijuana patients face possible supply shortages as DEA rules head to court",
-      "dek": "Utah's medical marijuana supply could be at risk because of new federal rules that have left some medical cannabis growers and pharmacies unable to obtain approval from the U.S. Drug Enforcement ...",
-      "author": "KUTV",
-      "source": "KUTV",
-      "sourceUrl": "https://kutv.com/news/eye-on-your-money/utah-medical-marijuana-patients-face-possible-supply-shortages-as-dea-rules-head-to-court",
-      "publishedAt": "2026-12-28T14:18:00.000Z",
-      "category": "Federal",
-      "states": [
-        "UT"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bLaBw1pmUFOH36odSTauCw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "Utah's medical marijuana supply could be at risk because of new federal rules that have left some medical cannabis growers and pharmacies unable to obtain approval from the U.S. Drug Enforcement ..."
-      ],
-      "quote": "",
-      "imageCredit": "KUTV"
     },
     {
       "id": "fincen-banking-guidance",
