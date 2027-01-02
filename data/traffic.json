@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2027-01-02T01:08:47.684Z",
+  "generatedAt": "2027-01-02T13:29:35.274Z",
   "code": "tgl",
   "provider": "goatcounter",
   "days": [
-    {
-      "date": "2026-12-02",
-      "visits": 0
-    },
     {
       "date": "2026-12-03",
       "visits": 0
@@ -126,6 +122,10 @@
     {
       "date": "2027-01-01",
       "visits": 2
+    },
+    {
+      "date": "2027-01-02",
+      "visits": 0
     }
   ],
   "windows": [
@@ -145,9 +145,24 @@
         }
       ],
       "referrers": [],
-      "browsers": [],
-      "systems": [],
-      "locations": []
+      "browsers": [
+        {
+          "name": "Safari",
+          "visits": 2
+        }
+      ],
+      "systems": [
+        {
+          "name": "iOS",
+          "visits": 2
+        }
+      ],
+      "locations": [
+        {
+          "name": "United States",
+          "visits": 2
+        }
+      ]
     },
     {
       "key": "7d",
@@ -168,19 +183,19 @@
       "browsers": [
         {
           "name": "Safari",
-          "visits": 2
+          "visits": 4
         }
       ],
       "systems": [
         {
           "name": "iOS",
-          "visits": 2
+          "visits": 4
         }
       ],
       "locations": [
         {
           "name": "United States",
-          "visits": 2
+          "visits": 4
         }
       ]
     },
@@ -211,19 +226,19 @@
       "browsers": [
         {
           "name": "Safari",
-          "visits": 6
+          "visits": 8
         }
       ],
       "systems": [
         {
           "name": "iOS",
-          "visits": 6
+          "visits": 8
         }
       ],
       "locations": [
         {
           "name": "United States",
-          "visits": 6
+          "visits": 8
         }
       ]
     }
