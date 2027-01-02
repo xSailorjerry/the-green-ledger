@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2027-01-02T05:02:01.116Z",
+  "generatedAt": "2027-01-02T12:30:54.933Z",
   "sources": [
+    "Minneapolis Bulletin",
     "Marijuana Moment",
+    "The Times-Tribune",
     "New York Post",
     "WTHI News10",
     "WUKY",
@@ -48,6 +50,26 @@
   ],
   "articles": [
     {
+      "id": "new-york-marijuana-industry-pushes-to-overturn-local-weed-bans-i-274b82",
+      "title": "New York marijuana industry pushes to overturn local weed bans in over 700 communities",
+      "dek": "New York’s legal marijuana industry is pushing for a change in state law that could reopen the door to cannabis dispensaries in more than 700 communities that previously rejected them. The Empire ...",
+      "author": "Minneapolis Bulletin",
+      "source": "Minneapolis Bulletin",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-york-marijuana-industry-pushes-to-overturn-local-weed-bans-in-over-700-communities/ar-AA2kNQW8",
+      "publishedAt": "2027-01-02T03:32:12.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.xHN0fN1LCK1rD2xM-OP7_w&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York’s legal marijuana industry is pushing for a change in state law that could reopen the door to cannabis dispensaries in more than 700 communities that previously rejected them. The Empire ..."
+      ],
+      "quote": "",
+      "imageCredit": "Minneapolis Bulletin"
+    },
+    {
       "id": "top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-k-f0e6da",
       "title": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
       "dek": "Top Republican and Democratic leaders in Indiana’s House of Representatives are teaming up on legislation to license and regulate hemp THC product sellers in the state, urging fellow lawmakers to move quickly in response to the…",
@@ -71,6 +93,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "opinion-free-pennsylvania-farmers-to-grow-cannabis-for-private-r-45c1fc",
+      "title": "Opinion: Free Pennsylvania farmers to grow cannabis for private retail sale",
+      "dek": "I have a relatively simple suggestion for Harrisburg. Privatize retail liquor sales and legalize adult use cannabis ...",
+      "author": "The Times-Tribune",
+      "source": "The Times-Tribune",
+      "sourceUrl": "https://www.thetimes-tribune.com/2027/01/02/opinion-free-pennsylvania-farmers-to-grow-cannabis-for-private-retail-sale/",
+      "publishedAt": "2027-01-01T16:08:00.000Z",
+      "category": "Business",
+      "states": [
+        "PA"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.Rsd6AYExzG5ftn_7eWoobA&pid=News&w=900&h=520&c=7",
+      "body": [
+        "I have a relatively simple suggestion for Harrisburg. Privatize retail liquor sales and legalize adult use cannabis ..."
+      ],
+      "quote": "",
+      "imageCredit": "The Times-Tribune"
     },
     {
       "id": "new-york-should-prepare-for-federal-marijuana-and-hemp-policy-ch-7c8b6e",
@@ -103,14 +145,14 @@
       "dek": "New York’s legal marijuana program has always had its critics. Now, Big Weed wants to silence them and fatten its bottom line — by subverting democracy. And Gov. Kathy Hochul’s administration is ...",
       "author": "New York Post",
       "source": "New York Post",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/new-york-s-pot-pushers-demand-a-marijuana-do-over-and-kathy-hochul-is-on-their-side/ar-AA2kMFhh",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/new-york-s-pot-pushers-demand-a-marijuana-do-over-and-kathy-hochul-is-on-their-side/ar-AA2kMFhh",
       "publishedAt": "2027-01-01T14:23:56.000Z",
       "category": "Federal",
       "states": [
         "NY"
       ],
       "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.n7GGnvJAKBelR6mVl8WeWQ&pid=News&w=900&h=520&c=7",
+      "image": "https://www.bing.com/th?id=ORMS.88f07591b6f17efb5ddb7eb2ed2f57c6&pid=News&w=900&h=520&c=7",
       "body": [
         "New York’s legal marijuana program has always had its critics. Now, Big Weed wants to silence them and fatten its bottom line — by subverting democracy. And Gov. Kathy Hochul’s administration is ..."
       ],
@@ -1697,54 +1739,6 @@
       ],
       "quote": "",
       "imageCredit": "KUTV"
-    },
-    {
-      "id": "anti-tobacco-group-s-plan-to-prevent-youth-marijuana-use-calls-f-29ea64",
-      "title": "Anti-Tobacco Group’s Plan To Prevent Youth Marijuana Use Calls For Licensing, ID Checks, Taxes And Other Rules Largely Unavailable Under Prohibition",
-      "dek": "Truth Initiative isn't endorsing legalization, but says studies don't establish that ending marijuana prohibition always increases youth use.",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/anti-tobacco-groups-plan-to-prevent-youth-marijuana-use-calls-for-licensing-id-checks-taxes-and-other-rules-largely-unavailable-under-prohibition/",
-      "publishedAt": "2026-12-28T13:36:10.000Z",
-      "category": "Science",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.2-N1xEgSrzQGdnR76ZPXCw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "A leading anti-tobacco organization is calling on states where marijuana is legal to license retailers, tax cannabis products and ban added flavors to protect young people—steps that are largely unavailable where sales remain prohibited.",
-        "Truth Initiative isn’t specifically endorsing legalization in an updated policy statement it posted last week. But the nonprofit, which works to prevent nicotine addiction among young people, says that while evidence on the issue is “mixed,” existing studies “do not establish that adult-use legalization invariably increases youth cannabis use.”",
-        "“Our bottom-line position is clear: youth should not use cannabis, and youth who currently use cannabis should quit,” the group said. “We encourage policies that prioritize the protection of young people.”",
-        "Many of the policies it recommends—including retailer licensing, ID checks, product registration, labeling rules, purchase limits and taxes—require legal sellers that regulators can oversee. Others, such as covering marijuana under clean indoor air laws, could be adopted whether or not sales are legal.",
-        "Asked whether these youth protections can be achieved in states where marijuana remains illegal, a spokesperson for Truth Initiative told Marijuana Moment that the statement “identifies policies designed to protect young people in jurisdictions where cannabis products are legally available.”",
-        "The spokesperson didn’t directly answer a question about whether Truth Initiative has a position on legalizing marijuana for adults, instead saying that “the issues around cannabis policy are complex, involving economics and social justice, the impact of criminalization on minority communities, health and addiction, workplace and public safety, personal freedom for adults and the possible dangers that come from a competitive marketplace aggressively seeking new customers.”"
-      ],
-      "quote": "",
-      "imageCredit": "Marijuana Moment"
-    },
-    {
-      "id": "new-york-counties-want-governor-and-lawmakers-to-fix-marijuana-t-eef140",
-      "title": "New York Counties Want Governor And Lawmakers To Fix Marijuana Tax System So Communities With Dispensaries Get Their ‘Rightful Share’ Of Revenue",
-      "dek": "New York’s county governments are calling on the governor and lawmakers to change how local marijuana tax revenue is distributed to the communities that host dispensaries, after the state comptroller said the current process is…",
-      "author": "Tom Angell",
-      "source": "Marijuana Moment",
-      "sourceUrl": "https://www.marijuanamoment.net/new-york-counties-want-governor-and-lawmakers-to-fix-marijuana-tax-system-so-communities-with-dispensaries-get-their-rightful-share-of-revenue/",
-      "publishedAt": "2026-12-28T12:58:59.000Z",
-      "category": "States",
-      "states": [
-        "NY"
-      ],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.bk6z_O8vTQqKSJU3lLwRuQ&pid=News&w=900&h=520&c=7",
-      "body": [
-        "New York’s county governments are calling on the governor and lawmakers to change how local marijuana tax revenue is distributed to the communities that host dispensaries, after the state comptroller said the current process is creating “discrepancies and confusion.”",
-        "The New York State Association of Counties (NYSAC) said that the Department of Taxation and Finance should be put in charge of cannabis tax distribution, and that the change should be made in the upcoming legislative session. The request came in response to a report that State Comptroller Thomas DiNapoli (D) released this month.",
-        "“As New York’s legal cannabis market continues to grow and generate revenue for local communities, it’s important that the systems we have in place to administer that revenue keep pace,” NYSAC Executive Director Stephen Acquario said in a press release. “A more efficient and transparent process would reduce the administrative burden on counties and provide greater financial certainty for their municipal partners.”",
-        "Under the state’s legalization law, a 4 percent local tax is imposed on retail marijuana sales. Counties outside New York City keep 25 percent of the revenue they receive and are required to distribute the remaining 75 percent within 30 days to municipalities with dispensaries, based on each one’s share of countywide sales recorded in the seed-to-sale tracking system managed by the Office of Cannabis Management (OCM). New York City keeps all of its share.",
-        "But NYSAC said that “responsibility for collecting, tracking, and distributing this revenue is currently divided among three separate state agencies, leaving counties without the information they need to fulfill their statutory obligations.”",
-        "“Counties routinely receive payments that do not correspond with the dispensary sales data provided by the Office of Cannabis Management or clearly identify the tax period for which the payments were made,” the association said. “These discrepancies make it exceedingly difficult for county finance officials to determine how much revenue is owed to each municipality and distribute those funds accurately and on time.”"
-      ],
-      "quote": "",
-      "imageCredit": "U.S. News & World Report"
     },
     {
       "id": "fincen-banking-guidance",
