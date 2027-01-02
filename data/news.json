@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2027-01-01T23:56:41.666Z",
+  "generatedAt": "2027-01-02T05:02:01.116Z",
   "sources": [
     "Marijuana Moment",
+    "New York Post",
     "WTHI News10",
     "WUKY",
-    "Yahoo Finance",
     "HuffPost",
     "Chicago Tribune",
     "Business Record",
     "The Motley Fool",
+    "Forbes",
     "FOX 9 Minneapolis-St. Paul",
     "FITSNews",
     "Yahoo",
@@ -23,6 +24,7 @@
     "KWTX",
     "TheGrio",
     "Hoodline",
+    "Yahoo Finance",
     "MassLive",
     "Loveland Reporter-Herald",
     "Miami Herald",
@@ -41,9 +43,7 @@
     "WMTV 15 News",
     "ABC 11 Raleigh, NC",
     "The Baltimore Sun",
-    "New York Post",
     "KUTV",
-    "The Business Journals",
     "NORML"
   ],
   "articles": [
@@ -96,6 +96,26 @@
       ],
       "quote": "",
       "imageCredit": "Marijuana Moment"
+    },
+    {
+      "id": "new-york-s-pot-pushers-demand-a-marijuana-do-over-and-kathy-hoch-e25ef9",
+      "title": "New York’s pot pushers demand a marijuana do-over — and Kathy Hochul is on their side",
+      "dek": "New York’s legal marijuana program has always had its critics. Now, Big Weed wants to silence them and fatten its bottom line — by subverting democracy. And Gov. Kathy Hochul’s administration is ...",
+      "author": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://www.msn.com/en-us/money/general/new-york-s-pot-pushers-demand-a-marijuana-do-over-and-kathy-hochul-is-on-their-side/ar-AA2kMFhh",
+      "publishedAt": "2027-01-01T14:23:56.000Z",
+      "category": "Federal",
+      "states": [
+        "NY"
+      ],
+      "tags": [],
+      "image": "https://www.bing.com/th?id=ONUT.n7GGnvJAKBelR6mVl8WeWQ&pid=News&w=900&h=520&c=7",
+      "body": [
+        "New York’s legal marijuana program has always had its critics. Now, Big Weed wants to silence them and fatten its bottom line — by subverting democracy. And Gov. Kathy Hochul’s administration is ..."
+      ],
+      "quote": "",
+      "imageCredit": "New York Post"
     },
     {
       "id": "new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-sta-ebc555",
@@ -160,24 +180,6 @@
       ],
       "quote": "",
       "imageCredit": "WUKY"
-    },
-    {
-      "id": "27-predictions-for-the-cannabis-industry-in-2027-755cc0",
-      "title": "27 Predictions For The Cannabis Industry In 2027",
-      "dek": "Businessman reaching toward a crystal ball displaying the year 2027 with question marks. To take stock, I asked some industry insiders to make predictions for the new year. Here are 27 predictions for ...",
-      "author": "Yahoo Finance",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/27-predictions-cannabis-industry-2027-133000717.html",
-      "publishedAt": "2027-01-01T05:30:00.000Z",
-      "category": "Federal",
-      "states": [],
-      "tags": [],
-      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/12/2027-marijuana.png?fit=730%2C411&ssl=1",
-      "body": [
-        "Businessman reaching toward a crystal ball displaying the year 2027 with question marks. To take stock, I asked some industry insiders to make predictions for the new year. Here are 27 predictions for ..."
-      ],
-      "quote": "",
-      "imageCredit": "NORML"
     },
     {
       "id": "congress-just-killed-hemp-could-gambling-be-next-65d5a7",
@@ -278,6 +280,24 @@
       ],
       "quote": "",
       "imageCredit": "The Motley Fool"
+    },
+    {
+      "id": "27-predictions-for-the-cannabis-industry-in-2027-755cc0",
+      "title": "27 Predictions For The Cannabis Industry In 2027",
+      "dek": "The cannabis industry enters 2027 with a lot to think about. State-licensed medical marijuana moved to Schedule III in April 2026, while adult-use cannabis stayed in Schedule I. On Dec. 11, a federal ...",
+      "author": "Forbes",
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/petersu/2027/01/01/27-predictions-for-the-cannabis-industry-in-2027/",
+      "publishedAt": "2026-12-31T21:00:00.000Z",
+      "category": "Federal",
+      "states": [],
+      "tags": [],
+      "image": "https://i0.wp.com/norml.org/wp-content/uploads/2026/12/2027-marijuana.png?fit=730%2C411&ssl=1",
+      "body": [
+        "The cannabis industry enters 2027 with a lot to think about. State-licensed medical marijuana moved to Schedule III in April 2026, while adult-use cannabis stayed in Schedule I. On Dec. 11, a federal ..."
+      ],
+      "quote": "",
+      "imageCredit": "NORML"
     },
     {
       "id": "south-carolina-will-reschedule-medical-marijuana-next-week-and-m-1ad94d",
@@ -1725,24 +1745,6 @@
       ],
       "quote": "",
       "imageCredit": "U.S. News & World Report"
-    },
-    {
-      "id": "minneapolis-brewery-skipped-thc-drinks-and-now-watches-rivals-sc-ef5a17",
-      "title": "Minneapolis brewery skipped THC drinks, and now watches rivals scramble after federal hemp ban",
-      "dek": "\"We're focused on beer.\" Pryes's bet against THC is paying off as the hemp ban leaves Twin Cities breweries scrambling to offset losses.",
-      "author": "The Business Journals",
-      "source": "The Business Journals",
-      "sourceUrl": "https://www.bizjournals.com/twincities/news/2026/12/28/pryes-brewing-hemp-focus-minneapolis.html",
-      "publishedAt": "2026-12-28T11:36:00.000Z",
-      "category": "Hemp & THC",
-      "states": [],
-      "tags": [],
-      "image": "https://www.bing.com/th?id=ONUT.xJHjver_gTbM6aNc1DNZLw&pid=News&w=900&h=520&c=7",
-      "body": [
-        "\"We're focused on beer.\" Pryes's bet against THC is paying off as the hemp ban leaves Twin Cities breweries scrambling to offset losses."
-      ],
-      "quote": "",
-      "imageCredit": "The Business Journals"
     },
     {
       "id": "fincen-banking-guidance",
